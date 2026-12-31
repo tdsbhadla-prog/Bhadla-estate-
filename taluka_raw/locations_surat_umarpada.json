@@ -1,0 +1,456 @@
+{
+  "id": "umarpada",
+  "district": {
+    "en": "Surat",
+    "gu": "સુરત"
+  },
+  "taluka": {
+    "id": "umarpada",
+    "en": "Umarpada",
+    "gu": "ઉમરપાડા"
+  },
+  "count": 63,
+  "villages": [
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Ubariya",
+      "gu": "ઉભારીયા",
+      "key": "surat-umarpada-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Nasarpor",
+      "gu": "નાસારપોર",
+      "key": "surat-umarpada-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Sarvan Fokdi",
+      "gu": "સરવણ ફોકડી",
+      "key": "surat-umarpada-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Kali Jamun",
+      "gu": "કાલી જામણ",
+      "key": "surat-umarpada-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Charni",
+      "gu": "ચારણી",
+      "key": "surat-umarpada-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Velavi",
+      "gu": "વેલાવી",
+      "key": "surat-umarpada-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Kevdi (Sharda)",
+      "gu": "કેવડી (શારદા)",
+      "key": "surat-umarpada-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Sadada Pani",
+      "gu": "સાદડાપાણી",
+      "key": "surat-umarpada-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Gondliya",
+      "gu": "ગોંડલીયા",
+      "key": "surat-umarpada-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Umarkhadi",
+      "gu": "ઉમરખાડી",
+      "key": "surat-umarpada-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Zarpan",
+      "gu": "ઝરપણ",
+      "key": "surat-umarpada-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Umarzar",
+      "gu": "ઉમરઝર",
+      "key": "surat-umarpada-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Vadi",
+      "gu": "વાડી",
+      "key": "surat-umarpada-030"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Gundi Kuva",
+      "gu": "ગુન્દીકુવા",
+      "key": "surat-umarpada-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Mandan Pada",
+      "gu": "માંડણપાડા",
+      "key": "surat-umarpada-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Pada",
+      "gu": "પાડા",
+      "key": "surat-umarpada-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Sampura",
+      "gu": "સામપુરા",
+      "key": "surat-umarpada-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Kadvi Dadra",
+      "gu": "કડવીદાદરા",
+      "key": "surat-umarpada-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Chitalda",
+      "gu": "ચીતલદા",
+      "key": "surat-umarpada-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Khambha Bangli",
+      "gu": "ખાંભાબંગલી",
+      "key": "surat-umarpada-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Rani Kund",
+      "gu": "રાણીકુંડ",
+      "key": "surat-umarpada-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Bijalvadi",
+      "gu": "બીજલવાડી",
+      "key": "surat-umarpada-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Govat",
+      "gu": "ગોવટ",
+      "key": "surat-umarpada-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Sarda",
+      "gu": "સરદા",
+      "key": "surat-umarpada-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Chandrapada",
+      "gu": "ચંદ્રપાડા",
+      "key": "surat-umarpada-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Bardi",
+      "gu": "બરડી",
+      "key": "surat-umarpada-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Taval",
+      "gu": "ટાવલ",
+      "key": "surat-umarpada-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Chavda",
+      "gu": "ચવડા",
+      "key": "surat-umarpada-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Nana Sutkhadka",
+      "gu": "નાના સુતખડકા",
+      "key": "surat-umarpada-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Nava Chakra",
+      "gu": "નવા ચકરા",
+      "key": "surat-umarpada-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Chakra",
+      "gu": "ચકરા",
+      "key": "surat-umarpada-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Umarda",
+      "gu": "ઉમરદા",
+      "key": "surat-umarpada-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Moti Devrupan",
+      "gu": "મોટી દેવરૂપણ",
+      "key": "surat-umarpada-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Dongri Pada",
+      "gu": "ડોગરીપાડા",
+      "key": "surat-umarpada-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Vadgam",
+      "gu": "વડગામ",
+      "key": "surat-umarpada-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Rudhi Gavhan",
+      "gu": "રૂઢી ગવણ",
+      "key": "surat-umarpada-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Chimi Patal",
+      "gu": "ચીમીપાતલ",
+      "key": "surat-umarpada-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Sevlan",
+      "gu": "સેવલાણ",
+      "key": "surat-umarpada-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Satvan",
+      "gu": "સતવાણ",
+      "key": "surat-umarpada-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Khoda Amba",
+      "gu": "ખોડા આંબા",
+      "key": "surat-umarpada-093"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Ambadi",
+      "gu": "અંબાડી",
+      "key": "surat-umarpada-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Panch Amba",
+      "gu": "પાંચ આંબા",
+      "key": "surat-umarpada-096"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Chokhvada",
+      "gu": "ચોખવાડા",
+      "key": "surat-umarpada-097"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Umargot",
+      "gu": "ઉમરગોટ",
+      "key": "surat-umarpada-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Umarpada",
+      "gu": "ઉમરપાડા",
+      "key": "surat-umarpada-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Pinpur",
+      "gu": "પીનપુર",
+      "key": "surat-umarpada-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Uchvan",
+      "gu": "ઉચવાણ",
+      "key": "surat-umarpada-101"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Gopaliya",
+      "gu": "ગોપાલીયા",
+      "key": "surat-umarpada-102"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Balal Kuva",
+      "gu": "બલાલ કુવા",
+      "key": "surat-umarpada-103"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Amli Dabda",
+      "gu": "આમલી દબડા",
+      "key": "surat-umarpada-104"
+    },
+    {
+      "sr": "143",
+      "code": "143",
+      "en": "Vahar",
+      "gu": "વહાર",
+      "key": "surat-umarpada-143"
+    },
+    {
+      "sr": "144",
+      "code": "144",
+      "en": "Sali",
+      "gu": "સાલી",
+      "key": "surat-umarpada-144"
+    },
+    {
+      "sr": "145",
+      "code": "145",
+      "en": "Darda",
+      "gu": "દરદા",
+      "key": "surat-umarpada-145"
+    },
+    {
+      "sr": "146",
+      "code": "146",
+      "en": "Haripura",
+      "gu": "હરીપુરા",
+      "key": "surat-umarpada-146"
+    },
+    {
+      "sr": "147",
+      "code": "147",
+      "en": "Ghanavad",
+      "gu": "ઘાણાવડ",
+      "key": "surat-umarpada-147"
+    },
+    {
+      "sr": "149",
+      "code": "149",
+      "en": "Divtan",
+      "gu": "દીવતણ",
+      "key": "surat-umarpada-149"
+    },
+    {
+      "sr": "150",
+      "code": "150",
+      "en": "Bilvan",
+      "gu": "બીલવાણ",
+      "key": "surat-umarpada-150"
+    },
+    {
+      "sr": "151",
+      "code": "151",
+      "en": "Haldhari",
+      "gu": "હલધરી",
+      "key": "surat-umarpada-151"
+    },
+    {
+      "sr": "152",
+      "code": "152",
+      "en": "Zaravadi",
+      "gu": "ઝરાવાડી",
+      "key": "surat-umarpada-152"
+    },
+    {
+      "sr": "153",
+      "code": "153",
+      "en": "Vad Pada",
+      "gu": "વડપાડા",
+      "key": "surat-umarpada-153"
+    },
+    {
+      "sr": "154",
+      "code": "154",
+      "en": "Bardi Pada",
+      "gu": "બરડીપાડા",
+      "key": "surat-umarpada-154"
+    },
+    {
+      "sr": "155",
+      "code": "155",
+      "en": "Khota Rampura",
+      "gu": "ખોટા રામપુરા",
+      "key": "surat-umarpada-155"
+    },
+    {
+      "sr": "156",
+      "code": "156",
+      "en": "Zuma Vadi",
+      "gu": "ઝુમાવાડી",
+      "key": "surat-umarpada-156"
+    }
+  ]
+}

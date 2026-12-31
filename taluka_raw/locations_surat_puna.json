@@ -1,0 +1,127 @@
+{
+  "id": "puna",
+  "district": {
+    "en": "Surat",
+    "gu": "સુરત"
+  },
+  "taluka": {
+    "id": "puna",
+    "en": "Puna",
+    "gu": "પુણા"
+  },
+  "count": 16,
+  "villages": [
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Nanavarachha",
+      "gu": "નાનાવરાછા",
+      "key": "surat-puna-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Karanj",
+      "gu": "કરંજ",
+      "key": "surat-puna-005"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Magob",
+      "gu": "મગોબ",
+      "key": "surat-puna-014"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Navagam",
+      "gu": "નવાગામ",
+      "key": "surat-puna-025"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Kapodra",
+      "gu": "કાપોદ્રા",
+      "key": "surat-puna-027"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Kumbhariya",
+      "gu": "કુંભારીયા",
+      "key": "surat-puna-031"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Fulpada",
+      "gu": "ફુલપાડા",
+      "key": "surat-puna-034"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Laskana",
+      "gu": "લસકાણા",
+      "key": "surat-puna-038"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Pasodra",
+      "gu": "પાસોદરા",
+      "key": "surat-puna-041"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Puna",
+      "gu": "પુણા",
+      "key": "surat-puna-043"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Sarthana",
+      "gu": "સરથાણા",
+      "key": "surat-puna-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Saroli",
+      "gu": "સારોલી",
+      "key": "surat-puna-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Saniya Hemad",
+      "gu": "સણીયા હેમાદ",
+      "key": "surat-puna-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Khadsad",
+      "gu": "ખડસદ",
+      "key": "surat-puna-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Kathodra",
+      "gu": "કઠોદરા",
+      "key": "surat-puna-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Umarwada",
+      "gu": "ઉમરવાડા",
+      "key": "surat-puna-070"
+    }
+  ]
+}

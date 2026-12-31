@@ -1,0 +1,78 @@
+{
+  "id": "vadodara_shahar_dakshin",
+  "district": {
+    "en": "Vadodara",
+    "gu": "વડોદરા"
+  },
+  "taluka": {
+    "id": "vadodara_shahar_dakshin",
+    "en": "Vadodara Shaher (Dakshin)",
+    "gu": "વડોદરા શહેર (દક્ષિણ)"
+  },
+  "count": 9,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Wadsar",
+      "gu": "વડસર",
+      "key": "vadodara-vadodara_shahar_dakshin-001"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Makarpura",
+      "gu": "મકરપુરા",
+      "key": "vadodara-vadodara_shahar_dakshin-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Maneja",
+      "gu": "માણેજા",
+      "key": "vadodara-vadodara_shahar_dakshin-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Jambua",
+      "gu": "જામ્બુઆ",
+      "key": "vadodara-vadodara_shahar_dakshin-007"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Manjalpur",
+      "gu": "માંજલપુર",
+      "key": "vadodara-vadodara_shahar_dakshin-013"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Tarsali",
+      "gu": "તરસાલી",
+      "key": "vadodara-vadodara_shahar_dakshin-018"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Danteshwar",
+      "gu": "દંતેશ્વર",
+      "key": "vadodara-vadodara_shahar_dakshin-026"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Kalali",
+      "gu": "કલાલી",
+      "key": "vadodara-vadodara_shahar_dakshin-044"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Wadla",
+      "gu": "વડદલા",
+      "key": "vadodara-vadodara_shahar_dakshin-052"
+    }
+  ]
+}

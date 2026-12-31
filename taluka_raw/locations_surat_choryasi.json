@@ -1,0 +1,267 @@
+{
+  "id": "choryasi",
+  "district": {
+    "en": "Surat",
+    "gu": "સુરત"
+  },
+  "taluka": {
+    "id": "choryasi",
+    "en": "Choryasi",
+    "gu": "ચોરાસી"
+  },
+  "count": 36,
+  "villages": [
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Pisad",
+      "gu": "પીસાદ",
+      "key": "surat-choryasi-009"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Damka",
+      "gu": "દામકા",
+      "key": "surat-choryasi-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Vansva",
+      "gu": "વાંસવા",
+      "key": "surat-choryasi-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Bhatlai",
+      "gu": "ભટલાઈ",
+      "key": "surat-choryasi-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Rajgari",
+      "gu": "રાજગરી",
+      "key": "surat-choryasi-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Limla",
+      "gu": "લીમલા",
+      "key": "surat-choryasi-024"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Vedchha",
+      "gu": "વેડછા",
+      "key": "surat-choryasi-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Sabargam",
+      "gu": "સાબરગામ",
+      "key": "surat-choryasi-029"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Kavas",
+      "gu": "કવાસ",
+      "key": "surat-choryasi-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Mora",
+      "gu": "મોરા",
+      "key": "surat-choryasi-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Suvali",
+      "gu": "સુંવાલી",
+      "key": "surat-choryasi-035"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Hazira",
+      "gu": "હજીરા",
+      "key": "surat-choryasi-046"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Karadva",
+      "gu": "કરાડવા",
+      "key": "surat-choryasi-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Deladva",
+      "gu": "દેલાડવા",
+      "key": "surat-choryasi-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Dakhvad",
+      "gu": "દખ્ખણવાડા",
+      "key": "surat-choryasi-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Khambhasla",
+      "gu": "ખંભાસલા",
+      "key": "surat-choryasi-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Saniya Kanade",
+      "gu": "સણીયા કણદે",
+      "key": "surat-choryasi-055"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Bhanodra",
+      "gu": "ભાણોદરા",
+      "key": "surat-choryasi-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Kharvasa",
+      "gu": "ખરવાસા",
+      "key": "surat-choryasi-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Eklera",
+      "gu": "એકલેરા",
+      "key": "surat-choryasi-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Bonand",
+      "gu": "બોણંદ",
+      "key": "surat-choryasi-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Goja",
+      "gu": "ગોજા",
+      "key": "surat-choryasi-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Mohani",
+      "gu": "મોહણી",
+      "key": "surat-choryasi-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Timbarva",
+      "gu": "ટીમ્બરવા",
+      "key": "surat-choryasi-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Vaktana",
+      "gu": "વકતાણા",
+      "key": "surat-choryasi-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Vanz",
+      "gu": "વાંઝ",
+      "key": "surat-choryasi-070"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Lajpor",
+      "gu": "લાજપોર",
+      "key": "surat-choryasi-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Popda",
+      "gu": "પોપડા",
+      "key": "surat-choryasi-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Bhatiya",
+      "gu": "ભાટીયા",
+      "key": "surat-choryasi-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Kachholi",
+      "gu": "કછોલી",
+      "key": "surat-choryasi-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Kapletha",
+      "gu": "કપ્લેથા",
+      "key": "surat-choryasi-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Samrod",
+      "gu": "સામરોદ",
+      "key": "surat-choryasi-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Devadh",
+      "gu": "દેવધ",
+      "key": "surat-choryasi-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Kidiyabet",
+      "gu": "કીડીયાબેટ",
+      "key": "surat-choryasi-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Shivrajpur",
+      "gu": "શિવરામપુર",
+      "key": "surat-choryasi-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Malgama",
+      "gu": "મલગામા",
+      "key": "surat-choryasi-088"
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "id": "mahuva",
+  "district": {
+    "en": "Surat",
+    "gu": "સુરત"
+  },
+  "taluka": {
+    "id": "mahuva",
+    "en": "Mahuva",
+    "gu": "મહુવા"
+  },
+  "count": 40,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Kani",
+      "gu": "કાની",
+      "key": "surat-mahuva-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Tarsadi",
+      "gu": "તરસાડી",
+      "key": "surat-mahuva-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Pathron",
+      "gu": "પથરોણ",
+      "key": "surat-mahuva-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Dhundhesa",
+      "gu": "ઢુંઢેસા",
+      "key": "surat-mahuva-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Boritha",
+      "gu": "બોરીથા",
+      "key": "surat-mahuva-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Mahudi",
+      "gu": "મહુડી",
+      "key": "surat-mahuva-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Shankar Talavdi",
+      "gu": "શંકર તલાવડી",
+      "key": "surat-mahuva-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Mahuva",
+      "gu": "મહુવા",
+      "key": "surat-mahuva-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Jol",
+      "gu": "જોળ",
+      "key": "surat-mahuva-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Ranat",
+      "gu": "રાણત",
+      "key": "surat-mahuva-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Amroli",
+      "gu": "અમરોલી",
+      "key": "surat-mahuva-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Sevasan",
+      "gu": "સેવાસણ",
+      "key": "surat-mahuva-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Kavitha",
+      "gu": "કવીઠા",
+      "key": "surat-mahuva-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Amchak",
+      "gu": "આમચક",
+      "key": "surat-mahuva-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Andach",
+      "gu": "અંડચ",
+      "key": "surat-mahuva-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Budhleshwar",
+      "gu": "બુધલેશ્વર",
+      "key": "surat-mahuva-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Mudat",
+      "gu": "મુડત",
+      "key": "surat-mahuva-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Andhatri",
+      "gu": "અંધાત્રી",
+      "key": "surat-mahuva-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Shakpur",
+      "gu": "શેખપુર",
+      "key": "surat-mahuva-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Miyapur",
+      "gu": "મીયાંપુર",
+      "key": "surat-mahuva-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Kodada",
+      "gu": "કોદાદા",
+      "key": "surat-mahuva-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Narda",
+      "gu": "નરડા",
+      "key": "surat-mahuva-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Vachhavad",
+      "gu": "વાછાવાડ",
+      "key": "surat-mahuva-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Nihali",
+      "gu": "નિહાલી",
+      "key": "surat-mahuva-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Dholikui",
+      "gu": "ધોળીકુઈ",
+      "key": "surat-mahuva-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Khandal",
+      "gu": "ખંડાલ",
+      "key": "surat-mahuva-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Kadiya",
+      "gu": "કાદીયા",
+      "key": "surat-mahuva-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Kachhal",
+      "gu": "કાછલ",
+      "key": "surat-mahuva-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Nalghara",
+      "gu": "નળઘરા",
+      "key": "surat-mahuva-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Karcheliya",
+      "gu": "કરચેલીયા",
+      "key": "surat-mahuva-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Dungri",
+      "gu": "ડુંગરી",
+      "key": "surat-mahuva-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Vadiya",
+      "gu": "વડીયા",
+      "key": "surat-mahuva-032"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Bhartad",
+      "gu": "ભારતાડ",
+      "key": "surat-mahuva-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Bilkhedi",
+      "gu": "બીલખડી",
+      "key": "surat-mahuva-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Fulvadi",
+      "gu": "ફુલવાડી",
+      "key": "surat-mahuva-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Dedvasan",
+      "gu": "દેદવાસણ",
+      "key": "surat-mahuva-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Gopla",
+      "gu": "ગોપલા",
+      "key": "surat-mahuva-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Ghadoi",
+      "gu": "ઘડોઈ",
+      "key": "surat-mahuva-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Kharvan",
+      "gu": "ખરવાણ",
+      "key": "surat-mahuva-040"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Vagheshwar",
+      "gu": "વાઘેશ્વર",
+      "key": "surat-mahuva-048"
+    }
+  ]
+}

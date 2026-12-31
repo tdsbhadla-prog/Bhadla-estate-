@@ -1,0 +1,638 @@
+{
+  "id": "dasada",
+  "district": {
+    "en": "Surendranagar",
+    "gu": "સુરેન્દ્રનગર"
+  },
+  "taluka": {
+    "id": "dasada",
+    "en": "Dasada",
+    "gu": "દસાડા"
+  },
+  "count": 89,
+  "villages": [
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Akhiyana",
+      "gu": "અખીયાણા",
+      "key": "surendranagar-dasada-074"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Ambala",
+      "gu": "અંબાળા",
+      "key": "surendranagar-dasada-033"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Amannagar",
+      "gu": "અમનગર",
+      "key": "surendranagar-dasada-049"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Adariyana",
+      "gu": "આદરીયાણા",
+      "key": "surendranagar-dasada-017"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Alampura",
+      "gu": "આલમપુરા",
+      "key": "surendranagar-dasada-020"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Upariyala",
+      "gu": "ઉપરીયાળા",
+      "key": "surendranagar-dasada-060"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Echhvada",
+      "gu": "એછવાડા",
+      "key": "surendranagar-dasada-021"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Ervada",
+      "gu": "એરવાડા",
+      "key": "surendranagar-dasada-018"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Ahmedgadh",
+      "gu": "એહમદગઢ",
+      "key": "surendranagar-dasada-043"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Odu",
+      "gu": "ઓડું",
+      "key": "surendranagar-dasada-057"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Kayoliya",
+      "gu": "કયોલીયા",
+      "key": "surendranagar-dasada-071"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Kathada",
+      "gu": "કઠાડા",
+      "key": "surendranagar-dasada-035"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Kamalpur",
+      "gu": "કમાલપુર",
+      "key": "surendranagar-dasada-068"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Kamalpur",
+      "gu": "કામલપુર",
+      "key": "surendranagar-dasada-077"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Koyada",
+      "gu": "કોચાડા",
+      "key": "surendranagar-dasada-045"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Kherva",
+      "gu": "ખેરવા",
+      "key": "surendranagar-dasada-086"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Kharaghoda",
+      "gu": "ખારાઘોડા",
+      "key": "surendranagar-dasada-089"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Gediya",
+      "gu": "ગેડીયા",
+      "key": "surendranagar-dasada-084"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Gavana",
+      "gu": "ગવાણા",
+      "key": "surendranagar-dasada-031"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Goriyavad",
+      "gu": "ગોરીયાવાડ",
+      "key": "surendranagar-dasada-044"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Gosana",
+      "gu": "ગોસાણા",
+      "key": "surendranagar-dasada-006"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Chikasr",
+      "gu": "ચીકાસર",
+      "key": "surendranagar-dasada-042"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Chhagot",
+      "gu": "છઝોટ",
+      "key": "surendranagar-dasada-011"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Chhabli",
+      "gu": "છાબલી",
+      "key": "surendranagar-dasada-081"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Jagdisan",
+      "gu": "જગદીસણ",
+      "key": "surendranagar-dasada-032"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Jainabad",
+      "gu": "જૈનાબાદ",
+      "key": "surendranagar-dasada-038"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Jarvala",
+      "gu": "જરવલા",
+      "key": "surendranagar-dasada-054"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Jivangadh",
+      "gu": "જીવણગઢ",
+      "key": "surendranagar-dasada-061"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Joravarpura",
+      "gu": "જોરાવરપુરા",
+      "key": "surendranagar-dasada-059"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Jejra",
+      "gu": "ઝેઝરા",
+      "key": "surendranagar-dasada-029"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Jejri",
+      "gu": "ઝેઝરી",
+      "key": "surendranagar-dasada-087"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Jhinjhuvada",
+      "gu": "ઝીંઝુવાડા",
+      "key": "surendranagar-dasada-027"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Adiayana",
+      "gu": "ઝાડીયાણા",
+      "key": "surendranagar-dasada-012"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Degam",
+      "gu": "દેગામ",
+      "key": "surendranagar-dasada-065"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Dasada",
+      "gu": "દસાડા",
+      "key": "surendranagar-dasada-030"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Dhama",
+      "gu": "ધામા",
+      "key": "surendranagar-dasada-025"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Ghaspur",
+      "gu": "ઘાસપુર",
+      "key": "surendranagar-dasada-050"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Nagvada",
+      "gu": "નગવાડા",
+      "key": "surendranagar-dasada-040"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Navrangpura",
+      "gu": "નવરંગપુરા",
+      "key": "surendranagar-dasada-052"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Navapura",
+      "gu": "નવાપુરા",
+      "key": "surendranagar-dasada-014"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Nagadka",
+      "gu": "નાગડકા",
+      "key": "surendranagar-dasada-085"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Nana Goraiya",
+      "gu": "નાના ગોરૈયા",
+      "key": "surendranagar-dasada-067"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Nani Majethi",
+      "gu": "નાની મજેઠી",
+      "key": "surendranagar-dasada-070"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Naviyani",
+      "gu": "નાવિયાણી",
+      "key": "surendranagar-dasada-009"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Patdi",
+      "gu": "પાટડી",
+      "key": "surendranagar-dasada-088"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Padivada",
+      "gu": "પાડીવાડા",
+      "key": "surendranagar-dasada-004"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Panva",
+      "gu": "પાનવા",
+      "key": "surendranagar-dasada-023"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Pipli",
+      "gu": "પીપળી",
+      "key": "surendranagar-dasada-073"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Porda",
+      "gu": "પોરડા",
+      "key": "surendranagar-dasada-062"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Fatepur",
+      "gu": "ફતેપુર",
+      "key": "surendranagar-dasada-015"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Bajana",
+      "gu": "બજાણા",
+      "key": "surendranagar-dasada-066"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Bubvana",
+      "gu": "બુબવાણા",
+      "key": "surendranagar-dasada-022"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Bhamanva",
+      "gu": "બામણવા",
+      "key": "surendranagar-dasada-055"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Bhadena",
+      "gu": "ભડેણા",
+      "key": "surendranagar-dasada-079"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Bhalgam",
+      "gu": "ભલગામ",
+      "key": "surendranagar-dasada-016"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Metasar",
+      "gu": "મેતાસર",
+      "key": "surendranagar-dasada-034"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Mera",
+      "gu": "મેરા",
+      "key": "surendranagar-dasada-008"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Mulada",
+      "gu": "મુલાડા",
+      "key": "surendranagar-dasada-039"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Manavada",
+      "gu": "માનાવાડા",
+      "key": "surendranagar-dasada-007"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Malanpur",
+      "gu": "માલણપુર",
+      "key": "surendranagar-dasada-046"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Malvan",
+      "gu": "માલવણ",
+      "key": "surendranagar-dasada-072"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Mithagodha",
+      "gu": "મીઠાગોઢા",
+      "key": "surendranagar-dasada-041"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Mota Ulbada",
+      "gu": "મોટા ઉભડા",
+      "key": "surendranagar-dasada-048"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Moti Majethi",
+      "gu": "મોટી મજેઠી",
+      "key": "surendranagar-dasada-069"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Rustamgadh",
+      "gu": "રૂસ્તમગઢ",
+      "key": "surendranagar-dasada-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Rasulabad",
+      "gu": "રસુલાબાદ",
+      "key": "surendranagar-dasada-037"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Rajpar",
+      "gu": "રાજપર",
+      "key": "surendranagar-dasada-078"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Ramgiri",
+      "gu": "રામગ્રી",
+      "key": "surendranagar-dasada-083"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Rojva",
+      "gu": "રોઝવા",
+      "key": "surendranagar-dasada-003"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Limbad",
+      "gu": "લીંબડ",
+      "key": "surendranagar-dasada-082"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Vachhrajpur",
+      "gu": "વચ્છરાજપુરા",
+      "key": "surendranagar-dasada-026"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Vadgam",
+      "gu": "વડગામ",
+      "key": "surendranagar-dasada-024"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Vanod",
+      "gu": "વણોદ",
+      "key": "surendranagar-dasada-019"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Vadhada",
+      "gu": "વઘાડા",
+      "key": "surendranagar-dasada-047"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Valevda",
+      "gu": "વાલેવડા",
+      "key": "surendranagar-dasada-010"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Visnagar",
+      "gu": "વિસનગર",
+      "key": "surendranagar-dasada-001"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Visavdi",
+      "gu": "વીસાવડી",
+      "key": "surendranagar-dasada-028"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Sedla",
+      "gu": "સેડલા",
+      "key": "surendranagar-dasada-063"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Sadla",
+      "gu": "સડલા",
+      "key": "surendranagar-dasada-075"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Surajpura",
+      "gu": "સુરજપુરા",
+      "key": "surendranagar-dasada-058"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Surel",
+      "gu": "સુરેલ",
+      "key": "surendranagar-dasada-002"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Sali",
+      "gu": "સલી",
+      "key": "surendranagar-dasada-013"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Savlas",
+      "gu": "સવલાસ",
+      "key": "surendranagar-dasada-064"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Susiya",
+      "gu": "સુસીયા",
+      "key": "surendranagar-dasada-005"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Savda",
+      "gu": "સાવડા",
+      "key": "surendranagar-dasada-056"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Siddhsar",
+      "gu": "સિધ્ધસર",
+      "key": "surendranagar-dasada-076"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Hebatpur",
+      "gu": "હેબતપુર",
+      "key": "surendranagar-dasada-080"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Haripura",
+      "gu": "હરીપુરા",
+      "key": "surendranagar-dasada-053"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Hathipura",
+      "gu": "હાથીપુરા",
+      "key": "surendranagar-dasada-051"
+    }
+  ]
+}

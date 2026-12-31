@@ -1,0 +1,86 @@
+{
+  "id": "rajkot-city-west",
+  "district": {
+    "en": "Rajkot",
+    "gu": "રાજકોટ"
+  },
+  "taluka": {
+    "id": "rajkot-city-west",
+    "en": "Rajkot City (West)",
+    "gu": "રાજકોટ શહેર (પશ્ચિમ)"
+  },
+  "count": 10,
+  "villages": [
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Nanamava",
+      "gu": "નાનામવા",
+      "key": "rajkot-rajkot-city-west-040"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Nanamava-1",
+      "gu": "નાનામવા-૧",
+      "key": "rajkot-rajkot-city-west-113"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Nanamava-2",
+      "gu": "નાનામવા-૨",
+      "key": "rajkot-rajkot-city-west-114"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Raiiya-1",
+      "gu": "રૈયા-૧",
+      "key": "rajkot-rajkot-city-west-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Raiiya-2",
+      "gu": "રૈયા-૨",
+      "key": "rajkot-rajkot-city-west-096"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Raiiya-3",
+      "gu": "રૈયા-૩",
+      "key": "rajkot-rajkot-city-west-097"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Raiiya-4",
+      "gu": "રૈયા-૪",
+      "key": "rajkot-rajkot-city-west-098"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Rajkot-10",
+      "gu": "રાજકોટ-૧૦",
+      "key": "rajkot-rajkot-city-west-108"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Rajkot-11",
+      "gu": "રાજકોટ-૧૧",
+      "key": "rajkot-rajkot-city-west-109"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Rajkot-9",
+      "gu": "રાજકોટ-૯",
+      "key": "rajkot-rajkot-city-west-107"
+    }
+  ],
+  "partial": true
+}

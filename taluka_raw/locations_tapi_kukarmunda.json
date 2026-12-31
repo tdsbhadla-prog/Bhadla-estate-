@@ -1,0 +1,372 @@
+{
+  "id": "kukarmunda",
+  "district": {
+    "en": "Tapi",
+    "gu": "તાપી"
+  },
+  "taluka": {
+    "id": "kukarmunda",
+    "en": "Kukarmunda",
+    "gu": "કુકરમુંડા"
+  },
+  "count": 51,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Jhumkati",
+      "gu": "ઝુમકટી",
+      "key": "tapi-kukarmunda-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Akkal Utara",
+      "gu": "અક્કલ ઉતારા",
+      "key": "tapi-kukarmunda-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Chokhi Amli",
+      "gu": "ચોખી આમલી",
+      "key": "tapi-kukarmunda-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Borikuwa",
+      "gu": "બોરીકુવા",
+      "key": "tapi-kukarmunda-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Toranda",
+      "gu": "તોરંદા",
+      "key": "tapi-kukarmunda-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Balamba",
+      "gu": "બાલંબા",
+      "key": "tapi-kukarmunda-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Medhpur",
+      "gu": "મેઢપુર",
+      "key": "tapi-kukarmunda-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Rajpur",
+      "gu": "રાજપુર",
+      "key": "tapi-kukarmunda-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Tulsa",
+      "gu": "તુલસા",
+      "key": "tapi-kukarmunda-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Chirmati",
+      "gu": "ચીરમટી",
+      "key": "tapi-kukarmunda-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Ashta T. Budhawal",
+      "gu": "આષ્ટા ત.બુધાવલ",
+      "key": "tapi-kukarmunda-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Matawal",
+      "gu": "મટાવલ",
+      "key": "tapi-kukarmunda-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Gorasa",
+      "gu": "ગોરાસા",
+      "key": "tapi-kukarmunda-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Utawad",
+      "gu": "ઉટાવદ",
+      "key": "tapi-kukarmunda-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Hathoda",
+      "gu": "હથોડા",
+      "key": "tapi-kukarmunda-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Bahurupa",
+      "gu": "બહુરૂપા",
+      "key": "tapi-kukarmunda-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Sadgawan",
+      "gu": "સદગવાણ",
+      "key": "tapi-kukarmunda-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Pishawar",
+      "gu": "પીશાવર",
+      "key": "tapi-kukarmunda-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Ubhad",
+      "gu": "ઉભદ",
+      "key": "tapi-kukarmunda-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Hol",
+      "gu": "હોળ",
+      "key": "tapi-kukarmunda-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Bhamsal",
+      "gu": "ભમસાળ",
+      "key": "tapi-kukarmunda-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Nimbhora",
+      "gu": "નીંભોરા",
+      "key": "tapi-kukarmunda-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Balda",
+      "gu": "બાલ્દા",
+      "key": "tapi-kukarmunda-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Satona",
+      "gu": "સતોણા",
+      "key": "tapi-kukarmunda-024"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Ashrawa",
+      "gu": "અશ્રાવા",
+      "key": "tapi-kukarmunda-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Piplas",
+      "gu": "પીંપલાસ",
+      "key": "tapi-kukarmunda-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Amoda T. Satona",
+      "gu": "આમોદા ત.સતોણા",
+      "key": "tapi-kukarmunda-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Kandroj",
+      "gu": "કન્ડ્રોજ",
+      "key": "tapi-kukarmunda-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Fulwadi",
+      "gu": "ફુલવાડી",
+      "key": "tapi-kukarmunda-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Kelani",
+      "gu": "કેળણી",
+      "key": "tapi-kukarmunda-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Amoda T. Taloda",
+      "gu": "આમોદા ત.તળોદા",
+      "key": "tapi-kukarmunda-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Modla",
+      "gu": "મોદલા",
+      "key": "tapi-kukarmunda-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Ranaichi",
+      "gu": "રણાઈથી",
+      "key": "tapi-kukarmunda-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Moramba",
+      "gu": "મોરંબા",
+      "key": "tapi-kukarmunda-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Wadpada",
+      "gu": "વડપાડા",
+      "key": "tapi-kukarmunda-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Jiribeda",
+      "gu": "ઝીરીબેડા",
+      "key": "tapi-kukarmunda-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Umja",
+      "gu": "ઉમજા",
+      "key": "tapi-kukarmunda-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Kewdamoi",
+      "gu": "કેવડામોઈ",
+      "key": "tapi-kukarmunda-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Itwai",
+      "gu": "ઈટવાઈ",
+      "key": "tapi-kukarmunda-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Dabari Amba",
+      "gu": "ડાબરીઆંબા",
+      "key": "tapi-kukarmunda-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Parod",
+      "gu": "પરોડ",
+      "key": "tapi-kukarmunda-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Gangtha",
+      "gu": "ગંગથા",
+      "key": "tapi-kukarmunda-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Ashapur",
+      "gu": "આશાપુર",
+      "key": "tapi-kukarmunda-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Jhampa Amli",
+      "gu": "ઝાંપા આમલી",
+      "key": "tapi-kukarmunda-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Panibara",
+      "gu": "પાણીબારા",
+      "key": "tapi-kukarmunda-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Weshgam",
+      "gu": "વેશગામ",
+      "key": "tapi-kukarmunda-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Bej",
+      "gu": "બેજ",
+      "key": "tapi-kukarmunda-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Gadid",
+      "gu": "ગાડીદ",
+      "key": "tapi-kukarmunda-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Kukarmunda",
+      "gu": "કુકરમુંડા",
+      "key": "tapi-kukarmunda-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Pati",
+      "gu": "પાટી",
+      "key": "tapi-kukarmunda-051"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Patipada",
+      "gu": "પાટીપાડા",
+      "key": "tapi-kukarmunda-073"
+    }
+  ]
+}

@@ -1,0 +1,435 @@
+{
+  "id": "kamrej",
+  "district": {
+    "en": "Surat",
+    "gu": "સુરત"
+  },
+  "taluka": {
+    "id": "kamrej",
+    "en": "Kamrej",
+    "gu": "કામરેજ"
+  },
+  "count": 60,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Shekhpur",
+      "gu": "શેખપુર",
+      "key": "surat-kamrej-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Ghaludi",
+      "gu": "ઘલુડી",
+      "key": "surat-kamrej-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Antroli",
+      "gu": "અંત્રોલી",
+      "key": "surat-kamrej-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Tharoli",
+      "gu": "થારોલી",
+      "key": "surat-kamrej-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Navi Pardi",
+      "gu": "નવીપારડી",
+      "key": "surat-kamrej-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Dhoranpardi",
+      "gu": "ધોરણપારડી",
+      "key": "surat-kamrej-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Akhakhol",
+      "gu": "અખાખોલ",
+      "key": "surat-kamrej-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Karjan",
+      "gu": "કરજણ",
+      "key": "surat-kamrej-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Ghala",
+      "gu": "ઘલા",
+      "key": "surat-kamrej-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Jiyod",
+      "gu": "જીથોર",
+      "key": "surat-kamrej-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Dungra",
+      "gu": "ડુંગરા",
+      "key": "surat-kamrej-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Kholeshwar",
+      "gu": "ખોલેશ્વર",
+      "key": "surat-kamrej-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Bhairav",
+      "gu": "ભૈરવ",
+      "key": "surat-kamrej-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Amboli",
+      "gu": "આંબોલી",
+      "key": "surat-kamrej-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Choryasi",
+      "gu": "ચોર્યાસી",
+      "key": "surat-kamrej-015"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Kholvad",
+      "gu": "ખોલવડ",
+      "key": "surat-kamrej-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Kamrej",
+      "gu": "કામરેજ",
+      "key": "surat-kamrej-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Desod",
+      "gu": "દેરોદ",
+      "key": "surat-kamrej-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Nansad",
+      "gu": "નનસાડ",
+      "key": "surat-kamrej-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Koli Bharthana",
+      "gu": "કોળી ભરથાણા",
+      "key": "surat-kamrej-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Netrang",
+      "gu": "નેત્રંગ",
+      "key": "surat-kamrej-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Ghatva",
+      "gu": "ઘાતવા",
+      "key": "surat-kamrej-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Digas",
+      "gu": "દીગસ",
+      "key": "surat-kamrej-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Machhi",
+      "gu": "માછી",
+      "key": "surat-kamrej-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Timba",
+      "gu": "ટીમ્બા",
+      "key": "surat-kamrej-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Sampura",
+      "gu": "સામપુરા",
+      "key": "surat-kamrej-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Delad",
+      "gu": "દેલાડ",
+      "key": "surat-kamrej-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Orna",
+      "gu": "ઓરણા",
+      "key": "surat-kamrej-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Jat Bharthana",
+      "gu": "જાત ભરથાણા",
+      "key": "surat-kamrej-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Dharutha",
+      "gu": "ધારૂઠા",
+      "key": "surat-kamrej-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Jokha",
+      "gu": "જોખા",
+      "key": "surat-kamrej-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Simadi",
+      "gu": "સીમાડી",
+      "key": "surat-kamrej-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Vav",
+      "gu": "વાવ",
+      "key": "surat-kamrej-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Navagam",
+      "gu": "નવાગામ",
+      "key": "surat-kamrej-037"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Kosmadi",
+      "gu": "કોસમાડી",
+      "key": "surat-kamrej-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Morthana",
+      "gu": "મોરથાણા",
+      "key": "surat-kamrej-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Segva",
+      "gu": "સેગવા",
+      "key": "surat-kamrej-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Asta",
+      "gu": "આસ્તા",
+      "key": "surat-kamrej-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Sevni",
+      "gu": "સેવણી",
+      "key": "surat-kamrej-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Vihan",
+      "gu": "વીહાણ",
+      "key": "surat-kamrej-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Dethli",
+      "gu": "દેથલી",
+      "key": "surat-kamrej-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Rundhvada",
+      "gu": "રૂંઢવાડા",
+      "key": "surat-kamrej-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Nagod",
+      "gu": "નગોડ",
+      "key": "surat-kamrej-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Chikhli",
+      "gu": "ચીખલી",
+      "key": "surat-kamrej-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Dungar",
+      "gu": "ડુંગર",
+      "key": "surat-kamrej-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Khanpur",
+      "gu": "ખાનપુર",
+      "key": "surat-kamrej-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Mirapur",
+      "gu": "મીરાપુર",
+      "key": "surat-kamrej-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Vasanda-Rudhi",
+      "gu": "વાસંદા-રૂઢી",
+      "key": "surat-kamrej-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Pali",
+      "gu": "પાલી",
+      "key": "surat-kamrej-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Alura",
+      "gu": "અલુરા",
+      "key": "surat-kamrej-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Valan",
+      "gu": "વલણ",
+      "key": "surat-kamrej-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Mankna",
+      "gu": "માંકણા",
+      "key": "surat-kamrej-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Valthan",
+      "gu": "વલથાણ",
+      "key": "surat-kamrej-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Ladvi",
+      "gu": "લાડવી",
+      "key": "surat-kamrej-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Kosmada",
+      "gu": "કોસમાડા",
+      "key": "surat-kamrej-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Chhedchha",
+      "gu": "છેડછા",
+      "key": "surat-kamrej-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Oviyan",
+      "gu": "ઓવિયાણ",
+      "key": "surat-kamrej-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Ubhel",
+      "gu": "ઉંભેળ",
+      "key": "surat-kamrej-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Parab",
+      "gu": "પરબ",
+      "key": "surat-kamrej-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Haldharu",
+      "gu": "હલધરુ",
+      "key": "surat-kamrej-069"
+    }
+  ]
+}

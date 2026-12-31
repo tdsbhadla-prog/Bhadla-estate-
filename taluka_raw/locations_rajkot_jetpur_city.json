@@ -1,0 +1,64 @@
+{
+  "id": "jetpur-city",
+  "district": {
+    "en": "Rajkot",
+    "gu": "રાજકોટ"
+  },
+  "taluka": {
+    "id": "jetpur-city",
+    "en": "Jetpur City",
+    "gu": "જેતપુર શહેર"
+  },
+  "count": 7,
+  "villages": [
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Jetpur-1",
+      "gu": "જેતપુર-૧",
+      "key": "rajkot-jetpur-city-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Jetpur-2",
+      "gu": "જેતપુર-૨",
+      "key": "rajkot-jetpur-city-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Jetpur-3",
+      "gu": "જેતપુર-૩",
+      "key": "rajkot-jetpur-city-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Jetpur-4",
+      "gu": "જેતપુર-૪",
+      "key": "rajkot-jetpur-city-007"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Navagadh-1",
+      "gu": "નવાગઢ-૧",
+      "key": "rajkot-jetpur-city-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Navagadh-2",
+      "gu": "નવાગઢ-૨",
+      "key": "rajkot-jetpur-city-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Navagadh-3",
+      "gu": "નવાગઢ-૩",
+      "key": "rajkot-jetpur-city-003"
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "id": "wadhwan",
+  "district": {
+    "en": "Surendranagar",
+    "gu": "સુરેન્દ્રનગર"
+  },
+  "taluka": {
+    "id": "wadhwan",
+    "en": "Wadhwan",
+    "gu": "વઢવાણ"
+  },
+  "count": 46,
+  "villages": [
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Anindra",
+      "gu": "અણીન્દ્ર",
+      "key": "surendranagar-wadhwan-010"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Adheli",
+      "gu": "અધેલી",
+      "key": "surendranagar-wadhwan-014"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Katuda",
+      "gu": "કટુડા",
+      "key": "surendranagar-wadhwan-006"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Karangadh",
+      "gu": "કરણગઢ",
+      "key": "surendranagar-wadhwan-009"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Kariyani",
+      "gu": "કારીયાણી",
+      "key": "surendranagar-wadhwan-038"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Kothariya",
+      "gu": "કોઠારીયા",
+      "key": "surendranagar-wadhwan-019"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Khajeli",
+      "gu": "ખજેલી",
+      "key": "surendranagar-wadhwan-028"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Khamisana",
+      "gu": "ખમીસણા",
+      "key": "surendranagar-wadhwan-015"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Kherali",
+      "gu": "ખેરાળી",
+      "key": "surendranagar-wadhwan-023"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Kharva",
+      "gu": "ખારવા",
+      "key": "surendranagar-wadhwan-032"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Khodu",
+      "gu": "ખોડુ",
+      "key": "surendranagar-wadhwan-003"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Kholdiyad",
+      "gu": "ખોલડીયાદ",
+      "key": "surendranagar-wadhwan-034"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Gundiyala",
+      "gu": "ગુંદીયાળા",
+      "key": "surendranagar-wadhwan-037"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Gomta",
+      "gu": "ગોમટા",
+      "key": "surendranagar-wadhwan-039"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Chamaraj",
+      "gu": "ચમારજ",
+      "key": "surendranagar-wadhwan-013"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Jhapodar",
+      "gu": "ઝાપોદર",
+      "key": "surendranagar-wadhwan-021"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Tuva",
+      "gu": "ટુવા",
+      "key": "surendranagar-wadhwan-042"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Timba",
+      "gu": "ટીંબા",
+      "key": "surendranagar-wadhwan-033"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Dedadra",
+      "gu": "દેદાદરા",
+      "key": "surendranagar-wadhwan-020"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Nagra",
+      "gu": "નગરા",
+      "key": "surendranagar-wadhwan-004"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Nana Kerala",
+      "gu": "નાના કેરાલા",
+      "key": "surendranagar-wadhwan-026"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Prangadh",
+      "gu": "પ્રાણગઢ",
+      "key": "surendranagar-wadhwan-005"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Fulgram",
+      "gu": "ફુલગ્રામ",
+      "key": "surendranagar-wadhwan-043"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Baldana",
+      "gu": "બલદાણા",
+      "key": "surendranagar-wadhwan-040"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Bakarthali",
+      "gu": "બાકરથળી",
+      "key": "surendranagar-wadhwan-012"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Bala",
+      "gu": "બાળા",
+      "key": "surendranagar-wadhwan-011"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Bhadiyad",
+      "gu": "ભડીયાદ",
+      "key": "surendranagar-wadhwan-029"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Bhadreshi",
+      "gu": "ભદ્રેશી",
+      "key": "surendranagar-wadhwan-008"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Munjpar (Parmar)",
+      "gu": "મુંજપર (પરમાર)",
+      "key": "surendranagar-wadhwan-035"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Madhad (Muli)",
+      "gu": "મઢાદ (મુળી)",
+      "key": "surendranagar-wadhwan-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Madhad (Wadhwan)",
+      "gu": "મઢાદ (વઢવાણ)",
+      "key": "surendranagar-wadhwan-045"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Memka",
+      "gu": "મેમકા",
+      "key": "surendranagar-wadhwan-027"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Mulchand",
+      "gu": "મુલચંદ",
+      "key": "surendranagar-wadhwan-017"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Malod",
+      "gu": "માળોદ",
+      "key": "surendranagar-wadhwan-024"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Rupavati",
+      "gu": "રૂપાવટી",
+      "key": "surendranagar-wadhwan-001"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Rai",
+      "gu": "રાઈ",
+      "key": "surendranagar-wadhwan-031"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Rajpar",
+      "gu": "રાજપર",
+      "key": "surendranagar-wadhwan-018"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Rampara",
+      "gu": "રામપરા",
+      "key": "surendranagar-wadhwan-036"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Latuda",
+      "gu": "લટુડા",
+      "key": "surendranagar-wadhwan-007"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Vadod",
+      "gu": "વડોદ",
+      "key": "surendranagar-wadhwan-041"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Wadhwan",
+      "gu": "વઢવાણ",
+      "key": "surendranagar-wadhwan-048"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Velavadar",
+      "gu": "વેળાવદર",
+      "key": "surendranagar-wadhwan-002"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Vastadi",
+      "gu": "વસ્તડી",
+      "key": "surendranagar-wadhwan-046"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Vadla",
+      "gu": "વાડલા",
+      "key": "surendranagar-wadhwan-022"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Vaghela",
+      "gu": "વાઘેલા",
+      "key": "surendranagar-wadhwan-025"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Sankli",
+      "gu": "સાંકળી",
+      "key": "surendranagar-wadhwan-030"
+    }
+  ]
+}

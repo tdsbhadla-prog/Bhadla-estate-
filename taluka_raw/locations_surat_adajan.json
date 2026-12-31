@@ -1,0 +1,127 @@
+{
+  "id": "adajan",
+  "district": {
+    "en": "Surat",
+    "gu": "સુરત"
+  },
+  "taluka": {
+    "id": "adajan",
+    "en": "Adajan",
+    "gu": "અડાજણ"
+  },
+  "count": 16,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Adajan",
+      "gu": "અડાજણ",
+      "key": "surat-adajan-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Vankla",
+      "gu": "વણકલા",
+      "key": "surat-adajan-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Vihel",
+      "gu": "વિહેલ",
+      "key": "surat-adajan-003"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Jahangirpura",
+      "gu": "જહાંગીરપુરા",
+      "key": "surat-adajan-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Jahangirabad",
+      "gu": "જહાંગીરાબાદ",
+      "key": "surat-adajan-009"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Bhesan",
+      "gu": "ભેસાણ",
+      "key": "surat-adajan-011"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Bhatha",
+      "gu": "ભાઠા",
+      "key": "surat-adajan-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Ichchhapor",
+      "gu": "ઈચ્છાપોર",
+      "key": "surat-adajan-019"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Bhatpor",
+      "gu": "ભાટપોર",
+      "key": "surat-adajan-025"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Palanpor",
+      "gu": "પાલણપોર",
+      "key": "surat-adajan-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Pal",
+      "gu": "પાલ",
+      "key": "surat-adajan-041"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Chhichhi",
+      "gu": "ચીથી",
+      "key": "surat-adajan-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Okha",
+      "gu": "ઓખા",
+      "key": "surat-adajan-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Asarma",
+      "gu": "આસરમા",
+      "key": "surat-adajan-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Pisad",
+      "gu": "પીસાદ",
+      "key": "surat-adajan-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Rander",
+      "gu": "રાંદેર",
+      "key": "surat-adajan-069"
+    }
+  ]
+}

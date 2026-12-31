@@ -1,0 +1,862 @@
+{
+  "id": "songadh",
+  "district": {
+    "en": "Tapi",
+    "gu": "તાપી"
+  },
+  "taluka": {
+    "id": "songadh",
+    "en": "Songadh",
+    "gu": "સોનગઢ"
+  },
+  "count": 121,
+  "villages": [
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Ota Tokarwa",
+      "gu": "ઓટાટોકરવા",
+      "key": "tapi-songadh-004"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Kalaghat",
+      "gu": "કાળાઘાટ",
+      "key": "tapi-songadh-045"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Bedwan Pr. Umarda",
+      "gu": "બેડવાણ પ્ર ઉમરદા",
+      "key": "tapi-songadh-047"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Wankwel",
+      "gu": "વાંકવેલ",
+      "key": "tapi-songadh-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Bedwan Khadka",
+      "gu": "બેડવાન ખડકા",
+      "key": "tapi-songadh-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Sadadkuwa",
+      "gu": "સાદડકુવા",
+      "key": "tapi-songadh-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Achhalwa",
+      "gu": "આછલવા",
+      "key": "tapi-songadh-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Nishana",
+      "gu": "નીશાણા",
+      "key": "tapi-songadh-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Agaswan",
+      "gu": "અગાસવાણ",
+      "key": "tapi-songadh-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Chakliya",
+      "gu": "ચાકલીથા",
+      "key": "tapi-songadh-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Mandhal",
+      "gu": "માંડળ",
+      "key": "tapi-songadh-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Khambhla",
+      "gu": "ખાંભલા",
+      "key": "tapi-songadh-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Kikakui",
+      "gu": "કીકાકુઈ",
+      "key": "tapi-songadh-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Sonarpada",
+      "gu": "સોનારપાડા",
+      "key": "tapi-songadh-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Pokharan",
+      "gu": "પોખરણ",
+      "key": "tapi-songadh-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Rani Amba",
+      "gu": "રાની આંબા",
+      "key": "tapi-songadh-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Kumkuwa",
+      "gu": "કુમકુવા",
+      "key": "tapi-songadh-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Doswada",
+      "gu": "ડોસવાડા",
+      "key": "tapi-songadh-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Chorwad",
+      "gu": "ચોરવાડ",
+      "key": "tapi-songadh-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Chikhli Khadka",
+      "gu": "ચીખલી ખડકા",
+      "key": "tapi-songadh-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Kanala",
+      "gu": "કનાલા",
+      "key": "tapi-songadh-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Dewalpada",
+      "gu": "દેવલપાડા",
+      "key": "tapi-songadh-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Rupwada",
+      "gu": "રૂપવાડા",
+      "key": "tapi-songadh-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Champawadi",
+      "gu": "ચાંપાવાડી",
+      "key": "tapi-songadh-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Chapaldhara",
+      "gu": "ચાપલધરા",
+      "key": "tapi-songadh-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Rampura Kanadevi",
+      "gu": "રામપુરા કાનાદેવી",
+      "key": "tapi-songadh-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Rampura Kothar",
+      "gu": "રામપુરા કોઠાર",
+      "key": "tapi-songadh-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Gaysawar",
+      "gu": "ગાયસાવર",
+      "key": "tapi-songadh-084"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Ghanchikuwa",
+      "gu": "ઘાંચીકુવા",
+      "key": "tapi-songadh-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Khanjar",
+      "gu": "ખાંજર",
+      "key": "tapi-songadh-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Kharsi",
+      "gu": "ખરસી",
+      "key": "tapi-songadh-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Galkuwa",
+      "gu": "ગાળકુવા",
+      "key": "tapi-songadh-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Junwan",
+      "gu": "જુનવાણ",
+      "key": "tapi-songadh-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Dhamodi",
+      "gu": "ધમોડી",
+      "key": "tapi-songadh-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Tichkiya",
+      "gu": "ટીચકીયા",
+      "key": "tapi-songadh-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Mahudi",
+      "gu": "મહુડી",
+      "key": "tapi-songadh-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Gatadi",
+      "gu": "ગતાડી",
+      "key": "tapi-songadh-094"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Hanumantiya",
+      "gu": "હનુમંતીયા",
+      "key": "tapi-songadh-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Bandharpada",
+      "gu": "બંધારપાડા",
+      "key": "tapi-songadh-096"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Bedpada",
+      "gu": "બેડપાડા",
+      "key": "tapi-songadh-097"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Kanadevi",
+      "gu": "કાનાદેવી",
+      "key": "tapi-songadh-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Zarali",
+      "gu": "ઝરાલી",
+      "key": "tapi-songadh-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Tokarwa (Segupada)",
+      "gu": "ટોકરવા (સેગુપાડા)",
+      "key": "tapi-songadh-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Balamrai",
+      "gu": "બાલઅમરાઈ",
+      "key": "tapi-songadh-101"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Chimkuwa",
+      "gu": "ચીમકુવા",
+      "key": "tapi-songadh-102"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Khoksa",
+      "gu": "ખોખસા",
+      "key": "tapi-songadh-103"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Amba",
+      "gu": "આંબા",
+      "key": "tapi-songadh-104"
+    },
+    {
+      "sr": "105",
+      "code": "105",
+      "en": "Wadpada 5 Umarda",
+      "gu": "વડપાડા ૫ ઉમરદા",
+      "key": "tapi-songadh-105"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Kakadkuwa Umarda",
+      "gu": "કાફડકુવા ઉમરદા",
+      "key": "tapi-songadh-106"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Kukadzar",
+      "gu": "કુકડઝર",
+      "key": "tapi-songadh-107"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Ghodchit",
+      "gu": "ઘોડચીત",
+      "key": "tapi-songadh-108"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Moghwan",
+      "gu": "મોઘવાણ",
+      "key": "tapi-songadh-109"
+    },
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Maithali",
+      "gu": "મૈથાલી",
+      "key": "tapi-songadh-110"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Sandhkuwa",
+      "gu": "સાંઢકુવા",
+      "key": "tapi-songadh-111"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Tarsadi",
+      "gu": "તરસાડી",
+      "key": "tapi-songadh-112"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Kukradungri",
+      "gu": "કુકરાડુંગરી",
+      "key": "tapi-songadh-113"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Kakadkuwa",
+      "gu": "કાકડ કુવા",
+      "key": "tapi-songadh-114"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Nana Bandharpada",
+      "gu": "નાના બંધારપાડા",
+      "key": "tapi-songadh-115"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Hirawadi",
+      "gu": "હીરાવાડી",
+      "key": "tapi-songadh-116"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Wadpada Pr. Tokarwa",
+      "gu": "વડપાડા પ્ર ટોકરવા",
+      "key": "tapi-songadh-117"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Chakwan",
+      "gu": "ચકવાણ",
+      "key": "tapi-songadh-118"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Borkuwa",
+      "gu": "બોરકુવા",
+      "key": "tapi-songadh-119"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Kalghar",
+      "gu": "કાલઘર",
+      "key": "tapi-songadh-120"
+    },
+    {
+      "sr": "121",
+      "code": "121",
+      "en": "Mota Satsila",
+      "gu": "મોટા સાતસીલા",
+      "key": "tapi-songadh-121"
+    },
+    {
+      "sr": "122",
+      "code": "122",
+      "en": "Ghodi Ruwali",
+      "gu": "ઘોડી રૂવાલી",
+      "key": "tapi-songadh-122"
+    },
+    {
+      "sr": "123",
+      "code": "123",
+      "en": "Boripada",
+      "gu": "બોરપાડા",
+      "key": "tapi-songadh-123"
+    },
+    {
+      "sr": "124",
+      "code": "124",
+      "en": "Amlgundi",
+      "gu": "આમલગુંડી",
+      "key": "tapi-songadh-124"
+    },
+    {
+      "sr": "125",
+      "code": "125",
+      "en": "Gopalpura",
+      "gu": "ગોપાલપુરા",
+      "key": "tapi-songadh-125"
+    },
+    {
+      "sr": "126",
+      "code": "126",
+      "en": "Jamkhadi",
+      "gu": "જામખડી",
+      "key": "tapi-songadh-126"
+    },
+    {
+      "sr": "127",
+      "code": "127",
+      "en": "Don",
+      "gu": "દોણ",
+      "key": "tapi-songadh-127"
+    },
+    {
+      "sr": "128",
+      "code": "128",
+      "en": "Medhsingi",
+      "gu": "મેઢસીંગી",
+      "key": "tapi-songadh-128"
+    },
+    {
+      "sr": "129",
+      "code": "129",
+      "en": "Kanji",
+      "gu": "કણજી",
+      "key": "tapi-songadh-129"
+    },
+    {
+      "sr": "130",
+      "code": "130",
+      "en": "Moti Bhurwan",
+      "gu": "મોટી ભુરવાણ",
+      "key": "tapi-songadh-130"
+    },
+    {
+      "sr": "131",
+      "code": "131",
+      "en": "Nani Bhurwan",
+      "gu": "નાની ભુરવાણ",
+      "key": "tapi-songadh-131"
+    },
+    {
+      "sr": "132",
+      "code": "132",
+      "en": "Wanjhafali",
+      "gu": "વાંઝાફળી",
+      "key": "tapi-songadh-132"
+    },
+    {
+      "sr": "133",
+      "code": "133",
+      "en": "Gunkhadi",
+      "gu": "ગુનખડી",
+      "key": "tapi-songadh-133"
+    },
+    {
+      "sr": "134",
+      "code": "134",
+      "en": "Wadda Pr. Umarda",
+      "gu": "વડદા પ્ર.ઉમરદા",
+      "key": "tapi-songadh-134"
+    },
+    {
+      "sr": "135",
+      "code": "135",
+      "en": "Ghutwel",
+      "gu": "ઘુટવેલ",
+      "key": "tapi-songadh-135"
+    },
+    {
+      "sr": "136",
+      "code": "136",
+      "en": "Sirsapada",
+      "gu": "સીરસપાડા",
+      "key": "tapi-songadh-136"
+    },
+    {
+      "sr": "137",
+      "code": "137",
+      "en": "Khogalgam",
+      "gu": "ખોગલગામ",
+      "key": "tapi-songadh-137"
+    },
+    {
+      "sr": "138",
+      "code": "138",
+      "en": "Taparwada",
+      "gu": "ટાપરવાડા",
+      "key": "tapi-songadh-138"
+    },
+    {
+      "sr": "139",
+      "code": "139",
+      "en": "Temka",
+      "gu": "ટેમ્કા",
+      "key": "tapi-songadh-139"
+    },
+    {
+      "sr": "140",
+      "code": "140",
+      "en": "Dardi",
+      "gu": "દરડી",
+      "key": "tapi-songadh-140"
+    },
+    {
+      "sr": "141",
+      "code": "141",
+      "en": "Masanpada",
+      "gu": "મસાણપાડા",
+      "key": "tapi-songadh-141"
+    },
+    {
+      "sr": "142",
+      "code": "142",
+      "en": "Bharadda",
+      "gu": "ભરાડદા",
+      "key": "tapi-songadh-142"
+    },
+    {
+      "sr": "143",
+      "code": "143",
+      "en": "Sadadwel",
+      "gu": "સાદડવેલ",
+      "key": "tapi-songadh-143"
+    },
+    {
+      "sr": "144",
+      "code": "144",
+      "en": "Mendha",
+      "gu": "મેંઢા",
+      "key": "tapi-songadh-144"
+    },
+    {
+      "sr": "145",
+      "code": "145",
+      "en": "Ekwagolan",
+      "gu": "એકવાગોલણ",
+      "key": "tapi-songadh-145"
+    },
+    {
+      "sr": "146",
+      "code": "146",
+      "en": "Hindla",
+      "gu": "હીંદલા",
+      "key": "tapi-songadh-146"
+    },
+    {
+      "sr": "147",
+      "code": "147",
+      "en": "Khadi",
+      "gu": "ખડી",
+      "key": "tapi-songadh-147"
+    },
+    {
+      "sr": "148",
+      "code": "148",
+      "en": "Dhanmauli",
+      "gu": "ધનમૌલી",
+      "key": "tapi-songadh-148"
+    },
+    {
+      "sr": "149",
+      "code": "149",
+      "en": "Umarda",
+      "gu": "ઉમરદા",
+      "key": "tapi-songadh-149"
+    },
+    {
+      "sr": "150",
+      "code": "150",
+      "en": "Mota Tarpada",
+      "gu": "મોટા તારપાડા",
+      "key": "tapi-songadh-150"
+    },
+    {
+      "sr": "151",
+      "code": "151",
+      "en": "Chikhalpada",
+      "gu": "ચીખલપાડા",
+      "key": "tapi-songadh-151"
+    },
+    {
+      "sr": "152",
+      "code": "152",
+      "en": "Wadi Rupgadh",
+      "gu": "વાડીરૂપગઢ",
+      "key": "tapi-songadh-152"
+    },
+    {
+      "sr": "153",
+      "code": "153",
+      "en": "Kapadbandh",
+      "gu": "કપડબંધ",
+      "key": "tapi-songadh-153"
+    },
+    {
+      "sr": "154",
+      "code": "154",
+      "en": "Amthwa",
+      "gu": "આમથવા",
+      "key": "tapi-songadh-154"
+    },
+    {
+      "sr": "155",
+      "code": "155",
+      "en": "Shrawniya",
+      "gu": "શ્રાવણીથા",
+      "key": "tapi-songadh-155"
+    },
+    {
+      "sr": "156",
+      "code": "156",
+      "en": "Ozhar",
+      "gu": "ઓઝર",
+      "key": "tapi-songadh-156"
+    },
+    {
+      "sr": "157",
+      "code": "157",
+      "en": "Nana Tarpada",
+      "gu": "નાનાતારપાડા",
+      "key": "tapi-songadh-157"
+    },
+    {
+      "sr": "158",
+      "code": "158",
+      "en": "Lawchali",
+      "gu": "લવચાલી",
+      "key": "tapi-songadh-158"
+    },
+    {
+      "sr": "159",
+      "code": "159",
+      "en": "Kanti",
+      "gu": "કાંટી",
+      "key": "tapi-songadh-159"
+    },
+    {
+      "sr": "160",
+      "code": "160",
+      "en": "Selzar",
+      "gu": "સેલઝર",
+      "key": "tapi-songadh-160"
+    },
+    {
+      "sr": "161",
+      "code": "161",
+      "en": "Chimer",
+      "gu": "ચીમેર",
+      "key": "tapi-songadh-161"
+    },
+    {
+      "sr": "162",
+      "code": "162",
+      "en": "Khapatiya",
+      "gu": "ખપાટીયા",
+      "key": "tapi-songadh-162"
+    },
+    {
+      "sr": "163",
+      "code": "163",
+      "en": "Mohpada (Malangdew)",
+      "gu": "મોહપાડા (મલંગદેવ)",
+      "key": "tapi-songadh-163"
+    },
+    {
+      "sr": "164",
+      "code": "164",
+      "en": "Wirthwa",
+      "gu": "વીરથવા",
+      "key": "tapi-songadh-164"
+    },
+    {
+      "sr": "165",
+      "code": "165",
+      "en": "Golnan",
+      "gu": "ગોલણ",
+      "key": "tapi-songadh-165"
+    },
+    {
+      "sr": "166",
+      "code": "166",
+      "en": "Karwanda",
+      "gu": "કરવંદા",
+      "key": "tapi-songadh-166"
+    },
+    {
+      "sr": "167",
+      "code": "167",
+      "en": "Malangdew",
+      "gu": "મલંગદેવ",
+      "key": "tapi-songadh-167"
+    },
+    {
+      "sr": "168",
+      "code": "168",
+      "en": "Langad",
+      "gu": "લાંગડ",
+      "key": "tapi-songadh-168"
+    },
+    {
+      "sr": "169",
+      "code": "169",
+      "en": "Ghusargam",
+      "gu": "ઘુસરગામ",
+      "key": "tapi-songadh-169"
+    },
+    {
+      "sr": "170",
+      "code": "170",
+      "en": "Bhorthwa",
+      "gu": "ભોરથવા",
+      "key": "tapi-songadh-170"
+    },
+    {
+      "sr": "171",
+      "code": "171",
+      "en": "Mal",
+      "gu": "માલ",
+      "key": "tapi-songadh-171"
+    },
+    {
+      "sr": "172",
+      "code": "172",
+      "en": "Pahadda",
+      "gu": "પહાડદા",
+      "key": "tapi-songadh-172"
+    },
+    {
+      "sr": "173",
+      "code": "173",
+      "en": "Ota",
+      "gu": "ઓટા",
+      "key": "tapi-songadh-173"
+    },
+    {
+      "sr": "174",
+      "code": "174",
+      "en": "Saddund",
+      "gu": "સાદડુન",
+      "key": "tapi-songadh-174"
+    },
+    {
+      "sr": "175",
+      "code": "175",
+      "en": "Sinod",
+      "gu": "સીનોદ",
+      "key": "tapi-songadh-175"
+    },
+    {
+      "sr": "176",
+      "code": "176",
+      "en": "Rasmati",
+      "gu": "રાસમાટી",
+      "key": "tapi-songadh-176"
+    },
+    {
+      "sr": "179",
+      "code": "179",
+      "en": "Jamnkuwa",
+      "gu": "જામનકુવા",
+      "key": "tapi-songadh-179"
+    },
+    {
+      "sr": "180",
+      "code": "180",
+      "en": "Songadh",
+      "gu": "સોનગઢ",
+      "key": "tapi-songadh-180"
+    }
+  ]
+}

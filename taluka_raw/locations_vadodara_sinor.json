@@ -1,0 +1,302 @@
+{
+  "id": "sinor",
+  "district": {
+    "en": "Vadodara",
+    "gu": "વડોદરા"
+  },
+  "taluka": {
+    "id": "sinor",
+    "en": "Sinor",
+    "gu": "સિનોર"
+  },
+  "count": 41,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Nana Habipura",
+      "gu": "નાના હબીપુરા",
+      "key": "vadodara-sinor-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Garadi",
+      "gu": "ગરાડી",
+      "key": "vadodara-sinor-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Sandha",
+      "gu": "સાંધા",
+      "key": "vadodara-sinor-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Bhekhda",
+      "gu": "ભેખડા",
+      "key": "vadodara-sinor-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Damnagar",
+      "gu": "દામનગર",
+      "key": "vadodara-sinor-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Puniyad",
+      "gu": "પુનિયાદ",
+      "key": "vadodara-sinor-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Anandi",
+      "gu": "આનંદી",
+      "key": "vadodara-sinor-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Waniyad",
+      "gu": "વણીયાદ",
+      "key": "vadodara-sinor-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Nana Karala",
+      "gu": "નાના કરાળા",
+      "key": "vadodara-sinor-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Satisana",
+      "gu": "સતિસાણા",
+      "key": "vadodara-sinor-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Segwa",
+      "gu": "સેગવા",
+      "key": "vadodara-sinor-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Malpur",
+      "gu": "માલપુર",
+      "key": "vadodara-sinor-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Chhanbhoi",
+      "gu": "છાણભોઈ",
+      "key": "vadodara-sinor-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Athisara",
+      "gu": "અથીસરા",
+      "key": "vadodara-sinor-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Awakhal",
+      "gu": "અવાખલ",
+      "key": "vadodara-sinor-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Timbarwa",
+      "gu": "ટીંબરવા",
+      "key": "vadodara-sinor-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Tarwa",
+      "gu": "તરવા",
+      "key": "vadodara-sinor-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Tinglod",
+      "gu": "ટીંગલોદ",
+      "key": "vadodara-sinor-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Bavliya",
+      "gu": "બાવળીયા",
+      "key": "vadodara-sinor-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Utraj",
+      "gu": "ઉતરાજ",
+      "key": "vadodara-sinor-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Sadli",
+      "gu": "સાધલી",
+      "key": "vadodara-sinor-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Tersa",
+      "gu": "તેરસા",
+      "key": "vadodara-sinor-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Simli",
+      "gu": "સીમળી",
+      "key": "vadodara-sinor-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Mota Karala",
+      "gu": "મોટા કરાળા",
+      "key": "vadodara-sinor-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Bithli",
+      "gu": "બીથલી",
+      "key": "vadodara-sinor-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Dariyapura",
+      "gu": "દરિયાપુરા",
+      "key": "vadodara-sinor-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Moletha",
+      "gu": "મોલેથા",
+      "key": "vadodara-sinor-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Mota Fofliya",
+      "gu": "મોટા ફોફળીયા",
+      "key": "vadodara-sinor-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Kukas",
+      "gu": "કુક઼સ",
+      "key": "vadodara-sinor-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Manjrol",
+      "gu": "માંજરોલ",
+      "key": "vadodara-sinor-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Mindhol",
+      "gu": "મીંઢોળ",
+      "key": "vadodara-sinor-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Diwer",
+      "gu": "દિવેર",
+      "key": "vadodara-sinor-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Surashamal",
+      "gu": "સુરાશામળ",
+      "key": "vadodara-sinor-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Mandwa",
+      "gu": "માંડવા",
+      "key": "vadodara-sinor-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Malsar",
+      "gu": "માલસર",
+      "key": "vadodara-sinor-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Damapura",
+      "gu": "દામાપુરા",
+      "key": "vadodara-sinor-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Kanjettha",
+      "gu": "કંજેઠા",
+      "key": "vadodara-sinor-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Ambali",
+      "gu": "અંબાલી",
+      "key": "vadodara-sinor-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Zanzad",
+      "gu": "ઝાંઝડ",
+      "key": "vadodara-sinor-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Barkal",
+      "gu": "બરકાલ",
+      "key": "vadodara-sinor-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Sinor",
+      "gu": "શિનોર",
+      "key": "vadodara-sinor-041"
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "id": "nana_pondha",
+  "district": {
+    "en": "Valsad",
+    "gu": "વલસાડ"
+  },
+  "taluka": {
+    "id": "nana_pondha",
+    "en": "Nana Pondha",
+    "gu": "નાનાપોંઢા"
+  },
+  "count": 49,
+  "villages": [
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Babarkhadak",
+      "gu": "બાબરખડક",
+      "key": "valsad-nana-pondha-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Wadkhambha",
+      "gu": "વડખુંભા",
+      "key": "valsad-nana-pondha-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Kharedi",
+      "gu": "ખરેડી",
+      "key": "valsad-nana-pondha-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Moti Wahiyal",
+      "gu": "મોટી વહીયાળ",
+      "key": "valsad-nana-pondha-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Nali Madhani",
+      "gu": "નળી મધની",
+      "key": "valsad-nana-pondha-006"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Kunda",
+      "gu": "કુંડા",
+      "key": "valsad-nana-pondha-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Arnai",
+      "gu": "અરણાઈ",
+      "key": "valsad-nana-pondha-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Amdha",
+      "gu": "આમધા",
+      "key": "valsad-nana-pondha-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Khuntli",
+      "gu": "ખુંટલી",
+      "key": "valsad-nana-pondha-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Panas",
+      "gu": "પાનસ",
+      "key": "valsad-nana-pondha-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Nana Pondha",
+      "gu": "નાનાપોંઢા",
+      "key": "valsad-nana-pondha-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Balyondi",
+      "gu": "બાલયૉંડી",
+      "key": "valsad-nana-pondha-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Ghoghadkuwa",
+      "gu": "ઘોઘડકુવા",
+      "key": "valsad-nana-pondha-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Sukhala",
+      "gu": "સુખાલા",
+      "key": "valsad-nana-pondha-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Ambheti",
+      "gu": "અંભેટી",
+      "key": "valsad-nana-pondha-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Wajwad",
+      "gu": "વાજવડ",
+      "key": "valsad-nana-pondha-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Kajli",
+      "gu": "કાજલી",
+      "key": "valsad-nana-pondha-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Jogwel",
+      "gu": "જોગવેલ",
+      "key": "valsad-nana-pondha-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Ozharda",
+      "gu": "ઓઝરડા",
+      "key": "valsad-nana-pondha-023"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Lakhmapor",
+      "gu": "લખમાપોર",
+      "key": "valsad-nana-pondha-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Newri",
+      "gu": "નેવરી",
+      "key": "valsad-nana-pondha-028"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Mandwa",
+      "gu": "માંડવા",
+      "key": "valsad-nana-pondha-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Waroli Talat",
+      "gu": "વારોલી તલાટ",
+      "key": "valsad-nana-pondha-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Kothar",
+      "gu": "કોઠાર",
+      "key": "valsad-nana-pondha-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Kakadkopar",
+      "gu": "કાકડકોપર",
+      "key": "valsad-nana-pondha-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Mota Pondha",
+      "gu": "મોટાપોંઢા",
+      "key": "valsad-nana-pondha-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Ozhar",
+      "gu": "ઓઝર",
+      "key": "valsad-nana-pondha-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Bhandarkachh",
+      "gu": "ભંડારકચ્છ",
+      "key": "valsad-nana-pondha-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Warna",
+      "gu": "વારણા",
+      "key": "valsad-nana-pondha-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Daheli",
+      "gu": "ડહેલી",
+      "key": "valsad-nana-pondha-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Ghagadmal",
+      "gu": "ઘગડમાળ",
+      "key": "valsad-nana-pondha-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Chiwal",
+      "gu": "ચીવલ",
+      "key": "valsad-nana-pondha-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Pati",
+      "gu": "પાટી",
+      "key": "valsad-nana-pondha-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Arnala",
+      "gu": "અરનાલા",
+      "key": "valsad-nana-pondha-054"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Rata",
+      "gu": "રાતા",
+      "key": "valsad-nana-pondha-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Pandor",
+      "gu": "પંડોર",
+      "key": "valsad-nana-pondha-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Koparli",
+      "gu": "કોપરલી",
+      "key": "valsad-nana-pondha-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Kawal",
+      "gu": "કવાલ",
+      "key": "valsad-nana-pondha-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Wankachh",
+      "gu": "વંકાછ",
+      "key": "valsad-nana-pondha-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Kocharwa",
+      "gu": "કોચરવા",
+      "key": "valsad-nana-pondha-066"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Karatha",
+      "gu": "કરાથા",
+      "key": "valsad-nana-pondha-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Degam",
+      "gu": "દેગામ",
+      "key": "valsad-nana-pondha-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Nani Tambadi",
+      "gu": "નાની તંબાડી",
+      "key": "valsad-nana-pondha-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Lawachha",
+      "gu": "લવાછા",
+      "key": "valsad-nana-pondha-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Karamkhal",
+      "gu": "કરમખલ",
+      "key": "valsad-nana-pondha-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Moti Tambadi",
+      "gu": "મોટી તંબાડી",
+      "key": "valsad-nana-pondha-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Chibhadkachh",
+      "gu": "ચીભડકચ્છ",
+      "key": "valsad-nana-pondha-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Andharpada",
+      "gu": "અંધારપાડા",
+      "key": "valsad-nana-pondha-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Jirwal",
+      "gu": "જીરવલ",
+      "key": "valsad-nana-pondha-081"
+    }
+  ]
+}

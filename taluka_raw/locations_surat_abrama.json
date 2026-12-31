@@ -1,0 +1,92 @@
+{
+  "id": "abrama",
+  "district": {
+    "en": "Surat",
+    "gu": "સુરત"
+  },
+  "taluka": {
+    "id": "abrama",
+    "en": "Abrama",
+    "gu": "અબ્રામા"
+  },
+  "count": 11,
+  "villages": [
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Bharthana Kosad",
+      "gu": "ભરથાણા કોસાડ",
+      "key": "surat-abrama-006"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Velanja",
+      "gu": "વેલંજા",
+      "key": "surat-abrama-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Abrama",
+      "gu": "અબ્રામા",
+      "key": "surat-abrama-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Bhada",
+      "gu": "ભાદા",
+      "key": "surat-abrama-018"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Mota Varachha",
+      "gu": "મોટા વરાછા",
+      "key": "surat-abrama-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Valk",
+      "gu": "વાલક",
+      "key": "surat-abrama-039"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Kathor",
+      "gu": "કઠોર",
+      "key": "surat-abrama-070"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Segva Syadla",
+      "gu": "સેગવા સ્યાદલા",
+      "key": "surat-abrama-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Vasvari",
+      "gu": "વસવારી",
+      "key": "surat-abrama-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Gothan",
+      "gu": "ગોથાણ",
+      "key": "surat-abrama-101"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Umra",
+      "gu": "ઉમરા",
+      "key": "surat-abrama-102"
+    }
+  ]
+}

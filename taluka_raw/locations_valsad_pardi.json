@@ -1,0 +1,337 @@
+{
+  "id": "pardi",
+  "district": {
+    "en": "Valsad",
+    "gu": "વલસાડ"
+  },
+  "taluka": {
+    "id": "pardi",
+    "en": "Pardi",
+    "gu": "પારડી"
+  },
+  "count": 46,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Udwada",
+      "gu": "ઉદવાડા",
+      "key": "valsad-pardi-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Palsana",
+      "gu": "પલસાણા",
+      "key": "valsad-pardi-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Umarsadi",
+      "gu": "ઉમરસાડી",
+      "key": "valsad-pardi-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Balda",
+      "gu": "બાલદા",
+      "key": "valsad-pardi-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Kumbhariya",
+      "gu": "કુંભારીયા",
+      "key": "valsad-pardi-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Sondhalwada",
+      "gu": "સোঁઢલવાડા",
+      "key": "valsad-pardi-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Parwasa",
+      "gu": "પરવાસા",
+      "key": "valsad-pardi-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Kachwal",
+      "gu": "કચવાલ",
+      "key": "valsad-pardi-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Mota Waghchhipa",
+      "gu": "મોટાવાઘછીપા",
+      "key": "valsad-pardi-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Nana Waghchhipa",
+      "gu": "નાનાવાઘછીપા",
+      "key": "valsad-pardi-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Sukhesh",
+      "gu": "સુખેશ",
+      "key": "valsad-pardi-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Borlai",
+      "gu": "બોરલાઈ",
+      "key": "valsad-pardi-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Sukhlav",
+      "gu": "સુખલાવ",
+      "key": "valsad-pardi-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Welparwa",
+      "gu": "વેલપરવા",
+      "key": "valsad-pardi-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Khadki",
+      "gu": "ખડકી",
+      "key": "valsad-pardi-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Kalsar",
+      "gu": "કલસર",
+      "key": "valsad-pardi-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Kolk",
+      "gu": "કોલક",
+      "key": "valsad-pardi-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Kikarla",
+      "gu": "કીકરલા",
+      "key": "valsad-pardi-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Motiwada",
+      "gu": "મોતીવાડા",
+      "key": "valsad-pardi-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Dungri",
+      "gu": "ડુંગરી",
+      "key": "valsad-pardi-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Daswada",
+      "gu": "દસવાડા",
+      "key": "valsad-pardi-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Amli",
+      "gu": "આમળી",
+      "key": "valsad-pardi-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Sonwada",
+      "gu": "સોનવાડા",
+      "key": "valsad-pardi-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Warai",
+      "gu": "વરઈ",
+      "key": "valsad-pardi-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Nimkhal",
+      "gu": "નીમખલ",
+      "key": "valsad-pardi-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Panchlai",
+      "gu": "પંચલાઈ",
+      "key": "valsad-pardi-026"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Rabdi",
+      "gu": "રાબડી",
+      "key": "valsad-pardi-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Asma",
+      "gu": "આસમા",
+      "key": "valsad-pardi-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Tarmaliya",
+      "gu": "તરમાલીયા",
+      "key": "valsad-pardi-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Khuntej",
+      "gu": "ખુંટેજ",
+      "key": "valsad-pardi-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Pariha",
+      "gu": "પરીથા",
+      "key": "valsad-pardi-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Sarodhi",
+      "gu": "સરોધી",
+      "key": "valsad-pardi-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Tighra",
+      "gu": "તીઘરા",
+      "key": "valsad-pardi-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Orwad",
+      "gu": "ઓરવાડ",
+      "key": "valsad-pardi-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Rentlav",
+      "gu": "રેંટલાવ",
+      "key": "valsad-pardi-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Saran",
+      "gu": "સારણ",
+      "key": "valsad-pardi-038"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Bagwada",
+      "gu": "બગવાડા",
+      "key": "valsad-pardi-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Tukwada",
+      "gu": "ટુકવાડા",
+      "key": "valsad-pardi-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Dumlav",
+      "gu": "ડુમલાવ",
+      "key": "valsad-pardi-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Rohina",
+      "gu": "રોહીણા",
+      "key": "valsad-pardi-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Barai",
+      "gu": "બરઈ",
+      "key": "valsad-pardi-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Goima",
+      "gu": "ગોઈમા",
+      "key": "valsad-pardi-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Samarpada",
+      "gu": "સામરપાડા",
+      "key": "valsad-pardi-049"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Kherlav",
+      "gu": "ખેરલાવ",
+      "key": "valsad-pardi-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Ambach",
+      "gu": "અંબાચ",
+      "key": "valsad-pardi-056"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Pardi",
+      "gu": "પારડી",
+      "key": "valsad-pardi-080"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "vapi",
+  "district": {
+    "en": "Valsad",
+    "gu": "વલસાડ"
+  },
+  "taluka": {
+    "id": "vapi",
+    "en": "Vapi",
+    "gu": "વાપી"
+  },
+  "count": 12,
+  "villages": [
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Watar",
+      "gu": "વટાર",
+      "key": "valsad-vapi-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Kunta",
+      "gu": "કુંતા",
+      "key": "valsad-vapi-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Morai",
+      "gu": "મોરાઈ",
+      "key": "valsad-vapi-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Tarakpardi",
+      "gu": "તરકપારડી",
+      "key": "valsad-vapi-042"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Salwao",
+      "gu": "સલવાવ",
+      "key": "valsad-vapi-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Balitha",
+      "gu": "બલીઠા",
+      "key": "valsad-vapi-058"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Chharwada",
+      "gu": "છરવાડા",
+      "key": "valsad-vapi-060"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Chhiri",
+      "gu": "છીરી",
+      "key": "valsad-vapi-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Namdha",
+      "gu": "નામધા",
+      "key": "valsad-vapi-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Chandor",
+      "gu": "ચંડોર",
+      "key": "valsad-vapi-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Chanod",
+      "gu": "ચણોદ",
+      "key": "valsad-vapi-070"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Karwad",
+      "gu": "કરવડ",
+      "key": "valsad-vapi-072"
+    }
+  ]
+}

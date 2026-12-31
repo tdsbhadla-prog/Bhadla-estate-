@@ -1,0 +1,365 @@
+{
+  "id": "umargam",
+  "district": {
+    "en": "Valsad",
+    "gu": "વલસાડ"
+  },
+  "taluka": {
+    "id": "umargam",
+    "en": "Umargam",
+    "gu": "ઉમરગામ"
+  },
+  "count": 50,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Fansa",
+      "gu": "ફણસા",
+      "key": "valsad-umargam-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Kalai",
+      "gu": "કલઈ",
+      "key": "valsad-umargam-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Pali Karambele",
+      "gu": "પાલી કરમબેલી",
+      "key": "valsad-umargam-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Mohan",
+      "gu": "મોહન",
+      "key": "valsad-umargam-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Jamburi",
+      "gu": "જંબુરી",
+      "key": "valsad-umargam-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Aiklere",
+      "gu": "ઐકલેરે",
+      "key": "valsad-umargam-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Pali",
+      "gu": "પાલી",
+      "key": "valsad-umargam-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Kalgam",
+      "gu": "કલગામ",
+      "key": "valsad-umargam-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Maroli",
+      "gu": "મરોલી",
+      "key": "valsad-umargam-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Angam",
+      "gu": "અણગામ",
+      "key": "valsad-umargam-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Nahuli",
+      "gu": "નાહુલી",
+      "key": "valsad-umargam-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Punat",
+      "gu": "પુણાટ",
+      "key": "valsad-umargam-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Achhari",
+      "gu": "અચ્છારી",
+      "key": "valsad-umargam-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Borigam",
+      "gu": "બોરીગામ",
+      "key": "valsad-umargam-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Kachhigam",
+      "gu": "કથીગામ",
+      "key": "valsad-umargam-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Walwada",
+      "gu": "વલવાડા",
+      "key": "valsad-umargam-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Borlai",
+      "gu": "બોરલાઈ",
+      "key": "valsad-umargam-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Bhathi Karambele",
+      "gu": "ભાઠી કરમબેલી",
+      "key": "valsad-umargam-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Manda",
+      "gu": "માંડા",
+      "key": "valsad-umargam-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Sarai",
+      "gu": "સરઈ",
+      "key": "valsad-umargam-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Tadgam",
+      "gu": "તડગામ",
+      "key": "valsad-umargam-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Saronda",
+      "gu": "સરોંડા",
+      "key": "valsad-umargam-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Mamakwada",
+      "gu": "મમકવાડા",
+      "key": "valsad-umargam-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Manekpur",
+      "gu": "માણેકપુર",
+      "key": "valsad-umargam-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Sarigam",
+      "gu": "સરીગામ",
+      "key": "valsad-umargam-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Bhilad",
+      "gu": "ભીલાડ",
+      "key": "valsad-umargam-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Dhanoli",
+      "gu": "ધનોલી",
+      "key": "valsad-umargam-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Daheli",
+      "gu": "દહેલી",
+      "key": "valsad-umargam-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Aahu",
+      "gu": "આહુ",
+      "key": "valsad-umargam-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Nargol",
+      "gu": "નારગોલ",
+      "key": "valsad-umargam-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Khatalwada",
+      "gu": "ખતલવાડા",
+      "key": "valsad-umargam-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Wankas",
+      "gu": "વંકાસ",
+      "key": "valsad-umargam-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Malav",
+      "gu": "મલાવ",
+      "key": "valsad-umargam-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Nagwas",
+      "gu": "નગવાસ",
+      "key": "valsad-umargam-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Talwada",
+      "gu": "તલવાડા",
+      "key": "valsad-umargam-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Anklas",
+      "gu": "અંકલાસ",
+      "key": "valsad-umargam-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Zaroli",
+      "gu": "ઝરોલી",
+      "key": "valsad-umargam-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Nandigam",
+      "gu": "નંદીગામ",
+      "key": "valsad-umargam-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Tumbh",
+      "gu": "તુંભ",
+      "key": "valsad-umargam-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Dhimsa Kankriya",
+      "gu": "ધીમસા કાંકરીયા",
+      "key": "valsad-umargam-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Sanjana",
+      "gu": "સંજાણ",
+      "key": "valsad-umargam-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Palgam",
+      "gu": "પલગામ",
+      "key": "valsad-umargam-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Tembhi",
+      "gu": "તેંભી",
+      "key": "valsad-umargam-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Humran",
+      "gu": "હુમરણ",
+      "key": "valsad-umargam-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Solsumba",
+      "gu": "સોળસુંબા",
+      "key": "valsad-umargam-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Daheri",
+      "gu": "દહેરી",
+      "key": "valsad-umargam-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Karambele",
+      "gu": "કરમબેલે",
+      "key": "valsad-umargam-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Dahad",
+      "gu": "દહાડ",
+      "key": "valsad-umargam-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Gowada",
+      "gu": "ગોવાડા",
+      "key": "valsad-umargam-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Umargam",
+      "gu": "ઉમરગામ",
+      "key": "valsad-umargam-050"
+    }
+  ]
+}

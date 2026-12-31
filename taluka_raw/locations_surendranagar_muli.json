@@ -1,0 +1,393 @@
+{
+  "id": "muli",
+  "district": {
+    "en": "Surendranagar",
+    "gu": "સુરેન્દ્રનગર"
+  },
+  "taluka": {
+    "id": "muli",
+    "en": "Muli",
+    "gu": "મુળી"
+  },
+  "count": 54,
+  "villages": [
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Ambardi",
+      "gu": "અંબારડી",
+      "key": "surendranagar-muli-002"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Asundrali",
+      "gu": "આસુંદ્રાળી",
+      "key": "surendranagar-muli-037"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Umarda",
+      "gu": "ઉમરડા",
+      "key": "surendranagar-muli-050"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Kukda",
+      "gu": "કુકડા",
+      "key": "surendranagar-muli-028"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Kuntalpur",
+      "gu": "કુંતલપુર",
+      "key": "surendranagar-muli-005"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Karshangadh",
+      "gu": "કરશનગઢ",
+      "key": "surendranagar-muli-001"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Kalmad",
+      "gu": "કળમાદ",
+      "key": "surendranagar-muli-006"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Khambhaliya",
+      "gu": "ખંપાલીયા",
+      "key": "surendranagar-muli-024"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Khakhrala",
+      "gu": "ખાખરાળા",
+      "key": "surendranagar-muli-049"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Khatdi",
+      "gu": "ખાટડી",
+      "key": "surendranagar-muli-033"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Gadhda",
+      "gu": "ગઢડા",
+      "key": "surendranagar-muli-014"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Gadhad",
+      "gu": "ગઢાદ",
+      "key": "surendranagar-muli-052"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Godavari",
+      "gu": "ગોદાવરી",
+      "key": "surendranagar-muli-011"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Gautamgadh",
+      "gu": "ગૌતમગઢ",
+      "key": "surendranagar-muli-027"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Chanpar",
+      "gu": "ચાણપર",
+      "key": "surendranagar-muli-030"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Jepar",
+      "gu": "જેપર",
+      "key": "surendranagar-muli-039"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Jasapar",
+      "gu": "જસાપર",
+      "key": "surendranagar-muli-031"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Tikar",
+      "gu": "ટીકર",
+      "key": "surendranagar-muli-026"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Tidana",
+      "gu": "ટીડાણા",
+      "key": "surendranagar-muli-053"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Dudhai",
+      "gu": "દુધઈ",
+      "key": "surendranagar-muli-025"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Devpara",
+      "gu": "દેવપરા",
+      "key": "surendranagar-muli-045"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Danavada",
+      "gu": "દાણાવાડા",
+      "key": "surendranagar-muli-009"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Dagholiya",
+      "gu": "દાઘોળીયા",
+      "key": "surendranagar-muli-022"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Digsar",
+      "gu": "દીગસર",
+      "key": "surendranagar-muli-008"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Dharmendragadh",
+      "gu": "ધરમેન્દ્રગઢ",
+      "key": "surendranagar-muli-051"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Dholiya",
+      "gu": "ધોળીયા",
+      "key": "surendranagar-muli-036"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Naliya",
+      "gu": "નળીયા",
+      "key": "surendranagar-muli-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Navaniya",
+      "gu": "નવાણીયા",
+      "key": "surendranagar-muli-058"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Naldhri",
+      "gu": "નાળધ્રી",
+      "key": "surendranagar-muli-020"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Palasa",
+      "gu": "પલાસા",
+      "key": "surendranagar-muli-035"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Pandavara",
+      "gu": "પાંડવરા",
+      "key": "surendranagar-muli-007"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Bhet",
+      "gu": "ભેટ",
+      "key": "surendranagar-muli-021"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Bhavanigadh",
+      "gu": "ભવાનીગઢ",
+      "key": "surendranagar-muli-038"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Muli",
+      "gu": "મુળી",
+      "key": "surendranagar-muli-032"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Mahadevgadh",
+      "gu": "મહાદેવગઢ",
+      "key": "surendranagar-muli-003"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Manpar",
+      "gu": "માનપર",
+      "key": "surendranagar-muli-047"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Ranipat",
+      "gu": "રાણીપાટ",
+      "key": "surendranagar-muli-041"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Rampar",
+      "gu": "રામપર",
+      "key": "surendranagar-muli-019"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Ramparda",
+      "gu": "રામપરડા",
+      "key": "surendranagar-muli-034"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Raysangpar",
+      "gu": "રાયસંગપર",
+      "key": "surendranagar-muli-023"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Litha",
+      "gu": "લિથા",
+      "key": "surendranagar-muli-004"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Limli",
+      "gu": "લીમલી",
+      "key": "surendranagar-muli-029"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Vagdiya",
+      "gu": "વગડીયા",
+      "key": "surendranagar-muli-048"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Vadadhra",
+      "gu": "વડધ્રા",
+      "key": "surendranagar-muli-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Velala (Dhran)",
+      "gu": "વેલાળા (ધ્રાં)",
+      "key": "surendranagar-muli-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Virpar",
+      "gu": "વીરપર",
+      "key": "surendranagar-muli-017"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Shekhpar",
+      "gu": "શેખપર",
+      "key": "surendranagar-muli-010"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Sujangadh",
+      "gu": "સુજાનગઢ",
+      "key": "surendranagar-muli-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Sarla",
+      "gu": "સરલા",
+      "key": "surendranagar-muli-013"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Sara",
+      "gu": "સરા",
+      "key": "surendranagar-muli-018"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Sangdhra",
+      "gu": "સાંગધ્રા",
+      "key": "surendranagar-muli-040"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Siddhsar",
+      "gu": "સિધ્ધસર",
+      "key": "surendranagar-muli-056"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Somasar",
+      "gu": "સોમાસર",
+      "key": "surendranagar-muli-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Hematpar",
+      "gu": "હેમતપર",
+      "key": "surendranagar-muli-055"
+    }
+  ]
+}

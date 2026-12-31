@@ -1,0 +1,71 @@
+{
+  "id": "vadodara_shahar_uttar",
+  "district": {
+    "en": "Vadodara",
+    "gu": "વડોદરા"
+  },
+  "taluka": {
+    "id": "vadodara_shahar_uttar",
+    "en": "Vadodara Shaher (Uttar)",
+    "gu": "વડોદરા શહેર (ઉત્તર)"
+  },
+  "count": 8,
+  "villages": [
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Nizampura",
+      "gu": "નિઝામપુરા",
+      "key": "vadodara-vadodara_shahar_uttar-011"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Gorwa",
+      "gu": "ગોરવા",
+      "key": "vadodara-vadodara_shahar_uttar-017"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Harni",
+      "gu": "હરણી",
+      "key": "vadodara-vadodara_shahar_uttar-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Sama",
+      "gu": "સમા",
+      "key": "vadodara-vadodara_shahar_uttar-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Chhani",
+      "gu": "છાંણી",
+      "key": "vadodara-vadodara_shahar_uttar-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Vemali",
+      "gu": "વેમાલી",
+      "key": "vadodara-vadodara_shahar_uttar-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Undera",
+      "gu": "ઉંડેરા",
+      "key": "vadodara-vadodara_shahar_uttar-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Karodiya",
+      "gu": "કરોડીયા",
+      "key": "vadodara-vadodara_shahar_uttar-025"
+    }
+  ]
+}

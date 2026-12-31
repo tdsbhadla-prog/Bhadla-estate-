@@ -1,0 +1,58 @@
+{
+  "id": "rajkot-city-east",
+  "district": {
+    "en": "Rajkot",
+    "gu": "રાજકોટ"
+  },
+  "taluka": {
+    "id": "rajkot-city-east",
+    "en": "Rajkot City (East)",
+    "gu": "રાજકોટ શહેર (પુર્વ)"
+  },
+  "count": 6,
+  "villages": [
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Thorala",
+      "gu": "થોરાળા",
+      "key": "rajkot-rajkot-city-east-110"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Rajkot-1",
+      "gu": "રાજકોટ-૧",
+      "key": "rajkot-rajkot-city-east-099"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Rajkot-11",
+      "gu": "રાજકોટ-૧૧",
+      "key": "rajkot-rajkot-city-east-109"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Rajkot-2",
+      "gu": "રાજકોટ-૨",
+      "key": "rajkot-rajkot-city-east-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Rajkot-3",
+      "gu": "રાજકોટ-૩",
+      "key": "rajkot-rajkot-city-east-101"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Rajkot-4",
+      "gu": "રાજકોટ-૪",
+      "key": "rajkot-rajkot-city-east-102"
+    }
+  ],
+  "partial": true
+}

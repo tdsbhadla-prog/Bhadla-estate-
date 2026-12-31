@@ -1,0 +1,281 @@
+{
+  "id": "areth",
+  "district": {
+    "en": "Surat",
+    "gu": "સુરત"
+  },
+  "taluka": {
+    "id": "areth",
+    "en": "Areth",
+    "gu": "અરેઠ"
+  },
+  "count": 38,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Varethi",
+      "gu": "વરેઠી",
+      "key": "surat-areth-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Karanj",
+      "gu": "કરંજ",
+      "key": "surat-areth-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Tadkeshwar",
+      "gu": "તડકેશ્વર",
+      "key": "surat-areth-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Togapur",
+      "gu": "તોગાપુર",
+      "key": "surat-areth-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Dharampor",
+      "gu": "ધરમપોર",
+      "key": "surat-areth-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Kolsana",
+      "gu": "કોલસાણા",
+      "key": "surat-areth-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Tuked",
+      "gu": "ટુકેદ",
+      "key": "surat-areth-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Kalmoi",
+      "gu": "કાલમોઈ",
+      "key": "surat-areth-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Patal",
+      "gu": "પાતલ",
+      "key": "surat-areth-009"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Parvat",
+      "gu": "પરવટ",
+      "key": "surat-areth-011"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Khod Amba",
+      "gu": "ખોડ આંબા",
+      "key": "surat-areth-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Madharkui",
+      "gu": "મધરકુઈ",
+      "key": "surat-areth-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Borigala",
+      "gu": "બોરીગાળા",
+      "key": "surat-areth-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Kolakui",
+      "gu": "કોલાકુઈ",
+      "key": "surat-areth-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Urker Ramkund",
+      "gu": "ઉરકેર રામકુંડ",
+      "key": "surat-areth-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Munjlav",
+      "gu": "મુંજલાવ",
+      "key": "surat-areth-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Roswad",
+      "gu": "રોસવાડ",
+      "key": "surat-areth-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Virpor",
+      "gu": "વીરપોર",
+      "key": "surat-areth-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Vadod",
+      "gu": "વડોદ",
+      "key": "surat-areth-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Nogama",
+      "gu": "નોગામા",
+      "key": "surat-areth-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Antroli",
+      "gu": "અંત્રોલી",
+      "key": "surat-areth-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Fali",
+      "gu": "ફળી",
+      "key": "surat-areth-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Zarpan",
+      "gu": "ઝરપણ",
+      "key": "surat-areth-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Chandanpur",
+      "gu": "ચંદનપુર",
+      "key": "surat-areth-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Uteva",
+      "gu": "ઉટેવા",
+      "key": "surat-areth-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Titoi",
+      "gu": "ટીટોઈ",
+      "key": "surat-areth-050"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Amba",
+      "gu": "આંબા",
+      "key": "surat-areth-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Zankh",
+      "gu": "ઝાબ",
+      "key": "surat-areth-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Areth",
+      "gu": "અરેઠ",
+      "key": "surat-areth-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Naren",
+      "gu": "નરેણ",
+      "key": "surat-areth-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Kevdiya",
+      "gu": "કેવડીયા",
+      "key": "surat-areth-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Baudhan",
+      "gu": "બૌધાન",
+      "key": "surat-areth-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Patna",
+      "gu": "પાટના",
+      "key": "surat-areth-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Vareli",
+      "gu": "વરેલી",
+      "key": "surat-areth-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Vegi",
+      "gu": "વેગી",
+      "key": "surat-areth-079"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Kasal",
+      "gu": "કસાલ",
+      "key": "surat-areth-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Pardi",
+      "gu": "પારડી",
+      "key": "surat-areth-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Karvali",
+      "gu": "કરવલી",
+      "key": "surat-areth-083"
+    }
+  ]
+}

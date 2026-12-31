@@ -1,0 +1,29 @@
+{
+  "id": "surendranagar-shahar",
+  "district": {
+    "en": "Surendranagar",
+    "gu": "સુરેન્દ્રનગર"
+  },
+  "taluka": {
+    "id": "surendranagar-shahar",
+    "en": "Surendranagar Shahar",
+    "gu": "સુરેન્દ્રનગર શહેર"
+  },
+  "count": 2,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Dudharej",
+      "gu": "દુધરેજ",
+      "key": "surendranagar-surendranagar-shahar-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Ratanpar",
+      "gu": "રતનપર",
+      "key": "surendranagar-surendranagar-shahar-002"
+    }
+  ]
+}

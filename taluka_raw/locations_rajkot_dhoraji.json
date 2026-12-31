@@ -1,0 +1,267 @@
+{
+  "id": "dhoraji",
+  "district": {
+    "en": "Rajkot",
+    "gu": "રાજકોટ"
+  },
+  "taluka": {
+    "id": "dhoraji",
+    "en": "Dhoraji",
+    "gu": "ધોરાજી"
+  },
+  "count": 36,
+  "villages": [
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Udkhiya",
+      "gu": "ઉદકીયા",
+      "key": "rajkot-dhoraji-021"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Umarkot",
+      "gu": "ઉમરકોટ",
+      "key": "rajkot-dhoraji-007"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Kalana",
+      "gu": "કલાણા",
+      "key": "rajkot-dhoraji-027"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Chinchod",
+      "gu": "ચીંચોડ",
+      "key": "rajkot-dhoraji-024"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Chhatrasa",
+      "gu": "છત્રાસા",
+      "key": "rajkot-dhoraji-026"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Chhadwavadar",
+      "gu": "છાડવાવદર",
+      "key": "rajkot-dhoraji-010"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Jamnavad",
+      "gu": "જમનાવડ",
+      "key": "rajkot-dhoraji-016"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Jhanjmer",
+      "gu": "ઝાંઝમેર",
+      "key": "rajkot-dhoraji-003"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Torniya",
+      "gu": "તોરણીયા",
+      "key": "rajkot-dhoraji-019"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Dhoraji-1",
+      "gu": "ધોરાજી-૧",
+      "key": "rajkot-dhoraji-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Dhoraji-2",
+      "gu": "ધોરાજી-૨",
+      "key": "rajkot-dhoraji-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Dhoraji-3",
+      "gu": "ધોરાજી-૩",
+      "key": "rajkot-dhoraji-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Dhoraji-4",
+      "gu": "ધોરાજી-૪",
+      "key": "rajkot-dhoraji-034"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Dhoraji-6",
+      "gu": "ધોરાજી-૬",
+      "key": "rajkot-dhoraji-036"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Dhoraji-5",
+      "gu": "ધોરાજી-૫",
+      "key": "rajkot-dhoraji-035"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Nagalkhda",
+      "gu": "નાગલખડા",
+      "key": "rajkot-dhoraji-012"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Nani Parbadi",
+      "gu": "નાની પરબડી",
+      "key": "rajkot-dhoraji-018"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Nani Marad",
+      "gu": "નાની મારડ",
+      "key": "rajkot-dhoraji-023"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Nani Vavdi",
+      "gu": "નાની વાવડી",
+      "key": "rajkot-dhoraji-002"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Patansvav",
+      "gu": "પાટણવાવ",
+      "key": "rajkot-dhoraji-025"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Pipliya",
+      "gu": "પીપળીયા",
+      "key": "rajkot-dhoraji-015"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Fareni",
+      "gu": "ફરેણી",
+      "key": "rajkot-dhoraji-017"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Bhukhi",
+      "gu": "ભુખી",
+      "key": "rajkot-dhoraji-005"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Bhutvad",
+      "gu": "ભુતવડ",
+      "key": "rajkot-dhoraji-008"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Bhader",
+      "gu": "ભાડેર",
+      "key": "rajkot-dhoraji-029"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Bhada Jaliya",
+      "gu": "ભાદાજાળીયા",
+      "key": "rajkot-dhoraji-022"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Bhol Gamda",
+      "gu": "ભોલગામડા",
+      "key": "rajkot-dhoraji-011"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Bhola",
+      "gu": "ભોળા",
+      "key": "rajkot-dhoraji-009"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Moti Parbadi",
+      "gu": "મોટી પરબડી",
+      "key": "rajkot-dhoraji-020"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Moti Marad",
+      "gu": "મોટી મારડ",
+      "key": "rajkot-dhoraji-014"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Moti Vavdi",
+      "gu": "મોટી વાવડી",
+      "key": "rajkot-dhoraji-001"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Vegdi",
+      "gu": "વેગડી",
+      "key": "rajkot-dhoraji-006"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Velariya",
+      "gu": "વેલારીયા",
+      "key": "rajkot-dhoraji-028"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Vadodar",
+      "gu": "વાડોદર",
+      "key": "rajkot-dhoraji-030"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Supedi",
+      "gu": "સુપેડી",
+      "key": "rajkot-dhoraji-004"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Hadmatiya",
+      "gu": "હડમતીયા",
+      "key": "rajkot-dhoraji-013"
+    }
+  ]
+}

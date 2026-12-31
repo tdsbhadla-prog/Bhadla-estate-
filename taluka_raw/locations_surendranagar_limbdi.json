@@ -1,0 +1,435 @@
+{
+  "id": "limbdi",
+  "district": {
+    "en": "Surendranagar",
+    "gu": "સુરેન્દ્રનગર"
+  },
+  "taluka": {
+    "id": "limbdi",
+    "en": "Limbdi",
+    "gu": "લીંબડી"
+  },
+  "count": 60,
+  "villages": [
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Ankevaliya",
+      "gu": "અંકેવાળીયા",
+      "key": "surendranagar-limbdi-031"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Anandpar",
+      "gu": "આણંદપર",
+      "key": "surendranagar-limbdi-060"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Undhal",
+      "gu": "ઉંઘલ",
+      "key": "surendranagar-limbdi-051"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Untdi",
+      "gu": "ઉંટડી",
+      "key": "surendranagar-limbdi-047"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Umedpar",
+      "gu": "ઉમેદપર",
+      "key": "surendranagar-limbdi-018"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Katariya",
+      "gu": "કટારીયા",
+      "key": "surendranagar-limbdi-037"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Kamalpur",
+      "gu": "કમાલપુર",
+      "key": "surendranagar-limbdi-062"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Kanpara",
+      "gu": "કાનપરા",
+      "key": "surendranagar-limbdi-039"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Khambhlav",
+      "gu": "ખંભલાવ",
+      "key": "surendranagar-limbdi-045"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Gadthal",
+      "gu": "ગડથલ",
+      "key": "surendranagar-limbdi-003"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Gedi",
+      "gu": "ગેડી",
+      "key": "surendranagar-limbdi-026"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Ghanshyampar",
+      "gu": "ઘનશ્યામપર",
+      "key": "surendranagar-limbdi-040"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Ghaghretiya",
+      "gu": "ઘાઘરેટીયા",
+      "key": "surendranagar-limbdi-030"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Ghaghosar",
+      "gu": "ઘાઘોસર",
+      "key": "surendranagar-limbdi-027"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Choki",
+      "gu": "ચોકી",
+      "key": "surendranagar-limbdi-046"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Chorniya",
+      "gu": "ચોરણીયા",
+      "key": "surendranagar-limbdi-035"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Jansali",
+      "gu": "જનસાળી",
+      "key": "surendranagar-limbdi-041"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Jasmatpar",
+      "gu": "જસમતપર",
+      "key": "surendranagar-limbdi-023"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Jakhan",
+      "gu": "જાખણ",
+      "key": "surendranagar-limbdi-036"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Jambu",
+      "gu": "જાંબુ",
+      "key": "surendranagar-limbdi-021"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Jalampur",
+      "gu": "જાલમપર",
+      "key": "surendranagar-limbdi-024"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Jaliyala",
+      "gu": "જાળીયાળા",
+      "key": "surendranagar-limbdi-004"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Jhamdi",
+      "gu": "ઝામડી",
+      "key": "surendranagar-limbdi-057"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Tokrala",
+      "gu": "ટોકરાળા",
+      "key": "surendranagar-limbdi-038"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Devpara",
+      "gu": "દેવપરા",
+      "key": "surendranagar-limbdi-043"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Digvijaygadh",
+      "gu": "દિગ્વિજયગઢ",
+      "key": "surendranagar-limbdi-011"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Daulatpar",
+      "gu": "દોલતપર",
+      "key": "surendranagar-limbdi-017"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Dhalvana",
+      "gu": "ધલવાણા",
+      "key": "surendranagar-limbdi-009"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Dhirajgadh",
+      "gu": "ધીરજગઢ",
+      "key": "surendranagar-limbdi-012"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Natwargadh",
+      "gu": "નટવરગઢ",
+      "key": "surendranagar-limbdi-019"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Nana Timbla",
+      "gu": "નાના ટીંબલા",
+      "key": "surendranagar-limbdi-028"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Nani Kathechi",
+      "gu": "નાની કઠેચી",
+      "key": "surendranagar-limbdi-002"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Barnala",
+      "gu": "પરનાળા",
+      "key": "surendranagar-limbdi-022"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Parali",
+      "gu": "પરાલી",
+      "key": "surendranagar-limbdi-013"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Pansina",
+      "gu": "પાણસીણા",
+      "key": "surendranagar-limbdi-044"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Pandri",
+      "gu": "પાંદરી",
+      "key": "surendranagar-limbdi-055"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Fulwadi",
+      "gu": "ફુલવાડી",
+      "key": "surendranagar-limbdi-007"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Balol",
+      "gu": "બળોલ",
+      "key": "surendranagar-limbdi-042"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Bodiya",
+      "gu": "બોડીયા",
+      "key": "surendranagar-limbdi-049"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Borna",
+      "gu": "બોરના",
+      "key": "surendranagar-limbdi-056"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Borana",
+      "gu": "બોરાણા",
+      "key": "surendranagar-limbdi-052"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Bhagvanpar",
+      "gu": "ભગવાનપર",
+      "key": "surendranagar-limbdi-005"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Bhathan",
+      "gu": "ભથાણ",
+      "key": "surendranagar-limbdi-014"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Bhalgamda",
+      "gu": "ભલગામડા",
+      "key": "surendranagar-limbdi-034"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Bhoika",
+      "gu": "ભોઈકા",
+      "key": "surendranagar-limbdi-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Bhojpara",
+      "gu": "ભોજપરા",
+      "key": "surendranagar-limbdi-059"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Mulbavla",
+      "gu": "મુળબાવળા",
+      "key": "surendranagar-limbdi-010"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Mota Timbla",
+      "gu": "મોટા ટીંબલા",
+      "key": "surendranagar-limbdi-029"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Moti Kathechi",
+      "gu": "મોટી કઠેચી",
+      "key": "surendranagar-limbdi-001"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Ranol",
+      "gu": "રળોલ",
+      "key": "surendranagar-limbdi-025"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Ranagadh",
+      "gu": "રાણાગઢ",
+      "key": "surendranagar-limbdi-006"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Ramrajpar",
+      "gu": "રામરાજપર",
+      "key": "surendranagar-limbdi-020"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Raska",
+      "gu": "રાસકા",
+      "key": "surendranagar-limbdi-033"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Rojasar",
+      "gu": "રોજાસર",
+      "key": "surendranagar-limbdi-008"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Lakhmisar",
+      "gu": "લક્ષ્મીસર",
+      "key": "surendranagar-limbdi-015"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Limbdi",
+      "gu": "લીંબડી",
+      "key": "surendranagar-limbdi-054"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Lithiyad",
+      "gu": "લીથાદ",
+      "key": "surendranagar-limbdi-050"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Shiyani",
+      "gu": "શીયાણી",
+      "key": "surendranagar-limbdi-016"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Samla",
+      "gu": "સમલા",
+      "key": "surendranagar-limbdi-032"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Sauka",
+      "gu": "સૌકા",
+      "key": "surendranagar-limbdi-048"
+    }
+  ]
+}

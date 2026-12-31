@@ -1,0 +1,239 @@
+{
+  "id": "rah",
+  "district": {
+    "en": "Vav-Tharad",
+    "gu": "વાવ-થરાદ"
+  },
+  "taluka": {
+    "id": "rah",
+    "en": "Rah",
+    "gu": "રાહ"
+  },
+  "count": 32,
+  "villages": [
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Wara",
+      "gu": "વારા",
+      "key": "vav-tharad-rah-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Kharakhoda",
+      "gu": "ખારાખોડા",
+      "key": "vav-tharad-rah-016"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Kesargam",
+      "gu": "કેસરગામ",
+      "key": "vav-tharad-rah-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Dipda",
+      "gu": "દીપડા",
+      "key": "vav-tharad-rah-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Jadra",
+      "gu": "જાડરા",
+      "key": "vav-tharad-rah-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Chotpa",
+      "gu": "ચોટપા",
+      "key": "vav-tharad-rah-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Bewta",
+      "gu": "બેવટા",
+      "key": "vav-tharad-rah-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Terol",
+      "gu": "ટેરોલ",
+      "key": "vav-tharad-rah-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Therwada",
+      "gu": "થેરવાડા",
+      "key": "vav-tharad-rah-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Morthal",
+      "gu": "મોરથલ",
+      "key": "vav-tharad-rah-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Luwana",
+      "gu": "લુવાણા",
+      "key": "vav-tharad-rah-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Pepar",
+      "gu": "પેપર",
+      "key": "vav-tharad-rah-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Bhuriya",
+      "gu": "ભુરીયા",
+      "key": "vav-tharad-rah-045"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Chhanasra",
+      "gu": "છનાસરા",
+      "key": "vav-tharad-rah-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Kamali",
+      "gu": "કમાલી",
+      "key": "vav-tharad-rah-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Changda",
+      "gu": "ચાંગડા",
+      "key": "vav-tharad-rah-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Lakhapura",
+      "gu": "લખાપુરા",
+      "key": "vav-tharad-rah-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Meghpura",
+      "gu": "મેઘપુરા",
+      "key": "vav-tharad-rah-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Thara",
+      "gu": "થરા",
+      "key": "vav-tharad-rah-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Kiyal",
+      "gu": "કીયાલ",
+      "key": "vav-tharad-rah-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Deduwa",
+      "gu": "ડેડુવા",
+      "key": "vav-tharad-rah-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Dedudi",
+      "gu": "ડેડુડી",
+      "key": "vav-tharad-rah-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Duwa",
+      "gu": "ડુવા",
+      "key": "vav-tharad-rah-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Pawadasan",
+      "gu": "પાવડાસણ",
+      "key": "vav-tharad-rah-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Arantwa",
+      "gu": "અરંટવા",
+      "key": "vav-tharad-rah-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Koyla",
+      "gu": "કોયલા",
+      "key": "vav-tharad-rah-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Rah",
+      "gu": "રાહ",
+      "key": "vav-tharad-rah-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Bhlasra",
+      "gu": "ભલાસરા",
+      "key": "vav-tharad-rah-075"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Delankot",
+      "gu": "દેલનકોટ",
+      "key": "vav-tharad-rah-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Ghodasar",
+      "gu": "ઘોડાસર",
+      "key": "vav-tharad-rah-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Sidhotra",
+      "gu": "સીધોત્રા",
+      "key": "vav-tharad-rah-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Utveliya",
+      "gu": "ઉટવેલિયા",
+      "key": "vav-tharad-rah-093"
+    }
+  ]
+}

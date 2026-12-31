@@ -1,0 +1,400 @@
+{
+  "id": "sayla",
+  "district": {
+    "en": "Surendranagar",
+    "gu": "સુરેન્દ્રનગર"
+  },
+  "taluka": {
+    "id": "sayla",
+    "en": "Sayla",
+    "gu": "સાયલા"
+  },
+  "count": 55,
+  "villages": [
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Adala",
+      "gu": "અડાળા",
+      "key": "surendranagar-sayla-057"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Aya",
+      "gu": "આયા",
+      "key": "surendranagar-sayla-014"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Ishvariya",
+      "gu": "ઈશ્વરીયા",
+      "key": "surendranagar-sayla-002"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Ovangadh",
+      "gu": "ઓવનગઢ",
+      "key": "surendranagar-sayla-042"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Karadi",
+      "gu": "કરાડી",
+      "key": "surendranagar-sayla-059"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Kesharpar",
+      "gu": "કેશરપર",
+      "key": "surendranagar-sayla-020"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Kasvali",
+      "gu": "કસવાળી",
+      "key": "surendranagar-sayla-071"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Kansala",
+      "gu": "કંસાળા",
+      "key": "surendranagar-sayla-005"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Kanpur",
+      "gu": "કાનપુર",
+      "key": "surendranagar-sayla-004"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Kashipara",
+      "gu": "કાશીપરા",
+      "key": "surendranagar-sayla-010"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Kotda",
+      "gu": "કોટડા",
+      "key": "surendranagar-sayla-065"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Khintla",
+      "gu": "ખીંટલા",
+      "key": "surendranagar-sayla-053"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Gangajal",
+      "gu": "ગંગાજળ",
+      "key": "surendranagar-sayla-073"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Gadhshirvaniya",
+      "gu": "ગઢશીરવાણીયા",
+      "key": "surendranagar-sayla-045"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Gundiyavda",
+      "gu": "ગુંદીયાવડા",
+      "key": "surendranagar-sayla-054"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Garambhdi",
+      "gu": "ગરાંભડી",
+      "key": "surendranagar-sayla-063"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Gosal",
+      "gu": "ગોસળ",
+      "key": "surendranagar-sayla-012"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Chitralank",
+      "gu": "ચિત્રાલાંક",
+      "key": "surendranagar-sayla-001"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Chorvira (D)",
+      "gu": "ચોરવીરા(ડી)",
+      "key": "surendranagar-sayla-049"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Chorvira (Than)",
+      "gu": "ચોરવીરા(થાન)",
+      "key": "surendranagar-sayla-003"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Chhadiyali",
+      "gu": "છડીયાળી",
+      "key": "surendranagar-sayla-030"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Juna Jashapar",
+      "gu": "જુના જશાપર",
+      "key": "surendranagar-sayla-029"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Titoda",
+      "gu": "ટીટોડા",
+      "key": "surendranagar-sayla-039"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Doliya",
+      "gu": "ડોળીયા",
+      "key": "surendranagar-sayla-013"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Dedhuki",
+      "gu": "ઢેઢુકી",
+      "key": "surendranagar-sayla-019"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Dhakaniya",
+      "gu": "ઢાકણીયા",
+      "key": "surendranagar-sayla-033"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Dhinkvali",
+      "gu": "ઢીંકવાળી",
+      "key": "surendranagar-sayla-064"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Thoriyali",
+      "gu": "થોરીયાળી",
+      "key": "surendranagar-sayla-024"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Ghajala",
+      "gu": "ઘજાળા",
+      "key": "surendranagar-sayla-060"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Dhamrasla",
+      "gu": "ઘમરાસળા",
+      "key": "surendranagar-sayla-041"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Dhandhalpur",
+      "gu": "ઘાંઘલપુર",
+      "key": "surendranagar-sayla-055"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Dharadungari",
+      "gu": "ઘારાડુંગરી",
+      "key": "surendranagar-sayla-016"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Nadala (Devgadh)",
+      "gu": "નડાળા(દેવગઢ)",
+      "key": "surendranagar-sayla-062"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Nathupara",
+      "gu": "નથુપરા",
+      "key": "surendranagar-sayla-027"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Nava Jashapar",
+      "gu": "નવા જશાપર",
+      "key": "surendranagar-sayla-023"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Nava Sudamda",
+      "gu": "નવા સુદામડા",
+      "key": "surendranagar-sayla-009"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Navagam",
+      "gu": "નવાગામ",
+      "key": "surendranagar-sayla-058"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Nagadka",
+      "gu": "નાગડકા",
+      "key": "surendranagar-sayla-047"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Nana Haraniya",
+      "gu": "નાના હરણીયા",
+      "key": "surendranagar-sayla-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Ninama",
+      "gu": "નીનામા",
+      "key": "surendranagar-sayla-068"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Noli",
+      "gu": "નોલી",
+      "key": "surendranagar-sayla-051"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Pipliya",
+      "gu": "પીપળીયા",
+      "key": "surendranagar-sayla-066"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Brahmpuri (Vanki)",
+      "gu": "બ્રહમપુરી(વાંકી)",
+      "key": "surendranagar-sayla-017"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Bhaduka",
+      "gu": "ભાડુકા",
+      "key": "surendranagar-sayla-008"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Mangalkui",
+      "gu": "મંગળકુઈ",
+      "key": "surendranagar-sayla-037"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Madargadh",
+      "gu": "મદારગઢ",
+      "key": "surendranagar-sayla-022"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Mota Kerala",
+      "gu": "મોટા કેરાળા",
+      "key": "surendranagar-sayla-025"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Mota Bhadla",
+      "gu": "મોટા ભડલા",
+      "key": "surendranagar-sayla-050"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Mota Sakhpar",
+      "gu": "મોટા સખપર",
+      "key": "surendranagar-sayla-032"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Morsal",
+      "gu": "મોરસલ",
+      "key": "surendranagar-sayla-035"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Ratanpar",
+      "gu": "રતનપર",
+      "key": "surendranagar-sayla-034"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Ratadki",
+      "gu": "રાતડકી",
+      "key": "surendranagar-sayla-038"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Lakhavad",
+      "gu": "લાખાવાડ",
+      "key": "surendranagar-sayla-052"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Limbala",
+      "gu": "લીંબાળા",
+      "key": "surendranagar-sayla-061"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Lotha",
+      "gu": "લોથા",
+      "key": "surendranagar-sayla-048"
+    }
+  ]
+}

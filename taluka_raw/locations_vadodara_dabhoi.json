@@ -1,0 +1,855 @@
+{
+  "id": "dabhoi",
+  "district": {
+    "en": "Vadodara",
+    "gu": "વડોદરા"
+  },
+  "taluka": {
+    "id": "dabhoi",
+    "en": "Dabhoi",
+    "gu": "ડભોઈ"
+  },
+  "count": 120,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Malharpura",
+      "gu": "મલ્હારપુરા",
+      "key": "vadodara-dabhoi-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Seguwad",
+      "gu": "સેગુવાડા",
+      "key": "vadodara-dabhoi-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Kunwarwada",
+      "gu": "કુંવરવાડા",
+      "key": "vadodara-dabhoi-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Wanadra",
+      "gu": "વણાદરા",
+      "key": "vadodara-dabhoi-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Mavli",
+      "gu": "માવલી",
+      "key": "vadodara-dabhoi-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Rasulpura",
+      "gu": "રસુલપુરા",
+      "key": "vadodara-dabhoi-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Palaswada",
+      "gu": "પલાસવાડા",
+      "key": "vadodara-dabhoi-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Mahmadpura",
+      "gu": "મહંમદપુરા",
+      "key": "vadodara-dabhoi-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Mausampura",
+      "gu": "મૌસમપુરા",
+      "key": "vadodara-dabhoi-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Kundhela",
+      "gu": "કુંઢેલા",
+      "key": "vadodara-dabhoi-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Walipura",
+      "gu": "વાલીપુરા",
+      "key": "vadodara-dabhoi-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Bhavpura",
+      "gu": "ભાવપુરા",
+      "key": "vadodara-dabhoi-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Kadghrapura",
+      "gu": "કડઘરાપુરા",
+      "key": "vadodara-dabhoi-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Dholar",
+      "gu": "ઢોલાર",
+      "key": "vadodara-dabhoi-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Kadghra",
+      "gu": "કડઘરા",
+      "key": "vadodara-dabhoi-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Abdullapura",
+      "gu": "અબ્દલ્લાપુરા",
+      "key": "vadodara-dabhoi-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Wayadpur",
+      "gu": "વાયદપુર",
+      "key": "vadodara-dabhoi-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Banaiya",
+      "gu": "બનૈયા",
+      "key": "vadodara-dabhoi-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Bhilapur",
+      "gu": "ભીલાપુર",
+      "key": "vadodara-dabhoi-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Nawapura",
+      "gu": "નવાપુરા",
+      "key": "vadodara-dabhoi-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Baherampura",
+      "gu": "બહેરામપુરા",
+      "key": "vadodara-dabhoi-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Anguthan",
+      "gu": "અંગુઠણ",
+      "key": "vadodara-dabhoi-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Rajli",
+      "gu": "રાજલી",
+      "key": "vadodara-dabhoi-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Thuwaavi",
+      "gu": "થુવાવી",
+      "key": "vadodara-dabhoi-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Ambhav",
+      "gu": "અંભાવ",
+      "key": "vadodara-dabhoi-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Gojali",
+      "gu": "ગોજાલી",
+      "key": "vadodara-dabhoi-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Karali",
+      "gu": "કરાલી",
+      "key": "vadodara-dabhoi-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Karalipura",
+      "gu": "કરાલીપુરા",
+      "key": "vadodara-dabhoi-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Naranpura",
+      "gu": "નારણપુરા",
+      "key": "vadodara-dabhoi-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Bamboj",
+      "gu": "બંબોજ",
+      "key": "vadodara-dabhoi-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Amareshwar",
+      "gu": "અમરેશ્વર",
+      "key": "vadodara-dabhoi-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Lunadra",
+      "gu": "લુણાદરા",
+      "key": "vadodara-dabhoi-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Simliya",
+      "gu": "સીમળીયા",
+      "key": "vadodara-dabhoi-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Suwalja",
+      "gu": "સુવાલજા",
+      "key": "vadodara-dabhoi-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Dangiwada",
+      "gu": "દંગીવાડા",
+      "key": "vadodara-dabhoi-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Morpura",
+      "gu": "મોરપુરા",
+      "key": "vadodara-dabhoi-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Wasaipura",
+      "gu": "વસાઈપુરા",
+      "key": "vadodara-dabhoi-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Prayagpura",
+      "gu": "પ્રયાગપુરા",
+      "key": "vadodara-dabhoi-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Wasai",
+      "gu": "વસાઈ",
+      "key": "vadodara-dabhoi-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Puda",
+      "gu": "પુડા",
+      "key": "vadodara-dabhoi-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Hansapura",
+      "gu": "હાંસાપુરા",
+      "key": "vadodara-dabhoi-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Fartikui",
+      "gu": "ફરતીકુઈ",
+      "key": "vadodara-dabhoi-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Borbar",
+      "gu": "બોરબાર",
+      "key": "vadodara-dabhoi-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Nariya",
+      "gu": "નારીયા",
+      "key": "vadodara-dabhoi-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Dangikui",
+      "gu": "ડાંગીકુઈ",
+      "key": "vadodara-dabhoi-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Thikariya",
+      "gu": "ઠીકરીયા",
+      "key": "vadodara-dabhoi-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Nada",
+      "gu": "નડા",
+      "key": "vadodara-dabhoi-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Wega",
+      "gu": "વેગા",
+      "key": "vadodara-dabhoi-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Kajapur",
+      "gu": "કજાપુર",
+      "key": "vadodara-dabhoi-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Tarsana",
+      "gu": "તરસાણા",
+      "key": "vadodara-dabhoi-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Timbi",
+      "gu": "ટીંબી",
+      "key": "vadodara-dabhoi-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Pansoli",
+      "gu": "પણસોલી",
+      "key": "vadodara-dabhoi-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Akotadar",
+      "gu": "અકોટાદર",
+      "key": "vadodara-dabhoi-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Gopalpura",
+      "gu": "ગોપાલપુરા",
+      "key": "vadodara-dabhoi-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Wadhwana",
+      "gu": "વઢવાણા",
+      "key": "vadodara-dabhoi-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Samsherpura",
+      "gu": "સમશેરપુરા",
+      "key": "vadodara-dabhoi-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Kukad",
+      "gu": "કુકડ",
+      "key": "vadodara-dabhoi-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Boriyad",
+      "gu": "બોરીયાદ",
+      "key": "vadodara-dabhoi-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Tharwasa",
+      "gu": "થરવાસા",
+      "key": "vadodara-dabhoi-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Dabipura",
+      "gu": "ડબીપુરા",
+      "key": "vadodara-dabhoi-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Baripura",
+      "gu": "બારીપુરા",
+      "key": "vadodara-dabhoi-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Wakhatpura",
+      "gu": "વખતપુરા",
+      "key": "vadodara-dabhoi-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Sejpura",
+      "gu": "સેજપુરા",
+      "key": "vadodara-dabhoi-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Khanpur",
+      "gu": "ખાનપુર",
+      "key": "vadodara-dabhoi-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Chhatral",
+      "gu": "છત્રાલ",
+      "key": "vadodara-dabhoi-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Kothara",
+      "gu": "કોઠારા",
+      "key": "vadodara-dabhoi-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Sathod",
+      "gu": "સાઠોદ",
+      "key": "vadodara-dabhoi-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Gamdi (Ku)",
+      "gu": "ગામડી (કુ)",
+      "key": "vadodara-dabhoi-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Dharmpuri",
+      "gu": "ધરમપુરી",
+      "key": "vadodara-dabhoi-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Karnet",
+      "gu": "કરણેટ",
+      "key": "vadodara-dabhoi-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Bhimpura (Kukad)",
+      "gu": "ભીમપુરા (કુકડ)",
+      "key": "vadodara-dabhoi-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Juni Mangrol",
+      "gu": "જુની માંગરોલ",
+      "key": "vadodara-dabhoi-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Navi Mangrol",
+      "gu": "નવી માંગરોલ",
+      "key": "vadodara-dabhoi-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Sitpur",
+      "gu": "સીતપુર",
+      "key": "vadodara-dabhoi-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Wadaj",
+      "gu": "વડજ",
+      "key": "vadodara-dabhoi-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Kanayda",
+      "gu": "કનાયડા",
+      "key": "vadodara-dabhoi-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Mandala",
+      "gu": "મંડાળા",
+      "key": "vadodara-dabhoi-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Parikha",
+      "gu": "પારીખા",
+      "key": "vadodara-dabhoi-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Kunwarpura",
+      "gu": "કુંવરપુરા",
+      "key": "vadodara-dabhoi-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Menpura",
+      "gu": "મેનપુરા",
+      "key": "vadodara-dabhoi-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Puniyad",
+      "gu": "પુનીયાદ",
+      "key": "vadodara-dabhoi-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Fofliya",
+      "gu": "ફોફળીયા",
+      "key": "vadodara-dabhoi-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Kathawrohan",
+      "gu": "કાથાવરોહણ",
+      "key": "vadodara-dabhoi-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Banaj",
+      "gu": "બાણજ",
+      "key": "vadodara-dabhoi-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Lingshthali",
+      "gu": "લીંગસ્થળી",
+      "key": "vadodara-dabhoi-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Sultanpura",
+      "gu": "સુલતાનપુરા",
+      "key": "vadodara-dabhoi-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Karmal",
+      "gu": "કરમાલ",
+      "key": "vadodara-dabhoi-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Pisai",
+      "gu": "પીસાઈ",
+      "key": "vadodara-dabhoi-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Shirola",
+      "gu": "શિરોલા",
+      "key": "vadodara-dabhoi-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Tentlaw",
+      "gu": "તેનતલાવ",
+      "key": "vadodara-dabhoi-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Manpur",
+      "gu": "માનપુર",
+      "key": "vadodara-dabhoi-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Ordi",
+      "gu": "ઓરડી",
+      "key": "vadodara-dabhoi-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Chanwada",
+      "gu": "ચનવાડા",
+      "key": "vadodara-dabhoi-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Bhilodiya",
+      "gu": "ભીલોડીયા",
+      "key": "vadodara-dabhoi-094"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Dharmpura",
+      "gu": "ધર્માપુરા",
+      "key": "vadodara-dabhoi-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Para",
+      "gu": "પરા",
+      "key": "vadodara-dabhoi-096"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Surajghoda",
+      "gu": "સૂરજઘોડા",
+      "key": "vadodara-dabhoi-097"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Asgol",
+      "gu": "આસગોલ",
+      "key": "vadodara-dabhoi-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Araniya",
+      "gu": "અરણીયા",
+      "key": "vadodara-dabhoi-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Nagdol",
+      "gu": "નાગડોલ",
+      "key": "vadodara-dabhoi-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Asodra",
+      "gu": "આસોદરા",
+      "key": "vadodara-dabhoi-101"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Akoti",
+      "gu": "અકોટી",
+      "key": "vadodara-dabhoi-102"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Paragam",
+      "gu": "પારાગામ",
+      "key": "vadodara-dabhoi-103"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Rajpura",
+      "gu": "રાજપુરા",
+      "key": "vadodara-dabhoi-104"
+    },
+    {
+      "sr": "105",
+      "code": "105",
+      "en": "Sanor",
+      "gu": "સણોર",
+      "key": "vadodara-dabhoi-105"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Gumanpura",
+      "gu": "ગુમાનપુરા",
+      "key": "vadodara-dabhoi-106"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Jesangpura",
+      "gu": "જેસંગપુરા",
+      "key": "vadodara-dabhoi-107"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Bhumsitha",
+      "gu": "ભુમસીથા",
+      "key": "vadodara-dabhoi-108"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Sompur",
+      "gu": "સોમપુરા",
+      "key": "vadodara-dabhoi-109"
+    },
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Baglipura",
+      "gu": "બગલીપુરા",
+      "key": "vadodara-dabhoi-110"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Balodra",
+      "gu": "ભાલોદરા",
+      "key": "vadodara-dabhoi-111"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Gamdi (Kanayda)",
+      "gu": "ગામડી(કનાયડા)",
+      "key": "vadodara-dabhoi-112"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Fulwadi",
+      "gu": "ફુલવાડી",
+      "key": "vadodara-dabhoi-113"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Mandwa",
+      "gu": "માંડવા",
+      "key": "vadodara-dabhoi-114"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Bhimpura (Nanderiya)",
+      "gu": "ભીમપુરા(નંદેરીયા)",
+      "key": "vadodara-dabhoi-115"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Nanderiya",
+      "gu": "નંદેરીયા",
+      "key": "vadodara-dabhoi-116"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Chandod",
+      "gu": "ચાંદોદ",
+      "key": "vadodara-dabhoi-117"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Karnali",
+      "gu": "કરનાળી",
+      "key": "vadodara-dabhoi-118"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Jhiyatalawdi",
+      "gu": "જીયાતલાવડી",
+      "key": "vadodara-dabhoi-119"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Dabhoi",
+      "gu": "ડભોઈ",
+      "key": "vadodara-dabhoi-120"
+    }
+  ]
+}

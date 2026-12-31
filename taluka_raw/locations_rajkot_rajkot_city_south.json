@@ -1,0 +1,86 @@
+{
+  "id": "rajkot-city-south",
+  "district": {
+    "en": "Rajkot",
+    "gu": "રાજકોટ"
+  },
+  "taluka": {
+    "id": "rajkot-city-south",
+    "en": "Rajkot City (South)",
+    "gu": "રાજકોટ શહેર (દક્ષિણ)"
+  },
+  "count": 10,
+  "villages": [
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Nanamava",
+      "gu": "નાનામવા",
+      "key": "rajkot-rajkot-city-south-040"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Mavdi-1",
+      "gu": "મવડી-૧",
+      "key": "rajkot-rajkot-city-south-053"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Mavdi-2",
+      "gu": "મવડી-૨",
+      "key": "rajkot-rajkot-city-south-111"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Mavdi-3",
+      "gu": "મવડી-૩",
+      "key": "rajkot-rajkot-city-south-112"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Rajkot-4",
+      "gu": "રાજકોટ-૪",
+      "key": "rajkot-rajkot-city-south-102"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Rajkot-6",
+      "gu": "રાજકોટ-૬",
+      "key": "rajkot-rajkot-city-south-104"
+    },
+    {
+      "sr": "105",
+      "code": "105",
+      "en": "Rajkot-7",
+      "gu": "રાજકોટ-૭",
+      "key": "rajkot-rajkot-city-south-105"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Rajkot-8",
+      "gu": "રાજકોટ-૮",
+      "key": "rajkot-rajkot-city-south-106"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Rajkot-9",
+      "gu": "રાજકોટ-૯",
+      "key": "rajkot-rajkot-city-south-107"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Rajkot-5",
+      "gu": "રાજકોટ-૫",
+      "key": "rajkot-rajkot-city-south-103"
+    }
+  ],
+  "partial": true
+}

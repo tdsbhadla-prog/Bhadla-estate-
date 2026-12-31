@@ -1,0 +1,141 @@
+{
+  "id": "udhna",
+  "district": {
+    "en": "Surat",
+    "gu": "સુરત"
+  },
+  "taluka": {
+    "id": "udhna",
+    "en": "Udhna",
+    "gu": "ઉધના"
+  },
+  "count": 18,
+  "villages": [
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Anjana",
+      "gu": "આંજણા",
+      "key": "surat-udhna-007"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Dhubhal",
+      "gu": "ડુંભાલ",
+      "key": "surat-udhna-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Pandesara",
+      "gu": "પાંડેસરા",
+      "key": "surat-udhna-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Bhedwad",
+      "gu": "ભેદવાડ",
+      "key": "surat-udhna-017"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Bhestan",
+      "gu": "ભેસ્તાન",
+      "key": "surat-udhna-020"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Udhna",
+      "gu": "ઉધના",
+      "key": "surat-udhna-024"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Limbayat",
+      "gu": "લીંબાયત",
+      "key": "surat-udhna-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Dindoli",
+      "gu": "ડીંડોલી",
+      "key": "surat-udhna-031"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Parvat",
+      "gu": "પરવટ",
+      "key": "surat-udhna-044"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Godadara",
+      "gu": "ગોડાદરા",
+      "key": "surat-udhna-050"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Un",
+      "gu": "ઉન",
+      "key": "surat-udhna-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Gabheni",
+      "gu": "ગભેણી",
+      "key": "surat-udhna-062"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Pardi Kanade",
+      "gu": "પારડી કણદે",
+      "key": "surat-udhna-071"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Umber",
+      "gu": "ઉંબેર",
+      "key": "surat-udhna-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Talangpor",
+      "gu": "તલંગપોર",
+      "key": "surat-udhna-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Kansad",
+      "gu": "કનસાડ",
+      "key": "surat-udhna-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Pali",
+      "gu": "પાલી",
+      "key": "surat-udhna-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Sachin",
+      "gu": "સથીન",
+      "key": "surat-udhna-078"
+    }
+  ]
+}

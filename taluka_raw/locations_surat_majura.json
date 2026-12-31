@@ -1,0 +1,176 @@
+{
+  "id": "majura",
+  "district": {
+    "en": "Surat",
+    "gu": "સુરત"
+  },
+  "taluka": {
+    "id": "majura",
+    "en": "Majura",
+    "gu": "મજુરા"
+  },
+  "count": 23,
+  "villages": [
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Althan",
+      "gu": "અલથાણ",
+      "key": "surat-majura-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Bhatar",
+      "gu": "ભટાર",
+      "key": "surat-majura-003"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Khatodra",
+      "gu": "ખટોદરા",
+      "key": "surat-majura-006"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Umra",
+      "gu": "ઉમરા",
+      "key": "surat-majura-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Piplod",
+      "gu": "પીપલોદ",
+      "key": "surat-majura-012"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Bamroli",
+      "gu": "બમરોલી",
+      "key": "surat-majura-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Vadod",
+      "gu": "વડોદ",
+      "key": "surat-majura-019"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Athwa",
+      "gu": "અઠવા",
+      "key": "surat-majura-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Majura",
+      "gu": "મજુરા",
+      "key": "surat-majura-029"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Budiya",
+      "gu": "બુડીયા",
+      "key": "surat-majura-035"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Vanta",
+      "gu": "વાંટા",
+      "key": "surat-majura-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Gavier",
+      "gu": "ગવીયર",
+      "key": "surat-majura-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Magdalla",
+      "gu": "મગદલ્લા",
+      "key": "surat-majura-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Rundh",
+      "gu": "રૂંઢ",
+      "key": "surat-majura-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Bharthana Vesu",
+      "gu": "ભરથાણા વેસુ",
+      "key": "surat-majura-049"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Vesu",
+      "gu": "વેસુ",
+      "key": "surat-majura-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Abhva",
+      "gu": "આભવા",
+      "key": "surat-majura-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Dumas",
+      "gu": "ડુમસ",
+      "key": "surat-majura-053"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Sarsana",
+      "gu": "સરસાણા",
+      "key": "surat-majura-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Bhimrad",
+      "gu": "ભીમરાડ",
+      "key": "surat-majura-056"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Jiav",
+      "gu": "જીઆવ",
+      "key": "surat-majura-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Khajod",
+      "gu": "ખજોદ",
+      "key": "surat-majura-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Bhimpor",
+      "gu": "ભીમપોર",
+      "key": "surat-majura-060"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "vadodara_shahar_pashchim",
+  "district": {
+    "en": "Vadodara",
+    "gu": "વડોદરા"
+  },
+  "taluka": {
+    "id": "vadodara_shahar_pashchim",
+    "en": "Vadodara Shaher (Pashchim)",
+    "gu": "વડોદરા શહેર (પશ્ચિમ)"
+  },
+  "count": 11,
+  "villages": [
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Vadiwadi",
+      "gu": "વડીવાડી",
+      "key": "vadodara-vadodara_shahar_pashchim-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Subhanpura",
+      "gu": "સુભાનપુરા",
+      "key": "vadodara-vadodara_shahar_pashchim-003"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Jetalpur",
+      "gu": "જેતલપુર",
+      "key": "vadodara-vadodara_shahar_pashchim-012"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Atladara",
+      "gu": "અટલાદરા",
+      "key": "vadodara-vadodara_shahar_pashchim-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Akota",
+      "gu": "અકોટા",
+      "key": "vadodara-vadodara_shahar_pashchim-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Tandalja",
+      "gu": "તાંદલજા",
+      "key": "vadodara-vadodara_shahar_pashchim-016"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Gotri",
+      "gu": "ગોત્રી",
+      "key": "vadodara-vadodara_shahar_pashchim-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Vasna Saiyed",
+      "gu": "વાસણાંસૈયદ",
+      "key": "vadodara-vadodara_shahar_pashchim-024"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Sevasi",
+      "gu": "સેવાસી",
+      "key": "vadodara-vadodara_shahar_pashchim-032"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Bhayli",
+      "gu": "ભાયલી",
+      "key": "vadodara-vadodara_shahar_pashchim-036"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Bill",
+      "gu": "બીલ",
+      "key": "vadodara-vadodara_shahar_pashchim-043"
+    }
+  ]
+}

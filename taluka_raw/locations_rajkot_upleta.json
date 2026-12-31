@@ -1,0 +1,268 @@
+{
+  "id": "upleta",
+  "district": {
+    "en": "Rajkot",
+    "gu": "રાજકોટ"
+  },
+  "taluka": {
+    "id": "upleta",
+    "en": "Upleta",
+    "gu": "ઉપલેટા"
+  },
+  "count": 36,
+  "villages": [
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Arani",
+      "gu": "અરણી",
+      "key": "rajkot-upleta-006"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Isra",
+      "gu": "ઈસરા",
+      "key": "rajkot-upleta-039"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Upleta-1",
+      "gu": "ઉપલેટા-૧",
+      "key": "rajkot-upleta-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Upleta-2",
+      "gu": "ઉપલેટા-૨",
+      "key": "rajkot-upleta-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Upleta-3",
+      "gu": "ઉપલેટા-૩",
+      "key": "rajkot-upleta-053"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Kundhej",
+      "gu": "કુંઢેચ",
+      "key": "rajkot-upleta-045"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Keralia",
+      "gu": "કેરાળા",
+      "key": "rajkot-upleta-019"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Falariya",
+      "gu": "ફ્લારીયા",
+      "key": "rajkot-upleta-018"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Kathrota",
+      "gu": "કાથરોટા",
+      "key": "rajkot-upleta-048"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Kolki",
+      "gu": "કોલકી",
+      "key": "rajkot-upleta-021"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Khakhi Jaliya",
+      "gu": "ખાખી જાળીયા",
+      "key": "rajkot-upleta-020"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Kharchiya",
+      "gu": "ખારચીયા",
+      "key": "rajkot-upleta-014"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Khirsara",
+      "gu": "ખીરસરા",
+      "key": "rajkot-upleta-005"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Gadhala",
+      "gu": "ગઢાળા",
+      "key": "rajkot-upleta-016"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Ganod",
+      "gu": "ગણોદ",
+      "key": "rajkot-upleta-041"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Gadhethad",
+      "gu": "ગધેથડ",
+      "key": "rajkot-upleta-027"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Gadha",
+      "gu": "ગાધા",
+      "key": "rajkot-upleta-038"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Chareliya",
+      "gu": "ચરેલીયા",
+      "key": "rajkot-upleta-013"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Chikhliya",
+      "gu": "ચીખલીયા",
+      "key": "rajkot-upleta-050"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Jam Timbdi",
+      "gu": "જામ ટીંબડી",
+      "key": "rajkot-upleta-007"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Jal",
+      "gu": "જાળ",
+      "key": "rajkot-upleta-012"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Dumiyani",
+      "gu": "ડુમીયાણી",
+      "key": "rajkot-upleta-037"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Dhank",
+      "gu": "ઢાંક",
+      "key": "rajkot-upleta-024"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Tansava",
+      "gu": "તણસવા",
+      "key": "rajkot-upleta-034"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Talgana",
+      "gu": "તલગણા",
+      "key": "rajkot-upleta-046"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Navapara",
+      "gu": "નવાપરા",
+      "key": "rajkot-upleta-028"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Nagvadar",
+      "gu": "નાગવદર",
+      "key": "rajkot-upleta-032"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Nilakha",
+      "gu": "નીલાખા",
+      "key": "rajkot-upleta-040"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Padavla",
+      "gu": "પડવલા",
+      "key": "rajkot-upleta-003"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Pransla",
+      "gu": "પ્રાંસલા",
+      "key": "rajkot-upleta-026"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Paneli Moti",
+      "gu": "પાનેલી મોટી",
+      "key": "rajkot-upleta-010"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Bhankh",
+      "gu": "ભાંખ",
+      "key": "rajkot-upleta-017"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Bhayavadar-1",
+      "gu": "ભાયાવદર-૧",
+      "key": "rajkot-upleta-009"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Bhayavadar-2",
+      "gu": "ભાયાવદર-૨",
+      "key": "rajkot-upleta-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Bhayavadar-3",
+      "gu": "ભાયાવદર-૩",
+      "key": "rajkot-upleta-055"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Bhimora",
+      "gu": "ભીમોરા",
+      "key": "rajkot-upleta-042"
+    }
+  ],
+  "partial": true
+}

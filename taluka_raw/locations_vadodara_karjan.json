@@ -1,0 +1,673 @@
+{
+  "id": "karjan",
+  "district": {
+    "en": "Vadodara",
+    "gu": "વડોદરા"
+  },
+  "taluka": {
+    "id": "karjan",
+    "en": "Karjan",
+    "gu": "કરજણ"
+  },
+  "count": 94,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Umaj",
+      "gu": "ઉમજ",
+      "key": "vadodara-karjan-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Virjai",
+      "gu": "વિરજ઼ઈ",
+      "key": "vadodara-karjan-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Abhra",
+      "gu": "અભરા",
+      "key": "vadodara-karjan-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Sambhoi",
+      "gu": "સંભોઈ",
+      "key": "vadodara-karjan-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Surwada",
+      "gu": "સુરવાડા",
+      "key": "vadodara-karjan-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Manpur",
+      "gu": "માનપુર",
+      "key": "vadodara-karjan-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Pingalwada",
+      "gu": "પીંગલવાડા",
+      "key": "vadodara-karjan-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Harsunda",
+      "gu": "હરસુંડા",
+      "key": "vadodara-karjan-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Kherda",
+      "gu": "ખેરડા",
+      "key": "vadodara-karjan-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Manglej",
+      "gu": "માંગલેજ",
+      "key": "vadodara-karjan-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Bhamangam",
+      "gu": "બામણગામ",
+      "key": "vadodara-karjan-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Dhanora",
+      "gu": "ધનોરા",
+      "key": "vadodara-karjan-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Kandari",
+      "gu": "કંડારી",
+      "key": "vadodara-karjan-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Anastu",
+      "gu": "અણસ્તુ",
+      "key": "vadodara-karjan-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Kurai",
+      "gu": "કુરાઈ",
+      "key": "vadodara-karjan-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Khandha",
+      "gu": "ખાંધા",
+      "key": "vadodara-karjan-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Handod",
+      "gu": "હાંડોદ",
+      "key": "vadodara-karjan-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Kanbha",
+      "gu": "કણભા",
+      "key": "vadodara-karjan-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Chorbhuj",
+      "gu": "ચોરભુજ",
+      "key": "vadodara-karjan-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Sampa",
+      "gu": "સાંપા",
+      "key": "vadodara-karjan-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Bodka",
+      "gu": "બોડકા",
+      "key": "vadodara-karjan-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Karmadi",
+      "gu": "કરમડી",
+      "key": "vadodara-karjan-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Wemardi",
+      "gu": "વેમારડી",
+      "key": "vadodara-karjan-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Ganpatpura",
+      "gu": "ગણપતપુરા",
+      "key": "vadodara-karjan-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Gandhara",
+      "gu": "ગંધારા",
+      "key": "vadodara-karjan-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Kurali",
+      "gu": "કુરાલી",
+      "key": "vadodara-karjan-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Dhawat",
+      "gu": "ધાવટ",
+      "key": "vadodara-karjan-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Navi Jithardi",
+      "gu": "નવી જીથરડી",
+      "key": "vadodara-karjan-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Juni Jithardi",
+      "gu": "જુની જીથરડી",
+      "key": "vadodara-karjan-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Mithagam",
+      "gu": "મીથાગામ",
+      "key": "vadodara-karjan-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Kambola",
+      "gu": "કંબોલા",
+      "key": "vadodara-karjan-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Mangrol",
+      "gu": "માંગરોલ",
+      "key": "vadodara-karjan-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Dhamanja",
+      "gu": "ધામણજા",
+      "key": "vadodara-karjan-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Wadwa",
+      "gu": "વડવા",
+      "key": "vadodara-karjan-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Lakodra",
+      "gu": "લાકોદરા",
+      "key": "vadodara-karjan-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Bharthana",
+      "gu": "ભરથાણા",
+      "key": "vadodara-karjan-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Bharthali",
+      "gu": "ભરથાલી",
+      "key": "vadodara-karjan-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Sandarna",
+      "gu": "સાંદરણા",
+      "key": "vadodara-karjan-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Kasampur",
+      "gu": "કાસમપુર",
+      "key": "vadodara-karjan-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Kothav",
+      "gu": "કોઠાવ",
+      "key": "vadodara-karjan-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Wemar",
+      "gu": "વેમાર",
+      "key": "vadodara-karjan-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Nishaliya",
+      "gu": "નિશાળીયા",
+      "key": "vadodara-karjan-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Choranda",
+      "gu": "ચોરંદા",
+      "key": "vadodara-karjan-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Oslam",
+      "gu": "ઓસલામ",
+      "key": "vadodara-karjan-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Dethan",
+      "gu": "દેથાણ",
+      "key": "vadodara-karjan-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Waln",
+      "gu": "વ઼લણ",
+      "key": "vadodara-karjan-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Kiya",
+      "gu": "કિયા",
+      "key": "vadodara-karjan-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Atali",
+      "gu": "અટાલી",
+      "key": "vadodara-karjan-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Bachhar",
+      "gu": "બચાર",
+      "key": "vadodara-karjan-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Chhachhwa",
+      "gu": "છંછવા",
+      "key": "vadodara-karjan-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Methi",
+      "gu": "મેથી",
+      "key": "vadodara-karjan-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Simli",
+      "gu": "સીમ઼ળી",
+      "key": "vadodara-karjan-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Ranapur",
+      "gu": "રણાપુર",
+      "key": "vadodara-karjan-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Kothiya",
+      "gu": "કોઠીયા",
+      "key": "vadodara-karjan-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Deroli",
+      "gu": "દેરોલી",
+      "key": "vadodara-karjan-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Kanthariya",
+      "gu": "કંથારીયા",
+      "key": "vadodara-karjan-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Latipur Timbi",
+      "gu": "લતીપુર ટીંબી",
+      "key": "vadodara-karjan-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Kala",
+      "gu": "કલા",
+      "key": "vadodara-karjan-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Urad",
+      "gu": "ઉર઼દ",
+      "key": "vadodara-karjan-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Shahpur Timbi",
+      "gu": "શરૂપુર ટીંબી",
+      "key": "vadodara-karjan-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Koliyad",
+      "gu": "કોલીયાદ",
+      "key": "vadodara-karjan-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Diwi",
+      "gu": "દીવી",
+      "key": "vadodara-karjan-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Mankan",
+      "gu": "માંકણ",
+      "key": "vadodara-karjan-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Mesrad",
+      "gu": "મેસરાડ",
+      "key": "vadodara-karjan-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Sansrod",
+      "gu": "સાંસરોદ",
+      "key": "vadodara-karjan-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Haldarwa",
+      "gu": "હલદરવા",
+      "key": "vadodara-karjan-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Mantroj",
+      "gu": "માંત્રોજ",
+      "key": "vadodara-karjan-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Saring",
+      "gu": "સારીંગ",
+      "key": "vadodara-karjan-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Shanapura",
+      "gu": "શનાપુરા",
+      "key": "vadodara-karjan-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Karan",
+      "gu": "કરણ",
+      "key": "vadodara-karjan-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Saniyad",
+      "gu": "સણીયાદ",
+      "key": "vadodara-karjan-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Samra",
+      "gu": "સામરા",
+      "key": "vadodara-karjan-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Samri",
+      "gu": "સામરી",
+      "key": "vadodara-karjan-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Fatepura",
+      "gu": "ફતેપુરા",
+      "key": "vadodara-karjan-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Kahona",
+      "gu": "કહોણા",
+      "key": "vadodara-karjan-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Sherpura",
+      "gu": "શેરપુરા",
+      "key": "vadodara-karjan-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Pachhiyapura",
+      "gu": "પાછીયાપુરા",
+      "key": "vadodara-karjan-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Delwada",
+      "gu": "દેલવાડા",
+      "key": "vadodara-karjan-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Somaj",
+      "gu": "સોમજ",
+      "key": "vadodara-karjan-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Arjanpura",
+      "gu": "અરજ઼નપુરા",
+      "key": "vadodara-karjan-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Oj",
+      "gu": "ઓઝ",
+      "key": "vadodara-karjan-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Rarod",
+      "gu": "રારોદ",
+      "key": "vadodara-karjan-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Malod",
+      "gu": "માલોદ",
+      "key": "vadodara-karjan-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Ropa",
+      "gu": "રોપા",
+      "key": "vadodara-karjan-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Hirjipura",
+      "gu": "હીરજીપુરા",
+      "key": "vadodara-karjan-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Bakapur",
+      "gu": "બકાપુર",
+      "key": "vadodara-karjan-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Lilod",
+      "gu": "લીલોડ",
+      "key": "vadodara-karjan-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Sayar",
+      "gu": "સાયર",
+      "key": "vadodara-karjan-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Sagdol",
+      "gu": "સગડોળ",
+      "key": "vadodara-karjan-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Alampura",
+      "gu": "આલમપુરા",
+      "key": "vadodara-karjan-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Pura",
+      "gu": "પુરા",
+      "key": "vadodara-karjan-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Moti Koral",
+      "gu": "મોટી કોરલ",
+      "key": "vadodara-karjan-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Nani Koral",
+      "gu": "નાની કોરલ",
+      "key": "vadodara-karjan-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Karjan",
+      "gu": "કરજણ",
+      "key": "vadodara-karjan-094"
+    }
+  ]
+}

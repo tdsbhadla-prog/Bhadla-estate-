@@ -1,0 +1,295 @@
+{
+  "id": "kotda-sangani",
+  "district": {
+    "en": "Rajkot",
+    "gu": "રાજકોટ"
+  },
+  "taluka": {
+    "id": "kotda-sangani",
+    "en": "Kotda Sangani",
+    "gu": "કોટડા સાંગાણી"
+  },
+  "count": 40,
+  "villages": [
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Anida-Vachhra",
+      "gu": "અનીડા-વાછરા",
+      "key": "rajkot-kotda-sangani-007"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Ardoi",
+      "gu": "અરડોઈ",
+      "key": "rajkot-kotda-sangani-016"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Anandpar",
+      "gu": "આણંદપર",
+      "key": "rajkot-kotda-sangani-018"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Ambliyala",
+      "gu": "આંબળીયાળા",
+      "key": "rajkot-kotda-sangani-008"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Karmal Pipliya",
+      "gu": "કરમાળ પીપળીયા",
+      "key": "rajkot-kotda-sangani-035"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Kalambhdi",
+      "gu": "કાલંભડી",
+      "key": "rajkot-kotda-sangani-006"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Kotda Sangani",
+      "gu": "કોટડાસાંગાણી",
+      "key": "rajkot-kotda-sangani-024"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Khareda",
+      "gu": "ખરેડા",
+      "key": "rajkot-kotda-sangani-026"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Khokhari",
+      "gu": "ખોખરી",
+      "key": "rajkot-kotda-sangani-023"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Champabeda",
+      "gu": "ચાંપાબેડા",
+      "key": "rajkot-kotda-sangani-002"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Juna Rajpipla",
+      "gu": "જુના રાજપીપળા",
+      "key": "rajkot-kotda-sangani-021"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Juni Mengani",
+      "gu": "જુની મેંગણી",
+      "key": "rajkot-kotda-sangani-004"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Thordi",
+      "gu": "થોરડી",
+      "key": "rajkot-kotda-sangani-003"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Detdiya",
+      "gu": "દેતડીયા",
+      "key": "rajkot-kotda-sangani-041"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Devaliya",
+      "gu": "દેવળીયા",
+      "key": "rajkot-kotda-sangani-020"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Nava Rajpipla",
+      "gu": "નવા રાજપીપળા",
+      "key": "rajkot-kotda-sangani-029"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Navi Mengani",
+      "gu": "નવી મેંગણી",
+      "key": "rajkot-kotda-sangani-005"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Nana Mandva",
+      "gu": "નાના માંડવા",
+      "key": "rajkot-kotda-sangani-034"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Naranka",
+      "gu": "નારણકા",
+      "key": "rajkot-kotda-sangani-015"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Nodhanthora",
+      "gu": "નોઘણથોરા",
+      "key": "rajkot-kotda-sangani-001"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Padavla",
+      "gu": "પડવલા",
+      "key": "rajkot-kotda-sangani-011"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Panchtalavda",
+      "gu": "પાંચતલાવડા",
+      "key": "rajkot-kotda-sangani-022"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Piplana",
+      "gu": "પીપલાણા",
+      "key": "rajkot-kotda-sangani-012"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Bagdediya",
+      "gu": "બગદડીયા",
+      "key": "rajkot-kotda-sangani-036"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Bhadui",
+      "gu": "ભાડૂઈ",
+      "key": "rajkot-kotda-sangani-013"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Bhadva",
+      "gu": "ભાડવા",
+      "key": "rajkot-kotda-sangani-019"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Manekvada",
+      "gu": "માણેકવાડા",
+      "key": "rajkot-kotda-sangani-028"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Mota Mandva",
+      "gu": "મોટા માંડવા",
+      "key": "rajkot-kotda-sangani-031"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Rajgadh",
+      "gu": "રાજગઢ",
+      "key": "rajkot-kotda-sangani-027"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Rajpara",
+      "gu": "રાજપરા",
+      "key": "rajkot-kotda-sangani-014"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Rampara",
+      "gu": "રામપરા",
+      "key": "rajkot-kotda-sangani-038"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Ramod",
+      "gu": "રામોદ",
+      "key": "rajkot-kotda-sangani-033"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Vadiya",
+      "gu": "વડીયા",
+      "key": "rajkot-kotda-sangani-032"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Veraval",
+      "gu": "વેરાવળ",
+      "key": "rajkot-kotda-sangani-010"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Vadipara",
+      "gu": "વાદીપરા",
+      "key": "rajkot-kotda-sangani-030"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Shapar",
+      "gu": "શાપર",
+      "key": "rajkot-kotda-sangani-009"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Shishak",
+      "gu": "શીશાક",
+      "key": "rajkot-kotda-sangani-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Satapar",
+      "gu": "સતાપર",
+      "key": "rajkot-kotda-sangani-040"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Sandhvaya",
+      "gu": "સાંઢવાયા",
+      "key": "rajkot-kotda-sangani-037"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Soliya",
+      "gu": "સોળીયા",
+      "key": "rajkot-kotda-sangani-017"
+    }
+  ]
+}

@@ -1,0 +1,414 @@
+{
+  "id": "vadali",
+  "district": {
+    "en": "Sabarkantha",
+    "gu": "સાબરકાંઠા"
+  },
+  "taluka": {
+    "id": "vadali",
+    "en": "Vadali",
+    "gu": "વડાલી"
+  },
+  "count": 57,
+  "villages": [
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Nadri",
+      "gu": "નાદરી",
+      "key": "sabarkantha-vadali-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Morad",
+      "gu": "મોરડ",
+      "key": "sabarkantha-vadali-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Dhamdi",
+      "gu": "ધામડી",
+      "key": "sabarkantha-vadali-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Vadoth",
+      "gu": "વાડોઠ",
+      "key": "sabarkantha-vadali-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Vivav",
+      "gu": "વિવાવ",
+      "key": "sabarkantha-vadali-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Thurawas",
+      "gu": "થુરાવાસ",
+      "key": "sabarkantha-vadali-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Vadgamda",
+      "gu": "વડગામડા",
+      "key": "sabarkantha-vadali-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Megh",
+      "gu": "મેઘ",
+      "key": "sabarkantha-vadali-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Dharod",
+      "gu": "ધરોદ",
+      "key": "sabarkantha-vadali-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Vaghpur",
+      "gu": "વાઘપુર",
+      "key": "sabarkantha-vadali-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Kothan",
+      "gu": "કોઠણ",
+      "key": "sabarkantha-vadali-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Juna Chamu",
+      "gu": "જુના ચામુ",
+      "key": "sabarkantha-vadali-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Nava Chamu",
+      "gu": "નવા ચામુ",
+      "key": "sabarkantha-vadali-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Therasana",
+      "gu": "થેરાસણા",
+      "key": "sabarkantha-vadali-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Vadali",
+      "gu": "વડાલી",
+      "key": "sabarkantha-vadali-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Gamdi",
+      "gu": "ગામડી",
+      "key": "sabarkantha-vadali-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Hatharwa",
+      "gu": "હાથરવા",
+      "key": "sabarkantha-vadali-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Malpur",
+      "gu": "માલપુર",
+      "key": "sabarkantha-vadali-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Dobhada",
+      "gu": "ડોભાડા",
+      "key": "sabarkantha-vadali-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Kambosani",
+      "gu": "કંબોસણી",
+      "key": "sabarkantha-vadali-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Babsar",
+      "gu": "બાબસર",
+      "key": "sabarkantha-vadali-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Ambawada",
+      "gu": "અંબાવાડા",
+      "key": "sabarkantha-vadali-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Mahor",
+      "gu": "મહોર",
+      "key": "sabarkantha-vadali-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Vartol",
+      "gu": "વરતોલ",
+      "key": "sabarkantha-vadali-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Vasana",
+      "gu": "વાસણ",
+      "key": "sabarkantha-vadali-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Hathoj",
+      "gu": "હઠોજ",
+      "key": "sabarkantha-vadali-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Kanjeli",
+      "gu": "કંજેલી",
+      "key": "sabarkantha-vadali-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Dhirakamboya",
+      "gu": "ધીરાકંબોથા",
+      "key": "sabarkantha-vadali-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Bhandwal",
+      "gu": "ભંડવાલ",
+      "key": "sabarkantha-vadali-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Kodreli",
+      "gu": "કોદરેલી",
+      "key": "sabarkantha-vadali-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Vasana (Asai)",
+      "gu": "વાસણા (અસાઈ)",
+      "key": "sabarkantha-vadali-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Jetpur",
+      "gu": "જેતપુર",
+      "key": "sabarkantha-vadali-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Kesarganj",
+      "gu": "કેસરગજ",
+      "key": "sabarkantha-vadali-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Chulla",
+      "gu": "ચુલ્લા",
+      "key": "sabarkantha-vadali-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Savasla",
+      "gu": "સવાસલા",
+      "key": "sabarkantha-vadali-042"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Asai",
+      "gu": "અસાઈ",
+      "key": "sabarkantha-vadali-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Dantroli",
+      "gu": "દાંત્રોલી",
+      "key": "sabarkantha-vadali-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Raheda",
+      "gu": "રહેડા",
+      "key": "sabarkantha-vadali-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Badol",
+      "gu": "બડોલ",
+      "key": "sabarkantha-vadali-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Veda",
+      "gu": "વેડા",
+      "key": "sabarkantha-vadali-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Gazipur",
+      "gu": "ગાજીપુર",
+      "key": "sabarkantha-vadali-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Kudeda",
+      "gu": "કુડેડા",
+      "key": "sabarkantha-vadali-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Rampur (Kudeda)",
+      "gu": "રામપુર(કુડેડા)",
+      "key": "sabarkantha-vadali-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Jalodra",
+      "gu": "જલોદરા",
+      "key": "sabarkantha-vadali-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Kubadhrol",
+      "gu": "કુબાઘરોલ",
+      "key": "sabarkantha-vadali-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Narayanpur",
+      "gu": "નારાયણપુર",
+      "key": "sabarkantha-vadali-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Arsamda",
+      "gu": "અરસામડા",
+      "key": "sabarkantha-vadali-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Bhavangadh",
+      "gu": "ભવાનગઢ",
+      "key": "sabarkantha-vadali-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Jamrela",
+      "gu": "જામરેલા",
+      "key": "sabarkantha-vadali-063"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Pahadiyol",
+      "gu": "પહાડીયોલ",
+      "key": "sabarkantha-vadali-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Rampur (Va.)",
+      "gu": "રામપુર(વા.)",
+      "key": "sabarkantha-vadali-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Bhajpura",
+      "gu": "ભજપુરા",
+      "key": "sabarkantha-vadali-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Himatpur",
+      "gu": "હીમતપુર",
+      "key": "sabarkantha-vadali-068"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Mathbhojayat",
+      "gu": "મઠભોજાયત",
+      "key": "sabarkantha-vadali-088"
+    },
+    {
+      "sr": "203",
+      "code": "203",
+      "en": "Ventla",
+      "gu": "વેંટલા",
+      "key": "sabarkantha-vadali-203"
+    },
+    {
+      "sr": "204",
+      "code": "204",
+      "en": "Musar",
+      "gu": "મુસાર",
+      "key": "sabarkantha-vadali-204"
+    },
+    {
+      "sr": "205",
+      "code": "205",
+      "en": "Vaktapur",
+      "gu": "વક્તાપુર",
+      "key": "sabarkantha-vadali-205"
+    }
+  ]
+}

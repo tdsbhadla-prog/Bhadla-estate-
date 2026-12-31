@@ -1,0 +1,659 @@
+{
+  "id": "tharad",
+  "district": {
+    "en": "Vav-Tharad",
+    "gu": "વાવ-થરાદ"
+  },
+  "taluka": {
+    "id": "tharad",
+    "en": "Tharad",
+    "gu": "થરાદ"
+  },
+  "count": 92,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Kaswi",
+      "gu": "કાસવી",
+      "key": "vav-tharad-tharad-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Bhardasar",
+      "gu": "ભરડાસર",
+      "key": "vav-tharad-tharad-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Takhuwa",
+      "gu": "તાખુવા",
+      "key": "vav-tharad-tharad-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Radka",
+      "gu": "રડકા",
+      "key": "vav-tharad-tharad-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Antrol",
+      "gu": "આંતરોલ",
+      "key": "vav-tharad-tharad-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Ranesari",
+      "gu": "રાણેશરી",
+      "key": "vav-tharad-tharad-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Serau",
+      "gu": "સેરાઉ",
+      "key": "vav-tharad-tharad-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Waladar",
+      "gu": "વળાદર",
+      "key": "vav-tharad-tharad-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Ranapura",
+      "gu": "રાણપુરા",
+      "key": "vav-tharad-tharad-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Naroli",
+      "gu": "નારોલી",
+      "key": "vav-tharad-tharad-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Betliya",
+      "gu": "બેટલીયા",
+      "key": "vav-tharad-tharad-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Waghasan",
+      "gu": "વાઘાસણ",
+      "key": "vav-tharad-tharad-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Watdau",
+      "gu": "વાતડાઉ",
+      "key": "vav-tharad-tharad-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Khoda",
+      "gu": "ખોડા",
+      "key": "vav-tharad-tharad-014"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Mithal",
+      "gu": "મીથાલ",
+      "key": "vav-tharad-tharad-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Mota Mesra",
+      "gu": "મોટા મેસરા",
+      "key": "vav-tharad-tharad-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Nana Mesra",
+      "gu": "નાના મેસરા",
+      "key": "vav-tharad-tharad-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Sawrakha",
+      "gu": "સવરાખા",
+      "key": "vav-tharad-tharad-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Karbun",
+      "gu": "કરબુણ",
+      "key": "vav-tharad-tharad-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Ajawada",
+      "gu": "અજાવાડા",
+      "key": "vav-tharad-tharad-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Rampura",
+      "gu": "રામપુરા",
+      "key": "vav-tharad-tharad-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Patiyasar",
+      "gu": "પાતીયાસર",
+      "key": "vav-tharad-tharad-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Rajkot",
+      "gu": "રાજકોટ",
+      "key": "vav-tharad-tharad-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Saba",
+      "gu": "સાબા",
+      "key": "vav-tharad-tharad-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Pirgadh",
+      "gu": "પીરગઢ",
+      "key": "vav-tharad-tharad-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Gadsisar",
+      "gu": "ગડસીસર",
+      "key": "vav-tharad-tharad-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Jampur",
+      "gu": "જામપુર",
+      "key": "vav-tharad-tharad-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Sawpura",
+      "gu": "સવપુરા",
+      "key": "vav-tharad-tharad-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Bhapi",
+      "gu": "ભાપી",
+      "key": "vav-tharad-tharad-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Piluda",
+      "gu": "પીલુડા",
+      "key": "vav-tharad-tharad-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Dantiya",
+      "gu": "દાંતિયા",
+      "key": "vav-tharad-tharad-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Ratanpura",
+      "gu": "રતનપુરા",
+      "key": "vav-tharad-tharad-034"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Lodhnor",
+      "gu": "લોઢનોર",
+      "key": "vav-tharad-tharad-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Mangrol",
+      "gu": "માગરોળ",
+      "key": "vav-tharad-tharad-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Hathawada",
+      "gu": "હાથાવાડા",
+      "key": "vav-tharad-tharad-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Bhapdi",
+      "gu": "ભાપડી",
+      "key": "vav-tharad-tharad-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Bhadoadar",
+      "gu": "ભડોદર",
+      "key": "vav-tharad-tharad-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Ganeshpura",
+      "gu": "ગણેશપુરા",
+      "key": "vav-tharad-tharad-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Bhorol",
+      "gu": "ભોરોલ",
+      "key": "vav-tharad-tharad-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Methala",
+      "gu": "મેઢાળા",
+      "key": "vav-tharad-tharad-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Ghatiyali",
+      "gu": "ઘટીયાળી",
+      "key": "vav-tharad-tharad-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Mahadevpura",
+      "gu": "મહાદેવપુરા",
+      "key": "vav-tharad-tharad-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Lorwada",
+      "gu": "લોરવાડા",
+      "key": "vav-tharad-tharad-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Wami",
+      "gu": "વામી",
+      "key": "vav-tharad-tharad-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Dudhwa",
+      "gu": "દુધવા",
+      "key": "vav-tharad-tharad-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Kumbhara",
+      "gu": "કુંભારા",
+      "key": "vav-tharad-tharad-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Didarda",
+      "gu": "દીદરડા",
+      "key": "vav-tharad-tharad-060"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Bhimpura",
+      "gu": "ભીમપુરા",
+      "key": "vav-tharad-tharad-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Wedla",
+      "gu": "વેદલા",
+      "key": "vav-tharad-tharad-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Gagana",
+      "gu": "ગગાણા",
+      "key": "vav-tharad-tharad-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Lunal",
+      "gu": "લુણાલ",
+      "key": "vav-tharad-tharad-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Jamda",
+      "gu": "જમડા",
+      "key": "vav-tharad-tharad-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Idhata",
+      "gu": "ઈઢાટા",
+      "key": "vav-tharad-tharad-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Bhayar",
+      "gu": "ભાયર",
+      "key": "vav-tharad-tharad-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Ledau",
+      "gu": "લેડાઉ",
+      "key": "vav-tharad-tharad-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Mahajanpura",
+      "gu": "મહાજનપુરા",
+      "key": "vav-tharad-tharad-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Dolatpura",
+      "gu": "દોલતપુરા",
+      "key": "vav-tharad-tharad-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Janadi",
+      "gu": "જાણદી",
+      "key": "vav-tharad-tharad-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Karanpura",
+      "gu": "કરણપુરા",
+      "key": "vav-tharad-tharad-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Bhordu",
+      "gu": "ભોરડું",
+      "key": "vav-tharad-tharad-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Khegarpura",
+      "gu": "ખેગારપુરા",
+      "key": "vav-tharad-tharad-089"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Asodar",
+      "gu": "આસોદર",
+      "key": "vav-tharad-tharad-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Udrana",
+      "gu": "ઉદરાણા",
+      "key": "vav-tharad-tharad-096"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Nanol",
+      "gu": "નાનોલ",
+      "key": "vav-tharad-tharad-097"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Zeta",
+      "gu": "ઝેટા",
+      "key": "vav-tharad-tharad-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Kothigam",
+      "gu": "કોઠીગામ",
+      "key": "vav-tharad-tharad-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Ghesda",
+      "gu": "ઘેસડા",
+      "key": "vav-tharad-tharad-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Budhanpur",
+      "gu": "બુઢનપુર",
+      "key": "vav-tharad-tharad-101"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Chudmer",
+      "gu": "ચુડમેર",
+      "key": "vav-tharad-tharad-102"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Charda",
+      "gu": "ચારડા",
+      "key": "vav-tharad-tharad-103"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Albhepura",
+      "gu": "અલ્ભેપુરા",
+      "key": "vav-tharad-tharad-104"
+    },
+    {
+      "sr": "105",
+      "code": "105",
+      "en": "Wadgamda",
+      "gu": "વડગામડા",
+      "key": "vav-tharad-tharad-105"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Pathamda",
+      "gu": "પઠામડા",
+      "key": "vav-tharad-tharad-106"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Sedla",
+      "gu": "સેદલા",
+      "key": "vav-tharad-tharad-107"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Morila",
+      "gu": "મોરીલા",
+      "key": "vav-tharad-tharad-115"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Padadar",
+      "gu": "પડાદર",
+      "key": "vav-tharad-tharad-116"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Karnasar",
+      "gu": "કરણાસર",
+      "key": "vav-tharad-tharad-117"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Malupur",
+      "gu": "મલુપુર",
+      "key": "vav-tharad-tharad-118"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Wajegadh",
+      "gu": "વજેગઢ",
+      "key": "vav-tharad-tharad-119"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Nagla",
+      "gu": "નાગલા",
+      "key": "vav-tharad-tharad-120"
+    },
+    {
+      "sr": "121",
+      "code": "121",
+      "en": "Khanpur",
+      "gu": "ખાનપુર",
+      "key": "vav-tharad-tharad-121"
+    },
+    {
+      "sr": "122",
+      "code": "122",
+      "en": "Dodgam",
+      "gu": "ડોડગામ",
+      "key": "vav-tharad-tharad-122"
+    },
+    {
+      "sr": "123",
+      "code": "123",
+      "en": "Jandla",
+      "gu": "જાંદલા",
+      "key": "vav-tharad-tharad-123"
+    },
+    {
+      "sr": "124",
+      "code": "124",
+      "en": "Sanadhar",
+      "gu": "સણધર",
+      "key": "vav-tharad-tharad-124"
+    },
+    {
+      "sr": "125",
+      "code": "125",
+      "en": "Del",
+      "gu": "ડેલ",
+      "key": "vav-tharad-tharad-125"
+    },
+    {
+      "sr": "126",
+      "code": "126",
+      "en": "Sanawitha",
+      "gu": "સણાવીથા",
+      "key": "vav-tharad-tharad-126"
+    },
+    {
+      "sr": "127",
+      "code": "127",
+      "en": "Nani Pawad",
+      "gu": "નાની પાવડ",
+      "key": "vav-tharad-tharad-127"
+    },
+    {
+      "sr": "128",
+      "code": "128",
+      "en": "Moti Pawad",
+      "gu": "મોટી પાવડ",
+      "key": "vav-tharad-tharad-128"
+    },
+    {
+      "sr": "129",
+      "code": "129",
+      "en": "Khorda",
+      "gu": "ખોરડા",
+      "key": "vav-tharad-tharad-129"
+    },
+    {
+      "sr": "130",
+      "code": "130",
+      "en": "Lunawa",
+      "gu": "લુણાવા",
+      "key": "vav-tharad-tharad-130"
+    },
+    {
+      "sr": "131",
+      "code": "131",
+      "en": "Jetda",
+      "gu": "જેતડા",
+      "key": "vav-tharad-tharad-131"
+    },
+    {
+      "sr": "135",
+      "code": "135",
+      "en": "Tharad",
+      "gu": "થરાદ",
+      "key": "vav-tharad-tharad-135"
+    }
+  ]
+}

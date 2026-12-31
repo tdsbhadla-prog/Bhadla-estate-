@@ -1,0 +1,379 @@
+{
+  "id": "ukai",
+  "district": {
+    "en": "Tapi",
+    "gu": "તાપી"
+  },
+  "taluka": {
+    "id": "ukai",
+    "en": "Ukai",
+    "gu": "ઉકાઈ"
+  },
+  "count": 52,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Samarkuwa",
+      "gu": "સામરકુવા",
+      "key": "tapi-ukai-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Singalwan",
+      "gu": "સીંગલવન",
+      "key": "tapi-ukai-002"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Zari Amba",
+      "gu": "ઝરી આંબા",
+      "key": "tapi-ukai-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Borda",
+      "gu": "બોર્દા",
+      "key": "tapi-ukai-007"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Gundi",
+      "gu": "ગુંદી",
+      "key": "tapi-ukai-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Wajpur",
+      "gu": "વાજપુર",
+      "key": "tapi-ukai-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Satkashi",
+      "gu": "સતકાશી",
+      "key": "tapi-ukai-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Kui Liwel",
+      "gu": "કૂઈલીવેલ",
+      "key": "tapi-ukai-012"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Kherwada",
+      "gu": "ખેરવાડા",
+      "key": "tapi-ukai-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Bhatwada",
+      "gu": "ભટવાડા",
+      "key": "tapi-ukai-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Nindwada",
+      "gu": "નીંદવાડા",
+      "key": "tapi-ukai-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Sarjamli",
+      "gu": "સરજામલી",
+      "key": "tapi-ukai-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Limbhi",
+      "gu": "લીમ્ભી",
+      "key": "tapi-ukai-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Serula",
+      "gu": "સેરૂલા",
+      "key": "tapi-ukai-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Bawli",
+      "gu": "બાવલી",
+      "key": "tapi-ukai-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Aamlpada",
+      "gu": "આમલપાડા",
+      "key": "tapi-ukai-021"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Singal Khanch",
+      "gu": "સીંગલ ખાંચ",
+      "key": "tapi-ukai-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Wadda Pr. Bhensrot",
+      "gu": "વડદા પ્ર ભેંસરોટ",
+      "key": "tapi-ukai-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Singpur",
+      "gu": "સીંગપુર",
+      "key": "tapi-ukai-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Borisawar",
+      "gu": "બોરીસાવર",
+      "key": "tapi-ukai-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Waghnera",
+      "gu": "વાઘનેરા",
+      "key": "tapi-ukai-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Wekur",
+      "gu": "વેકુર",
+      "key": "tapi-ukai-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Jamapur",
+      "gu": "જામાપુર",
+      "key": "tapi-ukai-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Panch Pipla",
+      "gu": "પાંચ પીપલા",
+      "key": "tapi-ukai-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Bhanpur",
+      "gu": "ભાનપુર",
+      "key": "tapi-ukai-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Ghasiya Medha",
+      "gu": "ઘાસીયા મેઢા",
+      "key": "tapi-ukai-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Sisor",
+      "gu": "સીસોર",
+      "key": "tapi-ukai-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Dhajamba",
+      "gu": "ધજાંબા",
+      "key": "tapi-ukai-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Piplkuwa",
+      "gu": "પીપલકુવા",
+      "key": "tapi-ukai-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Nani Kherwan",
+      "gu": "નાની ખેરવાન",
+      "key": "tapi-ukai-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Wadi Bhensrot",
+      "gu": "વાડી ભેંસરોટ",
+      "key": "tapi-ukai-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Patharda",
+      "gu": "પાથરડા",
+      "key": "tapi-ukai-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Siletwel",
+      "gu": "સીલેટવેલ",
+      "key": "tapi-ukai-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Bhuriwel",
+      "gu": "ભુરીવેલ",
+      "key": "tapi-ukai-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Ghoda",
+      "gu": "ઘોડા",
+      "key": "tapi-ukai-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Moti Kherwan",
+      "gu": "મોટી ખેરવાણ",
+      "key": "tapi-ukai-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Gunsada",
+      "gu": "ગુણસદા",
+      "key": "tapi-ukai-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Galkhadi",
+      "gu": "ગાલખડી",
+      "key": "tapi-ukai-044"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Ukhalda",
+      "gu": "ઉખલદા",
+      "key": "tapi-ukai-046"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Chikhli Bhensrot",
+      "gu": "ચીખલી ભેંસરોટ",
+      "key": "tapi-ukai-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Welzar",
+      "gu": "વેલઝર",
+      "key": "tapi-ukai-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Bedwan Pr. Bhensrot",
+      "gu": "બેડવાણ પ્ર ભેંસરોટ",
+      "key": "tapi-ukai-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Wazarda",
+      "gu": "વાઝરડા",
+      "key": "tapi-ukai-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Bedi",
+      "gu": "બેડી",
+      "key": "tapi-ukai-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Amli",
+      "gu": "આમલી",
+      "key": "tapi-ukai-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Kawla",
+      "gu": "કાવલા",
+      "key": "tapi-ukai-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Kelai",
+      "gu": "કેલાઈ",
+      "key": "tapi-ukai-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Amlipada",
+      "gu": "આમલીપાડા",
+      "key": "tapi-ukai-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Dumda",
+      "gu": "દુમદા",
+      "key": "tapi-ukai-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Wagda",
+      "gu": "વાગદા",
+      "key": "tapi-ukai-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Bhimpura",
+      "gu": "ભીમપુરા",
+      "key": "tapi-ukai-059"
+    },
+    {
+      "sr": "178",
+      "code": "178",
+      "en": "Zhadpati",
+      "gu": "ઝાડપાટી",
+      "key": "tapi-ukai-178"
+    }
+  ]
+}

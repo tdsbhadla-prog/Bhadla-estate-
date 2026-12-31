@@ -1,0 +1,211 @@
+{
+  "id": "thangadh",
+  "district": {
+    "en": "Surendranagar",
+    "gu": "સુરેન્દ્રનગર"
+  },
+  "taluka": {
+    "id": "thangadh",
+    "en": "Thangadh",
+    "gu": "થાનગઢ"
+  },
+  "count": 28,
+  "villages": [
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Albhepar",
+      "gu": "અલ્ભેપર",
+      "key": "surendranagar-thangadh-010"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Amarapar",
+      "gu": "અમરાપર",
+      "key": "surendranagar-thangadh-009"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Anandpar (Than)",
+      "gu": "આણંદપર(થાન)",
+      "key": "surendranagar-thangadh-022"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Undvi",
+      "gu": "ઉંડવી",
+      "key": "surendranagar-thangadh-001"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Kanpar",
+      "gu": "કાનપર",
+      "key": "surendranagar-thangadh-007"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Khakhraathal",
+      "gu": "ખાખરાથળ",
+      "key": "surendranagar-thangadh-042"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Khakhravali",
+      "gu": "ખાખરાવાળી",
+      "key": "surendranagar-thangadh-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Gugaliyana",
+      "gu": "ગુગલીયાણા",
+      "key": "surendranagar-thangadh-017"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Chantreliya",
+      "gu": "ચાંદ્રેલિયા",
+      "key": "surendranagar-thangadh-043"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Jamvali",
+      "gu": "જામવાળી",
+      "key": "surendranagar-thangadh-018"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Tarnetar",
+      "gu": "તરણેતર",
+      "key": "surendranagar-thangadh-003"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Thangadh",
+      "gu": "થાનગઢ",
+      "key": "surendranagar-thangadh-114"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Devpara (Than)",
+      "gu": "દેવપરા (થાન)",
+      "key": "surendranagar-thangadh-013"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Devliya",
+      "gu": "દેવળીયા",
+      "key": "surendranagar-thangadh-020"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Nalkhambha",
+      "gu": "નળખંભા",
+      "key": "surendranagar-thangadh-046"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Navagam (Than)",
+      "gu": "નવાગામ(થાન)",
+      "key": "surendranagar-thangadh-006"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Mandasar",
+      "gu": "મનડાસર",
+      "key": "surendranagar-thangadh-005"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Morthala",
+      "gu": "મોરથળા",
+      "key": "surendranagar-thangadh-012"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Rupavati (Than)",
+      "gu": "રૂપાવટી(થાન)",
+      "key": "surendranagar-thangadh-019"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Rampara (Than)",
+      "gu": "રામપરા(થાન)",
+      "key": "surendranagar-thangadh-023"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Ravrani",
+      "gu": "રાવરાની",
+      "key": "surendranagar-thangadh-015"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Lakhamachi",
+      "gu": "લાખામાચી",
+      "key": "surendranagar-thangadh-021"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Varmadhar",
+      "gu": "વરમાધાર",
+      "key": "surendranagar-thangadh-002"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Velala (Sayla)",
+      "gu": "વેલાળા (સાયલા)",
+      "key": "surendranagar-thangadh-044"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Vijliya",
+      "gu": "વીજળીયા",
+      "key": "surendranagar-thangadh-004"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Sarodi",
+      "gu": "સરોડી",
+      "key": "surendranagar-thangadh-024"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Sarsana",
+      "gu": "સારસાણા",
+      "key": "surendranagar-thangadh-011"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Sonagadh",
+      "gu": "સોનગઢ",
+      "key": "surendranagar-thangadh-008"
+    }
+  ]
+}

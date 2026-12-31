@@ -1,0 +1,421 @@
+{
+  "id": "dolvan",
+  "district": {
+    "en": "Tapi",
+    "gu": "તાપી"
+  },
+  "taluka": {
+    "id": "dolvan",
+    "en": "Dolvan",
+    "gu": "ડોલવણ"
+  },
+  "count": 58,
+  "villages": [
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Umarwaw Najik",
+      "gu": "ઉમરવાવ નજીક",
+      "key": "tapi-dolvan-074"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Umarkachh",
+      "gu": "ઉમરકચ્છ",
+      "key": "tapi-dolvan-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Gadat",
+      "gu": "ગડત",
+      "key": "tapi-dolvan-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Rengankachh",
+      "gu": "રેંગણ કચ્છ",
+      "key": "tapi-dolvan-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Mangaliya",
+      "gu": "મંગાલીથા",
+      "key": "tapi-dolvan-079"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Dhamandevi",
+      "gu": "ધામણદેવી",
+      "key": "tapi-dolvan-088"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Palawadi",
+      "gu": "પાલાવાડી",
+      "key": "tapi-dolvan-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Dhanturi",
+      "gu": "ધન્તુરી",
+      "key": "tapi-dolvan-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Bhojpur Dur",
+      "gu": "ભોજપુર દુર",
+      "key": "tapi-dolvan-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Bedchit",
+      "gu": "બેડચીત",
+      "key": "tapi-dolvan-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Kamlapor",
+      "gu": "કમલાપોર",
+      "key": "tapi-dolvan-094"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Dhampura",
+      "gu": "ધરમપુરા",
+      "key": "tapi-dolvan-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Kalkwa",
+      "gu": "કલકવા",
+      "key": "tapi-dolvan-096"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Beda Raypura",
+      "gu": "બેડા રાયપુરા",
+      "key": "tapi-dolvan-097"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Ghani",
+      "gu": "ઘાણી",
+      "key": "tapi-dolvan-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Bagalpur",
+      "gu": "બાગલપુર",
+      "key": "tapi-dolvan-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Gangpur",
+      "gu": "ગાંગપુર",
+      "key": "tapi-dolvan-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Kumbhiya",
+      "gu": "કુંભીયા",
+      "key": "tapi-dolvan-101"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Palasiya",
+      "gu": "પલાસીયા",
+      "key": "tapi-dolvan-102"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Rampura Dur",
+      "gu": "રામપુરા દુર",
+      "key": "tapi-dolvan-103"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Garwan",
+      "gu": "ગારવાણ",
+      "key": "tapi-dolvan-104"
+    },
+    {
+      "sr": "105",
+      "code": "105",
+      "en": "Achhopalo",
+      "gu": "આછોપાલો",
+      "key": "tapi-dolvan-105"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Chakdhara",
+      "gu": "ચાકધરા",
+      "key": "tapi-dolvan-106"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Ambapani",
+      "gu": "આંબાપાણી",
+      "key": "tapi-dolvan-114"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Kelwan",
+      "gu": "કેલવણ",
+      "key": "tapi-dolvan-116"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Amoniya",
+      "gu": "આમોનીયા",
+      "key": "tapi-dolvan-117"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Haripura",
+      "gu": "હરીપુરા",
+      "key": "tapi-dolvan-118"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Kalamkui",
+      "gu": "કલમકુઈ",
+      "key": "tapi-dolvan-119"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Dholka",
+      "gu": "ધોળકા",
+      "key": "tapi-dolvan-120"
+    },
+    {
+      "sr": "121",
+      "code": "121",
+      "en": "Antapur",
+      "gu": "અંતાપુર",
+      "key": "tapi-dolvan-121"
+    },
+    {
+      "sr": "122",
+      "code": "122",
+      "en": "Andharwadi Dur",
+      "gu": "અંધારવાડી દુર",
+      "key": "tapi-dolvan-122"
+    },
+    {
+      "sr": "123",
+      "code": "123",
+      "en": "Panchol",
+      "gu": "પંચોલ",
+      "key": "tapi-dolvan-123"
+    },
+    {
+      "sr": "124",
+      "code": "124",
+      "en": "Pati",
+      "gu": "પાટી",
+      "key": "tapi-dolvan-124"
+    },
+    {
+      "sr": "125",
+      "code": "125",
+      "en": "Wankla",
+      "gu": "વાંકલા",
+      "key": "tapi-dolvan-125"
+    },
+    {
+      "sr": "126",
+      "code": "126",
+      "en": "Dolvan",
+      "gu": "ડોલવણ",
+      "key": "tapi-dolvan-126"
+    },
+    {
+      "sr": "127",
+      "code": "127",
+      "en": "Bamnamal Dur",
+      "gu": "બામણામાલ દૂર",
+      "key": "tapi-dolvan-127"
+    },
+    {
+      "sr": "128",
+      "code": "128",
+      "en": "Kakadwa",
+      "gu": "કાકડવા",
+      "key": "tapi-dolvan-128"
+    },
+    {
+      "sr": "129",
+      "code": "129",
+      "en": "Kosamkuwa",
+      "gu": "કોસમકુવા",
+      "key": "tapi-dolvan-129"
+    },
+    {
+      "sr": "130",
+      "code": "130",
+      "en": "Fadgha",
+      "gu": "ફણઘા",
+      "key": "tapi-dolvan-130"
+    },
+    {
+      "sr": "131",
+      "code": "131",
+      "en": "Pithadra",
+      "gu": "પીઠાદરા",
+      "key": "tapi-dolvan-131"
+    },
+    {
+      "sr": "132",
+      "code": "132",
+      "en": "Jamliya",
+      "gu": "જામલીયા",
+      "key": "tapi-dolvan-132"
+    },
+    {
+      "sr": "133",
+      "code": "133",
+      "en": "Bardipada",
+      "gu": "બરડીપાડા",
+      "key": "tapi-dolvan-133"
+    },
+    {
+      "sr": "134",
+      "code": "134",
+      "en": "Piplwada",
+      "gu": "પીપલવાડા",
+      "key": "tapi-dolvan-134"
+    },
+    {
+      "sr": "135",
+      "code": "135",
+      "en": "Dhangdhar",
+      "gu": "ઢાંગધર",
+      "key": "tapi-dolvan-135"
+    },
+    {
+      "sr": "136",
+      "code": "136",
+      "en": "Karanjkhed",
+      "gu": "કરંજખેડ",
+      "key": "tapi-dolvan-136"
+    },
+    {
+      "sr": "137",
+      "code": "137",
+      "en": "Taki Amba",
+      "gu": "તકી આંબા",
+      "key": "tapi-dolvan-137"
+    },
+    {
+      "sr": "138",
+      "code": "138",
+      "en": "Garapani",
+      "gu": "ગારપાણી",
+      "key": "tapi-dolvan-138"
+    },
+    {
+      "sr": "139",
+      "code": "139",
+      "en": "Warjakhan",
+      "gu": "વરજાખણ",
+      "key": "tapi-dolvan-139"
+    },
+    {
+      "sr": "140",
+      "code": "140",
+      "en": "Pathakwadi",
+      "gu": "પાઠકવાડી",
+      "key": "tapi-dolvan-140"
+    },
+    {
+      "sr": "141",
+      "code": "141",
+      "en": "Umarwaw Dur",
+      "gu": "ઉમરવાવ દુર",
+      "key": "tapi-dolvan-141"
+    },
+    {
+      "sr": "142",
+      "code": "142",
+      "en": "Padam Dungri",
+      "gu": "પદમ ડુંગરી",
+      "key": "tapi-dolvan-142"
+    },
+    {
+      "sr": "143",
+      "code": "143",
+      "en": "Borkachh",
+      "gu": "બોરકચ્છ",
+      "key": "tapi-dolvan-143"
+    },
+    {
+      "sr": "144",
+      "code": "144",
+      "en": "Besniya",
+      "gu": "બેસનીયા",
+      "key": "tapi-dolvan-144"
+    },
+    {
+      "sr": "145",
+      "code": "145",
+      "en": "Chunawadi",
+      "gu": "ચુનાવાડી",
+      "key": "tapi-dolvan-145"
+    },
+    {
+      "sr": "146",
+      "code": "146",
+      "en": "Amniya",
+      "gu": "આમણીયા",
+      "key": "tapi-dolvan-146"
+    },
+    {
+      "sr": "147",
+      "code": "147",
+      "en": "Dungarda",
+      "gu": "ડુંગરડા",
+      "key": "tapi-dolvan-147"
+    },
+    {
+      "sr": "148",
+      "code": "148",
+      "en": "Halmudi",
+      "gu": "હલમુડી",
+      "key": "tapi-dolvan-148"
+    },
+    {
+      "sr": "149",
+      "code": "149",
+      "en": "Raygadh",
+      "gu": "રાયગઢ",
+      "key": "tapi-dolvan-149"
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "id": "desar",
+  "district": {
+    "en": "Vadodara",
+    "gu": "વડોદરા"
+  },
+  "taluka": {
+    "id": "desar",
+    "en": "Desar",
+    "gu": "ડેસર"
+  },
+  "count": 49,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Waghpur",
+      "gu": "વાઘપુરા",
+      "key": "vadodara-desar-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Transiya",
+      "gu": "ત્રાંસીયા",
+      "key": "vadodara-desar-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Himatpura",
+      "gu": "હિંમતપુરા",
+      "key": "vadodara-desar-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Wersada",
+      "gu": "વરસડા",
+      "key": "vadodara-desar-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Jambu Goral",
+      "gu": "જાંબુ ગોરલ",
+      "key": "vadodara-desar-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Udalpur",
+      "gu": "ઉદલપુર",
+      "key": "vadodara-desar-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Tulshigam",
+      "gu": "તુલસીગામ",
+      "key": "vadodara-desar-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Wachhesar",
+      "gu": "વચ્ચેસર",
+      "key": "vadodara-desar-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Wejpur",
+      "gu": "વેજપુર",
+      "key": "vadodara-desar-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Walawav",
+      "gu": "વાલાવાવ",
+      "key": "vadodara-desar-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Desar",
+      "gu": "ડેસર",
+      "key": "vadodara-desar-011"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Itwad",
+      "gu": "ઈટવાડ",
+      "key": "vadodara-desar-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Nani Varnoli (Want)",
+      "gu": "નાની વરણોલી (વાંટ",
+      "key": "vadodara-desar-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Manekla",
+      "gu": "માણેકલા",
+      "key": "vadodara-desar-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Nani Varnoli",
+      "gu": "નાની વરનોલી",
+      "key": "vadodara-desar-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Moti Varnoli",
+      "gu": "મોટી વરણોલી",
+      "key": "vadodara-desar-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Rajupura",
+      "gu": "રાજુપુરા",
+      "key": "vadodara-desar-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Chhaliyerr",
+      "gu": "છાલીયેર",
+      "key": "vadodara-desar-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Kadachhla",
+      "gu": "કડાછલા",
+      "key": "vadodara-desar-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Waktapura",
+      "gu": "વકતાપુરા",
+      "key": "vadodara-desar-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Jesar Gopari",
+      "gu": "જેસર ગોપરી",
+      "key": "vadodara-desar-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Piplchhat Wanta",
+      "gu": "પીપળછટ વાંટા",
+      "key": "vadodara-desar-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Piplchhat",
+      "gu": "પીપલછટ",
+      "key": "vadodara-desar-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Narpuri Rampuri",
+      "gu": "નારપુરી રામપુરી",
+      "key": "vadodara-desar-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Rajpur",
+      "gu": "રાજપુર",
+      "key": "vadodara-desar-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Dolatpura",
+      "gu": "દોલતપુરા",
+      "key": "vadodara-desar-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Ghemalpura",
+      "gu": "ઘેમલપુરા",
+      "key": "vadodara-desar-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Wankaneda",
+      "gu": "વાંકાનેડા",
+      "key": "vadodara-desar-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Kalyan Patelna Muv",
+      "gu": "કલ્યાણપટેલના મુવ",
+      "key": "vadodara-desar-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Pratappura",
+      "gu": "પ્રતાપપુરા",
+      "key": "vadodara-desar-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Gorsan",
+      "gu": "ગોરસણ",
+      "key": "vadodara-desar-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Raypura Chhatrapura",
+      "gu": "રાયપુરા છત્રપુરા",
+      "key": "vadodara-desar-033"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Limdana Muwada",
+      "gu": "લીમડાના મુવાડા",
+      "key": "vadodara-desar-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Bhila",
+      "gu": "ભીલા",
+      "key": "vadodara-desar-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Latwa",
+      "gu": "લટવા",
+      "key": "vadodara-desar-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Pandu",
+      "gu": "પાન્ડુ",
+      "key": "vadodara-desar-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Kaslapura",
+      "gu": "કસલાપુરા",
+      "key": "vadodara-desar-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Wadiya (Pandu)",
+      "gu": "વડીયા (પાંડુ)",
+      "key": "vadodara-desar-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Sampiya",
+      "gu": "સાંપીયા",
+      "key": "vadodara-desar-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Wansiya",
+      "gu": "વાંસીયા",
+      "key": "vadodara-desar-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Mokampura",
+      "gu": "મોકમપુરા",
+      "key": "vadodara-desar-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Ghanta",
+      "gu": "ઘાંટા",
+      "key": "vadodara-desar-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Andrkhiya",
+      "gu": "અંદ્રખીયા",
+      "key": "vadodara-desar-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Limdi",
+      "gu": "લીમડી",
+      "key": "vadodara-desar-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Waw",
+      "gu": "વાવ",
+      "key": "vadodara-desar-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Sandhasal",
+      "gu": "સાંઢાસાલ",
+      "key": "vadodara-desar-048"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Shihora",
+      "gu": "શીહોરા",
+      "key": "vadodara-desar-053"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Dungripura (I)",
+      "gu": "ડુંગરીપુરા (ઈં)",
+      "key": "vadodara-desar-060"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Waghanu Muwadu",
+      "gu": "વાઘાનું મુવાડુ",
+      "key": "vadodara-desar-086"
+    }
+  ]
+}

@@ -1,0 +1,554 @@
+{
+  "id": "khedbrahma",
+  "district": {
+    "en": "Sabarkantha",
+    "gu": "સાબરકાંઠા"
+  },
+  "taluka": {
+    "id": "khedbrahma",
+    "en": "Khedbrahma",
+    "gu": "ખેડબ્રહ્મા"
+  },
+  "count": 77,
+  "villages": [
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Mahudi",
+      "gu": "મહુડી",
+      "key": "sabarkantha-khedbrahma-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Navamota",
+      "gu": "નવામોટા",
+      "key": "sabarkantha-khedbrahma-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Umbhora",
+      "gu": "ઉમ્ભોરા",
+      "key": "sabarkantha-khedbrahma-061"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Mithibili",
+      "gu": "મીઠીબીલી",
+      "key": "sabarkantha-khedbrahma-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Mota Baval",
+      "gu": "મોટાબાવળ",
+      "key": "sabarkantha-khedbrahma-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Bubdiyana Chhapra",
+      "gu": "બુબડીયાના છાપરા",
+      "key": "sabarkantha-khedbrahma-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Kheroj",
+      "gu": "ખેરોજ",
+      "key": "sabarkantha-khedbrahma-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Changod",
+      "gu": "ચાંગોદ",
+      "key": "sabarkantha-khedbrahma-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Ratanpur",
+      "gu": "રતનપુર",
+      "key": "sabarkantha-khedbrahma-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Dan Mahudi",
+      "gu": "દાણ મહુડી",
+      "key": "sabarkantha-khedbrahma-069"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Nana Baval",
+      "gu": "નાના બાવળ",
+      "key": "sabarkantha-khedbrahma-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Bharmiya",
+      "gu": "ભરમીયા",
+      "key": "sabarkantha-khedbrahma-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Sembaliya",
+      "gu": "સેમ્બલીયા",
+      "key": "sabarkantha-khedbrahma-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Bandiyana Talav",
+      "gu": "બાંડીયાના તળાવ",
+      "key": "sabarkantha-khedbrahma-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Pathora",
+      "gu": "પાથોરા",
+      "key": "sabarkantha-khedbrahma-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Patdiya",
+      "gu": "પાટડીયા",
+      "key": "sabarkantha-khedbrahma-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Hingtiya (Khalsa)",
+      "gu": "હીંગટીયા (ખાલસા)",
+      "key": "sabarkantha-khedbrahma-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Digthali",
+      "gu": "દીગ્થલી",
+      "key": "sabarkantha-khedbrahma-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Dharoi",
+      "gu": "ધરોઈ",
+      "key": "sabarkantha-khedbrahma-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Khedwa",
+      "gu": "ખેડવા",
+      "key": "sabarkantha-khedbrahma-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Bahediya",
+      "gu": "બહેડીયા",
+      "key": "sabarkantha-khedbrahma-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Janjwa Panai",
+      "gu": "ઝાંઝવા પાણાઈ",
+      "key": "sabarkantha-khedbrahma-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Hingtiya (Jagir)",
+      "gu": "હીંગટીયા (જાગીર)",
+      "key": "sabarkantha-khedbrahma-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Matoda",
+      "gu": "મટોડા",
+      "key": "sabarkantha-khedbrahma-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Panchmahuda",
+      "gu": "પાંચમહુડા",
+      "key": "sabarkantha-khedbrahma-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Panthal",
+      "gu": "પંથાલ",
+      "key": "sabarkantha-khedbrahma-086"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Kalleka",
+      "gu": "કલ્લેકા",
+      "key": "sabarkantha-khedbrahma-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Agiya",
+      "gu": "આગીયા",
+      "key": "sabarkantha-khedbrahma-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Pipodra (Dodiwada)",
+      "gu": "પીપોદરા (ડોડીવાડા)",
+      "key": "sabarkantha-khedbrahma-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Vartol",
+      "gu": "વરતોલ",
+      "key": "sabarkantha-khedbrahma-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Bhutiya",
+      "gu": "ભુતીયા",
+      "key": "sabarkantha-khedbrahma-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Basol",
+      "gu": "બસોલ",
+      "key": "sabarkantha-khedbrahma-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Bordi",
+      "gu": "બોરડી",
+      "key": "sabarkantha-khedbrahma-094"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Valran",
+      "gu": "વાલરણ",
+      "key": "sabarkantha-khedbrahma-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Padhara",
+      "gu": "પઢારા",
+      "key": "sabarkantha-khedbrahma-096"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Jadi Sembhal",
+      "gu": "જાડી સેમ્ભાલ",
+      "key": "sabarkantha-khedbrahma-097"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Didhiya",
+      "gu": "દીધીયા",
+      "key": "sabarkantha-khedbrahma-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Nava Nana",
+      "gu": "નવા નાના",
+      "key": "sabarkantha-khedbrahma-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Sitol",
+      "gu": "સીતોલ",
+      "key": "sabarkantha-khedbrahma-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Chikhla",
+      "gu": "ચિખલા",
+      "key": "sabarkantha-khedbrahma-101"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Gundel",
+      "gu": "ગુંદેલ",
+      "key": "sabarkantha-khedbrahma-102"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Unchi Dhanal",
+      "gu": "ઉંચીધનાલ",
+      "key": "sabarkantha-khedbrahma-103"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Tuver",
+      "gu": "તુવેર",
+      "key": "sabarkantha-khedbrahma-104"
+    },
+    {
+      "sr": "105",
+      "code": "105",
+      "en": "Vikharan",
+      "gu": "વિખરણ",
+      "key": "sabarkantha-khedbrahma-105"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Dholi",
+      "gu": "ધોળી",
+      "key": "sabarkantha-khedbrahma-106"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Gadhda",
+      "gu": "ગઢડા",
+      "key": "sabarkantha-khedbrahma-107"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Radhiwad",
+      "gu": "રાધીવાડ",
+      "key": "sabarkantha-khedbrahma-108"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Parotha",
+      "gu": "પરોથા",
+      "key": "sabarkantha-khedbrahma-109"
+    },
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Rodhra",
+      "gu": "રોધરા",
+      "key": "sabarkantha-khedbrahma-110"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Dholiwav",
+      "gu": "ધોળીવાવ",
+      "key": "sabarkantha-khedbrahma-111"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Khergadh",
+      "gu": "ખેરગઢ",
+      "key": "sabarkantha-khedbrahma-112"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Kheriwav",
+      "gu": "ખેરીવાવ",
+      "key": "sabarkantha-khedbrahma-113"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Vagheshwari",
+      "gu": "વાઘેશ્વરી",
+      "key": "sabarkantha-khedbrahma-114"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Derol (Va)",
+      "gu": "ડેરોલ (વા)",
+      "key": "sabarkantha-khedbrahma-115"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Jagannathpur",
+      "gu": "જગન્નાથપુર",
+      "key": "sabarkantha-khedbrahma-116"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Jagmer",
+      "gu": "જગમેર",
+      "key": "sabarkantha-khedbrahma-117"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Padardi",
+      "gu": "પાદરડી",
+      "key": "sabarkantha-khedbrahma-118"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Rudramala",
+      "gu": "રુદ્રમાલા",
+      "key": "sabarkantha-khedbrahma-119"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Metral",
+      "gu": "મેત્રાલ",
+      "key": "sabarkantha-khedbrahma-120"
+    },
+    {
+      "sr": "121",
+      "code": "121",
+      "en": "Champalpur",
+      "gu": "ચાંપલપુર",
+      "key": "sabarkantha-khedbrahma-121"
+    },
+    {
+      "sr": "125",
+      "code": "125",
+      "en": "Delwada",
+      "gu": "ડેલવાડા",
+      "key": "sabarkantha-khedbrahma-125"
+    },
+    {
+      "sr": "126",
+      "code": "126",
+      "en": "Nichi Dhanal",
+      "gu": "નીચી ધનાલ",
+      "key": "sabarkantha-khedbrahma-126"
+    },
+    {
+      "sr": "127",
+      "code": "127",
+      "en": "Vasana",
+      "gu": "વાસણા",
+      "key": "sabarkantha-khedbrahma-127"
+    },
+    {
+      "sr": "128",
+      "code": "128",
+      "en": "Gadu",
+      "gu": "ગાડુ",
+      "key": "sabarkantha-khedbrahma-128"
+    },
+    {
+      "sr": "130",
+      "code": "130",
+      "en": "Galodiya",
+      "gu": "ગલોડીયા",
+      "key": "sabarkantha-khedbrahma-130"
+    },
+    {
+      "sr": "131",
+      "code": "131",
+      "en": "Laxmipura",
+      "gu": "લક્ષ્મીપુરા",
+      "key": "sabarkantha-khedbrahma-131"
+    },
+    {
+      "sr": "132",
+      "code": "132",
+      "en": "Silwad",
+      "gu": "સીલવાડ",
+      "key": "sabarkantha-khedbrahma-132"
+    },
+    {
+      "sr": "133",
+      "code": "133",
+      "en": "Kalol",
+      "gu": "કલોલ",
+      "key": "sabarkantha-khedbrahma-133"
+    },
+    {
+      "sr": "134",
+      "code": "134",
+      "en": "Tandliya",
+      "gu": "તાંદલીયા",
+      "key": "sabarkantha-khedbrahma-134"
+    },
+    {
+      "sr": "135",
+      "code": "135",
+      "en": "Karunda",
+      "gu": "કરુંડા",
+      "key": "sabarkantha-khedbrahma-135"
+    },
+    {
+      "sr": "137",
+      "code": "137",
+      "en": "Baval Kanthiya",
+      "gu": "બાવળ કાંઠીયા",
+      "key": "sabarkantha-khedbrahma-137"
+    },
+    {
+      "sr": "138",
+      "code": "138",
+      "en": "Damawas",
+      "gu": "દામાવાસ",
+      "key": "sabarkantha-khedbrahma-138"
+    },
+    {
+      "sr": "139",
+      "code": "139",
+      "en": "Ambai Gadha",
+      "gu": "અંબાઈ ગઢા",
+      "key": "sabarkantha-khedbrahma-139"
+    },
+    {
+      "sr": "140",
+      "code": "140",
+      "en": "Khedbrahma",
+      "gu": "ખેડબ્રહ્મા",
+      "key": "sabarkantha-khedbrahma-140"
+    },
+    {
+      "sr": "142",
+      "code": "142",
+      "en": "Gota",
+      "gu": "ગોતા",
+      "key": "sabarkantha-khedbrahma-142"
+    },
+    {
+      "sr": "143",
+      "code": "143",
+      "en": "Naka",
+      "gu": "નાકા",
+      "key": "sabarkantha-khedbrahma-143"
+    },
+    {
+      "sr": "144",
+      "code": "144",
+      "en": "Tembdi",
+      "gu": "ટેમ્બડી",
+      "key": "sabarkantha-khedbrahma-144"
+    }
+  ]
+}

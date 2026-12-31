@@ -1,0 +1,344 @@
+{
+  "id": "jamkandorna",
+  "district": {
+    "en": "Rajkot",
+    "gu": "રાજકોટ"
+  },
+  "taluka": {
+    "id": "jamkandorna",
+    "en": "Jamkandorna",
+    "gu": "જામકંડોરણા"
+  },
+  "count": 47,
+  "villages": [
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Adval",
+      "gu": "અડવાળ",
+      "key": "rajkot-jamkandorna-042"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Anchvad",
+      "gu": "આંચવડ",
+      "key": "rajkot-jamkandorna-038"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Ishwariya",
+      "gu": "ઈશ્વરીયા",
+      "key": "rajkot-jamkandorna-045"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Ujala",
+      "gu": "ઉજળા",
+      "key": "rajkot-jamkandorna-031"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Kanavdala",
+      "gu": "કાનાવડાળા",
+      "key": "rajkot-jamkandorna-004"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Khajurda",
+      "gu": "ખજુરડા",
+      "key": "rajkot-jamkandorna-029"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Khatli",
+      "gu": "ખાટલી",
+      "key": "rajkot-jamkandorna-027"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Khijadiya Moj",
+      "gu": "ખીજડીયા મોજ",
+      "key": "rajkot-jamkandorna-015"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Gundasari",
+      "gu": "ગુંદાસરી",
+      "key": "rajkot-jamkandorna-003"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Charel",
+      "gu": "ચરેલ",
+      "key": "rajkot-jamkandorna-017"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Chavandi",
+      "gu": "ચાવંડી",
+      "key": "rajkot-jamkandorna-001"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Chitravad",
+      "gu": "ચીત્રાવડ",
+      "key": "rajkot-jamkandorna-016"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Chitravad-Pati",
+      "gu": "ચીત્રાવડ-પાટી",
+      "key": "rajkot-jamkandorna-047"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Jasapar",
+      "gu": "જસાપર",
+      "key": "rajkot-jamkandorna-037"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Jam Kandorna",
+      "gu": "જામ કંડોરણા",
+      "key": "rajkot-jamkandorna-033"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Jam Dadar",
+      "gu": "જામદાદર",
+      "key": "rajkot-jamkandorna-002"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Tarkasar",
+      "gu": "તરકાસર",
+      "key": "rajkot-jamkandorna-007"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Taravda",
+      "gu": "તરવડા",
+      "key": "rajkot-jamkandorna-044"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Thordi",
+      "gu": "થોરડી",
+      "key": "rajkot-jamkandorna-019"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Thorala",
+      "gu": "થોરાળા",
+      "key": "rajkot-jamkandorna-012"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Dadvi",
+      "gu": "દડવી",
+      "key": "rajkot-jamkandorna-005"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Dudhivadar",
+      "gu": "દુધીવદર",
+      "key": "rajkot-jamkandorna-046"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Dholidhar",
+      "gu": "ધોળીધાર",
+      "key": "rajkot-jamkandorna-035"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Padariya",
+      "gu": "પાદરીયા",
+      "key": "rajkot-jamkandorna-030"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Pipardi",
+      "gu": "પીપરડી",
+      "key": "rajkot-jamkandorna-025"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Pipliya Agency",
+      "gu": "પીપળીયા એજન્સી",
+      "key": "rajkot-jamkandorna-006"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Pipliya Maljibhai",
+      "gu": "પીપળીયા માલજીભી",
+      "key": "rajkot-jamkandorna-008"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Bandhiya",
+      "gu": "બંધીયા",
+      "key": "rajkot-jamkandorna-032"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Bardiya",
+      "gu": "બરડીયા",
+      "key": "rajkot-jamkandorna-011"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Belda",
+      "gu": "બેલડા",
+      "key": "rajkot-jamkandorna-023"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Balapar",
+      "gu": "બાલાપર",
+      "key": "rajkot-jamkandorna-026"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Boriya",
+      "gu": "બોરીયા",
+      "key": "rajkot-jamkandorna-024"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Bhadra",
+      "gu": "ભાદરા",
+      "key": "rajkot-jamkandorna-036"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Meghavd",
+      "gu": "મેઘાવડ",
+      "key": "rajkot-jamkandorna-021"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Matravad Juna",
+      "gu": "માત્રાવડ જુના",
+      "key": "rajkot-jamkandorna-014"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Matravad Nava",
+      "gu": "માત્રાવડ નવા",
+      "key": "rajkot-jamkandorna-013"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Rangpar",
+      "gu": "રંગપર",
+      "key": "rajkot-jamkandorna-034"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Rajpara",
+      "gu": "રાજપરા",
+      "key": "rajkot-jamkandorna-009"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Rampar",
+      "gu": "રામપર",
+      "key": "rajkot-jamkandorna-020"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Raydi",
+      "gu": "રાયડી",
+      "key": "rajkot-jamkandorna-043"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Roghel",
+      "gu": "રોઘેલ",
+      "key": "rajkot-jamkandorna-040"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Vavdi",
+      "gu": "વાવડી",
+      "key": "rajkot-jamkandorna-018"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Sanala",
+      "gu": "સનાળા",
+      "key": "rajkot-jamkandorna-041"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Sajdiyali",
+      "gu": "સાજડીયાળી",
+      "key": "rajkot-jamkandorna-022"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Satodad",
+      "gu": "સાતોદડ",
+      "key": "rajkot-jamkandorna-010"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Sodvadar",
+      "gu": "સોડવદર",
+      "key": "rajkot-jamkandorna-028"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Hariyasan",
+      "gu": "હરીયાસણ",
+      "key": "rajkot-jamkandorna-039"
+    }
+  ]
+}

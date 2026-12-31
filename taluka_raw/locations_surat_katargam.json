@@ -1,0 +1,85 @@
+{
+  "id": "katargam",
+  "district": {
+    "en": "Surat",
+    "gu": "સુરત"
+  },
+  "taluka": {
+    "id": "katargam",
+    "en": "Katargam",
+    "gu": "કતારગામ"
+  },
+  "count": 10,
+  "villages": [
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Singanpor",
+      "gu": "સીંગણપોર",
+      "key": "surat-katargam-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Tunki",
+      "gu": "ટુંકી",
+      "key": "surat-katargam-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Katargam",
+      "gu": "કતારગામ",
+      "key": "surat-katargam-023"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Ved",
+      "gu": "વેડ",
+      "key": "surat-katargam-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Dabholi",
+      "gu": "ડભોલી",
+      "key": "surat-katargam-033"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Variav",
+      "gu": "વરીયાવ",
+      "key": "surat-katargam-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Kosad",
+      "gu": "કોસાડ",
+      "key": "surat-katargam-037"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Chhaprabhatha",
+      "gu": "છાપરાભાઠા",
+      "key": "surat-katargam-039"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Amroli",
+      "gu": "અમરોલી",
+      "key": "surat-katargam-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Utran",
+      "gu": "ઉત્રાણ",
+      "key": "surat-katargam-064"
+    }
+  ]
+}

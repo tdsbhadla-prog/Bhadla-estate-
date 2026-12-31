@@ -1,0 +1,1100 @@
+{
+  "id": "himatnagar",
+  "district": {
+    "en": "Sabarkantha",
+    "gu": "સાબરકાંઠા"
+  },
+  "taluka": {
+    "id": "himatnagar",
+    "en": "Himatnagar",
+    "gu": "હિંમતનગર"
+  },
+  "count": 155,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Pethapur",
+      "gu": "પેથાપુર",
+      "key": "sabarkantha-himatnagar-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Jiwapur",
+      "gu": "જીવાપુર",
+      "key": "sabarkantha-himatnagar-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Rangpur",
+      "gu": "રંગપુર",
+      "key": "sabarkantha-himatnagar-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Prempur",
+      "gu": "પ્રેમપુર",
+      "key": "sabarkantha-himatnagar-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Raypur",
+      "gu": "રાયપુર",
+      "key": "sabarkantha-himatnagar-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Sayodar",
+      "gu": "સાચોદર",
+      "key": "sabarkantha-himatnagar-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Gadha",
+      "gu": "ગઢા",
+      "key": "sabarkantha-himatnagar-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Mahadevpura (Khedawada)",
+      "gu": "મહાદેવપુરા(ખેડાવાડા)",
+      "key": "sabarkantha-himatnagar-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Nurpur",
+      "gu": "નુરપુર",
+      "key": "sabarkantha-himatnagar-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Kathwadiya",
+      "gu": "કઠવાડીથા",
+      "key": "sabarkantha-himatnagar-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Likhi",
+      "gu": "લીખી",
+      "key": "sabarkantha-himatnagar-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Bhadardi",
+      "gu": "ભાદરડી",
+      "key": "sabarkantha-himatnagar-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Surpur (Likhi)",
+      "gu": "સુરપુર(લીખી)",
+      "key": "sabarkantha-himatnagar-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Chhapra (Likhi)",
+      "gu": "છાપરા(લીખી)",
+      "key": "sabarkantha-himatnagar-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Dolpur",
+      "gu": "દોલપુર",
+      "key": "sabarkantha-himatnagar-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Khanusa",
+      "gu": "ખણુસા",
+      "key": "sabarkantha-himatnagar-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Khandhol",
+      "gu": "ખાંધોલ",
+      "key": "sabarkantha-himatnagar-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Vasana (Gorwada)",
+      "gu": "વાસણા(ગોરવાડા)",
+      "key": "sabarkantha-himatnagar-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Arjanpura",
+      "gu": "અરજનપુરા",
+      "key": "sabarkantha-himatnagar-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Hamirgadh (Khed)",
+      "gu": "હમીરગઢ(ખેડ)",
+      "key": "sabarkantha-himatnagar-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Khed",
+      "gu": "ખેડ",
+      "key": "sabarkantha-himatnagar-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Vasana (Chandrani)",
+      "gu": "વાસણા(ચાંદરણી)",
+      "key": "sabarkantha-himatnagar-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Kadodri",
+      "gu": "કડોદરી",
+      "key": "sabarkantha-himatnagar-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Motipura (Chandrani)",
+      "gu": "મોતીપુરા(ચાંદરણી)",
+      "key": "sabarkantha-himatnagar-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Chandrani",
+      "gu": "ચાંદરણી",
+      "key": "sabarkantha-himatnagar-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Himatpur",
+      "gu": "હીમતપુર",
+      "key": "sabarkantha-himatnagar-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Champlana",
+      "gu": "ચાંપલાનાર",
+      "key": "sabarkantha-himatnagar-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Mordungra",
+      "gu": "મોરડુંગરા",
+      "key": "sabarkantha-himatnagar-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Ambawada",
+      "gu": "અંબાવાડા",
+      "key": "sabarkantha-himatnagar-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Raisinghpura",
+      "gu": "રાઈસિંગપુરા",
+      "key": "sabarkantha-himatnagar-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Jambudi",
+      "gu": "જાંબુડી",
+      "key": "sabarkantha-himatnagar-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Rampur (Gorwada)",
+      "gu": "રામપુર(ગોરવાડા)",
+      "key": "sabarkantha-himatnagar-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Kanghiyol",
+      "gu": "કાંણીથોલ",
+      "key": "sabarkantha-himatnagar-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Kesharpura",
+      "gu": "કેશરપુરા",
+      "key": "sabarkantha-himatnagar-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Dhabal",
+      "gu": "ઢબાલ",
+      "key": "sabarkantha-himatnagar-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Tandol",
+      "gu": "તાંદોલ",
+      "key": "sabarkantha-himatnagar-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Jamla",
+      "gu": "જામલા",
+      "key": "sabarkantha-himatnagar-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Lolasan",
+      "gu": "લોલાસણ",
+      "key": "sabarkantha-himatnagar-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Vaktapur",
+      "gu": "વક્તાપુર",
+      "key": "sabarkantha-himatnagar-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Kanai",
+      "gu": "કનાઈ",
+      "key": "sabarkantha-himatnagar-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Kanada",
+      "gu": "કાનડા",
+      "key": "sabarkantha-himatnagar-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Munpur (Rangpur)",
+      "gu": "મુનપુર (રંગપુર)",
+      "key": "sabarkantha-himatnagar-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Kadoli",
+      "gu": "કડોલી",
+      "key": "sabarkantha-himatnagar-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Mahadevpura (Lolasan)",
+      "gu": "મહાદેવપુરા(લોલાસન)",
+      "key": "sabarkantha-himatnagar-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Jorapur",
+      "gu": "જોરાપુર",
+      "key": "sabarkantha-himatnagar-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Khedawada",
+      "gu": "ખેડાવાડા",
+      "key": "sabarkantha-himatnagar-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Ilol",
+      "gu": "ઈલોલ",
+      "key": "sabarkantha-himatnagar-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Virpur",
+      "gu": "વીરપુર",
+      "key": "sabarkantha-himatnagar-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Hansalpur",
+      "gu": "હાંસલપુર",
+      "key": "sabarkantha-himatnagar-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Rajpur (Nava)",
+      "gu": "રાજપુર (નવા)",
+      "key": "sabarkantha-himatnagar-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Dhorwada",
+      "gu": "ધોરવાડા",
+      "key": "sabarkantha-himatnagar-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Nani Demai",
+      "gu": "નાની ડેમાઈ",
+      "key": "sabarkantha-himatnagar-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Kenpur",
+      "gu": "કેનપુર",
+      "key": "sabarkantha-himatnagar-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Pratappura",
+      "gu": "પ્રતાપપુરા",
+      "key": "sabarkantha-himatnagar-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Surpur (Hamirgadh)",
+      "gu": "સુરપુર (હમીરગઢ)",
+      "key": "sabarkantha-himatnagar-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Kump",
+      "gu": "કુંપ",
+      "key": "sabarkantha-himatnagar-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Vasani",
+      "gu": "વાસણી",
+      "key": "sabarkantha-himatnagar-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Lalpur (Wavdi)",
+      "gu": "લાલપુર (વાવડી)",
+      "key": "sabarkantha-himatnagar-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Wavdi",
+      "gu": "વાવડી",
+      "key": "sabarkantha-himatnagar-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Surajpura",
+      "gu": "સુરજપુરા",
+      "key": "sabarkantha-himatnagar-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Manpur (Bankhor)",
+      "gu": "માનપુર (બાંખોર)",
+      "key": "sabarkantha-himatnagar-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Bankhor",
+      "gu": "બાંખોર",
+      "key": "sabarkantha-himatnagar-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Huj",
+      "gu": "હુજ",
+      "key": "sabarkantha-himatnagar-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Raygadh",
+      "gu": "રાયગઢ",
+      "key": "sabarkantha-himatnagar-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Jawangadh",
+      "gu": "જવાનગઢ",
+      "key": "sabarkantha-himatnagar-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Nawalpur (Bhatoda)",
+      "gu": "નવલપુર (ભાટોડા)",
+      "key": "sabarkantha-himatnagar-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Mathasuliya",
+      "gu": "માથાસુલીથા",
+      "key": "sabarkantha-himatnagar-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Sarwana",
+      "gu": "સરવણા",
+      "key": "sabarkantha-himatnagar-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Vantda",
+      "gu": "વાંટડા",
+      "key": "sabarkantha-himatnagar-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Hamirgadh (Vantda)",
+      "gu": "હમીરગઢ (વાંટડા)",
+      "key": "sabarkantha-himatnagar-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Virawada",
+      "gu": "વિરાવાડા",
+      "key": "sabarkantha-himatnagar-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Berna",
+      "gu": "બેરણા",
+      "key": "sabarkantha-himatnagar-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Moti Demai",
+      "gu": "મોટી ડેમાઈ",
+      "key": "sabarkantha-himatnagar-073"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Amrapur",
+      "gu": "અમરાપુર",
+      "key": "sabarkantha-himatnagar-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Nava",
+      "gu": "નવા",
+      "key": "sabarkantha-himatnagar-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Ghandha",
+      "gu": "ઘાણઘા",
+      "key": "sabarkantha-himatnagar-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Sawgadh",
+      "gu": "સવગઢ",
+      "key": "sabarkantha-himatnagar-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Lalpur (Sawgadh)",
+      "gu": "લાલપુર (સવગઢ)",
+      "key": "sabarkantha-himatnagar-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Maherpura",
+      "gu": "મહેરપુરા",
+      "key": "sabarkantha-himatnagar-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Dejrota",
+      "gu": "દેજરોટા",
+      "key": "sabarkantha-himatnagar-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Parbda",
+      "gu": "પરબડા",
+      "key": "sabarkantha-himatnagar-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Balwantpura",
+      "gu": "બલવંતપુરા",
+      "key": "sabarkantha-himatnagar-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Kankrol",
+      "gu": "કાંકરોલ",
+      "key": "sabarkantha-himatnagar-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Gamdi",
+      "gu": "ગામડી",
+      "key": "sabarkantha-himatnagar-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Vamoj",
+      "gu": "વામોજ",
+      "key": "sabarkantha-himatnagar-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Karnpur",
+      "gu": "કરનપુર",
+      "key": "sabarkantha-himatnagar-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Gambhoi",
+      "gu": "ગાંભોઈ",
+      "key": "sabarkantha-himatnagar-088"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Rajpur (Gambhoi)",
+      "gu": "રાજપુર (ગાંભોઈ)",
+      "key": "sabarkantha-himatnagar-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Mahadevpura (Sadha)",
+      "gu": "મહાદેવપુરા (સઢા)",
+      "key": "sabarkantha-himatnagar-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Sadha",
+      "gu": "સઢા",
+      "key": "sabarkantha-himatnagar-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Vagdi",
+      "gu": "વગડી",
+      "key": "sabarkantha-himatnagar-093"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Jawanpur",
+      "gu": "જવાનપુર",
+      "key": "sabarkantha-himatnagar-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Bilpan",
+      "gu": "બીલપન",
+      "key": "sabarkantha-himatnagar-096"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Adpodra",
+      "gu": "અડપોદરા",
+      "key": "sabarkantha-himatnagar-097"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Nadri",
+      "gu": "નાદરી",
+      "key": "sabarkantha-himatnagar-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Rupal",
+      "gu": "રૂપાલ",
+      "key": "sabarkantha-himatnagar-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Bhavpur",
+      "gu": "ભાવપુર",
+      "key": "sabarkantha-himatnagar-100"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Manorpur",
+      "gu": "મનોરપુર",
+      "key": "sabarkantha-himatnagar-102"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Agiyol",
+      "gu": "આગીથોલ",
+      "key": "sabarkantha-himatnagar-103"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Thumra",
+      "gu": "ઠુમરા",
+      "key": "sabarkantha-himatnagar-104"
+    },
+    {
+      "sr": "105",
+      "code": "105",
+      "en": "Hadiyol",
+      "gu": "હડીથોલ",
+      "key": "sabarkantha-himatnagar-105"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Motipura",
+      "gu": "મોતીપુરા",
+      "key": "sabarkantha-himatnagar-106"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Katwad",
+      "gu": "કાટવાડ",
+      "key": "sabarkantha-himatnagar-107"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Hapa",
+      "gu": "હાપા",
+      "key": "sabarkantha-himatnagar-108"
+    },
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Nawalpur",
+      "gu": "નવલપુર",
+      "key": "sabarkantha-himatnagar-110"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Derol",
+      "gu": "દેરોલ",
+      "key": "sabarkantha-himatnagar-111"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Nawanagar",
+      "gu": "નવાનગર",
+      "key": "sabarkantha-himatnagar-112"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Saroli",
+      "gu": "સરોલી",
+      "key": "sabarkantha-himatnagar-113"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Saybapur",
+      "gu": "સાયબાપુર",
+      "key": "sabarkantha-himatnagar-114"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Mahadevpura (Kudol)",
+      "gu": "મહાદેવપુરા (કુડોલ)",
+      "key": "sabarkantha-himatnagar-115"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Kudol",
+      "gu": "કુડોલ",
+      "key": "sabarkantha-himatnagar-116"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Tajpuri",
+      "gu": "તાજપુરી",
+      "key": "sabarkantha-himatnagar-117"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Nadripethapur",
+      "gu": "નાદરીપેથાપુર",
+      "key": "sabarkantha-himatnagar-118"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Jitod",
+      "gu": "જીતોડ",
+      "key": "sabarkantha-himatnagar-119"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Boriyakhurad",
+      "gu": "બોરીયાખુરાદ",
+      "key": "sabarkantha-himatnagar-120"
+    },
+    {
+      "sr": "121",
+      "code": "121",
+      "en": "Piplodi",
+      "gu": "પીપલોદી",
+      "key": "sabarkantha-himatnagar-121"
+    },
+    {
+      "sr": "122",
+      "code": "122",
+      "en": "Hajipur",
+      "gu": "હાજીપુર",
+      "key": "sabarkantha-himatnagar-122"
+    },
+    {
+      "sr": "123",
+      "code": "123",
+      "en": "Gadhoda",
+      "gu": "ગઢોડા",
+      "key": "sabarkantha-himatnagar-123"
+    },
+    {
+      "sr": "124",
+      "code": "124",
+      "en": "Akodra",
+      "gu": "આકોદરા",
+      "key": "sabarkantha-himatnagar-124"
+    },
+    {
+      "sr": "125",
+      "code": "125",
+      "en": "Pural",
+      "gu": "પુરાલ",
+      "key": "sabarkantha-himatnagar-125"
+    },
+    {
+      "sr": "126",
+      "code": "126",
+      "en": "Desasan",
+      "gu": "દેસાસણ",
+      "key": "sabarkantha-himatnagar-126"
+    },
+    {
+      "sr": "127",
+      "code": "127",
+      "en": "Sakrodiya",
+      "gu": "સાકરોડીથા",
+      "key": "sabarkantha-himatnagar-127"
+    },
+    {
+      "sr": "128",
+      "code": "128",
+      "en": "Nikoda",
+      "gu": "નીકોડા",
+      "key": "sabarkantha-himatnagar-128"
+    },
+    {
+      "sr": "129",
+      "code": "129",
+      "en": "Bawsar",
+      "gu": "બાવસર",
+      "key": "sabarkantha-himatnagar-129"
+    },
+    {
+      "sr": "130",
+      "code": "130",
+      "en": "Vajapur",
+      "gu": "વજાપુર",
+      "key": "sabarkantha-himatnagar-130"
+    },
+    {
+      "sr": "131",
+      "code": "131",
+      "en": "Hathrol",
+      "gu": "હાથરોલ",
+      "key": "sabarkantha-himatnagar-131"
+    },
+    {
+      "sr": "132",
+      "code": "132",
+      "en": "Pipliya",
+      "gu": "પીપલીથા",
+      "key": "sabarkantha-himatnagar-132"
+    },
+    {
+      "sr": "133",
+      "code": "133",
+      "en": "Rampur (Rupal)",
+      "gu": "રામપુર(રૂપાલ)",
+      "key": "sabarkantha-himatnagar-133"
+    },
+    {
+      "sr": "134",
+      "code": "134",
+      "en": "Pethmala",
+      "gu": "પેઢમાલા",
+      "key": "sabarkantha-himatnagar-134"
+    },
+    {
+      "sr": "135",
+      "code": "135",
+      "en": "Mali",
+      "gu": "માલી",
+      "key": "sabarkantha-himatnagar-135"
+    },
+    {
+      "sr": "136",
+      "code": "136",
+      "en": "Adapur",
+      "gu": "અદાપુર",
+      "key": "sabarkantha-himatnagar-136"
+    },
+    {
+      "sr": "137",
+      "code": "137",
+      "en": "Himatnagar",
+      "gu": "હિંમતનગર",
+      "key": "sabarkantha-himatnagar-137"
+    },
+    {
+      "sr": "140",
+      "code": "140",
+      "en": "Dhanpura",
+      "gu": "ધનપુરા",
+      "key": "sabarkantha-himatnagar-140"
+    },
+    {
+      "sr": "141",
+      "code": "141",
+      "en": "Polajpur",
+      "gu": "પોલાજપુર",
+      "key": "sabarkantha-himatnagar-141"
+    },
+    {
+      "sr": "142",
+      "code": "142",
+      "en": "Vejarap No Math",
+      "gu": "વેજરપ નો મઠ",
+      "key": "sabarkantha-himatnagar-142"
+    },
+    {
+      "sr": "143",
+      "code": "143",
+      "en": "Balochpur",
+      "gu": "બલોચપુર",
+      "key": "sabarkantha-himatnagar-143"
+    },
+    {
+      "sr": "144",
+      "code": "144",
+      "en": "Pipodar",
+      "gu": "પિપોદર",
+      "key": "sabarkantha-himatnagar-144"
+    },
+    {
+      "sr": "145",
+      "code": "145",
+      "en": "Thundhar",
+      "gu": "ઠુંઠર",
+      "key": "sabarkantha-himatnagar-145"
+    },
+    {
+      "sr": "146",
+      "code": "146",
+      "en": "Bamna",
+      "gu": "બામણા",
+      "key": "sabarkantha-himatnagar-146"
+    },
+    {
+      "sr": "147",
+      "code": "147",
+      "en": "Shangal",
+      "gu": "શણગાલ",
+      "key": "sabarkantha-himatnagar-147"
+    },
+    {
+      "sr": "148",
+      "code": "148",
+      "en": "Mankdi",
+      "gu": "માંકડી",
+      "key": "sabarkantha-himatnagar-148"
+    },
+    {
+      "sr": "149",
+      "code": "149",
+      "en": "Sidoli",
+      "gu": "સીદોલી",
+      "key": "sabarkantha-himatnagar-149"
+    },
+    {
+      "sr": "150",
+      "code": "150",
+      "en": "Punsan",
+      "gu": "પુનાસણ",
+      "key": "sabarkantha-himatnagar-150"
+    },
+    {
+      "sr": "151",
+      "code": "151",
+      "en": "Dhuleta (Ba)",
+      "gu": "ધુલેટા(બા)",
+      "key": "sabarkantha-himatnagar-151"
+    },
+    {
+      "sr": "152",
+      "code": "152",
+      "en": "Vantdi",
+      "gu": "વાંટડી",
+      "key": "sabarkantha-himatnagar-152"
+    },
+    {
+      "sr": "153",
+      "code": "153",
+      "en": "Rajendranagar",
+      "gu": "રાજેન્દ્રનગર",
+      "key": "sabarkantha-himatnagar-153"
+    },
+    {
+      "sr": "154",
+      "code": "154",
+      "en": "Nani Bebar",
+      "gu": "નાની બેબાર",
+      "key": "sabarkantha-himatnagar-154"
+    },
+    {
+      "sr": "155",
+      "code": "155",
+      "en": "Khapreta",
+      "gu": "ખાપરેટા",
+      "key": "sabarkantha-himatnagar-155"
+    },
+    {
+      "sr": "156",
+      "code": "156",
+      "en": "Nankhi",
+      "gu": "નાંખી",
+      "key": "sabarkantha-himatnagar-156"
+    },
+    {
+      "sr": "157",
+      "code": "157",
+      "en": "Naroda",
+      "gu": "નરોડા",
+      "key": "sabarkantha-himatnagar-157"
+    },
+    {
+      "sr": "158",
+      "code": "158",
+      "en": "Medi Timba",
+      "gu": "મેડી ટીંબા",
+      "key": "sabarkantha-himatnagar-158"
+    },
+    {
+      "sr": "159",
+      "code": "159",
+      "en": "Fatepur",
+      "gu": "ફતેપુર",
+      "key": "sabarkantha-himatnagar-159"
+    },
+    {
+      "sr": "160",
+      "code": "160",
+      "en": "Hathrol-2",
+      "gu": "હાથરોલ",
+      "key": "sabarkantha-himatnagar-160"
+    },
+    {
+      "sr": "161",
+      "code": "161",
+      "en": "Takhatgadh",
+      "gu": "તખતગઢ",
+      "key": "sabarkantha-himatnagar-161"
+    },
+    {
+      "sr": "162",
+      "code": "162",
+      "en": "Dalpur",
+      "gu": "દલપુર",
+      "key": "sabarkantha-himatnagar-162"
+    }
+  ]
+}

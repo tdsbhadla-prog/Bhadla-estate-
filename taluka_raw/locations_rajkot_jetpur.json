@@ -1,0 +1,351 @@
+{
+  "id": "jetpur",
+  "district": {
+    "en": "Rajkot",
+    "gu": "રાજકોટ"
+  },
+  "taluka": {
+    "id": "jetpur",
+    "en": "Jetpur",
+    "gu": "જેતપુર"
+  },
+  "count": 48,
+  "villages": [
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Akala",
+      "gu": "અકાળા",
+      "key": "rajkot-jetpur-041"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Amarnagar",
+      "gu": "અમરનગર",
+      "key": "rajkot-jetpur-025"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Amrapar",
+      "gu": "અમરાપર",
+      "key": "rajkot-jetpur-036"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Arab Timbdi",
+      "gu": "આરબ ટીંબડી",
+      "key": "rajkot-jetpur-042"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Umrali",
+      "gu": "ઉમરાળી",
+      "key": "rajkot-jetpur-001"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Kerali",
+      "gu": "કેરાળી",
+      "key": "rajkot-jetpur-011"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Kagvad",
+      "gu": "કાગવડ",
+      "key": "rajkot-jetpur-014"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Khajuri Gundala",
+      "gu": "ખજુરી ગુંદાળા",
+      "key": "rajkot-jetpur-026"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Kharchiya",
+      "gu": "ખારચીયા",
+      "key": "rajkot-jetpur-044"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Khirsara",
+      "gu": "ખીરસરા",
+      "key": "rajkot-jetpur-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Chanparajpur",
+      "gu": "ચાંપરાજપુર",
+      "key": "rajkot-jetpur-028"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Charan Samadhiyala",
+      "gu": "ચારણ સમઢીયાળા",
+      "key": "rajkot-jetpur-035"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Charaniya",
+      "gu": "ચારણીયા",
+      "key": "rajkot-jetpur-034"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Jetalsar Gam",
+      "gu": "જેતલસર ગામ",
+      "key": "rajkot-jetpur-049"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Jetalsar Junction",
+      "gu": "જેતલસર જંકશન",
+      "key": "rajkot-jetpur-048"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Juni Sankli",
+      "gu": "જુની સાંકળી",
+      "key": "rajkot-jetpur-030"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Jetpur",
+      "gu": "જેપુર",
+      "key": "rajkot-jetpur-005"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Jambudi",
+      "gu": "જાંબુડી",
+      "key": "rajkot-jetpur-008"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Dedarva",
+      "gu": "ડેડરવા",
+      "key": "rajkot-jetpur-038"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Thana Galol",
+      "gu": "થાણા ગાલોલ",
+      "key": "rajkot-jetpur-032"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Thorala",
+      "gu": "થોરાળા",
+      "key": "rajkot-jetpur-007"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Derdi",
+      "gu": "દેરડી",
+      "key": "rajkot-jetpur-022"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Devki Galol",
+      "gu": "દેવકી ગાલોલ",
+      "key": "rajkot-jetpur-047"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Navi Sankli",
+      "gu": "નવી સાંકળી",
+      "key": "rajkot-jetpur-039"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Pedhla",
+      "gu": "પેઢલા",
+      "key": "rajkot-jetpur-020"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Premgadh",
+      "gu": "પ્રેમગઢ",
+      "key": "rajkot-jetpur-009"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Panchpipla",
+      "gu": "પાંચપીપળા",
+      "key": "rajkot-jetpur-017"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Pithdiya",
+      "gu": "પીઠડીયા",
+      "key": "rajkot-jetpur-015"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Piplava",
+      "gu": "પીપળવા",
+      "key": "rajkot-jetpur-040"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Bava Pipliya",
+      "gu": "બાવા પીપળીયા",
+      "key": "rajkot-jetpur-043"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Bordi Samadhiyala",
+      "gu": "બોરડી સમઢીયાળા",
+      "key": "rajkot-jetpur-031"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Bheda Pipliya",
+      "gu": "ભેડા પીપળીયા",
+      "key": "rajkot-jetpur-045"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Mandlikpur",
+      "gu": "મંડલીકપુર",
+      "key": "rajkot-jetpur-029"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Mevasa",
+      "gu": "મેવાસા",
+      "key": "rajkot-jetpur-004"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Mota Gundala",
+      "gu": "મોટા ગુંદાળા",
+      "key": "rajkot-jetpur-019"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Monpar",
+      "gu": "મોણપર",
+      "key": "rajkot-jetpur-023"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Rupavati",
+      "gu": "રૂપાવટી",
+      "key": "rajkot-jetpur-037"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Rabarika",
+      "gu": "રબારીકા",
+      "key": "rajkot-jetpur-012"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Reshamdi Galol",
+      "gu": "રેશમડી ગાલોલ",
+      "key": "rajkot-jetpur-046"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Lunagadh",
+      "gu": "લુણાગરા",
+      "key": "rajkot-jetpur-010"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Lunagari",
+      "gu": "લુણાગરી",
+      "key": "rajkot-jetpur-018"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Vadasda",
+      "gu": "વાડાસડા",
+      "key": "rajkot-jetpur-024"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Vala Dungra",
+      "gu": "વાલાડુંગરા",
+      "key": "rajkot-jetpur-002"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Virpur",
+      "gu": "વીરપુર",
+      "key": "rajkot-jetpur-006"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Station Vavdi",
+      "gu": "સ્ટેશન વાવડી",
+      "key": "rajkot-jetpur-033"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Sardharpur",
+      "gu": "સરધારપુર",
+      "key": "rajkot-jetpur-016"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Seluka",
+      "gu": "સેલુકા",
+      "key": "rajkot-jetpur-013"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Haripar",
+      "gu": "હરીપર",
+      "key": "rajkot-jetpur-003"
+    }
+  ]
+}

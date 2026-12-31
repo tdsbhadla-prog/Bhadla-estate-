@@ -1,0 +1,463 @@
+{
+  "id": "dhrangadhra",
+  "district": {
+    "en": "Surendranagar",
+    "gu": "સુરેન્દ્રનગર"
+  },
+  "taluka": {
+    "id": "dhrangadhra",
+    "en": "Dhrangadhra",
+    "gu": "ધ્રાંગધ્રા"
+  },
+  "count": 64,
+  "villages": [
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Isadra",
+      "gu": "ઈસદ્રા",
+      "key": "surendranagar-dhrangadhra-023"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Ejar",
+      "gu": "એજાર",
+      "key": "surendranagar-dhrangadhra-065"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Kankavati",
+      "gu": "કંકાવટી",
+      "key": "surendranagar-dhrangadhra-019"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Kuda",
+      "gu": "કુડા",
+      "key": "surendranagar-dhrangadhra-002"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Konth",
+      "gu": "કોંઢ",
+      "key": "surendranagar-dhrangadhra-044"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Koparni",
+      "gu": "કોપરણી",
+      "key": "surendranagar-dhrangadhra-001"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Khambhda",
+      "gu": "ખાંભડા",
+      "key": "surendranagar-dhrangadhra-054"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Gujarvadi",
+      "gu": "ગુજરવદી",
+      "key": "surendranagar-dhrangadhra-056"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Ganjela",
+      "gu": "ગંજેળા",
+      "key": "surendranagar-dhrangadhra-062"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Gajanvav",
+      "gu": "ગાજણવાવ",
+      "key": "surendranagar-dhrangadhra-049"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Gala",
+      "gu": "ગાળા",
+      "key": "surendranagar-dhrangadhra-027"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Gopalgadh",
+      "gu": "ગોપાલગઢ",
+      "key": "surendranagar-dhrangadhra-017"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Dhrangadhra",
+      "gu": "ધ્રાંગધ્રા",
+      "key": "surendranagar-dhrangadhra-064"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Chuli",
+      "gu": "ચુલી",
+      "key": "surendranagar-dhrangadhra-041"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Jegadva",
+      "gu": "જેગડવા",
+      "key": "surendranagar-dhrangadhra-036"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Juna Ghanshyamgadh",
+      "gu": "જુના ઘનશ્યામગઢ",
+      "key": "surendranagar-dhrangadhra-021"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Jesda",
+      "gu": "જેસડા",
+      "key": "surendranagar-dhrangadhra-005"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Jasmatpur",
+      "gu": "જસમતપુર",
+      "key": "surendranagar-dhrangadhra-015"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Jasapar",
+      "gu": "જસાપર",
+      "key": "surendranagar-dhrangadhra-038"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Jiva",
+      "gu": "જીવા",
+      "key": "surendranagar-dhrangadhra-042"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Dumana",
+      "gu": "ડુમાણા",
+      "key": "surendranagar-dhrangadhra-063"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Thala",
+      "gu": "થળા",
+      "key": "surendranagar-dhrangadhra-008"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Dudapur",
+      "gu": "દુદાપુર",
+      "key": "surendranagar-dhrangadhra-029"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Devcharadi",
+      "gu": "દેવચરાડી",
+      "key": "surendranagar-dhrangadhra-057"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Dhumath",
+      "gu": "ધુમઠ",
+      "key": "surendranagar-dhrangadhra-010"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Dholi",
+      "gu": "ધોળી",
+      "key": "surendranagar-dhrangadhra-052"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Narali",
+      "gu": "નરાલી",
+      "key": "surendranagar-dhrangadhra-004"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Navalgadh",
+      "gu": "નવલગઢ",
+      "key": "surendranagar-dhrangadhra-053"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Nariyana",
+      "gu": "નારીયાણા",
+      "key": "surendranagar-dhrangadhra-048"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Nimaknagar",
+      "gu": "નીમકનગર",
+      "key": "surendranagar-dhrangadhra-003"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Pratappur",
+      "gu": "પ્રતાપપુર",
+      "key": "surendranagar-dhrangadhra-061"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Prathugadh",
+      "gu": "પ્રથુગઢ",
+      "key": "surendranagar-dhrangadhra-055"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Pipla",
+      "gu": "પીપળા",
+      "key": "surendranagar-dhrangadhra-018"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Bhaisabgadh",
+      "gu": "ભાઈસાબગઢ",
+      "key": "surendranagar-dhrangadhra-020"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Bavli",
+      "gu": "બાવળી",
+      "key": "surendranagar-dhrangadhra-039"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Bheda",
+      "gu": "ભેચડા",
+      "key": "surendranagar-dhrangadhra-050"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Bharada",
+      "gu": "ભરાડા",
+      "key": "surendranagar-dhrangadhra-060"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Bharad",
+      "gu": "ભારદ",
+      "key": "surendranagar-dhrangadhra-011"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Methan",
+      "gu": "મેથાણ",
+      "key": "surendranagar-dhrangadhra-033"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Manpur",
+      "gu": "માનપુર",
+      "key": "surendranagar-dhrangadhra-030"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Malvan",
+      "gu": "માલવણ",
+      "key": "surendranagar-dhrangadhra-007"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Mota Ankevaliya",
+      "gu": "મોટા અંકેવાળીયા",
+      "key": "surendranagar-dhrangadhra-051"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Ratanpar",
+      "gu": "રતનપર",
+      "key": "surendranagar-dhrangadhra-043"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Rajgadh",
+      "gu": "રાજગઢ",
+      "key": "surendranagar-dhrangadhra-025"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Rajcharadi",
+      "gu": "રાજચરાડી",
+      "key": "surendranagar-dhrangadhra-034"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Rajpar",
+      "gu": "રાજપર",
+      "key": "surendranagar-dhrangadhra-022"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Rajsitapur",
+      "gu": "રાજસીતાપુર",
+      "key": "surendranagar-dhrangadhra-058"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Ramgadh",
+      "gu": "રામગઢ",
+      "key": "surendranagar-dhrangadhra-035"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Rampara",
+      "gu": "રામપરા",
+      "key": "surendranagar-dhrangadhra-045"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Raygadh",
+      "gu": "રાયગઢ",
+      "key": "surendranagar-dhrangadhra-047"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Ravaliyavadar",
+      "gu": "રાવળીયાવદર",
+      "key": "surendranagar-dhrangadhra-046"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Vrajpar",
+      "gu": "વ્રજપર",
+      "key": "surendranagar-dhrangadhra-037"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Vasadva",
+      "gu": "વસાડવા",
+      "key": "surendranagar-dhrangadhra-028"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Vaghgadh",
+      "gu": "વાઘગઢ",
+      "key": "surendranagar-dhrangadhra-016"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Vavdi",
+      "gu": "વાવડી",
+      "key": "surendranagar-dhrangadhra-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Virendragadh",
+      "gu": "વિરેન્દ્રગઢ",
+      "key": "surendranagar-dhrangadhra-013"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Sajjanpur",
+      "gu": "સજ્જનપુર",
+      "key": "surendranagar-dhrangadhra-006"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Satapar",
+      "gu": "સતાપર",
+      "key": "surendranagar-dhrangadhra-014"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Sarval",
+      "gu": "સરવાળ",
+      "key": "surendranagar-dhrangadhra-031"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Sultanpur",
+      "gu": "સુલતાનપુર",
+      "key": "surendranagar-dhrangadhra-009"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Sokhada",
+      "gu": "સોખડા",
+      "key": "surendranagar-dhrangadhra-032"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Soldi",
+      "gu": "સોલડી",
+      "key": "surendranagar-dhrangadhra-040"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Hariper",
+      "gu": "હરીપર",
+      "key": "surendranagar-dhrangadhra-024"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Hampar",
+      "gu": "હામપર",
+      "key": "surendranagar-dhrangadhra-059"
+    }
+  ]
+}

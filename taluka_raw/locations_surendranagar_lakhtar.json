@@ -1,0 +1,316 @@
+{
+  "id": "lakhtar",
+  "district": {
+    "en": "Surendranagar",
+    "gu": "સુરેન્દ્રનગર"
+  },
+  "taluka": {
+    "id": "lakhtar",
+    "en": "Lakhtar",
+    "gu": "લખતર"
+  },
+  "count": 43,
+  "villages": [
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Aniyali",
+      "gu": "અણીયાળી",
+      "key": "surendranagar-lakhtar-037"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Adalsar",
+      "gu": "આદલસર",
+      "key": "surendranagar-lakhtar-023"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Ingrodi",
+      "gu": "ઈંગરોડી",
+      "key": "surendranagar-lakhtar-005"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Olak",
+      "gu": "ઓળક",
+      "key": "surendranagar-lakhtar-015"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Kadu",
+      "gu": "કડુ",
+      "key": "surendranagar-lakhtar-024"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Kalyanpura",
+      "gu": "કલ્યાણપરા",
+      "key": "surendranagar-lakhtar-012"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Kalam",
+      "gu": "કળમ",
+      "key": "surendranagar-lakhtar-025"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Kesariya",
+      "gu": "કેસરીયા",
+      "key": "surendranagar-lakhtar-018"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Karela",
+      "gu": "કારેલા",
+      "key": "surendranagar-lakhtar-006"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Gangad",
+      "gu": "ગાંગડ",
+      "key": "surendranagar-lakhtar-013"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Ghanad",
+      "gu": "ઘણાદ",
+      "key": "surendranagar-lakhtar-021"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Chharad",
+      "gu": "છારદ",
+      "key": "surendranagar-lakhtar-014"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Jyotipura",
+      "gu": "જ્યોતિપરા",
+      "key": "surendranagar-lakhtar-008"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Jhamar",
+      "gu": "ઝમર",
+      "key": "surendranagar-lakhtar-034"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Dervala",
+      "gu": "ડેરવાળા",
+      "key": "surendranagar-lakhtar-026"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Dhanki",
+      "gu": "ઢાંકી",
+      "key": "surendranagar-lakhtar-016"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Tanmaniya",
+      "gu": "તનમનીયા",
+      "key": "surendranagar-lakhtar-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Talvani",
+      "gu": "તલવણી",
+      "key": "surendranagar-lakhtar-032"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Talsana",
+      "gu": "તલસાણા",
+      "key": "surendranagar-lakhtar-039"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Tavi",
+      "gu": "તાવી",
+      "key": "surendranagar-lakhtar-042"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Devaliya",
+      "gu": "દેવળીયા",
+      "key": "surendranagar-lakhtar-040"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Nana Ankevaliya",
+      "gu": "નાના અંકેવાળીયા",
+      "key": "surendranagar-lakhtar-002"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Pethda",
+      "gu": "પેઢડા",
+      "key": "surendranagar-lakhtar-001"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Bajrangpura",
+      "gu": "બજરંગપુરા",
+      "key": "surendranagar-lakhtar-033"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Babajipura",
+      "gu": "બાબાજીપરા",
+      "key": "surendranagar-lakhtar-010"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Bhadwana",
+      "gu": "ભડવાણા",
+      "key": "surendranagar-lakhtar-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Bhathariya",
+      "gu": "ભાથરીયા",
+      "key": "surendranagar-lakhtar-036"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Bhalala",
+      "gu": "ભાલાળા",
+      "key": "surendranagar-lakhtar-030"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Bhaskarpura",
+      "gu": "ભાસ્કરપરા",
+      "key": "surendranagar-lakhtar-007"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Malika",
+      "gu": "માલીકા",
+      "key": "surendranagar-lakhtar-027"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Modhvana",
+      "gu": "મોઢવાણા",
+      "key": "surendranagar-lakhtar-003"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Lakhtar",
+      "gu": "લખતર",
+      "key": "surendranagar-lakhtar-043"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Larkhdiya",
+      "gu": "લરખડીયા",
+      "key": "surendranagar-lakhtar-019"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Lilapur",
+      "gu": "લીલાપુર",
+      "key": "surendranagar-lakhtar-017"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Vadekhan",
+      "gu": "વડેખણ",
+      "key": "surendranagar-lakhtar-038"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Vadla",
+      "gu": "વડલા",
+      "key": "surendranagar-lakhtar-028"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Vana",
+      "gu": "વણા",
+      "key": "surendranagar-lakhtar-022"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Varsani",
+      "gu": "વરસાણી",
+      "key": "surendranagar-lakhtar-041"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Vithalgadh",
+      "gu": "વિઠલગઢ",
+      "key": "surendranagar-lakhtar-009"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Vithlapura",
+      "gu": "વિઠલાપરા",
+      "key": "surendranagar-lakhtar-011"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Sadad",
+      "gu": "સદાદ",
+      "key": "surendranagar-lakhtar-020"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Savdana",
+      "gu": "સવલાણા",
+      "key": "surendranagar-lakhtar-004"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Sakar",
+      "gu": "સાકર",
+      "key": "surendranagar-lakhtar-029"
+    }
+  ]
+}

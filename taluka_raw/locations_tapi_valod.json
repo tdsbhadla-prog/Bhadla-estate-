@@ -1,0 +1,295 @@
+{
+  "id": "valod",
+  "district": {
+    "en": "Tapi",
+    "gu": "તાપી"
+  },
+  "taluka": {
+    "id": "valod",
+    "en": "Valod",
+    "gu": "વાલોડ"
+  },
+  "count": 40,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Bedkuwa",
+      "gu": "બેડકુવા",
+      "key": "tapi-valod-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Dhamodla",
+      "gu": "ધામોદલા",
+      "key": "tapi-valod-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Kalamkui",
+      "gu": "કલમકુઈ",
+      "key": "tapi-valod-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Kaher",
+      "gu": "કહેર",
+      "key": "tapi-valod-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Beldha",
+      "gu": "બેલ્ધા",
+      "key": "tapi-valod-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Syadla",
+      "gu": "સ્યાદલા",
+      "key": "tapi-valod-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Titwa",
+      "gu": "તીતવા",
+      "key": "tapi-valod-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Kamalchhod",
+      "gu": "કમાલછોડ",
+      "key": "tapi-valod-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Tokarwa",
+      "gu": "ટોકરવા",
+      "key": "tapi-valod-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Khambhla",
+      "gu": "ખાંભલા",
+      "key": "tapi-valod-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Shiker",
+      "gu": "શિકેર",
+      "key": "tapi-valod-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Nansad",
+      "gu": "નનસાડ",
+      "key": "tapi-valod-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Inma",
+      "gu": "ઈનમા",
+      "key": "tapi-valod-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Butwada",
+      "gu": "બુટવાડા",
+      "key": "tapi-valod-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Degama",
+      "gu": "દેગામા",
+      "key": "tapi-valod-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Ambach",
+      "gu": "અંબાય",
+      "key": "tapi-valod-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Vedchhi",
+      "gu": "વેડછી",
+      "key": "tapi-valod-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Valod",
+      "gu": "વાલોડ",
+      "key": "tapi-valod-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Bahej",
+      "gu": "બહેજ",
+      "key": "tapi-valod-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Shahpor",
+      "gu": "શાહપોર",
+      "key": "tapi-valod-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Delwada",
+      "gu": "દેલવાડા",
+      "key": "tapi-valod-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Mordevi",
+      "gu": "મોરદેવી",
+      "key": "tapi-valod-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Kumbhiya",
+      "gu": "કુંભીયા",
+      "key": "tapi-valod-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Kosambiya",
+      "gu": "કોસંબીયા",
+      "key": "tapi-valod-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Nalodha",
+      "gu": "નાલોઢા",
+      "key": "tapi-valod-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Golnan",
+      "gu": "ગોલણ",
+      "key": "tapi-valod-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Ranveri",
+      "gu": "રાનવેરી",
+      "key": "tapi-valod-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Bhimpor",
+      "gu": "ભીમપોર",
+      "key": "tapi-valod-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Dumkhal",
+      "gu": "ડુમખલ",
+      "key": "tapi-valod-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Kanjod",
+      "gu": "કણજોડ",
+      "key": "tapi-valod-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Adhapor",
+      "gu": "અધાપોર",
+      "key": "tapi-valod-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Jamniya",
+      "gu": "જામણીયા",
+      "key": "tapi-valod-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Algat",
+      "gu": "અલગટ",
+      "key": "tapi-valod-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Hathuka",
+      "gu": "હથુકા",
+      "key": "tapi-valod-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Godadha",
+      "gu": "ગોડધા",
+      "key": "tapi-valod-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Dadariya",
+      "gu": "દાદરીયા",
+      "key": "tapi-valod-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Andhatri",
+      "gu": "અંધાત્રી",
+      "key": "tapi-valod-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Buhari",
+      "gu": "બુહારી",
+      "key": "tapi-valod-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Virpor",
+      "gu": "વીરપોર",
+      "key": "tapi-valod-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Pelad Buhari",
+      "gu": "પેલાડ બુહારી",
+      "key": "tapi-valod-040"
+    }
+  ]
+}

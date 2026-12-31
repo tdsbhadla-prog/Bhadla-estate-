@@ -1,0 +1,57 @@
+{
+  "id": "vadodara_shahar_purva",
+  "district": {
+    "en": "Vadodara",
+    "gu": "વડોદરા"
+  },
+  "taluka": {
+    "id": "vadodara_shahar_purva",
+    "en": "Vadodara Shaher (Purva)",
+    "gu": "વડોદરા શહેર (પૂર્વ)"
+  },
+  "count": 6,
+  "villages": [
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Sayajipura",
+      "gu": "સયાજીપુરા",
+      "key": "vadodara-vadodara_shahar_purva-004"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Vadodara Kasba",
+      "gu": "વડોદરા કસ્બા",
+      "key": "vadodara-vadodara_shahar_purva-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Sawad",
+      "gu": "સવાદ",
+      "key": "vadodara-vadodara_shahar_purva-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Nagarwada",
+      "gu": "નાગરવાડા",
+      "key": "vadodara-vadodara_shahar_purva-010"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Bapod",
+      "gu": "બાપોદ",
+      "key": "vadodara-vadodara_shahar_purva-019"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Kapurai",
+      "gu": "કપુરાઈ",
+      "key": "vadodara-vadodara_shahar_purva-045"
+    }
+  ]
+}

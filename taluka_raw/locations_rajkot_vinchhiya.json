@@ -1,0 +1,337 @@
+{
+  "id": "vinchhiya",
+  "district": {
+    "en": "Rajkot",
+    "gu": "રાજકોટ"
+  },
+  "taluka": {
+    "id": "vinchhiya",
+    "en": "Vinchhiya",
+    "gu": "વિંછીયા"
+  },
+  "count": 46,
+  "villages": [
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Ajmer",
+      "gu": "અજમેર",
+      "key": "rajkot-vinchhiya-015"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Amrapur",
+      "gu": "અમરાપુર",
+      "key": "rajkot-vinchhiya-035"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Ankdiya",
+      "gu": "આંકડીયા",
+      "key": "rajkot-vinchhiya-058"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Asalpur",
+      "gu": "આસલપુર",
+      "key": "rajkot-vinchhiya-040"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Ori",
+      "gu": "ઓરી",
+      "key": "rajkot-vinchhiya-075"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Kandhevadiya",
+      "gu": "કંધેવાડીયા",
+      "key": "rajkot-vinchhiya-037"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Kansloliya",
+      "gu": "કાંસલોલીયા",
+      "key": "rajkot-vinchhiya-081"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Kotda",
+      "gu": "કોટડા",
+      "key": "rajkot-vinchhiya-036"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Khadkana",
+      "gu": "ખડકાણા",
+      "key": "rajkot-vinchhiya-032"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Kharchiya Jas",
+      "gu": "ખારચીયા જસ",
+      "key": "rajkot-vinchhiya-019"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Gadhala",
+      "gu": "ગઢાળા",
+      "key": "rajkot-vinchhiya-080"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Gundala (Jas)",
+      "gu": "ગુંદાળા (જસ)",
+      "key": "rajkot-vinchhiya-033"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Goraiya",
+      "gu": "ગોરૈયા",
+      "key": "rajkot-vinchhiya-072"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Chhasiya",
+      "gu": "છાસીયા",
+      "key": "rajkot-vinchhiya-016"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Janda",
+      "gu": "જનડા",
+      "key": "rajkot-vinchhiya-043"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Dhedhuki",
+      "gu": "ઢેઢુકી",
+      "key": "rajkot-vinchhiya-014"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Thoriyali",
+      "gu": "થોરીયાળી",
+      "key": "rajkot-vinchhiya-022"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Dadli",
+      "gu": "દડલી",
+      "key": "rajkot-vinchhiya-024"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Devdhari",
+      "gu": "દેવધરી",
+      "key": "rajkot-vinchhiya-059"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Nana Matra",
+      "gu": "નાના માત્રા",
+      "key": "rajkot-vinchhiya-070"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Patiyali",
+      "gu": "પાટીયાળી",
+      "key": "rajkot-vinchhiya-057"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Pipardi",
+      "gu": "પીપરડી",
+      "key": "rajkot-vinchhiya-039"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Fulzar",
+      "gu": "ફુલઝર",
+      "key": "rajkot-vinchhiya-055"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Bandhali",
+      "gu": "બંધાળી",
+      "key": "rajkot-vinchhiya-064"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Belda",
+      "gu": "બેલડા",
+      "key": "rajkot-vinchhiya-060"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Bhadli",
+      "gu": "ભડલી",
+      "key": "rajkot-vinchhiya-079"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Bhonthra",
+      "gu": "ભોંયરા",
+      "key": "rajkot-vinchhiya-045"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Mota Matra",
+      "gu": "મોટા માત્રા",
+      "key": "rajkot-vinchhiya-020"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Mota Hadmatiya",
+      "gu": "મોટા હડમતીયા",
+      "key": "rajkot-vinchhiya-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Moti Lakhavad",
+      "gu": "મોટી લાખાવડ",
+      "key": "rajkot-vinchhiya-018"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Modhuka",
+      "gu": "મોઢુકા",
+      "key": "rajkot-vinchhiya-056"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Rupavati",
+      "gu": "રૂપાવટી",
+      "key": "rajkot-vinchhiya-038"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Revaniya",
+      "gu": "રેવાણીયા",
+      "key": "rajkot-vinchhiya-023"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Lalavadar",
+      "gu": "લાલાવદર",
+      "key": "rajkot-vinchhiya-046"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Vanala",
+      "gu": "વનાળા",
+      "key": "rajkot-vinchhiya-063"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Veraval Bhadli",
+      "gu": "વેરાવળ ભડલી",
+      "key": "rajkot-vinchhiya-042"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Vangdhra",
+      "gu": "વાંગધ્રા",
+      "key": "rajkot-vinchhiya-021"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Vinchhiya",
+      "gu": "વિંછીયા",
+      "key": "rajkot-vinchhiya-101"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Sanala",
+      "gu": "સનાળા",
+      "key": "rajkot-vinchhiya-062"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Sanali",
+      "gu": "સનાળી",
+      "key": "rajkot-vinchhiya-041"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Samadhiyala",
+      "gu": "સમઢીયાળા",
+      "key": "rajkot-vinchhiya-074"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Sartanpar",
+      "gu": "સરતાનપર",
+      "key": "rajkot-vinchhiya-061"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Som Pipliya",
+      "gu": "સોમ પીપળીયા",
+      "key": "rajkot-vinchhiya-065"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Somalpar",
+      "gu": "સોમલપર",
+      "key": "rajkot-vinchhiya-078"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Hathsani",
+      "gu": "હાથસણી",
+      "key": "rajkot-vinchhiya-044"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Hingolgadh",
+      "gu": "હિંગોળગઢ",
+      "key": "rajkot-vinchhiya-034"
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "id": "mangrol",
+  "district": {
+    "en": "Surat",
+    "gu": "સુરત"
+  },
+  "taluka": {
+    "id": "mangrol",
+    "en": "Mangrol",
+    "gu": "માંગરોળ"
+  },
+  "count": 48,
+  "villages": [
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Nana Borsara",
+      "gu": "નાના બોરસરા",
+      "key": "surat-mangrol-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Dhamdod",
+      "gu": "ધામડોદ",
+      "key": "surat-mangrol-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Nandav",
+      "gu": "નંદાવ",
+      "key": "surat-mangrol-004"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Kantva",
+      "gu": "કંટવા",
+      "key": "surat-mangrol-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Dinod",
+      "gu": "દીણોદ",
+      "key": "surat-mangrol-008"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Ankdod",
+      "gu": "આંકડોદ",
+      "key": "surat-mangrol-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Gijram",
+      "gu": "ગીજરમ",
+      "key": "surat-mangrol-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Nani Pardi",
+      "gu": "નાની પારડી",
+      "key": "surat-mangrol-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Timbarva",
+      "gu": "ટીમ્બરવા",
+      "key": "surat-mangrol-013"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Amarkui",
+      "gu": "અમરકુઈ",
+      "key": "surat-mangrol-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Kevdi (Kund)",
+      "gu": "કેવડી (કુંડ)",
+      "key": "surat-mangrol-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Ishanpur",
+      "gu": "ઈશનપુર",
+      "key": "surat-mangrol-033"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Khereda",
+      "gu": "ખરેડા",
+      "key": "surat-mangrol-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Kargara",
+      "gu": "કરગરા",
+      "key": "surat-mangrol-036"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Amandera",
+      "gu": "આમનડેરા",
+      "key": "surat-mangrol-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Kosadi",
+      "gu": "કોસાડી",
+      "key": "surat-mangrol-040"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Asarma",
+      "gu": "આસરમા",
+      "key": "surat-mangrol-042"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Tarsadi",
+      "gu": "તરસાડી",
+      "key": "surat-mangrol-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Kuvarada",
+      "gu": "કુંવરદા",
+      "key": "surat-mangrol-046"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Kathvada",
+      "gu": "કઠવાડા",
+      "key": "surat-mangrol-049"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Ghunti",
+      "gu": "ઘુંટી",
+      "key": "surat-mangrol-051"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Charetha",
+      "gu": "ચરેઠા",
+      "key": "surat-mangrol-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Kanvada",
+      "gu": "કનવાડા",
+      "key": "surat-mangrol-056"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Gadkfach",
+      "gu": "ગડફાછ",
+      "key": "surat-mangrol-058"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Zinora",
+      "gu": "ઝીનોરા",
+      "key": "surat-mangrol-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Dholikui",
+      "gu": "ધોળીકુઈ",
+      "key": "surat-mangrol-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Nani Fali",
+      "gu": "નાનીફળી",
+      "key": "surat-mangrol-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Nandola",
+      "gu": "નાંદોલા",
+      "key": "surat-mangrol-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Pataldevi",
+      "gu": "પાતાલદેવી",
+      "key": "surat-mangrol-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Kantvav",
+      "gu": "કંટવાવ",
+      "key": "surat-mangrol-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Zankhvav",
+      "gu": "ઝંખવાવ",
+      "key": "surat-mangrol-066"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Zarani",
+      "gu": "ઝરણી",
+      "key": "surat-mangrol-107"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Ambavadi",
+      "gu": "આંબાવાડી",
+      "key": "surat-mangrol-109"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Zankharda",
+      "gu": "ઝાંખરડા",
+      "key": "surat-mangrol-111"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Nogama",
+      "gu": "નોગામા",
+      "key": "surat-mangrol-114"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Asodla",
+      "gu": "આસોદલા",
+      "key": "surat-mangrol-115"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Panetha",
+      "gu": "પાણેથા",
+      "key": "surat-mangrol-118"
+    },
+    {
+      "sr": "121",
+      "code": "121",
+      "en": "Kothva",
+      "gu": "કોઠવા",
+      "key": "surat-mangrol-121"
+    },
+    {
+      "sr": "122",
+      "code": "122",
+      "en": "Palod",
+      "gu": "પાલોદ",
+      "key": "surat-mangrol-122"
+    },
+    {
+      "sr": "128",
+      "code": "128",
+      "en": "Chhamuchhal",
+      "gu": "છમુછલ",
+      "key": "surat-mangrol-128"
+    },
+    {
+      "sr": "130",
+      "code": "130",
+      "en": "Nani Naroli",
+      "gu": "નાની નરોલી",
+      "key": "surat-mangrol-130"
+    },
+    {
+      "sr": "131",
+      "code": "131",
+      "en": "Umelav",
+      "gu": "ઉમેલાવ",
+      "key": "surat-mangrol-131"
+    },
+    {
+      "sr": "132",
+      "code": "132",
+      "en": "Dungri",
+      "gu": "ડુંગરી",
+      "key": "surat-mangrol-132"
+    },
+    {
+      "sr": "135",
+      "code": "135",
+      "en": "Kansali",
+      "gu": "કંસાલી",
+      "key": "surat-mangrol-135"
+    },
+    {
+      "sr": "137",
+      "code": "137",
+      "en": "Amkhuta",
+      "gu": "આમખુટા",
+      "key": "surat-mangrol-137"
+    },
+    {
+      "sr": "140",
+      "code": "140",
+      "en": "Ognisa",
+      "gu": "ઓગણીસા",
+      "key": "surat-mangrol-140"
+    },
+    {
+      "sr": "142",
+      "code": "142",
+      "en": "Ghodbar",
+      "gu": "ઘોડબાર",
+      "key": "surat-mangrol-142"
+    },
+    {
+      "sr": "149",
+      "code": "149",
+      "en": "Kosamba",
+      "gu": "કોસંબા",
+      "key": "surat-mangrol-149"
+    }
+  ]
+}

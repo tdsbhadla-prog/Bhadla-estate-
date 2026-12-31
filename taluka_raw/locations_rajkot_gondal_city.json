@@ -1,0 +1,57 @@
+{
+  "id": "gondal-city",
+  "district": {
+    "en": "Rajkot",
+    "gu": "રાજકોટ"
+  },
+  "taluka": {
+    "id": "gondal-city",
+    "en": "Gondal City",
+    "gu": "ગોંડલ શહેર"
+  },
+  "count": 6,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Gondal-1",
+      "gu": "ગોંડલ-૧",
+      "key": "rajkot-gondal-city-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Gondal-2",
+      "gu": "ગોંડલ-૨",
+      "key": "rajkot-gondal-city-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Gondal-3",
+      "gu": "ગોંડલ-૩",
+      "key": "rajkot-gondal-city-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Gondal-4",
+      "gu": "ગોંડલ-૪",
+      "key": "rajkot-gondal-city-004"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Gondal-6",
+      "gu": "ગોંડલ-૬",
+      "key": "rajkot-gondal-city-006"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Gondal-5",
+      "gu": "ગોંડલ-૫",
+      "key": "rajkot-gondal-city-005"
+    }
+  ]
+}

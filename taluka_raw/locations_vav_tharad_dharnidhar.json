@@ -1,0 +1,323 @@
+{
+  "id": "dharnidhar",
+  "district": {
+    "en": "Vav-Tharad",
+    "gu": "વાવ-થરાદ"
+  },
+  "taluka": {
+    "id": "dharnidhar",
+    "en": "Dharnidhar",
+    "gu": "ધરણીધર"
+  },
+  "count": 44,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Mawsari",
+      "gu": "માવસરી",
+      "key": "vav-tharad-dharnidhar-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Jordiyali",
+      "gu": "જોરડીયાલી",
+      "key": "vav-tharad-dharnidhar-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Takhatpura (Jo)",
+      "gu": "તખતપુરા(જો)",
+      "key": "vav-tharad-dharnidhar-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Mithavicharan",
+      "gu": "મીઠાવીચારણ",
+      "key": "vav-tharad-dharnidhar-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Mithavirana",
+      "gu": "મીઠાવીરાંણા",
+      "key": "vav-tharad-dharnidhar-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Daithap",
+      "gu": "દૈથપ",
+      "key": "vav-tharad-dharnidhar-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Kumbhardi",
+      "gu": "કુંભારડી",
+      "key": "vav-tharad-dharnidhar-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Tejpura",
+      "gu": "તેજપુરા",
+      "key": "vav-tharad-dharnidhar-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Arjanpura",
+      "gu": "અરજણપુરા",
+      "key": "vav-tharad-dharnidhar-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Panesda",
+      "gu": "પાનેસડા",
+      "key": "vav-tharad-dharnidhar-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Akoli",
+      "gu": "આકોલી",
+      "key": "vav-tharad-dharnidhar-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Baradwi",
+      "gu": "બરડવી",
+      "key": "vav-tharad-dharnidhar-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Kundaliya",
+      "gu": "કુંડાળીયા",
+      "key": "vav-tharad-dharnidhar-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Radhanesda",
+      "gu": "રાધાનેસડા",
+      "key": "vav-tharad-dharnidhar-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Kareli",
+      "gu": "કારેલી",
+      "key": "vav-tharad-dharnidhar-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Baluntri",
+      "gu": "બાલુંત્રી",
+      "key": "vav-tharad-dharnidhar-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Tobha",
+      "gu": "ટોભા",
+      "key": "vav-tharad-dharnidhar-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Sanwal",
+      "gu": "સણવાલ",
+      "key": "vav-tharad-dharnidhar-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Wajiyasara",
+      "gu": "વજીયાસરા",
+      "key": "vav-tharad-dharnidhar-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Chotil",
+      "gu": "ચોટીલ",
+      "key": "vav-tharad-dharnidhar-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Haripura",
+      "gu": "હરિપુરા",
+      "key": "vav-tharad-dharnidhar-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Rabdipadar",
+      "gu": "રાબડીપાદર",
+      "key": "vav-tharad-dharnidhar-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Chandangadh",
+      "gu": "ચંદનગઢ",
+      "key": "vav-tharad-dharnidhar-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Chotharnesda",
+      "gu": "ચોથરનેસડા",
+      "key": "vav-tharad-dharnidhar-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Umedpura",
+      "gu": "ઉમેદપુરા",
+      "key": "vav-tharad-dharnidhar-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Tadaw",
+      "gu": "ટડાવ",
+      "key": "vav-tharad-dharnidhar-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Fangdi",
+      "gu": "ફાંગડી",
+      "key": "vav-tharad-dharnidhar-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Kolawa",
+      "gu": "કોળાવા",
+      "key": "vav-tharad-dharnidhar-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Takhatpura (Dhi)",
+      "gu": "તખતપુરા(ઢી)",
+      "key": "vav-tharad-dharnidhar-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Pratappura",
+      "gu": "પ્રતાપપુરા",
+      "key": "vav-tharad-dharnidhar-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Dhima",
+      "gu": "ઢીમા",
+      "key": "vav-tharad-dharnidhar-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Dheriyana",
+      "gu": "ઢેરીયાણા",
+      "key": "vav-tharad-dharnidhar-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Sapreda",
+      "gu": "સપ્રેડા",
+      "key": "vav-tharad-dharnidhar-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Achhuwa",
+      "gu": "આછુવા",
+      "key": "vav-tharad-dharnidhar-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Rachena",
+      "gu": "રાછેણા",
+      "key": "vav-tharad-dharnidhar-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Lodrni",
+      "gu": "લોદ્રાણી",
+      "key": "vav-tharad-dharnidhar-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Nalodar",
+      "gu": "નાળોદર",
+      "key": "vav-tharad-dharnidhar-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Golgam",
+      "gu": "ગોલગામ",
+      "key": "vav-tharad-dharnidhar-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Bhakhri",
+      "gu": "ભાખરી",
+      "key": "vav-tharad-dharnidhar-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Gambhirpura",
+      "gu": "ગંભીરપુરા",
+      "key": "vav-tharad-dharnidhar-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Chuwa",
+      "gu": "ચુવા",
+      "key": "vav-tharad-dharnidhar-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Uchpa",
+      "gu": "ઉચપા",
+      "key": "vav-tharad-dharnidhar-042"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Sardarpura",
+      "gu": "સરદારપુરા",
+      "key": "vav-tharad-dharnidhar-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Gamdi",
+      "gu": "ગામડી",
+      "key": "vav-tharad-dharnidhar-045"
+    }
+  ]
+}

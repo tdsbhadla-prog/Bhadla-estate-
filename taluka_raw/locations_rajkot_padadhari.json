@@ -1,0 +1,421 @@
+{
+  "id": "padadhari",
+  "district": {
+    "en": "Rajkot",
+    "gu": "રાજકોટ"
+  },
+  "taluka": {
+    "id": "padadhari",
+    "en": "Padadhari",
+    "gu": "પડધરી"
+  },
+  "count": 58,
+  "villages": [
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Adbalka",
+      "gu": "અડબાલકા",
+      "key": "rajkot-padadhari-021"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Amreli",
+      "gu": "અમરેલી",
+      "key": "rajkot-padadhari-060"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Intala Nana",
+      "gu": "ઇંટાળા નાના",
+      "key": "rajkot-padadhari-057"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Ishwariya",
+      "gu": "ઇશ્વરીયા",
+      "key": "rajkot-padadhari-061"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Ukarda",
+      "gu": "ઉકરડા",
+      "key": "rajkot-padadhari-020"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Keralia",
+      "gu": "કેરાળા",
+      "key": "rajkot-padadhari-051"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Khajurdi",
+      "gu": "ખજુરડી",
+      "key": "rajkot-padadhari-007"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Khandheri",
+      "gu": "ખંઢેરી",
+      "key": "rajkot-padadhari-052"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Khambhala",
+      "gu": "ખંભાળા",
+      "key": "rajkot-padadhari-054"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Khakhada Bela",
+      "gu": "ખાખડા બેલા",
+      "key": "rajkot-padadhari-008"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Khamta",
+      "gu": "ખામટા",
+      "key": "rajkot-padadhari-013"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Khijadiya Nana",
+      "gu": "ખીજડીયા નાના",
+      "key": "rajkot-padadhari-018"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Khijadiya Mota",
+      "gu": "ખીજડીયા મોટા",
+      "key": "rajkot-padadhari-044"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Khokhari",
+      "gu": "ખોખરી",
+      "key": "rajkot-padadhari-029"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Khodapipar",
+      "gu": "ખોડાપીપર",
+      "key": "rajkot-padadhari-006"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Gadhda",
+      "gu": "ગઢડા",
+      "key": "rajkot-padadhari-022"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Govindpar",
+      "gu": "ગોવીંદપર",
+      "key": "rajkot-padadhari-011"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Chanol Navi",
+      "gu": "ચણોલ નવી",
+      "key": "rajkot-padadhari-025"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Chanol Nani",
+      "gu": "ચણોલ નાની",
+      "key": "rajkot-padadhari-017"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Chanol Moti",
+      "gu": "ચણોલ મોટી",
+      "key": "rajkot-padadhari-026"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Chelli Ghodi",
+      "gu": "છેલ્લી ઘોડી",
+      "key": "rajkot-padadhari-043"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Jivapar",
+      "gu": "જીવાપર",
+      "key": "rajkot-padadhari-004"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Jodhpar Chhalla",
+      "gu": "જોધપર છલ્લા",
+      "key": "rajkot-padadhari-015"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Zilariya",
+      "gu": "ઝીલરીયા",
+      "key": "rajkot-padadhari-032"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Dungarka",
+      "gu": "ડુંગરકા",
+      "key": "rajkot-padadhari-037"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Dhokliya",
+      "gu": "ઢોકળીયા",
+      "key": "rajkot-padadhari-055"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Targhadi",
+      "gu": "તરઘડી",
+      "key": "rajkot-padadhari-040"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Thoriyali",
+      "gu": "થોરીયાળી",
+      "key": "rajkot-padadhari-005"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Depaliya",
+      "gu": "દેપાળીયા",
+      "key": "rajkot-padadhari-012"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Dahisarda (Aji)",
+      "gu": "દહીંસરડા (આજી)",
+      "key": "rajkot-padadhari-009"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Dahisarda Und",
+      "gu": "દહીંસરડા ઉંડ",
+      "key": "rajkot-padadhari-046"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Domda Bhayuna",
+      "gu": "દોમડા ભાયુના",
+      "key": "rajkot-padadhari-049"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Dhunana Gam",
+      "gu": "ધુનાના ગામ",
+      "key": "rajkot-padadhari-031"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Nyara",
+      "gu": "ન્યારા",
+      "key": "rajkot-padadhari-053"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Nanavada",
+      "gu": "નાનાવડા",
+      "key": "rajkot-padadhari-058"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Naranka",
+      "gu": "નારણકા",
+      "key": "rajkot-padadhari-039"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Padadhari",
+      "gu": "પડધરી",
+      "key": "rajkot-padadhari-062"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Fatepar",
+      "gu": "ફતેપર",
+      "key": "rajkot-padadhari-027"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Badhi",
+      "gu": "બાધી",
+      "key": "rajkot-padadhari-038"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Bodi Ghodi",
+      "gu": "બોડીઘોડી",
+      "key": "rajkot-padadhari-024"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Metoda",
+      "gu": "મેટોડા",
+      "key": "rajkot-padadhari-035"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Movaiya",
+      "gu": "મોવૈયા",
+      "key": "rajkot-padadhari-023"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Rangpar",
+      "gu": "રંગપર",
+      "key": "rajkot-padadhari-041"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Rupavati",
+      "gu": "રૂપાવટી",
+      "key": "rajkot-padadhari-014"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Radas",
+      "gu": "રાદડ",
+      "key": "rajkot-padadhari-050"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Rampar Pati",
+      "gu": "રામપર પાટી",
+      "key": "rajkot-padadhari-034"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Rampar Mota",
+      "gu": "રામપર મોટા",
+      "key": "rajkot-padadhari-036"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Rojiya",
+      "gu": "રોજીયા",
+      "key": "rajkot-padadhari-047"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Vachli Ghodi",
+      "gu": "વચલી ઘોડી",
+      "key": "rajkot-padadhari-033"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Vanpari",
+      "gu": "વણપરી",
+      "key": "rajkot-padadhari-019"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Visaman",
+      "gu": "વિસામણ",
+      "key": "rajkot-padadhari-028"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Sagaliya Nana",
+      "gu": "સગાળીયા નાના",
+      "key": "rajkot-padadhari-048"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Sarpadad",
+      "gu": "સરપદડ",
+      "key": "rajkot-padadhari-042"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Suvag",
+      "gu": "સુવાગ",
+      "key": "rajkot-padadhari-059"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Salpipliya",
+      "gu": "સાલપીપળીયા",
+      "key": "rajkot-padadhari-045"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Hadmatiya",
+      "gu": "હડમતીયા",
+      "key": "rajkot-padadhari-016"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Haripar",
+      "gu": "હરીપર",
+      "key": "rajkot-padadhari-010"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Hidad",
+      "gu": "હીદડ",
+      "key": "rajkot-padadhari-056"
+    }
+  ]
+}

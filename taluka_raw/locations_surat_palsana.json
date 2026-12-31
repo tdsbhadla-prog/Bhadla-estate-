@@ -1,0 +1,358 @@
+{
+  "id": "palsana",
+  "district": {
+    "en": "Surat",
+    "gu": "સુરત"
+  },
+  "taluka": {
+    "id": "palsana",
+    "en": "Palsana",
+    "gu": "પલસાણા"
+  },
+  "count": 49,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Taraj",
+      "gu": "તરાજ",
+      "key": "surat-palsana-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Shedhav",
+      "gu": "શેઢાવ",
+      "key": "surat-palsana-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Niyol",
+      "gu": "નિથોલ",
+      "key": "surat-palsana-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Antroli",
+      "gu": "અંત્રોલી",
+      "key": "surat-palsana-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Vareli",
+      "gu": "વરેલી",
+      "key": "surat-palsana-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Vankaneda",
+      "gu": "વાંકાનેડા",
+      "key": "surat-palsana-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Kadodara",
+      "gu": "કડોદરા",
+      "key": "surat-palsana-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Haripura",
+      "gu": "હરીપુરા",
+      "key": "surat-palsana-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Jolva",
+      "gu": "જોળવા",
+      "key": "surat-palsana-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Dastan",
+      "gu": "દસ્તાન",
+      "key": "surat-palsana-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Tanti Thaiya",
+      "gu": "તાંતીથૈયા",
+      "key": "surat-palsana-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Talodra",
+      "gu": "તળોદરા",
+      "key": "surat-palsana-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Karala",
+      "gu": "કરાળા",
+      "key": "surat-palsana-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Kharbhasi",
+      "gu": "ખરભાસી",
+      "key": "surat-palsana-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Karan",
+      "gu": "કરણ",
+      "key": "surat-palsana-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Bagumra",
+      "gu": "બગુમરા",
+      "key": "surat-palsana-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Kareli",
+      "gu": "કારેલી",
+      "key": "surat-palsana-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Gangpor",
+      "gu": "ગાંગપોર",
+      "key": "surat-palsana-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Jetpur",
+      "gu": "જેતપોર",
+      "key": "surat-palsana-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Sothani",
+      "gu": "સોથાણી",
+      "key": "surat-palsana-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Tundi",
+      "gu": "તૂંડી",
+      "key": "surat-palsana-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Sanki",
+      "gu": "સાંકી",
+      "key": "surat-palsana-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Tanti Zaghda",
+      "gu": "તાંતી ઝગડા",
+      "key": "surat-palsana-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Erthan",
+      "gu": "એરથાણ",
+      "key": "surat-palsana-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Vadadla",
+      "gu": "વડદલા",
+      "key": "surat-palsana-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Lingad",
+      "gu": "લીંગડ",
+      "key": "surat-palsana-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Baleshwar",
+      "gu": "બલેશ્વર",
+      "key": "surat-palsana-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Isroli",
+      "gu": "ઈસરોલી",
+      "key": "surat-palsana-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Bhutpor",
+      "gu": "ભુતપોર",
+      "key": "surat-palsana-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Ghaluda",
+      "gu": "ઘલુડા",
+      "key": "surat-palsana-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Ena",
+      "gu": "એના",
+      "key": "surat-palsana-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Dhamdod",
+      "gu": "ધામડોદ",
+      "key": "surat-palsana-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Pisad",
+      "gu": "પીસાદ",
+      "key": "surat-palsana-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Barasadi",
+      "gu": "બારાસડી",
+      "key": "surat-palsana-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Vanesa",
+      "gu": "વણેસા",
+      "key": "surat-palsana-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Gotiya",
+      "gu": "ગોટીયા",
+      "key": "surat-palsana-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Vanzoliya",
+      "gu": "વંઝોળીયા",
+      "key": "surat-palsana-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Kanav",
+      "gu": "કણાવ",
+      "key": "surat-palsana-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Palsana",
+      "gu": "પલસાણા",
+      "key": "surat-palsana-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Intalva",
+      "gu": "ઈંટાળવા",
+      "key": "surat-palsana-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Mankhinga",
+      "gu": "માખીંગા",
+      "key": "surat-palsana-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Malekpor",
+      "gu": "મલેકપોર",
+      "key": "surat-palsana-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Siyod",
+      "gu": "સીથોદ",
+      "key": "surat-palsana-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Amalsadi",
+      "gu": "અમલસાડી",
+      "key": "surat-palsana-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Puni",
+      "gu": "પૂણી",
+      "key": "surat-palsana-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Pardipata",
+      "gu": "પારડીપાતા",
+      "key": "surat-palsana-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Lakhanpor",
+      "gu": "લાખનપોર",
+      "key": "surat-palsana-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Ambheti",
+      "gu": "અંભેટી",
+      "key": "surat-palsana-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Chalthan",
+      "gu": "ચલથાણ",
+      "key": "surat-palsana-049"
+    }
+  ]
+}

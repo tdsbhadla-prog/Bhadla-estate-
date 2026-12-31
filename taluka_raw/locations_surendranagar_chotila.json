@@ -1,0 +1,596 @@
+{
+  "id": "chotila",
+  "district": {
+    "en": "Surendranagar",
+    "gu": "સુરેન્દ્રનગર"
+  },
+  "taluka": {
+    "id": "chotila",
+    "en": "Chotila",
+    "gu": "ચોટીલા"
+  },
+  "count": 83,
+  "villages": [
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Akala",
+      "gu": "અકાળા",
+      "key": "surendranagar-chotila-063"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Ankdiya",
+      "gu": "આંકડીયા",
+      "key": "surendranagar-chotila-095"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Anandpur (Bhadla)",
+      "gu": "આણંદપુર(ભાડલા)",
+      "key": "surendranagar-chotila-103"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Kundhda",
+      "gu": "કુંઢડા",
+      "key": "surendranagar-chotila-049"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Kanthariya",
+      "gu": "કંથારીયા",
+      "key": "surendranagar-chotila-104"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Kumbhara",
+      "gu": "કુંભારા",
+      "key": "surendranagar-chotila-034"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Kabran",
+      "gu": "કાબરણ",
+      "key": "surendranagar-chotila-078"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Kalasar",
+      "gu": "કાળાસર",
+      "key": "surendranagar-chotila-060"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Kherdi",
+      "gu": "ખેરડી",
+      "key": "surendranagar-chotila-051"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Kherana",
+      "gu": "ખેરાણા",
+      "key": "surendranagar-chotila-079"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Khatdi",
+      "gu": "ખાટડી",
+      "key": "surendranagar-chotila-076"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Gadhethi",
+      "gu": "ગઢેથી",
+      "key": "surendranagar-chotila-084"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Gunda",
+      "gu": "ગુંદા",
+      "key": "surendranagar-chotila-092"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Golida",
+      "gu": "ગોલીડા",
+      "key": "surendranagar-chotila-109"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Chanpa",
+      "gu": "ચાણપા",
+      "key": "surendranagar-chotila-040"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Chiroda (Thanga)",
+      "gu": "ચીરોડા(ઠાંગા)",
+      "key": "surendranagar-chotila-085"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Chiroda (Bhadar)",
+      "gu": "ચીરોડા(ભાદર)",
+      "key": "surendranagar-chotila-070"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Chotila",
+      "gu": "ચોટીલા",
+      "key": "surendranagar-chotila-113"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Chobari",
+      "gu": "ચોબારી",
+      "key": "surendranagar-chotila-099"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Jasapar",
+      "gu": "જસાપર",
+      "key": "surendranagar-chotila-044"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Janivadla",
+      "gu": "જાનીવડલા",
+      "key": "surendranagar-chotila-041"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Jivapar (Anandpar)",
+      "gu": "જીવાપર(આંણદપર)",
+      "key": "surendranagar-chotila-096"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Jhinjhuda",
+      "gu": "ઝીંઝુડા",
+      "key": "surendranagar-chotila-059"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Dakvadla",
+      "gu": "ડાકવડલા",
+      "key": "surendranagar-chotila-077"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Doslidhuna",
+      "gu": "ડોસલીધુના",
+      "key": "surendranagar-chotila-058"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Dhokadva",
+      "gu": "ઢોકળવા",
+      "key": "surendranagar-chotila-107"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Tramboda",
+      "gu": "ત્રંબોડા",
+      "key": "surendranagar-chotila-067"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Tajpar",
+      "gu": "તાજપર",
+      "key": "surendranagar-chotila-102"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Dudheli",
+      "gu": "દુધેલી",
+      "key": "surendranagar-chotila-043"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Devpara (Anandpar)",
+      "gu": "દેવપરા(આણંદપર)",
+      "key": "surendranagar-chotila-106"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Devsar",
+      "gu": "દેવસર",
+      "key": "surendranagar-chotila-026"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Dharai",
+      "gu": "ધારૈઈ",
+      "key": "surendranagar-chotila-108"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Navagam (Chotila)",
+      "gu": "નવાગામ(ચોટીલા)",
+      "key": "surendranagar-chotila-033"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Nana Kandhasar",
+      "gu": "નાના કાંધાસર",
+      "key": "surendranagar-chotila-036"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Nana Paliyaad",
+      "gu": "નાના પાળીયાદ",
+      "key": "surendranagar-chotila-039"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Nani Morshal",
+      "gu": "નાની મોરસલ",
+      "key": "surendranagar-chotila-045"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Nani Moldi",
+      "gu": "નાની મોલડી",
+      "key": "surendranagar-chotila-042"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Naniyani",
+      "gu": "નાનીયાણી",
+      "key": "surendranagar-chotila-064"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Naliyeri",
+      "gu": "નાળીયેરી",
+      "key": "surendranagar-chotila-032"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Nava",
+      "gu": "નાવા",
+      "key": "surendranagar-chotila-029"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Parabdi",
+      "gu": "પરબડી",
+      "key": "surendranagar-chotila-101"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Panchvada",
+      "gu": "પાંચવડા",
+      "key": "surendranagar-chotila-062"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Panjvali",
+      "gu": "પાંજવાળી",
+      "key": "surendranagar-chotila-031"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Piprali",
+      "gu": "પીપરાળી",
+      "key": "surendranagar-chotila-046"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Pipliya (Dhora)",
+      "gu": "પીપળીયા(ઢોરા)",
+      "key": "surendranagar-chotila-111"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Pipliya (Dhandhal)",
+      "gu": "પીપળીયા(ઘાંઘલ)",
+      "key": "surendranagar-chotila-071"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Pithava",
+      "gu": "પીથાવા",
+      "key": "surendranagar-chotila-065"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Fulzar",
+      "gu": "ફુલઝર",
+      "key": "surendranagar-chotila-094"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Bhetsuda",
+      "gu": "ભેટસુડા",
+      "key": "surendranagar-chotila-112"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Bhimgadh",
+      "gu": "ભીમગઢ",
+      "key": "surendranagar-chotila-050"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Bhimora",
+      "gu": "ભીમોરા",
+      "key": "surendranagar-chotila-081"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Bhojpara",
+      "gu": "ભોજપરા",
+      "key": "surendranagar-chotila-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Bhojpari",
+      "gu": "ભોજપરી",
+      "key": "surendranagar-chotila-091"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Madhrikhda",
+      "gu": "મધરીખડા",
+      "key": "surendranagar-chotila-035"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Mevasa (Shekhliya)",
+      "gu": "મેવાસા(શેખલીયા)",
+      "key": "surendranagar-chotila-073"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Mevasa (Sukhsar)",
+      "gu": "મેવાસા(સુખસર)",
+      "key": "surendranagar-chotila-087"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Mahidad",
+      "gu": "મહીદડ",
+      "key": "surendranagar-chotila-089"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Mokasar",
+      "gu": "મોકાસર",
+      "key": "surendranagar-chotila-066"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Mota Kandhasar",
+      "gu": "મોટા કાંધાસર",
+      "key": "surendranagar-chotila-037"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Mota Haraniya",
+      "gu": "મોટા હરણીયા",
+      "key": "surendranagar-chotila-083"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Moti Moldi",
+      "gu": "મોટી મોલડી",
+      "key": "surendranagar-chotila-052"
+    },
+    {
+      "sr": "105",
+      "code": "105",
+      "en": "Monpar",
+      "gu": "મોણપર",
+      "key": "surendranagar-chotila-105"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Rupavati (Rajavad)",
+      "gu": "રૂપાવટી(રાજાવાડ)",
+      "key": "surendranagar-chotila-030"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Reshamiya",
+      "gu": "રેશમીયા",
+      "key": "surendranagar-chotila-068"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Rajpara",
+      "gu": "રાજપરા",
+      "key": "surendranagar-chotila-100"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Rajavad",
+      "gu": "રાજાવાડ",
+      "key": "surendranagar-chotila-028"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Rampara (Chobari)",
+      "gu": "રામપરા(ચોબારી)",
+      "key": "surendranagar-chotila-069"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Rampara (Rajpara)",
+      "gu": "રામપરા(રાજપરા)",
+      "key": "surendranagar-chotila-075"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Rampara (Rajavad)",
+      "gu": "રામપરા(રાજાવાડ)",
+      "key": "surendranagar-chotila-027"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Lakhachokiya",
+      "gu": "લાખચોકીયા",
+      "key": "surendranagar-chotila-061"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Lakhanaka",
+      "gu": "લાખણકા",
+      "key": "surendranagar-chotila-080"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Loma Kotdi",
+      "gu": "લોમા કોટડી",
+      "key": "surendranagar-chotila-072"
+    },
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Vadali",
+      "gu": "વડાલી",
+      "key": "surendranagar-chotila-110"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Vavdi",
+      "gu": "વાવડી",
+      "key": "surendranagar-chotila-025"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Shekhliya",
+      "gu": "શેખલીયા",
+      "key": "surendranagar-chotila-074"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Sakhpar",
+      "gu": "સખપર",
+      "key": "surendranagar-chotila-098"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Sukhsar",
+      "gu": "સુખસર",
+      "key": "surendranagar-chotila-086"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Sanosra",
+      "gu": "સણોસરા",
+      "key": "surendranagar-chotila-088"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Surai",
+      "gu": "સુરૈઈ",
+      "key": "surendranagar-chotila-082"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Sangani",
+      "gu": "સાંગાણી",
+      "key": "surendranagar-chotila-038"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Salkhda",
+      "gu": "સાલખડા",
+      "key": "surendranagar-chotila-093"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Habiyasar",
+      "gu": "હબીયાસર",
+      "key": "surendranagar-chotila-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Hirasar",
+      "gu": "હીરાસર",
+      "key": "surendranagar-chotila-048"
+    }
+  ]
+}

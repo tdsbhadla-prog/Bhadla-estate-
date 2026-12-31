@@ -1,0 +1,36 @@
+{
+  "id": "vapi_city",
+  "district": {
+    "en": "Valsad",
+    "gu": "વલસાડ"
+  },
+  "taluka": {
+    "id": "vapi_city",
+    "en": "Vapi City",
+    "gu": "વાપી શહેર"
+  },
+  "count": 3,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Chala",
+      "gu": "ચલા",
+      "key": "valsad-vapi-city-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Dungra",
+      "gu": "ડુંગરા",
+      "key": "valsad-vapi-city-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Vapi",
+      "gu": "વાપી",
+      "key": "valsad-vapi-city-003"
+    }
+  ]
+}

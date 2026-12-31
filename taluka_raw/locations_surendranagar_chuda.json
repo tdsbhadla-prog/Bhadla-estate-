@@ -1,0 +1,267 @@
+{
+  "id": "chuda",
+  "district": {
+    "en": "Surendranagar",
+    "gu": "સુરેન્દ્રનગર"
+  },
+  "taluka": {
+    "id": "chuda",
+    "en": "Chuda",
+    "gu": "ચુડા"
+  },
+  "count": 36,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Acharda",
+      "gu": "અચારડા",
+      "key": "surendranagar-chuda-001"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Kudla",
+      "gu": "કુડલા",
+      "key": "surendranagar-chuda-021"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Kanthariya",
+      "gu": "કંથારીયા",
+      "key": "surendranagar-chuda-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Karmad",
+      "gu": "કરમડ",
+      "key": "surendranagar-chuda-018"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Karol",
+      "gu": "કારોલ",
+      "key": "surendranagar-chuda-038"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Korda",
+      "gu": "કોરડા",
+      "key": "surendranagar-chuda-020"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Khandiya",
+      "gu": "ખાંડીયા",
+      "key": "surendranagar-chuda-019"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Gokharvala",
+      "gu": "ગોખરવાળા",
+      "key": "surendranagar-chuda-014"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Chayana",
+      "gu": "ચયાણા",
+      "key": "surendranagar-chuda-006"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Chuda",
+      "gu": "ચુડા",
+      "key": "surendranagar-chuda-012"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Chamardi",
+      "gu": "ચમારડી",
+      "key": "surendranagar-chuda-008"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Chachka",
+      "gu": "ચાયકા",
+      "key": "surendranagar-chuda-007"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Chokdi",
+      "gu": "ચોકડી",
+      "key": "surendranagar-chuda-011"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Chhatriyala",
+      "gu": "છત્રીયાળા",
+      "key": "surendranagar-chuda-010"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Chhalala",
+      "gu": "છલાળા",
+      "key": "surendranagar-chuda-009"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Juni Morwad",
+      "gu": "જુની મોરવાડ",
+      "key": "surendranagar-chuda-016"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Jepar",
+      "gu": "જેપર",
+      "key": "surendranagar-chuda-015"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Jobala",
+      "gu": "જોબાળા",
+      "key": "surendranagar-chuda-037"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Jhinjhavadar",
+      "gu": "ઝીંઝાવદર",
+      "key": "surendranagar-chuda-036"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Darod",
+      "gu": "દરોદ",
+      "key": "surendranagar-chuda-013"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Navi Morwad",
+      "gu": "નવી મોરવાડ",
+      "key": "surendranagar-chuda-026"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Balala",
+      "gu": "બલાળા",
+      "key": "surendranagar-chuda-002"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Bhrugupur",
+      "gu": "ભ્રુગુપુર",
+      "key": "surendranagar-chuda-005"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Bhensjal",
+      "gu": "ભેંસજાળ",
+      "key": "surendranagar-chuda-004"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Bhanejda",
+      "gu": "ભાણેજડા",
+      "key": "surendranagar-chuda-003"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Minapur",
+      "gu": "મીણાપુર",
+      "key": "surendranagar-chuda-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Mojidad",
+      "gu": "મોજીદડ",
+      "key": "surendranagar-chuda-024"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Ramdevgadh",
+      "gu": "રામદેવગઢ",
+      "key": "surendranagar-chuda-027"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Laliyad",
+      "gu": "લાલીયાદ",
+      "key": "surendranagar-chuda-022"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Vejalka",
+      "gu": "વેજલકા",
+      "key": "surendranagar-chuda-034"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Vanala",
+      "gu": "વનાળા",
+      "key": "surendranagar-chuda-032"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Velavadar",
+      "gu": "વેળાવદર",
+      "key": "surendranagar-chuda-035"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Vaniyavadar",
+      "gu": "વાણીયાવદર",
+      "key": "surendranagar-chuda-033"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Sejakpar",
+      "gu": "સેજકપર",
+      "key": "surendranagar-chuda-030"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Samadhiyala",
+      "gu": "સમઢીયાળા",
+      "key": "surendranagar-chuda-029"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Sontha",
+      "gu": "સોનઠા",
+      "key": "surendranagar-chuda-031"
+    }
+  ]
+}

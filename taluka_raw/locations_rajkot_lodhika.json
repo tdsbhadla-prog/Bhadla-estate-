@@ -1,0 +1,274 @@
+{
+  "id": "lodhika",
+  "district": {
+    "en": "Rajkot",
+    "gu": "રાજકોટ"
+  },
+  "taluka": {
+    "id": "lodhika",
+    "en": "Lodhika",
+    "gu": "લોધીકા"
+  },
+  "count": 37,
+  "villages": [
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Abhepar",
+      "gu": "અભેપર",
+      "key": "rajkot-lodhika-027"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Und Khijadiya",
+      "gu": "ઉંડ ખીજડીયા",
+      "key": "rajkot-lodhika-001"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Kangashiyali",
+      "gu": "કાંગશીયાળી",
+      "key": "rajkot-lodhika-016"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Kotha Pipliya",
+      "gu": "કોઠા પીપળીયા",
+      "key": "rajkot-lodhika-032"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Khambha",
+      "gu": "ખાંભા",
+      "key": "rajkot-lodhika-036"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Khirsara (Ranmalji)",
+      "gu": "ખીરસરા (રણમલજી)",
+      "key": "rajkot-lodhika-011"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Chandli",
+      "gu": "ચાંદલી",
+      "key": "rajkot-lodhika-029"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Chibhda",
+      "gu": "ચીભડા",
+      "key": "rajkot-lodhika-028"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Chapra",
+      "gu": "છાપરા",
+      "key": "rajkot-lodhika-024"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Jetakuba",
+      "gu": "જેતાકુબા",
+      "key": "rajkot-lodhika-030"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Jaswantpur",
+      "gu": "જસવંતપુર",
+      "key": "rajkot-lodhika-014"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Dholra",
+      "gu": "ઢોલરા",
+      "key": "rajkot-lodhika-018"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Taravda",
+      "gu": "તરવડા",
+      "key": "rajkot-lodhika-020"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Devgam",
+      "gu": "દેવગામ",
+      "key": "rajkot-lodhika-023"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Devla",
+      "gu": "દેવળા",
+      "key": "rajkot-lodhika-010"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Dhudiya Domda",
+      "gu": "ધુડીયા દોમડા",
+      "key": "rajkot-lodhika-002"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Nagar Pipliya",
+      "gu": "નગર પીપળીયા",
+      "key": "rajkot-lodhika-009"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Nandhu Pipliya",
+      "gu": "નાંઘુ પીપળીયા",
+      "key": "rajkot-lodhika-031"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Pambhar Intala",
+      "gu": "પાંભર ઇંટાળા",
+      "key": "rajkot-lodhika-004"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Pardi",
+      "gu": "પારડી",
+      "key": "rajkot-lodhika-017"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Pal",
+      "gu": "પાળ",
+      "key": "rajkot-lodhika-015"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Pipardi",
+      "gu": "પીપરડી",
+      "key": "rajkot-lodhika-025"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Pipliya Pal",
+      "gu": "પીપળીયા પાળ",
+      "key": "rajkot-lodhika-038"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Balsar",
+      "gu": "બાલસર",
+      "key": "rajkot-lodhika-022"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Metoda",
+      "gu": "મેટોડા",
+      "key": "rajkot-lodhika-012"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Makhavad",
+      "gu": "માખાવડ",
+      "key": "rajkot-lodhika-035"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Motavada",
+      "gu": "મોટાવડા",
+      "key": "rajkot-lodhika-008"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Ratanpar",
+      "gu": "રતનપર",
+      "key": "rajkot-lodhika-026"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Rataiya",
+      "gu": "રાતૈયા",
+      "key": "rajkot-lodhika-007"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Ravki",
+      "gu": "રાવકી",
+      "key": "rajkot-lodhika-019"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Laxmi Intala",
+      "gu": "લક્ષ્મી ઇંટાળા",
+      "key": "rajkot-lodhika-003"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Lodhika",
+      "gu": "લોધીકા",
+      "key": "rajkot-lodhika-033"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Vagudad",
+      "gu": "વાગુદડ",
+      "key": "rajkot-lodhika-013"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Vajdi (Vad)",
+      "gu": "વાજડી (વડ)",
+      "key": "rajkot-lodhika-006"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Virva",
+      "gu": "વીરવા",
+      "key": "rajkot-lodhika-037"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Sanganva",
+      "gu": "સાંગણવા",
+      "key": "rajkot-lodhika-034"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Haripar Taravda",
+      "gu": "હરીપર તરવડા",
+      "key": "rajkot-lodhika-021"
+    }
+  ]
+}
