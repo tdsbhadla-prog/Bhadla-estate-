@@ -1,0 +1,526 @@
+{
+  "id": "lalpur",
+  "district": {
+    "en": "Jamnagar",
+    "gu": "જામનગર"
+  },
+  "taluka": {
+    "id": "lalpur",
+    "en": "Lalpur",
+    "gu": "લાલપુર"
+  },
+  "count": 73,
+  "villages": [
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Apia",
+      "gu": "અપીયા",
+      "key": "jamnagar-lalpur-051"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Arablus",
+      "gu": "આરબલુસ",
+      "key": "jamnagar-lalpur-012"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Arikhana",
+      "gu": "આરીખાણા",
+      "key": "jamnagar-lalpur-034"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Ishvariya",
+      "gu": "ઈશ્વરીયા",
+      "key": "jamnagar-lalpur-074"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Karana",
+      "gu": "કરાણા",
+      "key": "jamnagar-lalpur-029"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Kathitad",
+      "gu": "કાઠીતડ",
+      "key": "jamnagar-lalpur-066"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Kanvirdi",
+      "gu": "કાનવિરડી",
+      "key": "jamnagar-lalpur-041"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Kana Chhikari",
+      "gu": "કાના છીકારી",
+      "key": "jamnagar-lalpur-008"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Kanalus",
+      "gu": "કાનાલુસ",
+      "key": "jamnagar-lalpur-014"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Khengarpar",
+      "gu": "ખેંગારપર",
+      "key": "jamnagar-lalpur-028"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Khatiya",
+      "gu": "ખટીયા",
+      "key": "jamnagar-lalpur-060"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Khatiya Beraja",
+      "gu": "ખટીયા બેરાજા",
+      "key": "jamnagar-lalpur-015"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Khad Khambhaliya",
+      "gu": "ખડ ખંભાળીયા",
+      "key": "jamnagar-lalpur-047"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Khadba Nana",
+      "gu": "ખડબા નાના",
+      "key": "jamnagar-lalpur-071"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Khadba Mota",
+      "gu": "ખડબા મોટા",
+      "key": "jamnagar-lalpur-049"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Khirsara",
+      "gu": "ખીરસરા",
+      "key": "jamnagar-lalpur-044"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Gajana",
+      "gu": "ગજણા",
+      "key": "jamnagar-lalpur-035"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Gala",
+      "gu": "ગલા",
+      "key": "jamnagar-lalpur-030"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Godavari",
+      "gu": "ગોદાવરી",
+      "key": "jamnagar-lalpur-054"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Govana",
+      "gu": "ગોવાણા",
+      "key": "jamnagar-lalpur-053"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Dharampur",
+      "gu": "ધરમપુર",
+      "key": "jamnagar-lalpur-064"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Charantungi",
+      "gu": "ચારણતુંગી",
+      "key": "jamnagar-lalpur-040"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Chorbedi",
+      "gu": "ચોરબેડી",
+      "key": "jamnagar-lalpur-069"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Jashapar",
+      "gu": "જશાપર",
+      "key": "jamnagar-lalpur-039"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Jogvad",
+      "gu": "જોગવડ",
+      "key": "jamnagar-lalpur-003"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Jhankhar",
+      "gu": "ઝાંખર",
+      "key": "jamnagar-lalpur-002"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Tebda",
+      "gu": "ટેભડા",
+      "key": "jamnagar-lalpur-068"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Dabasang",
+      "gu": "ડબાસંગ",
+      "key": "jamnagar-lalpur-036"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Dera Chhikari",
+      "gu": "ડેરા છીકારી",
+      "key": "jamnagar-lalpur-007"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Daltungi",
+      "gu": "દલતુંગી",
+      "key": "jamnagar-lalpur-038"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Nava Dhuniya",
+      "gu": "નવા ઘુણીયા",
+      "key": "jamnagar-lalpur-048"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Navagam",
+      "gu": "નવાગામ",
+      "key": "jamnagar-lalpur-006"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Nanduri",
+      "gu": "નાંદુરી",
+      "key": "jamnagar-lalpur-055"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Nana Lakhiya",
+      "gu": "નાના લખીથા",
+      "key": "jamnagar-lalpur-016"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Padana",
+      "gu": "પડાણા",
+      "key": "jamnagar-lalpur-004"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Panchsara Mota",
+      "gu": "પાંચસરા મોટા",
+      "key": "jamnagar-lalpur-046"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Pipar Navi",
+      "gu": "પીપર નવી",
+      "key": "jamnagar-lalpur-050"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Pipartoda",
+      "gu": "પીપરટોડા",
+      "key": "jamnagar-lalpur-027"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Pipli",
+      "gu": "પીપળી",
+      "key": "jamnagar-lalpur-009"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Babarzar",
+      "gu": "બબરઝર",
+      "key": "jamnagar-lalpur-052"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Baghla",
+      "gu": "બાઘલા",
+      "key": "jamnagar-lalpur-061"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Babariya",
+      "gu": "બાબરીયા",
+      "key": "jamnagar-lalpur-070"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Bhanagor",
+      "gu": "ભણગોર",
+      "key": "jamnagar-lalpur-076"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Meghnungam",
+      "gu": "મેઘનું ગામ",
+      "key": "jamnagar-lalpur-010"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Meghpar",
+      "gu": "મેઘપર",
+      "key": "jamnagar-lalpur-005"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Machhu Beraja",
+      "gu": "મચ્છુ બેરાજા",
+      "key": "jamnagar-lalpur-022"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Memana",
+      "gu": "મેમાણા",
+      "key": "jamnagar-lalpur-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Murila",
+      "gu": "મુરીલા",
+      "key": "jamnagar-lalpur-033"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Mithoi",
+      "gu": "મીઠોઈ",
+      "key": "jamnagar-lalpur-017"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Mota Bharudiya",
+      "gu": "મોટા ભરૂડીયા",
+      "key": "jamnagar-lalpur-056"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Mota Lakhiya",
+      "gu": "મોટા લખીથા",
+      "key": "jamnagar-lalpur-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Modpar",
+      "gu": "મોડપર",
+      "key": "jamnagar-lalpur-020"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Rakaka",
+      "gu": "રકકા",
+      "key": "jamnagar-lalpur-059"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Rangpar",
+      "gu": "રંગપર",
+      "key": "jamnagar-lalpur-021"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Rafudad Nani",
+      "gu": "રાફુદડ નાની",
+      "key": "jamnagar-lalpur-043"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Rafudad Moti",
+      "gu": "રાફુદડ મોટી",
+      "key": "jamnagar-lalpur-042"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Rasangpar",
+      "gu": "રાસંગપર",
+      "key": "jamnagar-lalpur-018"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Ringhpar",
+      "gu": "રીંઝપર",
+      "key": "jamnagar-lalpur-063"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Lalpur",
+      "gu": "લાલપુર",
+      "key": "jamnagar-lalpur-075"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Vad Panchsara",
+      "gu": "વડ પાંચસરા",
+      "key": "jamnagar-lalpur-031"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Veraval Navi",
+      "gu": "વેરાવળ નવી",
+      "key": "jamnagar-lalpur-045"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Veraval Moti",
+      "gu": "વેરાવળ મોટી",
+      "key": "jamnagar-lalpur-026"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Vavdi",
+      "gu": "વાવડી",
+      "key": "jamnagar-lalpur-073"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Vijaypur",
+      "gu": "વીજયપુર",
+      "key": "jamnagar-lalpur-062"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Sanosara",
+      "gu": "સણોસરા",
+      "key": "jamnagar-lalpur-067"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Sanosari",
+      "gu": "સણોસરી",
+      "key": "jamnagar-lalpur-065"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Setalus",
+      "gu": "સેતાલુસ",
+      "key": "jamnagar-lalpur-013"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Sevak Dhuniya",
+      "gu": "સેવક ઘુણીયા",
+      "key": "jamnagar-lalpur-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Sevak Bhatiya",
+      "gu": "સેવક ભટીયા",
+      "key": "jamnagar-lalpur-024"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Sevak Bharudiya",
+      "gu": "સેવક ભરૂડીયા",
+      "key": "jamnagar-lalpur-037"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Sajdiyari",
+      "gu": "સાજડીયારી",
+      "key": "jamnagar-lalpur-058"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Singach",
+      "gu": "સિંગચ",
+      "key": "jamnagar-lalpur-001"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Haripar",
+      "gu": "હરીપર",
+      "key": "jamnagar-lalpur-025"
+    }
+  ]
+}

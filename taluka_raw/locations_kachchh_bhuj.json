@@ -1,0 +1,974 @@
+{
+  "id": "bhuj",
+  "district": {
+    "en": "Kachchh",
+    "gu": "કચ્છ"
+  },
+  "taluka": {
+    "id": "bhuj",
+    "en": "Bhuj",
+    "gu": "ભુજ"
+  },
+  "count": 137,
+  "villages": [
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Ludiya",
+      "gu": "લુડીયા",
+      "key": "kachchh-bhuj-018"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Khavda",
+      "gu": "ખાવડા",
+      "key": "kachchh-bhuj-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Ratadiya",
+      "gu": "રતાડીયા",
+      "key": "kachchh-bhuj-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Dinara",
+      "gu": "દીનારા",
+      "key": "kachchh-bhuj-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Dhrobana",
+      "gu": "ઘ્રોબાણા",
+      "key": "kachchh-bhuj-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Kuran",
+      "gu": "કુરન",
+      "key": "kachchh-bhuj-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Jam Kunariya",
+      "gu": "જામ કુનરીયા",
+      "key": "kachchh-bhuj-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Dhoravar",
+      "gu": "ઘોરાવર",
+      "key": "kachchh-bhuj-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Godpar (Khavda)",
+      "gu": "ગોડપર (ખાવડા)",
+      "key": "kachchh-bhuj-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Khari",
+      "gu": "ખારી",
+      "key": "kachchh-bhuj-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Sothla",
+      "gu": "સોથલા",
+      "key": "kachchh-bhuj-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Andhau",
+      "gu": "અંધૌ",
+      "key": "kachchh-bhuj-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Sadhara",
+      "gu": "સાધારા",
+      "key": "kachchh-bhuj-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Dhori",
+      "gu": "ઢોરી",
+      "key": "kachchh-bhuj-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Sumrasar-Shekhvali",
+      "gu": "સુમરાસર-શેખવાળી",
+      "key": "kachchh-bhuj-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Kunariya",
+      "gu": "કુનરીથા",
+      "key": "kachchh-bhuj-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Loriya",
+      "gu": "લોરીથા",
+      "key": "kachchh-bhuj-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Zhura",
+      "gu": "ઝુરા",
+      "key": "kachchh-bhuj-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Vyara",
+      "gu": "વ્યારા",
+      "key": "kachchh-bhuj-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Tankansar",
+      "gu": "ટાંકણસર",
+      "key": "kachchh-bhuj-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Vatachhad",
+      "gu": "વટાછડ",
+      "key": "kachchh-bhuj-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Kamaguna",
+      "gu": "કમાગુના",
+      "key": "kachchh-bhuj-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Mod Bhakhri",
+      "gu": "મોડ ભખરી",
+      "key": "kachchh-bhuj-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Notiyar Bhakhri",
+      "gu": "નોતીયાર ભખરી",
+      "key": "kachchh-bhuj-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Nokhaniya",
+      "gu": "નોખાણીયા",
+      "key": "kachchh-bhuj-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Kotay",
+      "gu": "કોટાય",
+      "key": "kachchh-bhuj-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Fulay",
+      "gu": "ફુલાય",
+      "key": "kachchh-bhuj-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Ghrang",
+      "gu": "ઘ્રંગ",
+      "key": "kachchh-bhuj-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Lodai",
+      "gu": "લોડાઈ",
+      "key": "kachchh-bhuj-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Vatra",
+      "gu": "વાત્રા",
+      "key": "kachchh-bhuj-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Jawaharnagar",
+      "gu": "જવાહરનગર",
+      "key": "kachchh-bhuj-049"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Rudramata",
+      "gu": "રુદ્રમાતા",
+      "key": "kachchh-bhuj-051"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Modsar",
+      "gu": "મોડસર",
+      "key": "kachchh-bhuj-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Naliyeri Timbo",
+      "gu": "નાળીયેરી ટીંબો",
+      "key": "kachchh-bhuj-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Habay",
+      "gu": "હબાય",
+      "key": "kachchh-bhuj-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Zinkadi",
+      "gu": "ઝીંકડી",
+      "key": "kachchh-bhuj-056"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Paitha",
+      "gu": "પૈથા",
+      "key": "kachchh-bhuj-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Saraspar",
+      "gu": "સરસપર",
+      "key": "kachchh-bhuj-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Sangan Timbo",
+      "gu": "સાંગણ ટીંબો",
+      "key": "kachchh-bhuj-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Trambo",
+      "gu": "ત્રંબો",
+      "key": "kachchh-bhuj-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Makanpar",
+      "gu": "મકનપર",
+      "key": "kachchh-bhuj-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Dhonsa",
+      "gu": "ઢોંસા",
+      "key": "kachchh-bhuj-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Baukh-Odheja",
+      "gu": "બાઉખા-ઓઢેજા",
+      "key": "kachchh-bhuj-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Baukh-Sama",
+      "gu": "બાઉખા-સામા",
+      "key": "kachchh-bhuj-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Khilna",
+      "gu": "ખીલણા",
+      "key": "kachchh-bhuj-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Sumrasar-Jatvali",
+      "gu": "સુમરાસર-જતવાલી",
+      "key": "kachchh-bhuj-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Virai",
+      "gu": "વીરાઈ",
+      "key": "kachchh-bhuj-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Pirwadi",
+      "gu": "પીરવાડી",
+      "key": "kachchh-bhuj-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Vinchhiya",
+      "gu": "વીંછીયા",
+      "key": "kachchh-bhuj-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Natharkui",
+      "gu": "નથ્થરકુઈ",
+      "key": "kachchh-bhuj-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Kuvathda",
+      "gu": "કુવાથડા",
+      "key": "kachchh-bhuj-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Payarka",
+      "gu": "પાયરકા",
+      "key": "kachchh-bhuj-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Makhna",
+      "gu": "મખણા",
+      "key": "kachchh-bhuj-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Ratiya",
+      "gu": "રતીયા",
+      "key": "kachchh-bhuj-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Nagor",
+      "gu": "નાગોર",
+      "key": "kachchh-bhuj-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Purasar",
+      "gu": "પુરાસર",
+      "key": "kachchh-bhuj-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Traya",
+      "gu": "ત્રાયા",
+      "key": "kachchh-bhuj-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Raydhanpar",
+      "gu": "રાયધણપર",
+      "key": "kachchh-bhuj-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Varnora Nana",
+      "gu": "વરનોરા નાના",
+      "key": "kachchh-bhuj-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Galpadar",
+      "gu": "ગલપાદર",
+      "key": "kachchh-bhuj-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Varnora Mota",
+      "gu": "વરનોરા મોટા",
+      "key": "kachchh-bhuj-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Kali Talavdi",
+      "gu": "કાલી તલાવડી",
+      "key": "kachchh-bhuj-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Chapredi",
+      "gu": "ચપરેડી",
+      "key": "kachchh-bhuj-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Mamuara",
+      "gu": "મમુઆરા",
+      "key": "kachchh-bhuj-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Nadapa",
+      "gu": "નાડાપા",
+      "key": "kachchh-bhuj-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Dagala",
+      "gu": "ડગાળા",
+      "key": "kachchh-bhuj-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Mokhana",
+      "gu": "મોખાણા",
+      "key": "kachchh-bhuj-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Kanaiya Be",
+      "gu": "કનૈયા બે",
+      "key": "kachchh-bhuj-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Ukhadmora",
+      "gu": "ઉખડમોરા",
+      "key": "kachchh-bhuj-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Dhaneti",
+      "gu": "ઘાણેટી",
+      "key": "kachchh-bhuj-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Vadvahara",
+      "gu": "વડવારા",
+      "key": "kachchh-bhuj-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Padghar",
+      "gu": "પધ્ધર",
+      "key": "kachchh-bhuj-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Lakhond",
+      "gu": "લાખોંદ",
+      "key": "kachchh-bhuj-094"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Gada",
+      "gu": "ગડા",
+      "key": "kachchh-bhuj-095"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Godsar (Rakhal)",
+      "gu": "ગોડસર (રખાલ)",
+      "key": "kachchh-bhuj-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Kalyanpar",
+      "gu": "કલ્યાણપર",
+      "key": "kachchh-bhuj-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Mankuva",
+      "gu": "માનકુવા",
+      "key": "kachchh-bhuj-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Kodki",
+      "gu": "કોડકી",
+      "key": "kachchh-bhuj-101"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Fotdi",
+      "gu": "ફોટડી",
+      "key": "kachchh-bhuj-102"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Fulra",
+      "gu": "ફુલરા",
+      "key": "kachchh-bhuj-103"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Sadau Rakhal",
+      "gu": "સાડાઉ રખાલ",
+      "key": "kachchh-bhuj-104"
+    },
+    {
+      "sr": "105",
+      "code": "105",
+      "en": "Nagiyari",
+      "gu": "નાગીયારી",
+      "key": "kachchh-bhuj-105"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Deshalpar",
+      "gu": "દેશલપર",
+      "key": "kachchh-bhuj-106"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Nalboi Nani",
+      "gu": "નાભોઈ નાની",
+      "key": "kachchh-bhuj-107"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Kanpar",
+      "gu": "કાનપર",
+      "key": "kachchh-bhuj-108"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Anandsar",
+      "gu": "આણંદસર",
+      "key": "kachchh-bhuj-109"
+    },
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Kurbai",
+      "gu": "કુરબઈ",
+      "key": "kachchh-bhuj-110"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Vandhay",
+      "gu": "વાંઢાય",
+      "key": "kachchh-bhuj-111"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Samatra",
+      "gu": "સામત્રા",
+      "key": "kachchh-bhuj-112"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Bharasar",
+      "gu": "ભારાસર",
+      "key": "kachchh-bhuj-113"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Vandh Seem",
+      "gu": "વાંઢ સીમ",
+      "key": "kachchh-bhuj-114"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Bhujodi",
+      "gu": "ભુજોડી",
+      "key": "kachchh-bhuj-115"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Ler",
+      "gu": "લેર",
+      "key": "kachchh-bhuj-116"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Kukma",
+      "gu": "કુકમા",
+      "key": "kachchh-bhuj-117"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Reldi Nani",
+      "gu": "રેલડી નાની",
+      "key": "kachchh-bhuj-118"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Reldi Moti",
+      "gu": "રેલડી મોટી",
+      "key": "kachchh-bhuj-119"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Kandherai",
+      "gu": "કંઢેરાઈ",
+      "key": "kachchh-bhuj-120"
+    },
+    {
+      "sr": "121",
+      "code": "121",
+      "en": "Chumbadak",
+      "gu": "ચુંબડક",
+      "key": "kachchh-bhuj-121"
+    },
+    {
+      "sr": "122",
+      "code": "122",
+      "en": "Saiyedpar",
+      "gu": "સૈયદપર",
+      "key": "kachchh-bhuj-122"
+    },
+    {
+      "sr": "123",
+      "code": "123",
+      "en": "Vavdi",
+      "gu": "વાવડી",
+      "key": "kachchh-bhuj-123"
+    },
+    {
+      "sr": "124",
+      "code": "124",
+      "en": "Vadva",
+      "gu": "વડવા",
+      "key": "kachchh-bhuj-124"
+    },
+    {
+      "sr": "125",
+      "code": "125",
+      "en": "Harudi",
+      "gu": "હરૂડી",
+      "key": "kachchh-bhuj-125"
+    },
+    {
+      "sr": "126",
+      "code": "126",
+      "en": "Redha Mota",
+      "gu": "રેહા મોટા",
+      "key": "kachchh-bhuj-126"
+    },
+    {
+      "sr": "127",
+      "code": "127",
+      "en": "Jadura",
+      "gu": "જદુરા",
+      "key": "kachchh-bhuj-127"
+    },
+    {
+      "sr": "128",
+      "code": "128",
+      "en": "Sedata",
+      "gu": "સેડાતા",
+      "key": "kachchh-bhuj-128"
+    },
+    {
+      "sr": "129",
+      "code": "129",
+      "en": "Naranpar Ravri",
+      "gu": "નારાણપર રાવરી",
+      "key": "kachchh-bhuj-129"
+    },
+    {
+      "sr": "130",
+      "code": "130",
+      "en": "Meghpar",
+      "gu": "મેઘપર",
+      "key": "kachchh-bhuj-130"
+    },
+    {
+      "sr": "131",
+      "code": "131",
+      "en": "Godpar - Sarli",
+      "gu": "ગોડપર - સરલી",
+      "key": "kachchh-bhuj-131"
+    },
+    {
+      "sr": "132",
+      "code": "132",
+      "en": "Vadasar",
+      "gu": "વાડાસર",
+      "key": "kachchh-bhuj-132"
+    },
+    {
+      "sr": "133",
+      "code": "133",
+      "en": "Sarli",
+      "gu": "સરલી",
+      "key": "kachchh-bhuj-133"
+    },
+    {
+      "sr": "134",
+      "code": "134",
+      "en": "Zinzhu Timbo",
+      "gu": "ઝીંઝુ ટીંબો",
+      "key": "kachchh-bhuj-134"
+    },
+    {
+      "sr": "135",
+      "code": "135",
+      "en": "Dahinsara",
+      "gu": "દહીંસરા",
+      "key": "kachchh-bhuj-135"
+    },
+    {
+      "sr": "136",
+      "code": "136",
+      "en": "Chunadi",
+      "gu": "ચુનડી",
+      "key": "kachchh-bhuj-136"
+    },
+    {
+      "sr": "137",
+      "code": "137",
+      "en": "Gajod",
+      "gu": "ગજોડ",
+      "key": "kachchh-bhuj-137"
+    },
+    {
+      "sr": "138",
+      "code": "138",
+      "en": "Naranpar-Pasayti",
+      "gu": "નારાણપર-પસાયતી",
+      "key": "kachchh-bhuj-138"
+    },
+    {
+      "sr": "139",
+      "code": "139",
+      "en": "Kera",
+      "gu": "કેરા",
+      "key": "kachchh-bhuj-139"
+    },
+    {
+      "sr": "140",
+      "code": "140",
+      "en": "Baladiya",
+      "gu": "બળદીયા",
+      "key": "kachchh-bhuj-140"
+    },
+    {
+      "sr": "141",
+      "code": "141",
+      "en": "Bharapar",
+      "gu": "ભારાપર",
+      "key": "kachchh-bhuj-141"
+    },
+    {
+      "sr": "142",
+      "code": "142",
+      "en": "Zhumkha",
+      "gu": "ઝુમખા",
+      "key": "kachchh-bhuj-142"
+    },
+    {
+      "sr": "143",
+      "code": "143",
+      "en": "Sapar Timbo",
+      "gu": "સાપર ટીંબો",
+      "key": "kachchh-bhuj-143"
+    },
+    {
+      "sr": "144",
+      "code": "144",
+      "en": "Vadzhar",
+      "gu": "વડઝર",
+      "key": "kachchh-bhuj-144"
+    },
+    {
+      "sr": "145",
+      "code": "145",
+      "en": "Bandhra Mota",
+      "gu": "બંદરા મોટા",
+      "key": "kachchh-bhuj-145"
+    },
+    {
+      "sr": "146",
+      "code": "146",
+      "en": "Bandhra Nana",
+      "gu": "બંધરા નાના",
+      "key": "kachchh-bhuj-146"
+    },
+    {
+      "sr": "147",
+      "code": "147",
+      "en": "Chakar",
+      "gu": "ચકાર",
+      "key": "kachchh-bhuj-147"
+    },
+    {
+      "sr": "148",
+      "code": "148",
+      "en": "Sanosara",
+      "gu": "સણોસરા",
+      "key": "kachchh-bhuj-148"
+    },
+    {
+      "sr": "149",
+      "code": "149",
+      "en": "Jambudi",
+      "gu": "જાંબુડી",
+      "key": "kachchh-bhuj-149"
+    },
+    {
+      "sr": "150",
+      "code": "150",
+      "en": "Kotda Athmana",
+      "gu": "કોટડા આથમણા",
+      "key": "kachchh-bhuj-150"
+    },
+    {
+      "sr": "151",
+      "code": "151",
+      "en": "Redha Nana",
+      "gu": "રેહા નાના",
+      "key": "kachchh-bhuj-151"
+    },
+    {
+      "sr": "153",
+      "code": "153",
+      "en": "Hajapar",
+      "gu": "હાજાપર",
+      "key": "kachchh-bhuj-153"
+    },
+    {
+      "sr": "154",
+      "code": "154",
+      "en": "Sakrai Timbo",
+      "gu": "સાકરાઈ ટીંબો",
+      "key": "kachchh-bhuj-154"
+    },
+    {
+      "sr": "155",
+      "code": "155",
+      "en": "Varli",
+      "gu": "વરલી",
+      "key": "kachchh-bhuj-155"
+    },
+    {
+      "sr": "156",
+      "code": "156",
+      "en": "Tharavda",
+      "gu": "થરાવડા",
+      "key": "kachchh-bhuj-156"
+    },
+    {
+      "sr": "158",
+      "code": "158",
+      "en": "Gandher",
+      "gu": "ગંઢેર",
+      "key": "kachchh-bhuj-158"
+    },
+    {
+      "sr": "161",
+      "code": "161",
+      "en": "Juna",
+      "gu": "જુણા",
+      "key": "kachchh-bhuj-161"
+    },
+    {
+      "sr": "162",
+      "code": "162",
+      "en": "Dhodhara Timbo",
+      "gu": "ધોધારા ટીંબો",
+      "key": "kachchh-bhuj-162"
+    },
+    {
+      "sr": "163",
+      "code": "163",
+      "en": "Navavas",
+      "gu": "નવાવાસ",
+      "key": "kachchh-bhuj-163"
+    },
+    {
+      "sr": "168",
+      "code": "168",
+      "en": "Traya Bhakhri",
+      "gu": "ત્રાયા ભખરી",
+      "key": "kachchh-bhuj-168"
+    }
+  ]
+}

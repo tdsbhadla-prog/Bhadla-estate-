@@ -1,0 +1,505 @@
+{
+  "id": "porbandar",
+  "district": {
+    "en": "Porbandar",
+    "gu": "પોરબંદર"
+  },
+  "taluka": {
+    "id": "porbandar",
+    "en": "Porbandar",
+    "gu": "પોરબંદર"
+  },
+  "count": 70,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Bhetkadi",
+      "gu": "ભેટકડી",
+      "key": "porbandar-porbandar-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Advana",
+      "gu": "અડવાણા",
+      "key": "porbandar-porbandar-002"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Bhomiyavadar",
+      "gu": "ભોમીયાવદર",
+      "key": "porbandar-porbandar-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Simar",
+      "gu": "સીમર",
+      "key": "porbandar-porbandar-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Rojivada",
+      "gu": "રોજીવાડા",
+      "key": "porbandar-porbandar-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Ishvariya",
+      "gu": "ઈશ્વરીયા",
+      "key": "porbandar-porbandar-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Paravada",
+      "gu": "પારાવાડા",
+      "key": "porbandar-porbandar-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Morana",
+      "gu": "મોરાણા",
+      "key": "porbandar-porbandar-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Fatana",
+      "gu": "ફટાણા",
+      "key": "porbandar-porbandar-010"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Singda",
+      "gu": "સીંગડા",
+      "key": "porbandar-porbandar-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Ambarama",
+      "gu": "આંબારામા",
+      "key": "porbandar-porbandar-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Vadala",
+      "gu": "વડાળા",
+      "key": "porbandar-porbandar-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Mithani",
+      "gu": "મીથાણી",
+      "key": "porbandar-porbandar-015"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Sukhpur",
+      "gu": "સુખપુર",
+      "key": "porbandar-porbandar-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Modhvada",
+      "gu": "મોઢવાડા",
+      "key": "porbandar-porbandar-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Majivana",
+      "gu": "મજીવાણા",
+      "key": "porbandar-porbandar-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Kunvadar",
+      "gu": "કુણવદર",
+      "key": "porbandar-porbandar-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Nagka",
+      "gu": "નાગકા",
+      "key": "porbandar-porbandar-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Natvarnagar",
+      "gu": "નટવરનગર",
+      "key": "porbandar-porbandar-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Khambhodar",
+      "gu": "ખાંભોદર",
+      "key": "porbandar-porbandar-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Kindar Kheda",
+      "gu": "કીંદર ખેડા",
+      "key": "porbandar-porbandar-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Keshav",
+      "gu": "કેશવ",
+      "key": "porbandar-porbandar-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Tukda Mithani",
+      "gu": "ટુકડા મીંથાણી",
+      "key": "porbandar-porbandar-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Visavada",
+      "gu": "વીસાવાડા",
+      "key": "porbandar-porbandar-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Palkhda",
+      "gu": "પાલખડા",
+      "key": "porbandar-porbandar-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Bharvada",
+      "gu": "ભારવાડા",
+      "key": "porbandar-porbandar-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Bagvadar",
+      "gu": "બગવદર",
+      "key": "porbandar-porbandar-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Vachhoda",
+      "gu": "વાછોડા",
+      "key": "porbandar-porbandar-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Bavalvav",
+      "gu": "બાવળવાવ",
+      "key": "porbandar-porbandar-032"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Khistri",
+      "gu": "ખીસ્ત્રી",
+      "key": "porbandar-porbandar-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Godhana",
+      "gu": "ગોઢાણા",
+      "key": "porbandar-porbandar-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Katvana",
+      "gu": "કાટવાણા",
+      "key": "porbandar-porbandar-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Vinzrana",
+      "gu": "વીંઝરાણા",
+      "key": "porbandar-porbandar-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Beran",
+      "gu": "બેરણા",
+      "key": "porbandar-porbandar-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Simani",
+      "gu": "સીમાણી",
+      "key": "porbandar-porbandar-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Bardiya",
+      "gu": "બરડીયા",
+      "key": "porbandar-porbandar-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Ratdi",
+      "gu": "રાતડી",
+      "key": "porbandar-porbandar-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Shrinagar",
+      "gu": "શ્રીનગર",
+      "key": "porbandar-porbandar-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Kantela",
+      "gu": "કાંટેલા",
+      "key": "porbandar-porbandar-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Rinavada",
+      "gu": "રીણાવાડા",
+      "key": "porbandar-porbandar-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Bakharla",
+      "gu": "બખરલા",
+      "key": "porbandar-porbandar-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Boriya",
+      "gu": "બોરીયા",
+      "key": "porbandar-porbandar-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Pandavadar",
+      "gu": "પાંડાવદર",
+      "key": "porbandar-porbandar-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Degam",
+      "gu": "દેગામ",
+      "key": "porbandar-porbandar-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Kuchhdi",
+      "gu": "કુછડી",
+      "key": "porbandar-porbandar-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Zavar",
+      "gu": "ઝાવર",
+      "key": "porbandar-porbandar-050"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Kolikhda",
+      "gu": "કોલીખડા",
+      "key": "porbandar-porbandar-052"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Ratanpar",
+      "gu": "રતનપર",
+      "key": "porbandar-porbandar-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Odedar",
+      "gu": "ઓડદર",
+      "key": "porbandar-porbandar-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Tukda Gosa",
+      "gu": "ટુકડા ગોસા",
+      "key": "porbandar-porbandar-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Gosa",
+      "gu": "ગોસા",
+      "key": "porbandar-porbandar-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Rajpar",
+      "gu": "રાજપર",
+      "key": "porbandar-porbandar-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Keshod (Lushala)",
+      "gu": "કેશોદ(લુશાળા)",
+      "key": "porbandar-porbandar-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Bhad",
+      "gu": "ભડ",
+      "key": "porbandar-porbandar-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Erda",
+      "gu": "એરડા",
+      "key": "porbandar-porbandar-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Delodar",
+      "gu": "દેળોદર",
+      "key": "porbandar-porbandar-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Mitrala",
+      "gu": "મીત્રાળા",
+      "key": "porbandar-porbandar-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Garej",
+      "gu": "ગરેજ",
+      "key": "porbandar-porbandar-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Chikasa",
+      "gu": "ચીકાસા",
+      "key": "porbandar-porbandar-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Navibandar",
+      "gu": "નવીબંદર",
+      "key": "porbandar-porbandar-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Ratiya",
+      "gu": "રાતીયા",
+      "key": "porbandar-porbandar-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Untda",
+      "gu": "ઉંટડા",
+      "key": "porbandar-porbandar-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Balej",
+      "gu": "બળેજ",
+      "key": "porbandar-porbandar-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Mocha",
+      "gu": "મોચા",
+      "key": "porbandar-porbandar-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Kadachh",
+      "gu": "કડછ",
+      "key": "porbandar-porbandar-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Gorsar",
+      "gu": "ગોરસર",
+      "key": "porbandar-porbandar-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Mander",
+      "gu": "મંડેર",
+      "key": "porbandar-porbandar-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Chingariya",
+      "gu": "ચીંગરીયા",
+      "key": "porbandar-porbandar-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Pata",
+      "gu": "પાતા",
+      "key": "porbandar-porbandar-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Madhavpur",
+      "gu": "માધવપુર",
+      "key": "porbandar-porbandar-076"
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "id": "galteshwar",
+  "district": {
+    "en": "Kheda",
+    "gu": "ખેડા"
+  },
+  "taluka": {
+    "id": "galteshwar",
+    "en": "Galteshwar",
+    "gu": "ગળતેશ્વર"
+  },
+  "count": 28,
+  "villages": [
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Sanadra",
+      "gu": "સનાદરા",
+      "key": "kheda-galteshwar-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Palaitha",
+      "gu": "પાલૈયા",
+      "key": "kheda-galteshwar-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Vanghroli",
+      "gu": "વાંઘરોલી",
+      "key": "kheda-galteshwar-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Baladha",
+      "gu": "બલાઢા",
+      "key": "kheda-galteshwar-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Rojhwa",
+      "gu": "રોઝવા",
+      "key": "kheda-galteshwar-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Vanoda",
+      "gu": "વનોડા",
+      "key": "kheda-galteshwar-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Mahi Itadi",
+      "gu": "મહી ઈટાડી",
+      "key": "kheda-galteshwar-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Kuni",
+      "gu": "કુણી",
+      "key": "kheda-galteshwar-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Menpura",
+      "gu": "મેનપુરા",
+      "key": "kheda-galteshwar-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Padal",
+      "gu": "પડાલ",
+      "key": "kheda-galteshwar-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Rasulpur Padal",
+      "gu": "રસુલપુર પડાલ",
+      "key": "kheda-galteshwar-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Jargal",
+      "gu": "જરગાલ",
+      "key": "kheda-galteshwar-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Sonaitha",
+      "gu": "સોનૈયા",
+      "key": "kheda-galteshwar-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Vaded",
+      "gu": "વાડદ",
+      "key": "kheda-galteshwar-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Dabhali",
+      "gu": "ડભાલી",
+      "key": "kheda-galteshwar-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Mithana Muvada",
+      "gu": "મીઠાના મુવાડા",
+      "key": "kheda-galteshwar-025"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Kosam",
+      "gu": "કોસમ",
+      "key": "kheda-galteshwar-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Dabhsar",
+      "gu": "ડાભસર",
+      "key": "kheda-galteshwar-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Angadi",
+      "gu": "અંગાડી",
+      "key": "kheda-galteshwar-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Vaso",
+      "gu": "વસો",
+      "key": "kheda-galteshwar-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Sangol",
+      "gu": "સાંગોલ",
+      "key": "kheda-galteshwar-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Sonipur",
+      "gu": "સોનીપુર",
+      "key": "kheda-galteshwar-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Malvan",
+      "gu": "માલવણ",
+      "key": "kheda-galteshwar-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Rustampura",
+      "gu": "રુસ્તમપુરા",
+      "key": "kheda-galteshwar-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Sarnal",
+      "gu": "સરનાલ",
+      "key": "kheda-galteshwar-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Ambhav",
+      "gu": "અંબાવ",
+      "key": "kheda-galteshwar-050"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Pali",
+      "gu": "પાલી",
+      "key": "kheda-galteshwar-095"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Timbana Muvada",
+      "gu": "ટીંબાના મુવાડા",
+      "key": "kheda-galteshwar-098"
+    }
+  ]
+}

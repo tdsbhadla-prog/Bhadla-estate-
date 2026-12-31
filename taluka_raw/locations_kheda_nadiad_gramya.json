@@ -1,0 +1,358 @@
+{
+  "id": "nadiad_gramya",
+  "district": {
+    "en": "Kheda",
+    "gu": "ખેડા"
+  },
+  "taluka": {
+    "id": "nadiad_gramya",
+    "en": "Nadiad Gramya",
+    "gu": "નડીઆદ ગ્રામ્ય"
+  },
+  "count": 49,
+  "villages": [
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Arjanpur Kot",
+      "gu": "અરજનપુર કોટ",
+      "key": "kheda-nadiad-gramya-042"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Vina",
+      "gu": "વીણા",
+      "key": "kheda-nadiad-gramya-044"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Andhaj",
+      "gu": "અંધજ",
+      "key": "kheda-nadiad-gramya-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Arera",
+      "gu": "અરેરા",
+      "key": "kheda-nadiad-gramya-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Dawapura",
+      "gu": "દવાપુરા",
+      "key": "kheda-nadiad-gramya-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Erandiyapura",
+      "gu": "એરંડીયાપુરા",
+      "key": "kheda-nadiad-gramya-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Valla",
+      "gu": "વાલ્લા",
+      "key": "kheda-nadiad-gramya-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Hathaj",
+      "gu": "હાથજ",
+      "key": "kheda-nadiad-gramya-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Javol",
+      "gu": "જાવોલ",
+      "key": "kheda-nadiad-gramya-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Nana Vaga",
+      "gu": "નાના વગા",
+      "key": "kheda-nadiad-gramya-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Paldi",
+      "gu": "પાલડી",
+      "key": "kheda-nadiad-gramya-054"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Sodpur",
+      "gu": "સોડપુર",
+      "key": "kheda-nadiad-gramya-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Mahoel",
+      "gu": "મહોળેલ",
+      "key": "kheda-nadiad-gramya-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Palaitha",
+      "gu": "પાલૈયા",
+      "key": "kheda-nadiad-gramya-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Bilodra",
+      "gu": "બીલોદરા",
+      "key": "kheda-nadiad-gramya-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Manjipura",
+      "gu": "મંજીપુરા",
+      "key": "kheda-nadiad-gramya-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Alajda",
+      "gu": "આલાજડા",
+      "key": "kheda-nadiad-gramya-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Kamla",
+      "gu": "કમળા",
+      "key": "kheda-nadiad-gramya-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Silod",
+      "gu": "સિલોડ",
+      "key": "kheda-nadiad-gramya-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Hathnoli",
+      "gu": "હાથનોલી",
+      "key": "kheda-nadiad-gramya-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Degam",
+      "gu": "દેગામ",
+      "key": "kheda-nadiad-gramya-066"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Dabhan",
+      "gu": "ડભાણ",
+      "key": "kheda-nadiad-gramya-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Marida",
+      "gu": "મરીડા",
+      "key": "kheda-nadiad-gramya-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Salun Wanto",
+      "gu": "સલુણ વાંટો",
+      "key": "kheda-nadiad-gramya-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Salun Tadpad",
+      "gu": "સલુણ તડપદ",
+      "key": "kheda-nadiad-gramya-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Alindra",
+      "gu": "અલિન્દ્રા",
+      "key": "kheda-nadiad-gramya-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Manghroli",
+      "gu": "માંઘરોલી",
+      "key": "kheda-nadiad-gramya-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Chalali",
+      "gu": "ચલાલી",
+      "key": "kheda-nadiad-gramya-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Sura-Shamla",
+      "gu": "સુરા-શામળ",
+      "key": "kheda-nadiad-gramya-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Kanjoda",
+      "gu": "કંજોડા",
+      "key": "kheda-nadiad-gramya-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Fatepura",
+      "gu": "ફતેપુરા",
+      "key": "kheda-nadiad-gramya-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Piplag",
+      "gu": "પીપલગ",
+      "key": "kheda-nadiad-gramya-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Dumral",
+      "gu": "ડુમરાલ",
+      "key": "kheda-nadiad-gramya-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Tundel",
+      "gu": "ટુંડેલ",
+      "key": "kheda-nadiad-gramya-081"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Davda",
+      "gu": "દાવડા",
+      "key": "kheda-nadiad-gramya-083"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Piplata",
+      "gu": "પીપળાતા",
+      "key": "kheda-nadiad-gramya-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Gutal",
+      "gu": "ગુતાલ",
+      "key": "kheda-nadiad-gramya-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Uttarsanda",
+      "gu": "ઉતરસંડા",
+      "key": "kheda-nadiad-gramya-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Chaklasi",
+      "gu": "ચકલાસી",
+      "key": "kheda-nadiad-gramya-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Bhumel",
+      "gu": "ભુમેલ",
+      "key": "kheda-nadiad-gramya-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Narsanda",
+      "gu": "નરસંડા",
+      "key": "kheda-nadiad-gramya-094"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Keriyavi",
+      "gu": "કેરીયાવી",
+      "key": "kheda-nadiad-gramya-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Akhdol",
+      "gu": "આખડોલ",
+      "key": "kheda-nadiad-gramya-096"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Valetwa",
+      "gu": "વલેટવા",
+      "key": "kheda-nadiad-gramya-097"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Vadtal",
+      "gu": "વડતાલ",
+      "key": "kheda-nadiad-gramya-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Rajnagar",
+      "gu": "રાજનગર",
+      "key": "kheda-nadiad-gramya-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Kanajari",
+      "gu": "કણજરી",
+      "key": "kheda-nadiad-gramya-100"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Nawagam",
+      "gu": "નવાગામ",
+      "key": "kheda-nadiad-gramya-104"
+    },
+    {
+      "sr": "105",
+      "code": "105",
+      "en": "Yoginagar",
+      "gu": "યોગીનગર",
+      "key": "kheda-nadiad-gramya-105"
+    }
+  ]
+}

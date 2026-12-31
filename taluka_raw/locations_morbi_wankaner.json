@@ -1,0 +1,722 @@
+{
+  "id": "wankaner",
+  "district": {
+    "en": "Morbi",
+    "gu": "મોરબી"
+  },
+  "taluka": {
+    "id": "wankaner",
+    "en": "Wankaner",
+    "gu": "વાંકાનેર"
+  },
+  "count": 101,
+  "villages": [
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Adhepar",
+      "gu": "અદેપર",
+      "key": "morbi-wankaner-087"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Amarsar",
+      "gu": "અમરસર",
+      "key": "morbi-wankaner-052"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Arni Timba",
+      "gu": "અરણી ટીંબા",
+      "key": "morbi-wankaner-035"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Anandpar",
+      "gu": "આણંદપર",
+      "key": "morbi-wankaner-016"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Ol",
+      "gu": "ઓળ",
+      "key": "morbi-wankaner-001"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Kankot",
+      "gu": "કણકોટ",
+      "key": "morbi-wankaner-072"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Kerala",
+      "gu": "કેરાળા",
+      "key": "morbi-wankaner-050"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Kalavdi Juni",
+      "gu": "કલાવડી જુની",
+      "key": "morbi-wankaner-073"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Kalavdi Navi",
+      "gu": "કલાવડી નવી",
+      "key": "morbi-wankaner-057"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Kachhiyagala",
+      "gu": "કાછીયાગાળા",
+      "key": "morbi-wankaner-045"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Kanpar",
+      "gu": "કાનપર",
+      "key": "morbi-wankaner-067"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Kashipar",
+      "gu": "કાશીપર",
+      "key": "morbi-wankaner-046"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Kotda Nayani",
+      "gu": "કોટડા નાથાણી",
+      "key": "morbi-wankaner-056"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Kothariya",
+      "gu": "કોઠારીયા",
+      "key": "morbi-wankaner-034"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Kothi",
+      "gu": "કોઠી",
+      "key": "morbi-wankaner-080"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Khakhana",
+      "gu": "ખખાણા",
+      "key": "morbi-wankaner-092"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Kherva",
+      "gu": "ખેરવા",
+      "key": "morbi-wankaner-075"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Khanpar",
+      "gu": "ખાનપર",
+      "key": "morbi-wankaner-025"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Khijdiya",
+      "gu": "ખીજડીયા",
+      "key": "morbi-wankaner-071"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Gundakhada",
+      "gu": "ગુંદાખડા",
+      "key": "morbi-wankaner-088"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Gangiyavadar",
+      "gu": "ગાંગીયાવદર",
+      "key": "morbi-wankaner-044"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Garida",
+      "gu": "ગારીડા",
+      "key": "morbi-wankaner-090"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Gariya",
+      "gu": "ગારીયા",
+      "key": "morbi-wankaner-068"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Ghiyavad",
+      "gu": "ઘીયાવડ",
+      "key": "morbi-wankaner-078"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Chandrapur",
+      "gu": "ચંદ્રપુર",
+      "key": "morbi-wankaner-051"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Chanchdiya",
+      "gu": "ચાંચડીયા",
+      "key": "morbi-wankaner-066"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Chitrakhada",
+      "gu": "ચીત્રાખડા",
+      "key": "morbi-wankaner-013"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Jetparda",
+      "gu": "જેતપરડા",
+      "key": "morbi-wankaner-030"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Jepur",
+      "gu": "જેપુર",
+      "key": "morbi-wankaner-094"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Jambudiya Bhayati",
+      "gu": "જાંબુડીયા ભાયાતી",
+      "key": "morbi-wankaner-021"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Jambudiya Vidi",
+      "gu": "જાંબુડીયા વીડી",
+      "key": "morbi-wankaner-002"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Jamsar",
+      "gu": "જામસર",
+      "key": "morbi-wankaner-010"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Jalsika",
+      "gu": "જાલસીકા",
+      "key": "morbi-wankaner-079"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Jali",
+      "gu": "જાલી",
+      "key": "morbi-wankaner-029"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Jalida",
+      "gu": "જાલીડા",
+      "key": "morbi-wankaner-096"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Jodhpur",
+      "gu": "જોધપર",
+      "key": "morbi-wankaner-069"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Thikariyala",
+      "gu": "ઠીકરીયાળા",
+      "key": "morbi-wankaner-100"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Dhuva",
+      "gu": "ઢુવા",
+      "key": "morbi-wankaner-018"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Tarkiya",
+      "gu": "તરકીયા",
+      "key": "morbi-wankaner-085"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Tithva",
+      "gu": "તીથવા",
+      "key": "morbi-wankaner-036"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Deradi",
+      "gu": "દેરાળા",
+      "key": "morbi-wankaner-028"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Daldi",
+      "gu": "દલડી",
+      "key": "morbi-wankaner-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Dighliya",
+      "gu": "દીઘલીયા",
+      "key": "morbi-wankaner-048"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Dhamalpar",
+      "gu": "ધમલપર",
+      "key": "morbi-wankaner-040"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Nagalpar",
+      "gu": "નાગલપર",
+      "key": "morbi-wankaner-004"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Panchasar",
+      "gu": "પંચાસર",
+      "key": "morbi-wankaner-038"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Panchasiya",
+      "gu": "પંચાસીયા",
+      "key": "morbi-wankaner-019"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Pratapgadh",
+      "gu": "પ્રતાપગઢ",
+      "key": "morbi-wankaner-058"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Palans",
+      "gu": "પલાંસ",
+      "key": "morbi-wankaner-014"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Palansdi",
+      "gu": "પલાંસડી",
+      "key": "morbi-wankaner-041"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Panch Dwaraka",
+      "gu": "પાંચ દ્વારકા",
+      "key": "morbi-wankaner-053"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Paj",
+      "gu": "પાજ",
+      "key": "morbi-wankaner-064"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Padadhra",
+      "gu": "પાડધરા",
+      "key": "morbi-wankaner-023"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Pipardi",
+      "gu": "પીપરડી",
+      "key": "morbi-wankaner-077"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Pipliya Agabhi",
+      "gu": "પીપળીયા અગાભી",
+      "key": "morbi-wankaner-074"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Pipliyaraj",
+      "gu": "પીપળીયારાજ",
+      "key": "morbi-wankaner-054"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Bokadthambha",
+      "gu": "બોકડથંભલા",
+      "key": "morbi-wankaner-049"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Bherda",
+      "gu": "ભેરડા",
+      "key": "morbi-wankaner-024"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Bhalgam",
+      "gu": "ભલગામ",
+      "key": "morbi-wankaner-099"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Bhimguda",
+      "gu": "ભીમગુડા",
+      "key": "morbi-wankaner-005"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Bhojpura",
+      "gu": "ભોજપરા",
+      "key": "morbi-wankaner-031"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Bhojpura Vidi",
+      "gu": "ભોજપરા વીડી",
+      "key": "morbi-wankaner-060"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Maktanpar",
+      "gu": "મકતાનપર",
+      "key": "morbi-wankaner-015"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Mesariya",
+      "gu": "મેસરીયા",
+      "key": "morbi-wankaner-098"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Mahika",
+      "gu": "મહીકા",
+      "key": "morbi-wankaner-081"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Matel",
+      "gu": "માટેલ",
+      "key": "morbi-wankaner-009"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Rangpar",
+      "gu": "રંગપર",
+      "key": "morbi-wankaner-097"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Rupavati",
+      "gu": "રૂપાવટી",
+      "key": "morbi-wankaner-093"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Rasikgadh",
+      "gu": "રસીકગઢ",
+      "key": "morbi-wankaner-063"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Rajgadh",
+      "gu": "રાજગઢ",
+      "key": "morbi-wankaner-012"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Rajsthali",
+      "gu": "રાજસ્થળી",
+      "key": "morbi-wankaner-027"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Rajavadla",
+      "gu": "રાજાવડલા",
+      "key": "morbi-wankaner-061"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Ranekpar",
+      "gu": "રાણેકપર",
+      "key": "morbi-wankaner-020"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Ratdiya",
+      "gu": "રાતડીયા",
+      "key": "morbi-wankaner-082"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Ratavirda",
+      "gu": "રાતાવીરડા",
+      "key": "morbi-wankaner-007"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Rati Devali",
+      "gu": "રાતી દેવળી",
+      "key": "morbi-wankaner-037"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Lunsar",
+      "gu": "લુણસર",
+      "key": "morbi-wankaner-026"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Lunsariya",
+      "gu": "લુણસરીયા",
+      "key": "morbi-wankaner-042"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Lakaddhar",
+      "gu": "લાકડધાર",
+      "key": "morbi-wankaner-017"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Lalpar",
+      "gu": "લાલપર",
+      "key": "morbi-wankaner-062"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Limbala",
+      "gu": "લીંબાળા",
+      "key": "morbi-wankaner-070"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Vadhasiya",
+      "gu": "વધાસીયા",
+      "key": "morbi-wankaner-032"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Vanajara",
+      "gu": "વણઝારા",
+      "key": "morbi-wankaner-076"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Vardhusar",
+      "gu": "વરડુસર",
+      "key": "morbi-wankaner-011"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Vasundhara",
+      "gu": "વસુંધરા",
+      "key": "morbi-wankaner-095"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Wankaner",
+      "gu": "વાંકાનેર",
+      "key": "morbi-wankaner-101"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Vankiya",
+      "gu": "વાંકીયા",
+      "key": "morbi-wankaner-033"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Valasan",
+      "gu": "વાલાસણ",
+      "key": "morbi-wankaner-055"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Vithalgadh",
+      "gu": "વીઠલગઢ",
+      "key": "morbi-wankaner-084"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Vithalpar",
+      "gu": "વીઠલપર",
+      "key": "morbi-wankaner-022"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Vinaygadh",
+      "gu": "વીનયગઢ",
+      "key": "morbi-wankaner-083"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Virpar",
+      "gu": "વીરપર",
+      "key": "morbi-wankaner-006"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Shekhadi",
+      "gu": "શેખરડી",
+      "key": "morbi-wankaner-065"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Satapar",
+      "gu": "સતાપર",
+      "key": "morbi-wankaner-086"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Samadhiyala",
+      "gu": "સમઢીયાળા",
+      "key": "morbi-wankaner-089"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Samtherva",
+      "gu": "સમથેરવા",
+      "key": "morbi-wankaner-003"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Sartanpar",
+      "gu": "સરતાનપર",
+      "key": "morbi-wankaner-008"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Sardharka",
+      "gu": "સરધારકા",
+      "key": "morbi-wankaner-043"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Sindhavadar",
+      "gu": "સીંધાવદર",
+      "key": "morbi-wankaner-059"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Hasanpar",
+      "gu": "હસનપર",
+      "key": "morbi-wankaner-039"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Holmadh",
+      "gu": "હોલમઢ",
+      "key": "morbi-wankaner-091"
+    }
+  ]
+}

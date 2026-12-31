@@ -1,0 +1,421 @@
+{
+  "id": "sami",
+  "district": {
+    "en": "Patan",
+    "gu": "પાટણ"
+  },
+  "taluka": {
+    "id": "sami",
+    "en": "Sami",
+    "gu": "સમી"
+  },
+  "count": 58,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Wahedpur",
+      "gu": "વાહેદપુર",
+      "key": "patan-sami-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Adgam",
+      "gu": "અદગામ",
+      "key": "patan-sami-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Sukhpura",
+      "gu": "સુખપુરા",
+      "key": "patan-sami-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Lalpur",
+      "gu": "લાલપુર",
+      "key": "patan-sami-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Jakhel",
+      "gu": "જાખેલ",
+      "key": "patan-sami-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Rampura",
+      "gu": "રામપુરા",
+      "key": "patan-sami-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Chanderani",
+      "gu": "ચાંદરણી",
+      "key": "patan-sami-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Babri",
+      "gu": "બાબરી",
+      "key": "patan-sami-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Goynad",
+      "gu": "ગોચનાદ",
+      "key": "patan-sami-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Bismillabad",
+      "gu": "બીસ્મીલ્લાબાદ",
+      "key": "patan-sami-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Kharchariya",
+      "gu": "ખરચરિયા",
+      "key": "patan-sami-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Ranawada",
+      "gu": "રણાવાડા",
+      "key": "patan-sami-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Dadar",
+      "gu": "દાદર",
+      "key": "patan-sami-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Dadhana",
+      "gu": "દધાણા",
+      "key": "patan-sami-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Sherpura",
+      "gu": "શેરપુરા",
+      "key": "patan-sami-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Mandvi",
+      "gu": "માંડવી",
+      "key": "patan-sami-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Daudpur",
+      "gu": "દાઉદપુર",
+      "key": "patan-sami-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Godhana",
+      "gu": "ગોધાણા",
+      "key": "patan-sami-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Umedpura",
+      "gu": "ઊમેદપુરા",
+      "key": "patan-sami-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Ved",
+      "gu": "વેડ",
+      "key": "patan-sami-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Badarganj",
+      "gu": "બાદરગંજ",
+      "key": "patan-sami-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Rupnagar",
+      "gu": "રૂપનગર",
+      "key": "patan-sami-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Bhadrada",
+      "gu": "ભદ્રાડા",
+      "key": "patan-sami-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Dadka",
+      "gu": "દાદકા",
+      "key": "patan-sami-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Gajdinpura",
+      "gu": "ગાજદીનપુરા",
+      "key": "patan-sami-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Kanij",
+      "gu": "કનીજ",
+      "key": "patan-sami-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Mahmadpura",
+      "gu": "મહમદપુરા",
+      "key": "patan-sami-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Baspa",
+      "gu": "બાસ્પા",
+      "key": "patan-sami-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Varana",
+      "gu": "વરાણા",
+      "key": "patan-sami-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Bhamathal",
+      "gu": "ભામાથલ",
+      "key": "patan-sami-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Mota Joravarpura",
+      "gu": "મોટા જોરાવરપુરા",
+      "key": "patan-sami-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Nana Joravarpura",
+      "gu": "નાના જોરાવરપુરા",
+      "key": "patan-sami-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Matrota",
+      "gu": "માત્રોટા",
+      "key": "patan-sami-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Sajupura",
+      "gu": "સજુપુરા",
+      "key": "patan-sami-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Mubarakpura",
+      "gu": "મુબારકપુરા",
+      "key": "patan-sami-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Gujarwada",
+      "gu": "ગુજરવાડા",
+      "key": "patan-sami-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Jalalabad",
+      "gu": "જલાલાબાદ",
+      "key": "patan-sami-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Wawal",
+      "gu": "વાવલ",
+      "key": "patan-sami-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Shamsherpura",
+      "gu": "સમશેરપુરા",
+      "key": "patan-sami-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Kokta",
+      "gu": "કોકતા",
+      "key": "patan-sami-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Upliyasra",
+      "gu": "ઊપલીયાસરા",
+      "key": "patan-sami-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Waghpura",
+      "gu": "વાઘપુરા",
+      "key": "patan-sami-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Raku",
+      "gu": "રાકુ",
+      "key": "patan-sami-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Anwarpura",
+      "gu": "અનવરપુરા",
+      "key": "patan-sami-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Kodadha",
+      "gu": "કોડધા",
+      "key": "patan-sami-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Nani Chandur",
+      "gu": "નાની ચંદુર",
+      "key": "patan-sami-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Dudkha",
+      "gu": "દુદખા",
+      "key": "patan-sami-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Nayka",
+      "gu": "નાયકા",
+      "key": "patan-sami-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Sonar",
+      "gu": "સોનાર",
+      "key": "patan-sami-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Sami",
+      "gu": "સમી",
+      "key": "patan-sami-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Julwana",
+      "gu": "જીલવાણા",
+      "key": "patan-sami-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Kathiwad",
+      "gu": "કઠીવાડા",
+      "key": "patan-sami-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Tarora",
+      "gu": "તારોરા",
+      "key": "patan-sami-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Ravad",
+      "gu": "રવદ",
+      "key": "patan-sami-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Kathi",
+      "gu": "કાઠી",
+      "key": "patan-sami-055"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Palipur",
+      "gu": "પાલીપુર",
+      "key": "patan-sami-068"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Chadiyana",
+      "gu": "ચડીયાણા",
+      "key": "patan-sami-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Amrapur",
+      "gu": "અમરાપુર",
+      "key": "patan-sami-100"
+    }
+  ]
+}

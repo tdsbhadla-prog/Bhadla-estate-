@@ -1,0 +1,421 @@
+{
+  "id": "visnagar",
+  "district": {
+    "en": "Mehsana",
+    "gu": "મહેસાણા"
+  },
+  "taluka": {
+    "id": "visnagar",
+    "en": "Visnagar",
+    "gu": "વિસનગર"
+  },
+  "count": 58,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Tarabh",
+      "gu": "તરભ",
+      "key": "mehsana-visnagar-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Denap",
+      "gu": "દેણપ",
+      "key": "mehsana-visnagar-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Umta",
+      "gu": "ઉમતા",
+      "key": "mehsana-visnagar-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Rangpur (Kh)",
+      "gu": "રંગપુર(ખે)",
+      "key": "mehsana-visnagar-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Kiyadar",
+      "gu": "કિયાદર",
+      "key": "mehsana-visnagar-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Hasanpur",
+      "gu": "હસનપુર",
+      "key": "mehsana-visnagar-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Khadalpur",
+      "gu": "ખદલપુર",
+      "key": "mehsana-visnagar-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Mahemdpur",
+      "gu": "મહેમદપુર",
+      "key": "mehsana-visnagar-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Kajiyasana",
+      "gu": "કાજીઅલીયાસણા",
+      "key": "mehsana-visnagar-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Khadosan",
+      "gu": "ખંડોસણ",
+      "key": "mehsana-visnagar-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Jetalwasana",
+      "gu": "જેતલવાસણા",
+      "key": "mehsana-visnagar-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Bokarwada",
+      "gu": "બોકરવાડા",
+      "key": "mehsana-visnagar-012"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Bhandu",
+      "gu": "ભાન્ડુ",
+      "key": "mehsana-visnagar-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Satusana",
+      "gu": "સાતુસણા",
+      "key": "mehsana-visnagar-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Wadu",
+      "gu": "વડુ",
+      "key": "mehsana-visnagar-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Valam",
+      "gu": "વાલમ",
+      "key": "mehsana-visnagar-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Ithasara",
+      "gu": "ઈયાસરા",
+      "key": "mehsana-visnagar-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Rampura",
+      "gu": "રામપુરા",
+      "key": "mehsana-visnagar-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Rajgadh",
+      "gu": "રાજગઢ",
+      "key": "mehsana-visnagar-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Thalota",
+      "gu": "થલોટા",
+      "key": "mehsana-visnagar-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Chhogala",
+      "gu": "છોગાળા",
+      "key": "mehsana-visnagar-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Paldi",
+      "gu": "પાલડી",
+      "key": "mehsana-visnagar-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Gunja",
+      "gu": "ગુંજા",
+      "key": "mehsana-visnagar-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Ralisana",
+      "gu": "રાલીસણા",
+      "key": "mehsana-visnagar-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Sunshi",
+      "gu": "સુંશી",
+      "key": "mehsana-visnagar-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Kansa",
+      "gu": "કાંસા",
+      "key": "mehsana-visnagar-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Pudgam",
+      "gu": "પુદગામ",
+      "key": "mehsana-visnagar-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Randala",
+      "gu": "રંડાલા",
+      "key": "mehsana-visnagar-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Sawala",
+      "gu": "સવાલા",
+      "key": "mehsana-visnagar-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Saduthla",
+      "gu": "સદુથલા",
+      "key": "mehsana-visnagar-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Kuwasana",
+      "gu": "કુવાસણા",
+      "key": "mehsana-visnagar-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Bhalak",
+      "gu": "ભાલક",
+      "key": "mehsana-visnagar-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Bakarpar",
+      "gu": "બાકરપુર",
+      "key": "mehsana-visnagar-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Ghaghret",
+      "gu": "ઘાઘરેટ",
+      "key": "mehsana-visnagar-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Rawlapura",
+      "gu": "રાવળાપુરા",
+      "key": "mehsana-visnagar-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Kansarakui",
+      "gu": "કંસારાકુઈ",
+      "key": "mehsana-visnagar-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Basna",
+      "gu": "બાસણા",
+      "key": "mehsana-visnagar-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Becharpura",
+      "gu": "બેચરપુરા",
+      "key": "mehsana-visnagar-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Kamana",
+      "gu": "કમાણા",
+      "key": "mehsana-visnagar-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Kada",
+      "gu": "કડા",
+      "key": "mehsana-visnagar-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Gothwa",
+      "gu": "ગોઠવા",
+      "key": "mehsana-visnagar-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Rangakui",
+      "gu": "રંગાકુઈ",
+      "key": "mehsana-visnagar-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Kamalpur (Go)",
+      "gu": "કામલપુર(ગો)",
+      "key": "mehsana-visnagar-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Dethali",
+      "gu": "દઢિયાળ",
+      "key": "mehsana-visnagar-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Magroda",
+      "gu": "મગરોડા",
+      "key": "mehsana-visnagar-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Chitroda Mota",
+      "gu": "ચિત્રોડામોટા",
+      "key": "mehsana-visnagar-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Chitrodipura",
+      "gu": "ચિત્રોડીપુરા",
+      "key": "mehsana-visnagar-049"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Kharwada",
+      "gu": "ખરવડા",
+      "key": "mehsana-visnagar-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Lachhdi",
+      "gu": "લાછડી",
+      "key": "mehsana-visnagar-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Ganpatpura",
+      "gu": "ગણપતપુરા",
+      "key": "mehsana-visnagar-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Thumthal",
+      "gu": "થુમથલ",
+      "key": "mehsana-visnagar-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Gunjala",
+      "gu": "ગુંજાળા",
+      "key": "mehsana-visnagar-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Udalpur",
+      "gu": "ઉદલપુર",
+      "key": "mehsana-visnagar-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Kamalpur (Kh)",
+      "gu": "કામલપુર(ખ)",
+      "key": "mehsana-visnagar-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Dharusana",
+      "gu": "ધારૂસણા",
+      "key": "mehsana-visnagar-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Dhamanwa",
+      "gu": "ધામણવા",
+      "key": "mehsana-visnagar-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Visnagar (Rural)",
+      "gu": "વિસનગર(ગ્રામ્ય)",
+      "key": "mehsana-visnagar-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Laxmipura",
+      "gu": "લક્ષ્મીપુરા",
+      "key": "mehsana-visnagar-061"
+    }
+  ]
+}

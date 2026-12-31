@@ -1,0 +1,309 @@
+{
+  "id": "mahudha",
+  "district": {
+    "en": "Kheda",
+    "gu": "ખેડા"
+  },
+  "taluka": {
+    "id": "mahudha",
+    "en": "Mahudha",
+    "gu": "મહુધા"
+  },
+  "count": 42,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Mangalpur",
+      "gu": "મંગલપુર",
+      "key": "kheda-mahudha-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Singali",
+      "gu": "સિંગાલી",
+      "key": "kheda-mahudha-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Hajatiya",
+      "gu": "હજાતિયા",
+      "key": "kheda-mahudha-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Khuntaj",
+      "gu": "ખુંટજ",
+      "key": "kheda-mahudha-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Bagdu",
+      "gu": "બગડુ",
+      "key": "kheda-mahudha-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Sapla",
+      "gu": "સાપલા",
+      "key": "kheda-mahudha-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Mulaj",
+      "gu": "મુળજ",
+      "key": "kheda-mahudha-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Udra",
+      "gu": "ઉંદરા",
+      "key": "kheda-mahudha-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Torniya",
+      "gu": "તોરણિયા",
+      "key": "kheda-mahudha-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Bhums",
+      "gu": "ભુમસ",
+      "key": "kheda-mahudha-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Nandgam",
+      "gu": "નંદગામ",
+      "key": "kheda-mahudha-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Moti Khadol",
+      "gu": "મોટી ખડોલ",
+      "key": "kheda-mahudha-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Nani Khadol",
+      "gu": "નાની ખડોલ",
+      "key": "kheda-mahudha-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Finav",
+      "gu": "ફિણાવ",
+      "key": "kheda-mahudha-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Ghanghodi",
+      "gu": "ઘંઘોડી",
+      "key": "kheda-mahudha-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Khandivav",
+      "gu": "ખાંડિવાવ",
+      "key": "kheda-mahudha-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Vadasal",
+      "gu": "વડથલ",
+      "key": "kheda-mahudha-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Minawada",
+      "gu": "મીનાવાડા",
+      "key": "kheda-mahudha-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Faloli",
+      "gu": "ફલોલી",
+      "key": "kheda-mahudha-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Khurdabad",
+      "gu": "ખુર્દાબાદ",
+      "key": "kheda-mahudha-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Dadsar",
+      "gu": "ડડુસર",
+      "key": "kheda-mahudha-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Mahemdavad Na Muvada",
+      "gu": "મહેમદાવાદના મુવાડા",
+      "key": "kheda-mahudha-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Vasna",
+      "gu": "વાસણા",
+      "key": "kheda-mahudha-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Mahudha",
+      "gu": "મહુધા",
+      "key": "kheda-mahudha-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Kaprupur",
+      "gu": "કપરૂપુર",
+      "key": "kheda-mahudha-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Porda",
+      "gu": "પોરડા",
+      "key": "kheda-mahudha-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Kadi",
+      "gu": "કડી",
+      "key": "kheda-mahudha-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Alina",
+      "gu": "અલિણા",
+      "key": "kheda-mahudha-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Mahisa",
+      "gu": "મહિસા",
+      "key": "kheda-mahudha-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Nijampur",
+      "gu": "નિઝામપુર",
+      "key": "kheda-mahudha-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Rupura",
+      "gu": "રૂપપુરા",
+      "key": "kheda-mahudha-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Chunel",
+      "gu": "ચુણેલ",
+      "key": "kheda-mahudha-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Sheri",
+      "gu": "શેરી",
+      "key": "kheda-mahudha-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Nagwal",
+      "gu": "નગવાલ",
+      "key": "kheda-mahudha-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Heranj",
+      "gu": "હેરંજ",
+      "key": "kheda-mahudha-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Baladi",
+      "gu": "બલાડી",
+      "key": "kheda-mahudha-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Khaladi",
+      "gu": "ખલાડી",
+      "key": "kheda-mahudha-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Sastapur",
+      "gu": "સાસ્તાપુર",
+      "key": "kheda-mahudha-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Balol",
+      "gu": "બલોલ",
+      "key": "kheda-mahudha-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Kaiyaj",
+      "gu": "કૈયજ",
+      "key": "kheda-mahudha-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Mirzapur",
+      "gu": "મિરઝાપુર",
+      "key": "kheda-mahudha-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Sanali",
+      "gu": "સણાલી",
+      "key": "kheda-mahudha-042"
+    }
+  ]
+}

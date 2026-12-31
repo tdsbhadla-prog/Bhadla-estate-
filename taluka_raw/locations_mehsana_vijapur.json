@@ -1,0 +1,463 @@
+{
+  "id": "vijapur",
+  "district": {
+    "en": "Mehsana",
+    "gu": "મહેસાણા"
+  },
+  "taluka": {
+    "id": "vijapur",
+    "en": "Vijapur",
+    "gu": "વિજાપુર"
+  },
+  "count": 64,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Malav",
+      "gu": "મલાવ",
+      "key": "mehsana-vijapur-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Bhamanwa",
+      "gu": "બામણવા",
+      "key": "mehsana-vijapur-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Gundrasana",
+      "gu": "ગુંદરાસણ",
+      "key": "mehsana-vijapur-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Deriya",
+      "gu": "ડેરીયા",
+      "key": "mehsana-vijapur-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Techawa",
+      "gu": "ટેચાવા",
+      "key": "mehsana-vijapur-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Ransipur",
+      "gu": "રણસીપુર",
+      "key": "mehsana-vijapur-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Kot",
+      "gu": "કોટ",
+      "key": "mehsana-vijapur-007"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Kudeda",
+      "gu": "કુડેડા",
+      "key": "mehsana-vijapur-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Sardarpur",
+      "gu": "સરદારપુર",
+      "key": "mehsana-vijapur-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Kamalpur",
+      "gu": "કમાલપુર",
+      "key": "mehsana-vijapur-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Jantral",
+      "gu": "જંત્રાલ",
+      "key": "mehsana-vijapur-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Abhasana",
+      "gu": "અબાસણા",
+      "key": "mehsana-vijapur-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Mandali Kharod",
+      "gu": "મંડાલી ખરોડ",
+      "key": "mehsana-vijapur-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Morwad",
+      "gu": "મોરવાડ",
+      "key": "mehsana-vijapur-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Biliya",
+      "gu": "બીલીયા",
+      "key": "mehsana-vijapur-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Kharod",
+      "gu": "ખરોડ",
+      "key": "mehsana-vijapur-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Changod",
+      "gu": "ચાંગોદ",
+      "key": "mehsana-vijapur-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Sundarpur",
+      "gu": "સુંદરપુર",
+      "key": "mehsana-vijapur-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Pedhamli",
+      "gu": "પેઢામલી",
+      "key": "mehsana-vijapur-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Soja",
+      "gu": "સોજા",
+      "key": "mehsana-vijapur-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Falu",
+      "gu": "ફલુ",
+      "key": "mehsana-vijapur-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Aglod",
+      "gu": "આગલોડ",
+      "key": "mehsana-vijapur-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Hathipura",
+      "gu": "હાથીપુરા",
+      "key": "mehsana-vijapur-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Ladol",
+      "gu": "લાડોલ",
+      "key": "mehsana-vijapur-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Ibrampura",
+      "gu": "ઈભરામપુરા",
+      "key": "mehsana-vijapur-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Gunchhli",
+      "gu": "ગુંછળી",
+      "key": "mehsana-vijapur-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Tatosan",
+      "gu": "તાતોસણ",
+      "key": "mehsana-vijapur-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Kelisana",
+      "gu": "કેલીસણા",
+      "key": "mehsana-vijapur-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Dagawadiya",
+      "gu": "દગાવાડીયા",
+      "key": "mehsana-vijapur-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Asoda",
+      "gu": "આસોડા",
+      "key": "mehsana-vijapur-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Vadasan",
+      "gu": "વડાસણ",
+      "key": "mehsana-vijapur-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Sayajinagar",
+      "gu": "સયાજીનગર",
+      "key": "mehsana-vijapur-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Sokhda",
+      "gu": "સોખડા",
+      "key": "mehsana-vijapur-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Gerita",
+      "gu": "ગેરીતા",
+      "key": "mehsana-vijapur-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Pamol",
+      "gu": "પામોલ",
+      "key": "mehsana-vijapur-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Gawada",
+      "gu": "ગવાડા",
+      "key": "mehsana-vijapur-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Malosan",
+      "gu": "માલોસણ",
+      "key": "mehsana-vijapur-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Hirpura",
+      "gu": "હીરપુરા",
+      "key": "mehsana-vijapur-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Gadhda",
+      "gu": "ગઢડા",
+      "key": "mehsana-vijapur-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Ganeshpura",
+      "gu": "ગણેશપુરા",
+      "key": "mehsana-vijapur-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Devpura",
+      "gu": "દેવપુરા",
+      "key": "mehsana-vijapur-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Ranchhodpura",
+      "gu": "રણછોડપુરા",
+      "key": "mehsana-vijapur-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Khanusa",
+      "gu": "ખણુંસા",
+      "key": "mehsana-vijapur-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Kolvada",
+      "gu": "કોલવડા",
+      "key": "mehsana-vijapur-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Ubkhal",
+      "gu": "ઉબખલ",
+      "key": "mehsana-vijapur-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Kukarwada",
+      "gu": "કુકરવાડા",
+      "key": "mehsana-vijapur-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Devda",
+      "gu": "દેવડા",
+      "key": "mehsana-vijapur-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Manekpur (Dabhla)",
+      "gu": "માણેકપુર(ડાભલા)",
+      "key": "mehsana-vijapur-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Dabhla",
+      "gu": "ડાભલા",
+      "key": "mehsana-vijapur-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Vasai (Dabhla)",
+      "gu": "વસઈ(ડાભલા)",
+      "key": "mehsana-vijapur-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Tintodan",
+      "gu": "ટીંટોદણ",
+      "key": "mehsana-vijapur-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Motipur",
+      "gu": "મોતીપુર",
+      "key": "mehsana-vijapur-053"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Pilwai",
+      "gu": "પીલવાઈ",
+      "key": "mehsana-vijapur-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Kotdi",
+      "gu": "કોટડી",
+      "key": "mehsana-vijapur-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Rampur (Kuvayda)",
+      "gu": "રામુપુર(કુવાયડા)",
+      "key": "mehsana-vijapur-059"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Bhimpura Walor",
+      "gu": "ભીમપુર વાલોર",
+      "key": "mehsana-vijapur-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Sanghpur",
+      "gu": "સંઘપુર",
+      "key": "mehsana-vijapur-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Ranasana",
+      "gu": "રણાસણ",
+      "key": "mehsana-vijapur-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Kanbha",
+      "gu": "કણભા",
+      "key": "mehsana-vijapur-064"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Rampura (Kot)",
+      "gu": "રામપુરા (કોટ)",
+      "key": "mehsana-vijapur-104"
+    },
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Vijapur",
+      "gu": "વીજાપુર",
+      "key": "mehsana-vijapur-110"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Ashanapura (Gerita)",
+      "gu": "અશનાપુરા(ગેરીતા)",
+      "key": "mehsana-vijapur-111"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Ghanpura (Ghantu)",
+      "gu": "ઘનપુરા (ઘાંટુ)",
+      "key": "mehsana-vijapur-112"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Jepur",
+      "gu": "જેપુર",
+      "key": "mehsana-vijapur-113"
+    }
+  ]
+}

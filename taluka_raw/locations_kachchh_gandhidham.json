@@ -1,0 +1,71 @@
+{
+  "id": "gandhidham",
+  "district": {
+    "en": "Kachchh",
+    "gu": "કચ્છ"
+  },
+  "taluka": {
+    "id": "gandhidham",
+    "en": "Gandhidham",
+    "gu": "ગાંધીધામ"
+  },
+  "count": 8,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Padana",
+      "gu": "પડાણા",
+      "key": "kachchh-gandhidham-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Antarjal",
+      "gu": "અંતરજાલ",
+      "key": "kachchh-gandhidham-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Bharapar",
+      "gu": "ભારાપર",
+      "key": "kachchh-gandhidham-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Shinay",
+      "gu": "શીણાય",
+      "key": "kachchh-gandhidham-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Mithirohar",
+      "gu": "મીઠીરોહર",
+      "key": "kachchh-gandhidham-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Chudva",
+      "gu": "ચુડવા",
+      "key": "kachchh-gandhidham-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Kidana",
+      "gu": "કીડાણા",
+      "key": "kachchh-gandhidham-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Galpadar",
+      "gu": "ગળપાદર",
+      "key": "kachchh-gandhidham-008"
+    }
+  ]
+}

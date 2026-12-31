@@ -1,0 +1,85 @@
+{
+  "id": "junagadh_city",
+  "district": {
+    "en": "Junagadh",
+    "gu": "જુનાગઢ"
+  },
+  "taluka": {
+    "id": "junagadh_city",
+    "en": "Junagadh City",
+    "gu": "જુનાગઢ સીટી"
+  },
+  "count": 10,
+  "villages": [
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Sabalpur",
+      "gu": "સાબલપુર",
+      "key": "junagadh-junagadh-city-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Sargwada",
+      "gu": "સરગવાડા",
+      "key": "junagadh-junagadh-city-024"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Khamdhrol",
+      "gu": "ખામધ્રોળ",
+      "key": "junagadh-junagadh-city-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Dolatpara",
+      "gu": "દોલતપરા",
+      "key": "junagadh-junagadh-city-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Zanzarda",
+      "gu": "ઝાંઝરડા",
+      "key": "junagadh-junagadh-city-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Chobari",
+      "gu": "ચોબારી",
+      "key": "junagadh-junagadh-city-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Timbavadi",
+      "gu": "ટીંબાવાડી",
+      "key": "junagadh-junagadh-city-033"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Junagadh",
+      "gu": "જુનાગઢ",
+      "key": "junagadh-junagadh-city-069"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Bhavnath",
+      "gu": "ભવનાથ",
+      "key": "junagadh-junagadh-city-073"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Joshipura",
+      "gu": "જોશીપરા",
+      "key": "junagadh-junagadh-city-078"
+    }
+  ]
+}

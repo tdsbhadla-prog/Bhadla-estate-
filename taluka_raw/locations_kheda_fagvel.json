@@ -1,0 +1,127 @@
+{
+  "id": "fagvel",
+  "district": {
+    "en": "Kheda",
+    "gu": "ખેડા"
+  },
+  "taluka": {
+    "id": "fagvel",
+    "en": "Fagvel",
+    "gu": "ફાગવેલ"
+  },
+  "count": 16,
+  "villages": [
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Khad Godhra",
+      "gu": "ખડ ગોધરા",
+      "key": "kheda-fagvel-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Bhatvasna",
+      "gu": "ભાટવાસણા",
+      "key": "kheda-fagvel-009"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Fagvel",
+      "gu": "ફાગવેલ",
+      "key": "kheda-fagvel-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Charan Nikol",
+      "gu": "ચારણ નિકોલ",
+      "key": "kheda-fagvel-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Vishwanathpura",
+      "gu": "વિશ્વનાથપુરા",
+      "key": "kheda-fagvel-014"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Laxmanpura",
+      "gu": "લક્ષ્મણપુરા",
+      "key": "kheda-fagvel-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Ladvel",
+      "gu": "લાડવેલ",
+      "key": "kheda-fagvel-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Lasundra",
+      "gu": "લસુન્દ્રા",
+      "key": "kheda-fagvel-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Kulchhatrapura",
+      "gu": "કુલછત્રપુરા",
+      "key": "kheda-fagvel-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Porda Fagvel",
+      "gu": "પોરડા ફાગવેલ",
+      "key": "kheda-fagvel-038"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Danadra",
+      "gu": "દનાદરા",
+      "key": "kheda-fagvel-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Khadol",
+      "gu": "ખડોલ",
+      "key": "kheda-fagvel-074"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Chikhlod",
+      "gu": "ચિખલોડ",
+      "key": "kheda-fagvel-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Vadol",
+      "gu": "વડોલ",
+      "key": "kheda-fagvel-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Mal Itadi Ba.Bha.",
+      "gu": "માલ ઈટાડી બા.ભા",
+      "key": "kheda-fagvel-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Mal Itadi Pa.Bha.",
+      "gu": "માલ ઈટાડી પ.ભા",
+      "key": "kheda-fagvel-092"
+    }
+  ]
+}

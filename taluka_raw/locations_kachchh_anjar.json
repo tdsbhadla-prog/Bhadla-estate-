@@ -1,0 +1,491 @@
+{
+  "id": "anjar",
+  "district": {
+    "en": "Kachchh",
+    "gu": "કચ્છ"
+  },
+  "taluka": {
+    "id": "anjar",
+    "en": "Anjar",
+    "gu": "અંજાર"
+  },
+  "count": 68,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Hirapar",
+      "gu": "હીરાપર",
+      "key": "kachchh-anjar-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Khirsara",
+      "gu": "ખીરસરા",
+      "key": "kachchh-anjar-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Devisar",
+      "gu": "દેવીસર",
+      "key": "kachchh-anjar-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Amrapar-1",
+      "gu": "અમરાપર-૧",
+      "key": "kachchh-anjar-004"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Budharmora",
+      "gu": "બુઢારમોરા",
+      "key": "kachchh-anjar-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Dhamadka",
+      "gu": "ધમડકા",
+      "key": "kachchh-anjar-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Dudhai",
+      "gu": "દુધઈ",
+      "key": "kachchh-anjar-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Khengarpar",
+      "gu": "ખેંગારપર",
+      "key": "kachchh-anjar-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Navagam",
+      "gu": "નવાગામ",
+      "key": "kachchh-anjar-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Chandrani",
+      "gu": "ચાંદ્રાણી",
+      "key": "kachchh-anjar-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Kotda",
+      "gu": "કોટડા",
+      "key": "kachchh-anjar-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Pashuda",
+      "gu": "પશુડા",
+      "key": "kachchh-anjar-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Tapper",
+      "gu": "ટપ્પર",
+      "key": "kachchh-anjar-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Lakhapar",
+      "gu": "લાખાપર",
+      "key": "kachchh-anjar-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Ambapar",
+      "gu": "આંબાપર",
+      "key": "kachchh-anjar-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Rapar",
+      "gu": "રાપર",
+      "key": "kachchh-anjar-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Khokhra",
+      "gu": "ખોખરા",
+      "key": "kachchh-anjar-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Zaru",
+      "gu": "ઝરુ",
+      "key": "kachchh-anjar-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Modsar",
+      "gu": "મોડસર",
+      "key": "kachchh-anjar-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Sugariya",
+      "gu": "સુગારીયા",
+      "key": "kachchh-anjar-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Ratnal",
+      "gu": "રતનાલ",
+      "key": "kachchh-anjar-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Ningal",
+      "gu": "નીંગાળ",
+      "key": "kachchh-anjar-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Maringana",
+      "gu": "મારીંગણા",
+      "key": "kachchh-anjar-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Bhadroi",
+      "gu": "ભાદ્રોઈ",
+      "key": "kachchh-anjar-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Sapda",
+      "gu": "સાપેડા",
+      "key": "kachchh-anjar-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Ratatalav",
+      "gu": "રાતાતળાવ",
+      "key": "kachchh-anjar-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Satapar",
+      "gu": "સતાપર",
+      "key": "kachchh-anjar-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Mitha Pasvariya",
+      "gu": "મીઠા પસવારીયા",
+      "key": "kachchh-anjar-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Khara Pasvariya",
+      "gu": "ખારા પસવારીયા",
+      "key": "kachchh-anjar-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Ajapar",
+      "gu": "અજાપર",
+      "key": "kachchh-anjar-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Bhimasar",
+      "gu": "ભીમાસર",
+      "key": "kachchh-anjar-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Varsana",
+      "gu": "વરસાણા",
+      "key": "kachchh-anjar-033"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Modvadar",
+      "gu": "મોડવદર",
+      "key": "kachchh-anjar-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Varsamedi",
+      "gu": "વરસામેડી",
+      "key": "kachchh-anjar-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Nagalpar Nani",
+      "gu": "નાગલપર નાની",
+      "key": "kachchh-anjar-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Nagalpar Moti",
+      "gu": "નાગલપર મોટી",
+      "key": "kachchh-anjar-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Vidi",
+      "gu": "વીડી",
+      "key": "kachchh-anjar-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Sinugra",
+      "gu": "સીનુગ્રા",
+      "key": "kachchh-anjar-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Khambhra",
+      "gu": "ખંભરા",
+      "key": "kachchh-anjar-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Pantiya",
+      "gu": "પાંતીયા",
+      "key": "kachchh-anjar-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Lohariya Nana",
+      "gu": "લોહારીયા નાના",
+      "key": "kachchh-anjar-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Vada",
+      "gu": "વાડા",
+      "key": "kachchh-anjar-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Hamirpar",
+      "gu": "હમીરપર",
+      "key": "kachchh-anjar-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Lohariya Mota",
+      "gu": "લોહારીયા મોટા",
+      "key": "kachchh-anjar-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Chandiya",
+      "gu": "ચંદીયા",
+      "key": "kachchh-anjar-048"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Bhalot",
+      "gu": "ભલોટ",
+      "key": "kachchh-anjar-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Makhiyana",
+      "gu": "મખીયાણા",
+      "key": "kachchh-anjar-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Mathda",
+      "gu": "મથડા",
+      "key": "kachchh-anjar-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Khedoi",
+      "gu": "ખેડોઈ",
+      "key": "kachchh-anjar-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Midhiyala",
+      "gu": "મીંદીયાળા",
+      "key": "kachchh-anjar-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Meghpar-Kumbhardi",
+      "gu": "મેઘપર-કુંભારડી",
+      "key": "kachchh-anjar-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Meghpar-Borichi",
+      "gu": "મેઘપર-બોરીચી",
+      "key": "kachchh-anjar-056"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Devliya",
+      "gu": "દેવળીયા",
+      "key": "kachchh-anjar-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Kumbhariya",
+      "gu": "કુંભારીયા",
+      "key": "kachchh-anjar-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Bhuvad",
+      "gu": "ભુવડ",
+      "key": "kachchh-anjar-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Chandroda",
+      "gu": "ચાંદ્રોડા",
+      "key": "kachchh-anjar-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Bitavladiya Pashchim",
+      "gu": "બીટાવલાડીયા પશ્ચીમ",
+      "key": "kachchh-anjar-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Bitavladiya Purva",
+      "gu": "બીટાવલાડીયા પુર્વ",
+      "key": "kachchh-anjar-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Nagavladiya",
+      "gu": "નગાવલાડીયા",
+      "key": "kachchh-anjar-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Vira",
+      "gu": "વીરા",
+      "key": "kachchh-anjar-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Chandrapar",
+      "gu": "ચંદ્રાપર",
+      "key": "kachchh-anjar-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Sanghad",
+      "gu": "સંઘડ",
+      "key": "kachchh-anjar-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Mathak",
+      "gu": "માથક",
+      "key": "kachchh-anjar-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Rampar",
+      "gu": "રામપર",
+      "key": "kachchh-anjar-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Tuna",
+      "gu": "તુણા",
+      "key": "kachchh-anjar-074"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Amrapar-2",
+      "gu": "અમરાપર-૨",
+      "key": "kachchh-anjar-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Anjar Shaher",
+      "gu": "અંજાર શહેર",
+      "key": "kachchh-anjar-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Anjar Seem",
+      "gu": "અંજાર સીમ",
+      "key": "kachchh-anjar-078"
+    }
+  ]
+}

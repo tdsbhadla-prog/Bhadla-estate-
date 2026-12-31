@@ -1,0 +1,64 @@
+{
+  "id": "patan-shahar",
+  "district": {
+    "en": "Patan",
+    "gu": "પાટણ"
+  },
+  "taluka": {
+    "id": "patan-shahar",
+    "en": "Patan Shahar",
+    "gu": "પાટણ શહેર"
+  },
+  "count": 7,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Matarwadi",
+      "gu": "માતરવાડી",
+      "key": "patan-patan-shahar-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Hansapur",
+      "gu": "હાંસાપુર",
+      "key": "patan-patan-shahar-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Bakratpur",
+      "gu": "બકરાતપુર",
+      "key": "patan-patan-shahar-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Anawada",
+      "gu": "અનાવાડા",
+      "key": "patan-patan-shahar-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Gungdipati",
+      "gu": "ગુંગડીપાટી",
+      "key": "patan-patan-shahar-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Sandesarpatti",
+      "gu": "સાંડેસરપાર્ટી",
+      "key": "patan-patan-shahar-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Samalpati",
+      "gu": "સમાલપાટી",
+      "key": "patan-patan-shahar-007"
+    }
+  ]
+}

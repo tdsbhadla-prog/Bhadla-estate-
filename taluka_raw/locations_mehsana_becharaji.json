@@ -1,0 +1,379 @@
+{
+  "id": "becharaji",
+  "district": {
+    "en": "Mehsana",
+    "gu": "મહેસાણા"
+  },
+  "taluka": {
+    "id": "becharaji",
+    "en": "Becharaji",
+    "gu": "બેચરાજી"
+  },
+  "count": 52,
+  "villages": [
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Edla",
+      "gu": "એદલા",
+      "key": "mehsana-becharaji-024"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Kadasana",
+      "gu": "કડાસણા",
+      "key": "mehsana-becharaji-048"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Motap",
+      "gu": "મોટપ",
+      "key": "mehsana-becharaji-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Kanoda",
+      "gu": "કનોડા",
+      "key": "mehsana-becharaji-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Bhalgamda",
+      "gu": "ભલગામડા",
+      "key": "mehsana-becharaji-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Gambhu",
+      "gu": "ગાંભુ",
+      "key": "mehsana-becharaji-054"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Ajabpura",
+      "gu": "અજબપુરા",
+      "key": "mehsana-becharaji-057"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Mandali",
+      "gu": "મંડાલી",
+      "key": "mehsana-becharaji-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Ambala",
+      "gu": "અંબાલા",
+      "key": "mehsana-becharaji-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Khambhel",
+      "gu": "ખાંભેલ",
+      "key": "mehsana-becharaji-065"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Vijapurda",
+      "gu": "વીજાપુરડા",
+      "key": "mehsana-becharaji-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Dedarda",
+      "gu": "દેદરડા",
+      "key": "mehsana-becharaji-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Ranela",
+      "gu": "રણેલા",
+      "key": "mehsana-becharaji-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Saduthla",
+      "gu": "સદુથલા",
+      "key": "mehsana-becharaji-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Udela",
+      "gu": "ઉદેલા",
+      "key": "mehsana-becharaji-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Jetpur",
+      "gu": "જેતપુર",
+      "key": "mehsana-becharaji-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Ranchhodpura",
+      "gu": "રણછોડપુરા",
+      "key": "mehsana-becharaji-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Modhera",
+      "gu": "મોઢેરા",
+      "key": "mehsana-becharaji-076"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Adiwada",
+      "gu": "આદીવાડા",
+      "key": "mehsana-becharaji-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Venapura",
+      "gu": "વેણપુરા",
+      "key": "mehsana-becharaji-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Surpura",
+      "gu": "સુરપુરા",
+      "key": "mehsana-becharaji-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Chandroda",
+      "gu": "ચંદ્રોડા",
+      "key": "mehsana-becharaji-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Suraj",
+      "gu": "સુરજ",
+      "key": "mehsana-becharaji-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Sampawada",
+      "gu": "સાંપાવાડા",
+      "key": "mehsana-becharaji-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Dodiwada",
+      "gu": "ડોડીવાડા",
+      "key": "mehsana-becharaji-084"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Delpura (Khant)",
+      "gu": "દેલપુરા(ખાંટ)",
+      "key": "mehsana-becharaji-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Pothda",
+      "gu": "પોથડા",
+      "key": "mehsana-becharaji-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Delwada (Khant)",
+      "gu": "દેલવાડા (ખાંટ)",
+      "key": "mehsana-becharaji-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Sujanpura",
+      "gu": "સુજાણપુરા",
+      "key": "mehsana-becharaji-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Matrasan",
+      "gu": "માત્રાસણ",
+      "key": "mehsana-becharaji-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Karansagar",
+      "gu": "કરણસાગર",
+      "key": "mehsana-becharaji-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Vanapur",
+      "gu": "વણપુર",
+      "key": "mehsana-becharaji-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Ghanpura",
+      "gu": "ઘનપુરા",
+      "key": "mehsana-becharaji-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Chhatasana",
+      "gu": "છટાસણા",
+      "key": "mehsana-becharaji-094"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Dharpura (Khant)",
+      "gu": "ધારપુરા(ખાંટ)",
+      "key": "mehsana-becharaji-095"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Shankhalpur",
+      "gu": "શંખલપુર",
+      "key": "mehsana-becharaji-097"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Finchdi",
+      "gu": "ફીંચડી",
+      "key": "mehsana-becharaji-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Pratapgadh",
+      "gu": "પ્રતાપગઢ",
+      "key": "mehsana-becharaji-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Chadasana",
+      "gu": "ચડાસણા",
+      "key": "mehsana-becharaji-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Devgadh",
+      "gu": "દેવગઢ",
+      "key": "mehsana-becharaji-101"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Indrap",
+      "gu": "ઈન્દ્રપ",
+      "key": "mehsana-becharaji-102"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Asjol",
+      "gu": "આસ્જોલ",
+      "key": "mehsana-becharaji-103"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Rupura Karansagar",
+      "gu": "રૂપપુરા કરણપુરા",
+      "key": "mehsana-becharaji-104"
+    },
+    {
+      "sr": "105",
+      "code": "105",
+      "en": "Ratej",
+      "gu": "રાતેજ",
+      "key": "mehsana-becharaji-105"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Dethli",
+      "gu": "દેથલી",
+      "key": "mehsana-becharaji-106"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Chandanki",
+      "gu": "ચાંદણકી",
+      "key": "mehsana-becharaji-107"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Dedana",
+      "gu": "ડેડાણા",
+      "key": "mehsana-becharaji-108"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Bariyaf",
+      "gu": "બરિયફ",
+      "key": "mehsana-becharaji-109"
+    },
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Akba",
+      "gu": "આકબા",
+      "key": "mehsana-becharaji-110"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Ganeshpura",
+      "gu": "ગણેશપુરા",
+      "key": "mehsana-becharaji-111"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Bechar",
+      "gu": "બેચર",
+      "key": "mehsana-becharaji-112"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Kalri",
+      "gu": "કાલરી",
+      "key": "mehsana-becharaji-113"
+    }
+  ]
+}

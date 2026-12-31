@@ -1,0 +1,365 @@
+{
+  "id": "kheralu",
+  "district": {
+    "en": "Mehsana",
+    "gu": "મહેસાણા"
+  },
+  "taluka": {
+    "id": "kheralu",
+    "en": "Kheralu",
+    "gu": "ખેરાલુ"
+  },
+  "count": 50,
+  "villages": [
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Davol",
+      "gu": "ડાવોલ",
+      "key": "mehsana-kheralu-057"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Dabhad",
+      "gu": "ડભાડ",
+      "key": "mehsana-kheralu-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Chansol",
+      "gu": "ચાણસોલ",
+      "key": "mehsana-kheralu-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Dalisana",
+      "gu": "ડાલીસણા",
+      "key": "mehsana-kheralu-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Varetha",
+      "gu": "વરેઠા",
+      "key": "mehsana-kheralu-062"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Dabhoda",
+      "gu": "ડભોડા",
+      "key": "mehsana-kheralu-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Mahekbpura",
+      "gu": "મહેકુબપુરા",
+      "key": "mehsana-kheralu-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Mahiyal",
+      "gu": "મહીયલ",
+      "key": "mehsana-kheralu-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Sakri",
+      "gu": "સાકરી",
+      "key": "mehsana-kheralu-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Fatehpura (Kh)",
+      "gu": "ફતેપુરા (ખે)",
+      "key": "mehsana-kheralu-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Shahpur (Shantokpura)",
+      "gu": "શાહપુર (શાંતોકપુરા)",
+      "key": "mehsana-kheralu-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Vithoda",
+      "gu": "વિઠોડા",
+      "key": "mehsana-kheralu-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Vavdi (Kh)",
+      "gu": "વાવડી (ખે)",
+      "key": "mehsana-kheralu-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Pancha",
+      "gu": "પાન્છા",
+      "key": "mehsana-kheralu-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Balad",
+      "gu": "બળાદ",
+      "key": "mehsana-kheralu-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Suvariya",
+      "gu": "સુવરિયા",
+      "key": "mehsana-kheralu-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Mandropur",
+      "gu": "મંદ્રોપુર",
+      "key": "mehsana-kheralu-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Nandali (Mithasana)",
+      "gu": "નંદાલી(મિયાસણા)",
+      "key": "mehsana-kheralu-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Gajipur",
+      "gu": "ગાજીપુર",
+      "key": "mehsana-kheralu-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Naniwada (Khadarpur)",
+      "gu": "નાનીવાડા(કાદરપુર)",
+      "key": "mehsana-kheralu-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Lalawada",
+      "gu": "લાલાવાડા",
+      "key": "mehsana-kheralu-094"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Malarpura",
+      "gu": "મલારપુરા",
+      "key": "mehsana-kheralu-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Arathi",
+      "gu": "અરઠી",
+      "key": "mehsana-kheralu-096"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Chotiya",
+      "gu": "ચોટીયા",
+      "key": "mehsana-kheralu-097"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Nalu",
+      "gu": "નળુ",
+      "key": "mehsana-kheralu-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Delwada",
+      "gu": "દેલવાડા",
+      "key": "mehsana-kheralu-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Rahemanpura",
+      "gu": "રહેમાનપુરા",
+      "key": "mehsana-kheralu-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Kuda",
+      "gu": "કુડા",
+      "key": "mehsana-kheralu-101"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Sangathla",
+      "gu": "સાંગથલા",
+      "key": "mehsana-kheralu-102"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Chada",
+      "gu": "ચાડા",
+      "key": "mehsana-kheralu-103"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Dedasan",
+      "gu": "દેદાસણ",
+      "key": "mehsana-kheralu-104"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Amarpura",
+      "gu": "અમરપુરા",
+      "key": "mehsana-kheralu-107"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Vadhawadi",
+      "gu": "વધવાડી",
+      "key": "mehsana-kheralu-108"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Gorisana",
+      "gu": "ગોરીસણા",
+      "key": "mehsana-kheralu-109"
+    },
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Ambawada",
+      "gu": "અંબાવાડા",
+      "key": "mehsana-kheralu-110"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Gathaman",
+      "gu": "ગઠામણ",
+      "key": "mehsana-kheralu-111"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Malekpur Kh",
+      "gu": "મલેકપુર ખે",
+      "key": "mehsana-kheralu-112"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Nani Hirvani",
+      "gu": "નાની હીરવાણી",
+      "key": "mehsana-kheralu-113"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Mandali",
+      "gu": "મંડાલી",
+      "key": "mehsana-kheralu-114"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Lunawa",
+      "gu": "લુણવા",
+      "key": "mehsana-kheralu-115"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Nortol",
+      "gu": "નોરતોલ",
+      "key": "mehsana-kheralu-116"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Machhawa",
+      "gu": "મછાવા",
+      "key": "mehsana-kheralu-117"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Moti Hirvani",
+      "gu": "મોટી હીરવાણી",
+      "key": "mehsana-kheralu-118"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Thangana",
+      "gu": "થાંગણા",
+      "key": "mehsana-kheralu-119"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Samoja",
+      "gu": "સમોજા",
+      "key": "mehsana-kheralu-120"
+    },
+    {
+      "sr": "129",
+      "code": "129",
+      "en": "Saddikpur",
+      "gu": "સદ્દીકપુર",
+      "key": "mehsana-kheralu-129"
+    },
+    {
+      "sr": "130",
+      "code": "130",
+      "en": "Limbdi",
+      "gu": "લીંબડી",
+      "key": "mehsana-kheralu-130"
+    },
+    {
+      "sr": "131",
+      "code": "131",
+      "en": "Rasulpur",
+      "gu": "રસુલપર",
+      "key": "mehsana-kheralu-131"
+    },
+    {
+      "sr": "135",
+      "code": "135",
+      "en": "Chachriya",
+      "gu": "ચાચરીયા",
+      "key": "mehsana-kheralu-135"
+    },
+    {
+      "sr": "142",
+      "code": "142",
+      "en": "Kheralu",
+      "gu": "ખેરાલુ",
+      "key": "mehsana-kheralu-142"
+    }
+  ]
+}

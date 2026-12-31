@@ -1,0 +1,680 @@
+{
+  "id": "sagbara",
+  "district": {
+    "en": "Narmada",
+    "gu": "નર્મદા"
+  },
+  "taluka": {
+    "id": "sagbara",
+    "en": "Sagbara",
+    "gu": "સાગબારા"
+  },
+  "count": 95,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Bhawri Sawar",
+      "gu": "ભવરી સાવર",
+      "key": "narmada-sagbara-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Kakarpada",
+      "gu": "કાકરપાડા",
+      "key": "narmada-sagbara-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Ghodmung",
+      "gu": "ઘોડમુંગ",
+      "key": "narmada-sagbara-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Mota Doramba",
+      "gu": "મોટા ડોરઆંબા",
+      "key": "narmada-sagbara-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Barktura",
+      "gu": "બર્કતુરા",
+      "key": "narmada-sagbara-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Pathana",
+      "gu": "પઠાણા",
+      "key": "narmada-sagbara-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Nani Parodhi",
+      "gu": "નાની પરોઢી",
+      "key": "narmada-sagbara-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Nawapada",
+      "gu": "નવાપાડા",
+      "key": "narmada-sagbara-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Kodkhadi",
+      "gu": "કોડખાડી",
+      "key": "narmada-sagbara-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Gay Sawar",
+      "gu": "ગાય સાવર",
+      "key": "narmada-sagbara-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Newdi Amba",
+      "gu": "નેવડી આંબા",
+      "key": "narmada-sagbara-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Mahupada",
+      "gu": "મહુપાડા",
+      "key": "narmada-sagbara-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Umran",
+      "gu": "ઉમરાણ",
+      "key": "narmada-sagbara-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Moti Devrupan",
+      "gu": "મોટી દેવરૂપણ",
+      "key": "narmada-sagbara-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Bhor Amli",
+      "gu": "ભોર આમલી",
+      "key": "narmada-sagbara-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Punjarigadh",
+      "gu": "પુંજારીગઢ",
+      "key": "narmada-sagbara-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Khocharpada",
+      "gu": "ખોચરપાડા",
+      "key": "narmada-sagbara-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Pirmandala",
+      "gu": "પીરમંડાળા",
+      "key": "narmada-sagbara-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Sajanwav",
+      "gu": "સજનવાવ",
+      "key": "narmada-sagbara-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Rachhwada",
+      "gu": "રછવાડા",
+      "key": "narmada-sagbara-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Morawi",
+      "gu": "મોરાવી",
+      "key": "narmada-sagbara-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Chatwad",
+      "gu": "ચાટુવડ",
+      "key": "narmada-sagbara-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Plaswada",
+      "gu": "પલાસવાડા",
+      "key": "narmada-sagbara-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Uman",
+      "gu": "ઉમાન",
+      "key": "narmada-sagbara-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Devmogra",
+      "gu": "દેવમોગરા",
+      "key": "narmada-sagbara-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Godda",
+      "gu": "ગોડદા",
+      "key": "narmada-sagbara-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Kunwarkhadi",
+      "gu": "કુંવરખાડી",
+      "key": "narmada-sagbara-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Moti Mogri",
+      "gu": "મોટીમોગરી",
+      "key": "narmada-sagbara-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Nani Mogri",
+      "gu": "નાની મોગરી",
+      "key": "narmada-sagbara-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Nalakund",
+      "gu": "નાલાકુંડ",
+      "key": "narmada-sagbara-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Pada",
+      "gu": "પાડા",
+      "key": "narmada-sagbara-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Kuthala",
+      "gu": "કુથાલા",
+      "key": "narmada-sagbara-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Khairpada",
+      "gu": "ખૈરપાડા",
+      "key": "narmada-sagbara-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Tankni",
+      "gu": "ટાંકણી",
+      "key": "narmada-sagbara-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Umarkui",
+      "gu": "ઉમરકૂઈ",
+      "key": "narmada-sagbara-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Sorapada",
+      "gu": "સોરાપાડા",
+      "key": "narmada-sagbara-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Bhadod",
+      "gu": "ભાદોડ",
+      "key": "narmada-sagbara-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Ubariya",
+      "gu": "ઉભારીયા",
+      "key": "narmada-sagbara-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Kuthda",
+      "gu": "કુથદા",
+      "key": "narmada-sagbara-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Chikali",
+      "gu": "ચિકાલી",
+      "key": "narmada-sagbara-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Patlamau",
+      "gu": "પાટલામઉ",
+      "key": "narmada-sagbara-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Khampada",
+      "gu": "ખામપાડા",
+      "key": "narmada-sagbara-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Navagam (Selamba)",
+      "gu": "નવાગામ (સેલંબા)",
+      "key": "narmada-sagbara-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Devsaki",
+      "gu": "દેવસાકી",
+      "key": "narmada-sagbara-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Gonamba",
+      "gu": "ગોનઆંબા",
+      "key": "narmada-sagbara-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Holiamli",
+      "gu": "હોલીઆમલી",
+      "key": "narmada-sagbara-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Dabka",
+      "gu": "ડાબફા",
+      "key": "narmada-sagbara-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Amiyar",
+      "gu": "અમીયાર",
+      "key": "narmada-sagbara-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Navagam (Jawli)",
+      "gu": "નવાગામ(જાવલી)",
+      "key": "narmada-sagbara-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Jawli",
+      "gu": "જાવલી",
+      "key": "narmada-sagbara-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Pati",
+      "gu": "પાટી",
+      "key": "narmada-sagbara-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Panchpipri",
+      "gu": "પાંચપીપરી",
+      "key": "narmada-sagbara-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Parodhi",
+      "gu": "પરોઢી",
+      "key": "narmada-sagbara-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Pipripada",
+      "gu": "પીપરીપાડા",
+      "key": "narmada-sagbara-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Bhogwad",
+      "gu": "ભોગવડ",
+      "key": "narmada-sagbara-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Nani Devrupan",
+      "gu": "નાની દેવરૂપણ",
+      "key": "narmada-sagbara-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Ranipur",
+      "gu": "રાણીપુર",
+      "key": "narmada-sagbara-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Pat",
+      "gu": "પાટ",
+      "key": "narmada-sagbara-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Khopi",
+      "gu": "ખોપી",
+      "key": "narmada-sagbara-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Dudhliver",
+      "gu": "દુધલીવૅર",
+      "key": "narmada-sagbara-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Padi",
+      "gu": "પાડી",
+      "key": "narmada-sagbara-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Khadkimahu",
+      "gu": "ખડકીમહુ",
+      "key": "narmada-sagbara-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Nal",
+      "gu": "નાલ",
+      "key": "narmada-sagbara-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Gotpada",
+      "gu": "ગોટપાડા",
+      "key": "narmada-sagbara-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Khota",
+      "gu": "ખોટા",
+      "key": "narmada-sagbara-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Mota Kakdiamba",
+      "gu": "મોટા કાકડીઆંબા",
+      "key": "narmada-sagbara-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Kolwan",
+      "gu": "કોલવાણ",
+      "key": "narmada-sagbara-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Dattwada",
+      "gu": "દત્તવાડા",
+      "key": "narmada-sagbara-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Nana Doramba",
+      "gu": "નાના ડોરઆંબા",
+      "key": "narmada-sagbara-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Makran",
+      "gu": "મકરાણ",
+      "key": "narmada-sagbara-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Tawal",
+      "gu": "ટાવલ",
+      "key": "narmada-sagbara-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Simamli",
+      "gu": "સીમઆમલી",
+      "key": "narmada-sagbara-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Pana",
+      "gu": "પાના",
+      "key": "narmada-sagbara-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Kel",
+      "gu": "કેલ",
+      "key": "narmada-sagbara-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Khadkuni",
+      "gu": "ખડકૂની",
+      "key": "narmada-sagbara-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Sagbara",
+      "gu": "સાગબારા",
+      "key": "narmada-sagbara-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Piplapani",
+      "gu": "પીપલાપાણી",
+      "key": "narmada-sagbara-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Chitra Kevdi",
+      "gu": "ચીત્રા કેવડી",
+      "key": "narmada-sagbara-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Narwadi",
+      "gu": "નરવાડી",
+      "key": "narmada-sagbara-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Rankuda",
+      "gu": "રણબુડા",
+      "key": "narmada-sagbara-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Kankhadi",
+      "gu": "કનખાડી.",
+      "key": "narmada-sagbara-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Sorta",
+      "gu": "સોરતા",
+      "key": "narmada-sagbara-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Chimbhapani",
+      "gu": "ચીમ્ભાપાણી",
+      "key": "narmada-sagbara-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Rozdev",
+      "gu": "રોઝદેવ",
+      "key": "narmada-sagbara-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Bodwav",
+      "gu": "બોદવાવ",
+      "key": "narmada-sagbara-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Ghanshera",
+      "gu": "ઘનશેરા",
+      "key": "narmada-sagbara-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Pankhla",
+      "gu": "પાનખલા",
+      "key": "narmada-sagbara-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Dodhanwadi",
+      "gu": "દોધનવાડી",
+      "key": "narmada-sagbara-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Mowi",
+      "gu": "મોવી",
+      "key": "narmada-sagbara-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Kuvdawadi",
+      "gu": "કુવડાવાડી",
+      "key": "narmada-sagbara-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Kodbha",
+      "gu": "કોડબા",
+      "key": "narmada-sagbara-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Dhawliwer",
+      "gu": "ધવલીવેર",
+      "key": "narmada-sagbara-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Nana Kakdiamba",
+      "gu": "નાના કાકડીઆંબા",
+      "key": "narmada-sagbara-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Selamba",
+      "gu": "સેલંબા",
+      "key": "narmada-sagbara-094"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Chopdawav",
+      "gu": "ચોપડવાવ",
+      "key": "narmada-sagbara-095"
+    }
+  ]
+}

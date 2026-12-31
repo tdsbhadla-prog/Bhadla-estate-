@@ -1,0 +1,407 @@
+{
+  "id": "radhanpur",
+  "district": {
+    "en": "Patan",
+    "gu": "પાટણ"
+  },
+  "taluka": {
+    "id": "radhanpur",
+    "en": "Radhanpur",
+    "gu": "રાધનપુર"
+  },
+  "count": 56,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Agiyana",
+      "gu": "અગીયાણા",
+      "key": "patan-radhanpur-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Allahabad",
+      "gu": "અલ્હાબાદ",
+      "key": "patan-radhanpur-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Amirpura",
+      "gu": "અમીરપુરા",
+      "key": "patan-radhanpur-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Badarpura",
+      "gu": "બાદરપુરા",
+      "key": "patan-radhanpur-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Bandhwad",
+      "gu": "બંધવડ",
+      "key": "patan-radhanpur-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Bhadiya",
+      "gu": "ભાડીયા",
+      "key": "patan-radhanpur-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Bhilot",
+      "gu": "ભીલોટ",
+      "key": "patan-radhanpur-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Bismillaganj",
+      "gu": "બીસ્મીલ્લાગંજ",
+      "key": "patan-radhanpur-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Chalwada",
+      "gu": "ચલવાડા",
+      "key": "patan-radhanpur-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Arjansar",
+      "gu": "અરજણસર",
+      "key": "patan-radhanpur-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Chhaniyathal",
+      "gu": "છાણીયાથલ",
+      "key": "patan-radhanpur-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Dahegam",
+      "gu": "દહેગામ",
+      "key": "patan-radhanpur-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Delana",
+      "gu": "દેલાણા",
+      "key": "patan-radhanpur-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Dev",
+      "gu": "દેવ",
+      "key": "patan-radhanpur-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Gharvadi",
+      "gu": "ઘરવડી",
+      "key": "patan-radhanpur-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Dholkada",
+      "gu": "ધોલકડા",
+      "key": "patan-radhanpur-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Gotarka",
+      "gu": "ગોતરકા",
+      "key": "patan-radhanpur-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Gulabpura",
+      "gu": "ગુલાબપુરા",
+      "key": "patan-radhanpur-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Javantri",
+      "gu": "જાવંત્રી",
+      "key": "patan-radhanpur-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Jetalpura",
+      "gu": "જેતલપુરા",
+      "key": "patan-radhanpur-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Joravarganj",
+      "gu": "જોરાવરગંજ",
+      "key": "patan-radhanpur-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Kamalpur (Satun)",
+      "gu": "કમાલપુર(સાતુન)",
+      "key": "patan-radhanpur-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Kalyanpura",
+      "gu": "કલ્યાણપુરા",
+      "key": "patan-radhanpur-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Kamalpur (Gharvadi)",
+      "gu": "કામલપુર(ઘરવડી)",
+      "key": "patan-radhanpur-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Karsangadh",
+      "gu": "કરસનગઢ",
+      "key": "patan-radhanpur-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Kolhapur",
+      "gu": "કોલ્હાપુર",
+      "key": "patan-radhanpur-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Limbadka",
+      "gu": "લીંબડકા",
+      "key": "patan-radhanpur-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Lotiya",
+      "gu": "લોટીયા",
+      "key": "patan-radhanpur-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Maghapura",
+      "gu": "મઘાપુરા",
+      "key": "patan-radhanpur-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Masali",
+      "gu": "મસાલી",
+      "key": "patan-radhanpur-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Mahemdavad",
+      "gu": "મહેમદાવાદ",
+      "key": "patan-radhanpur-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Moti Pipli",
+      "gu": "મોટી પીંપળી",
+      "key": "patan-radhanpur-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Najupura",
+      "gu": "નજુપુરા",
+      "key": "patan-radhanpur-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Nanapura",
+      "gu": "નાનાપુરા",
+      "key": "patan-radhanpur-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Nani Pipli",
+      "gu": "નાની પીંપળી",
+      "key": "patan-radhanpur-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Nathwada",
+      "gu": "નાથતવાડા",
+      "key": "patan-radhanpur-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Panvi",
+      "gu": "પાણવી",
+      "key": "patan-radhanpur-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Pedashpura",
+      "gu": "પેદાશપુરા",
+      "key": "patan-radhanpur-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Porana",
+      "gu": "પોરાણા",
+      "key": "patan-radhanpur-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Rangpura",
+      "gu": "રંગપુરા",
+      "key": "patan-radhanpur-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Shabdalpura",
+      "gu": "શબ્દલપુરા",
+      "key": "patan-radhanpur-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Santhli",
+      "gu": "સાંથલી",
+      "key": "patan-radhanpur-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Sardarpura",
+      "gu": "સરદારપુરા",
+      "key": "patan-radhanpur-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Sarkarpura",
+      "gu": "સરકારપુરા",
+      "key": "patan-radhanpur-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Satun",
+      "gu": "સાતુન",
+      "key": "patan-radhanpur-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Shahpur",
+      "gu": "શાહપુર",
+      "key": "patan-radhanpur-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Shergadh",
+      "gu": "શેરગઢ",
+      "key": "patan-radhanpur-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Sherganj",
+      "gu": "શેરગંજ",
+      "key": "patan-radhanpur-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Shinad",
+      "gu": "શીનાડ",
+      "key": "patan-radhanpur-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Subapura",
+      "gu": "સુબાપુરા",
+      "key": "patan-radhanpur-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Sultanpura",
+      "gu": "સુલ્તાનપુરા",
+      "key": "patan-radhanpur-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Surka",
+      "gu": "સુરકા",
+      "key": "patan-radhanpur-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Thikariya",
+      "gu": "ઠીકરીયા",
+      "key": "patan-radhanpur-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Vadnagar",
+      "gu": "વડનગર",
+      "key": "patan-radhanpur-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Vijaynagar",
+      "gu": "વિજયનગર",
+      "key": "patan-radhanpur-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Radhanpur",
+      "gu": "રાધનપુર",
+      "key": "patan-radhanpur-056"
+    }
+  ]
+}

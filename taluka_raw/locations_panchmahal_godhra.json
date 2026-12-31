@@ -1,0 +1,778 @@
+{
+  "id": "godhra",
+  "district": {
+    "en": "Panchmahal",
+    "gu": "પંચમહાલ"
+  },
+  "taluka": {
+    "id": "godhra",
+    "en": "Godhra",
+    "gu": "ગોધરા"
+  },
+  "count": 109,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Angadiya",
+      "gu": "આંગડીયા",
+      "key": "panchmahal-godhra-001"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Ankdiya",
+      "gu": "આંકડીયા",
+      "key": "panchmahal-godhra-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Asardi",
+      "gu": "અસારડી",
+      "key": "panchmahal-godhra-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Bakhkhar",
+      "gu": "બખ્ખર",
+      "key": "panchmahal-godhra-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Bamroli Khurd",
+      "gu": "બામરોલી ખુર્દ",
+      "key": "panchmahal-godhra-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Betiya",
+      "gu": "બેટીયા",
+      "key": "panchmahal-godhra-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Bhaniya",
+      "gu": "ભલાણીયા",
+      "key": "panchmahal-godhra-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Bhalodiya",
+      "gu": "ભાલોડીયા",
+      "key": "panchmahal-godhra-010"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Bhamaiya (East)",
+      "gu": "ભામૈયા (પૂર્વ)",
+      "key": "panchmahal-godhra-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Bhanpura",
+      "gu": "ભાણપુરા",
+      "key": "panchmahal-godhra-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Bhatpura",
+      "gu": "ભાટપુરા",
+      "key": "panchmahal-godhra-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Bhima",
+      "gu": "ભીમા",
+      "key": "panchmahal-godhra-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Bodidra Bujarg",
+      "gu": "બોડીદ્રા બુઝર્ગ",
+      "key": "panchmahal-godhra-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Chanchelav",
+      "gu": "ચંયેલાવ",
+      "key": "panchmahal-godhra-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Chanchopa",
+      "gu": "ચંચોપા",
+      "key": "panchmahal-godhra-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Chanchpur",
+      "gu": "ચાંચપુર",
+      "key": "panchmahal-godhra-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Chhabanpur",
+      "gu": "છબનપુર",
+      "key": "panchmahal-godhra-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Chharia",
+      "gu": "છારીઆ",
+      "key": "panchmahal-godhra-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Chhawad",
+      "gu": "છાવડ",
+      "key": "panchmahal-godhra-022"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Chunddi",
+      "gu": "ચુંદડી",
+      "key": "panchmahal-godhra-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Dahikot",
+      "gu": "દહીંકોટ",
+      "key": "panchmahal-godhra-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Daruniya",
+      "gu": "દરૂણીયા",
+      "key": "panchmahal-godhra-026"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Dhanitra",
+      "gu": "ધાણીત્રા",
+      "key": "panchmahal-godhra-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Dhanol",
+      "gu": "ધનોલ",
+      "key": "panchmahal-godhra-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Dhanol (Jungle)",
+      "gu": "ધનોલ (જંગલ)",
+      "key": "panchmahal-godhra-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Pipliya Ghari",
+      "gu": "પીપલીયા ઘરી",
+      "key": "panchmahal-godhra-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Dholi",
+      "gu": "ધોળી",
+      "key": "panchmahal-godhra-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Erandi",
+      "gu": "એરંડી",
+      "key": "panchmahal-godhra-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Gadh",
+      "gu": "ગઢ",
+      "key": "panchmahal-godhra-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Gadukpur",
+      "gu": "ગદુકપુર",
+      "key": "panchmahal-godhra-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Gawasi",
+      "gu": "ગવાસી",
+      "key": "panchmahal-godhra-036"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Goli",
+      "gu": "ગોલી",
+      "key": "panchmahal-godhra-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Gollav",
+      "gu": "ગોલ્લાવ",
+      "key": "panchmahal-godhra-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Gotavipura",
+      "gu": "ગોટાવીપુરા",
+      "key": "panchmahal-godhra-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Gothda",
+      "gu": "ગોઠડા",
+      "key": "panchmahal-godhra-041"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Ghusar",
+      "gu": "ઘુસર",
+      "key": "panchmahal-godhra-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Hamirpur",
+      "gu": "હમીરપુર",
+      "key": "panchmahal-godhra-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Harkundi",
+      "gu": "હરકુંડી",
+      "key": "panchmahal-godhra-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Ichhapagina Muvada",
+      "gu": "ઈચ્છાપગીના મુવાડા",
+      "key": "panchmahal-godhra-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Isrodiya",
+      "gu": "ઈસરોડીયા",
+      "key": "panchmahal-godhra-047"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Jaliya",
+      "gu": "જાલીયા",
+      "key": "panchmahal-godhra-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Jitpura",
+      "gu": "જીતપુરા",
+      "key": "panchmahal-godhra-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Junighari",
+      "gu": "જુનીઘરી",
+      "key": "panchmahal-godhra-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Kabariya",
+      "gu": "કાબરીયા",
+      "key": "panchmahal-godhra-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Kabirpur",
+      "gu": "કબીરપુર",
+      "key": "panchmahal-godhra-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Kaliyakuva",
+      "gu": "કાલીયાકુવા",
+      "key": "panchmahal-godhra-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Kalyana",
+      "gu": "કલ્યાણા",
+      "key": "panchmahal-godhra-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Kanjiya",
+      "gu": "કણજીયા",
+      "key": "panchmahal-godhra-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Kankanpur",
+      "gu": "કાંકણપુર",
+      "key": "panchmahal-godhra-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Kankuthabla",
+      "gu": "કંકુથાભલા",
+      "key": "panchmahal-godhra-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Karnapura",
+      "gu": "કરણપુરા",
+      "key": "panchmahal-godhra-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Karsana",
+      "gu": "કરસાણા",
+      "key": "panchmahal-godhra-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Kevdiya",
+      "gu": "કેવડીયા",
+      "key": "panchmahal-godhra-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Khajuri (Nadisar)",
+      "gu": "ખજુરી (નદીસર)",
+      "key": "panchmahal-godhra-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Khajuri (Sampa)",
+      "gu": "ખજુરી (સાંપા)",
+      "key": "panchmahal-godhra-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Kotda",
+      "gu": "કોટડા",
+      "key": "panchmahal-godhra-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Ladpur",
+      "gu": "લાડપુર",
+      "key": "panchmahal-godhra-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Ladpura",
+      "gu": "લાડપુરા",
+      "key": "panchmahal-godhra-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Lilesra",
+      "gu": "લીલેસરા",
+      "key": "panchmahal-godhra-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Mahelol",
+      "gu": "મહેલોલ",
+      "key": "panchmahal-godhra-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Mahuliya",
+      "gu": "મહુલીયા",
+      "key": "panchmahal-godhra-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Mirap",
+      "gu": "મીરપ",
+      "key": "panchmahal-godhra-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Morthiyo",
+      "gu": "મોર્થિયો",
+      "key": "panchmahal-godhra-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Motal",
+      "gu": "મોતાલ",
+      "key": "panchmahal-godhra-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Moti Kantdi",
+      "gu": "મોટી કાંટડી",
+      "key": "panchmahal-godhra-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Nadisar",
+      "gu": "નદીસર",
+      "key": "panchmahal-godhra-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Nani Kantdi",
+      "gu": "નાની કાંટડી",
+      "key": "panchmahal-godhra-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Nasirpur",
+      "gu": "નસીરપુર",
+      "key": "panchmahal-godhra-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Odidra",
+      "gu": "ઓડીદ્રા",
+      "key": "panchmahal-godhra-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Orwada",
+      "gu": "ઓરવાડા",
+      "key": "panchmahal-godhra-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Padhiyar",
+      "gu": "પઢીયાર",
+      "key": "panchmahal-godhra-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Pandwa",
+      "gu": "પાંડવા",
+      "key": "panchmahal-godhra-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Parvadi",
+      "gu": "પરવડી",
+      "key": "panchmahal-godhra-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Pipliya",
+      "gu": "પીપલીયા",
+      "key": "panchmahal-godhra-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Popatpura",
+      "gu": "પોપટપુરા",
+      "key": "panchmahal-godhra-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Pratappura",
+      "gu": "પ્રતાપપુરા",
+      "key": "panchmahal-godhra-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Rampur (Jodka)",
+      "gu": "રામપુર (જોડકા)",
+      "key": "panchmahal-godhra-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Ranipura",
+      "gu": "રાનીપુરા",
+      "key": "panchmahal-godhra-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Ratanpur (Kantdi)",
+      "gu": "રતનપુર (કાંટડી)",
+      "key": "panchmahal-godhra-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Ratanpur (Reliya)",
+      "gu": "રતનપુર (રેલીયા)",
+      "key": "panchmahal-godhra-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Raysingpura",
+      "gu": "રાયસીંગપુરા",
+      "key": "panchmahal-godhra-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Reliya",
+      "gu": "રેલીયા",
+      "key": "panchmahal-godhra-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Rinchhrota",
+      "gu": "રીંછરોટા",
+      "key": "panchmahal-godhra-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Rinchhiya",
+      "gu": "રીંછીયા",
+      "key": "panchmahal-godhra-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Rupanpura",
+      "gu": "રૂપણપુરા",
+      "key": "panchmahal-godhra-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Samli",
+      "gu": "સામલી",
+      "key": "panchmahal-godhra-094"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Sampa",
+      "gu": "સાંપા",
+      "key": "panchmahal-godhra-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Sankli",
+      "gu": "સાંકલી",
+      "key": "panchmahal-godhra-096"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Sarangpur",
+      "gu": "સારંગપુર",
+      "key": "panchmahal-godhra-097"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Sarsav",
+      "gu": "સરસાવ",
+      "key": "panchmahal-godhra-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Tajpur",
+      "gu": "તાજપુર",
+      "key": "panchmahal-godhra-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Tarbordi",
+      "gu": "તારબોરડી",
+      "key": "panchmahal-godhra-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Tarvadi",
+      "gu": "તરવડી",
+      "key": "panchmahal-godhra-101"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Thanagarjan",
+      "gu": "થાણાગર્જન",
+      "key": "panchmahal-godhra-102"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Timba",
+      "gu": "ટીંબા",
+      "key": "panchmahal-godhra-103"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Torna",
+      "gu": "તોરણા",
+      "key": "panchmahal-godhra-104"
+    },
+    {
+      "sr": "105",
+      "code": "105",
+      "en": "Tuwa",
+      "gu": "ટુવા",
+      "key": "panchmahal-godhra-105"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Wadelav",
+      "gu": "વડેલાવ",
+      "key": "panchmahal-godhra-106"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Vanankpur",
+      "gu": "વણાંકપુર",
+      "key": "panchmahal-godhra-107"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Vansiya",
+      "gu": "વાંસીયા",
+      "key": "panchmahal-godhra-108"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Veraiya",
+      "gu": "વેરૈયા",
+      "key": "panchmahal-godhra-109"
+    },
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Vatlas",
+      "gu": "વટલાવ",
+      "key": "panchmahal-godhra-110"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Vavdi (Khurd)",
+      "gu": "વાવડી (ખુર્દ)",
+      "key": "panchmahal-godhra-112"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Veganpur",
+      "gu": "વેગનપુર",
+      "key": "panchmahal-godhra-113"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Velwad",
+      "gu": "વેલવડ",
+      "key": "panchmahal-godhra-114"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Vinjol",
+      "gu": "વીંઝોલ",
+      "key": "panchmahal-godhra-115"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Ambali",
+      "gu": "અંબાલી",
+      "key": "panchmahal-godhra-116"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Mordungra",
+      "gu": "મોરડુંગરા",
+      "key": "panchmahal-godhra-117"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Achhala",
+      "gu": "અછાલા",
+      "key": "panchmahal-godhra-118"
+    }
+  ]
+}

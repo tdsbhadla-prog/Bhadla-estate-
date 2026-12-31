@@ -1,0 +1,526 @@
+{
+  "id": "satlasana",
+  "district": {
+    "en": "Mehsana",
+    "gu": "મહેસાણા"
+  },
+  "taluka": {
+    "id": "satlasana",
+    "en": "Satlasana",
+    "gu": "સતલાસણા"
+  },
+  "count": 73,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Chelaana",
+      "gu": "ચેલાણા",
+      "key": "mehsana-satlasana-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Takhatpura",
+      "gu": "તખતપુરા",
+      "key": "mehsana-satlasana-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Talegadh",
+      "gu": "તાલેગઢ",
+      "key": "mehsana-satlasana-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Umri",
+      "gu": "ઉમરી",
+      "key": "mehsana-satlasana-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Khari",
+      "gu": "ખારી",
+      "key": "mehsana-satlasana-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Wansda",
+      "gu": "વાંસડા",
+      "key": "mehsana-satlasana-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Kubda",
+      "gu": "કુબડા",
+      "key": "mehsana-satlasana-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Bhanwas",
+      "gu": "ભાનવાસ",
+      "key": "mehsana-satlasana-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Bedsma",
+      "gu": "બેડસ્મા",
+      "key": "mehsana-satlasana-009"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Nidardi",
+      "gu": "નીદરડી",
+      "key": "mehsana-satlasana-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Vajapur",
+      "gu": "વજાપુર",
+      "key": "mehsana-satlasana-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Samrapur",
+      "gu": "સમરાપુર",
+      "key": "mehsana-satlasana-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Rabariwas",
+      "gu": "રબારીવાસ",
+      "key": "mehsana-satlasana-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Dadhiwas",
+      "gu": "ઢાઢીવાસ",
+      "key": "mehsana-satlasana-015"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Santola",
+      "gu": "સાંતોલા",
+      "key": "mehsana-satlasana-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Gothda",
+      "gu": "ગોઠડા",
+      "key": "mehsana-satlasana-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Ajabpura",
+      "gu": "અજબપુરા",
+      "key": "mehsana-satlasana-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Kothasana Mota",
+      "gu": "કોઠાસણા મોટા",
+      "key": "mehsana-satlasana-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Kothasana Nana",
+      "gu": "કોઠાસણા નાના",
+      "key": "mehsana-satlasana-021"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Ranpur",
+      "gu": "રાણપુર",
+      "key": "mehsana-satlasana-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Jashpuriya",
+      "gu": "જશપુરીયા",
+      "key": "mehsana-satlasana-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Vasai",
+      "gu": "વસાઈ",
+      "key": "mehsana-satlasana-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Dulana",
+      "gu": "દુલાણા",
+      "key": "mehsana-satlasana-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Sardarpur",
+      "gu": "સરદારપુર",
+      "key": "mehsana-satlasana-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Sudasana",
+      "gu": "સુદાસણા",
+      "key": "mehsana-satlasana-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Bhatwas",
+      "gu": "ભાટવાસ",
+      "key": "mehsana-satlasana-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Umretha",
+      "gu": "ઊમરેચા",
+      "key": "mehsana-satlasana-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Bhalusana",
+      "gu": "ભાલુસણા",
+      "key": "mehsana-satlasana-033"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Nawawas",
+      "gu": "નવાવાસ",
+      "key": "mehsana-satlasana-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Sartanpura",
+      "gu": "સરતાનપુરા",
+      "key": "mehsana-satlasana-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Waw",
+      "gu": "વાવ",
+      "key": "mehsana-satlasana-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Satlasana",
+      "gu": "સતલાસણા",
+      "key": "mehsana-satlasana-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Waghwa",
+      "gu": "વાઘવા",
+      "key": "mehsana-satlasana-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Malna",
+      "gu": "માલણા",
+      "key": "mehsana-satlasana-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Dharoi",
+      "gu": "ધરોઈ",
+      "key": "mehsana-satlasana-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Fatehpura",
+      "gu": "ફતેપુરા",
+      "key": "mehsana-satlasana-042"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Khodamli",
+      "gu": "ખોડામલી",
+      "key": "mehsana-satlasana-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Sadrasan",
+      "gu": "સદ્રાસણ",
+      "key": "mehsana-satlasana-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Rajpur (Gadh)",
+      "gu": "રાજપુર (ગઢ)",
+      "key": "mehsana-satlasana-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Ankliyara",
+      "gu": "આંકલીયારા",
+      "key": "mehsana-satlasana-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Himatpura",
+      "gu": "હિંમતપુરા",
+      "key": "mehsana-satlasana-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Rinchhda",
+      "gu": "રીંછડા",
+      "key": "mehsana-satlasana-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Bhimpura",
+      "gu": "ભીમપુર",
+      "key": "mehsana-satlasana-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Ishaqpura",
+      "gu": "ઈશાકપુરા",
+      "key": "mehsana-satlasana-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Khilod",
+      "gu": "ખિલોડ",
+      "key": "mehsana-satlasana-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Pirojpura",
+      "gu": "પીરોજપુરા",
+      "key": "mehsana-satlasana-054"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Kesharpura",
+      "gu": "કેશરપુરા",
+      "key": "mehsana-satlasana-058"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Vadhar",
+      "gu": "વધાર",
+      "key": "mehsana-satlasana-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Anand Bhankhari",
+      "gu": "આણંદ ભાંખરી",
+      "key": "mehsana-satlasana-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Shahupura",
+      "gu": "શાહુપુરા",
+      "key": "mehsana-satlasana-065"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Hadol",
+      "gu": "હડોલ",
+      "key": "mehsana-satlasana-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Gamanpura",
+      "gu": "ગમાનપુરા",
+      "key": "mehsana-satlasana-068"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Kevdasan",
+      "gu": "કેવડાસણ",
+      "key": "mehsana-satlasana-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Malapura",
+      "gu": "માલાપુરા",
+      "key": "mehsana-satlasana-071"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Raghupura",
+      "gu": "રાઘુપુરા",
+      "key": "mehsana-satlasana-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Kanediya",
+      "gu": "કનેડીયા",
+      "key": "mehsana-satlasana-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Rangpur (Gadh)",
+      "gu": "રંગપુર (ગઢ)",
+      "key": "mehsana-satlasana-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Otalpur",
+      "gu": "ઓટલપુર",
+      "key": "mehsana-satlasana-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Galalpur",
+      "gu": "ગલાલપુર",
+      "key": "mehsana-satlasana-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Kajipur",
+      "gu": "કાજીપુર",
+      "key": "mehsana-satlasana-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Wawdi (Gadh)",
+      "gu": "વાવડી (ગઢ)",
+      "key": "mehsana-satlasana-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Mumanwas",
+      "gu": "મુમનવાસ",
+      "key": "mehsana-satlasana-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Chhelpur",
+      "gu": "છેલપુરા",
+      "key": "mehsana-satlasana-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Gamanpura (Hadol)",
+      "gu": "ગમાનપુરા(હડોલ)",
+      "key": "mehsana-satlasana-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Jaspur",
+      "gu": "જસપુર",
+      "key": "mehsana-satlasana-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Dharawaniya",
+      "gu": "ધારાવાણીયા",
+      "key": "mehsana-satlasana-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Nanibhalu",
+      "gu": "નાનીભાલુ",
+      "key": "mehsana-satlasana-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Sheshpur",
+      "gu": "શેષપુર",
+      "key": "mehsana-satlasana-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Semor",
+      "gu": "સેમોર",
+      "key": "mehsana-satlasana-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Motibhalu",
+      "gu": "મોટીભાલું",
+      "key": "mehsana-satlasana-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Vadnal",
+      "gu": "વડનાલ",
+      "key": "mehsana-satlasana-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Timba",
+      "gu": "ટીંબા",
+      "key": "mehsana-satlasana-090"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Nijampura",
+      "gu": "નીજામપુરા",
+      "key": "mehsana-satlasana-092"
+    }
+  ]
+}

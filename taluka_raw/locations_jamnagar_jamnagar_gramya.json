@@ -1,0 +1,729 @@
+{
+  "id": "jamnagar-gramya",
+  "district": {
+    "en": "Jamnagar",
+    "gu": "જામનગર"
+  },
+  "taluka": {
+    "id": "jamnagar-gramya",
+    "en": "Jamnagar Gramya",
+    "gu": "જામનગર ગ્રામ્ય"
+  },
+  "count": 102,
+  "villages": [
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Aliya",
+      "gu": "અલીયા",
+      "key": "jamnagar-jamnagar-gramya-033"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Amra",
+      "gu": "આમરા",
+      "key": "jamnagar-jamnagar-gramya-053"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Kansumra",
+      "gu": "કનસુમરા",
+      "key": "jamnagar-jamnagar-gramya-027"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Konza",
+      "gu": "કોંઝા",
+      "key": "jamnagar-jamnagar-gramya-082"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Khambhalida Nanovas",
+      "gu": "ખંભાલીડા નાનોવાસ",
+      "key": "jamnagar-jamnagar-gramya-015"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Khambhalida Motovas",
+      "gu": "ખંભાલીડા મોટોવાસ",
+      "key": "jamnagar-jamnagar-gramya-014"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Khara Beraja",
+      "gu": "ખારા બેરાજા",
+      "key": "jamnagar-jamnagar-gramya-022"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Khara Vedha",
+      "gu": "ખારા વેઢા",
+      "key": "jamnagar-jamnagar-gramya-096"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Khijadiya",
+      "gu": "ખીજડીયા",
+      "key": "jamnagar-jamnagar-gramya-007"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Khijadiya Ravani",
+      "gu": "ખીજડીયા રવાણી",
+      "key": "jamnagar-jamnagar-gramya-016"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Khimrana",
+      "gu": "ખીમરાણા",
+      "key": "jamnagar-jamnagar-gramya-021"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Khimliya",
+      "gu": "ખીમલીયા",
+      "key": "jamnagar-jamnagar-gramya-043"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Khilos",
+      "gu": "ખીલોસ",
+      "key": "jamnagar-jamnagar-gramya-017"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Khoja Beraja",
+      "gu": "ખોજા બેરાજા",
+      "key": "jamnagar-jamnagar-gramya-076"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Gangajala",
+      "gu": "ગંગાજલા",
+      "key": "jamnagar-jamnagar-gramya-041"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Gagva",
+      "gu": "ગાગવા",
+      "key": "jamnagar-jamnagar-gramya-049"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Gaduka",
+      "gu": "ગાડુકા",
+      "key": "jamnagar-jamnagar-gramya-075"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Goradhanpar",
+      "gu": "ગોરધનપર",
+      "key": "jamnagar-jamnagar-gramya-023"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Dhutarpar",
+      "gu": "ધુતારપર",
+      "key": "jamnagar-jamnagar-gramya-098"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Dhuvav",
+      "gu": "ધુંવાવ",
+      "key": "jamnagar-jamnagar-gramya-006"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Dhangda",
+      "gu": "ઘાંગડા",
+      "key": "jamnagar-jamnagar-gramya-013"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Changa",
+      "gu": "ચંગા",
+      "key": "jamnagar-jamnagar-gramya-080"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Chandragadh",
+      "gu": "ચંદ્રગઢ",
+      "key": "jamnagar-jamnagar-gramya-077"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Chandraga",
+      "gu": "ચંદ્રાગા",
+      "key": "jamnagar-jamnagar-gramya-086"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Chela",
+      "gu": "ચેલા",
+      "key": "jamnagar-jamnagar-gramya-073"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Champa Beraja",
+      "gu": "ચાંપા બેરાજા",
+      "key": "jamnagar-jamnagar-gramya-057"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Chavda",
+      "gu": "ચાવડા",
+      "key": "jamnagar-jamnagar-gramya-039"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Jaga",
+      "gu": "જગા",
+      "key": "jamnagar-jamnagar-gramya-063"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Juna Nagna",
+      "gu": "જુના નાગના",
+      "key": "jamnagar-jamnagar-gramya-003"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Jambuda",
+      "gu": "જાંબુડા",
+      "key": "jamnagar-jamnagar-gramya-008"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Jam Vanthali",
+      "gu": "જામ વંથલી",
+      "key": "jamnagar-jamnagar-gramya-038"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Jamnagar",
+      "gu": "જામનગર",
+      "key": "jamnagar-jamnagar-gramya-113"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Jivapar",
+      "gu": "જીવાપર",
+      "key": "jamnagar-jamnagar-gramya-054"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Theba",
+      "gu": "ઠેબા",
+      "key": "jamnagar-jamnagar-gramya-030"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Thandha",
+      "gu": "ઠંઢા",
+      "key": "jamnagar-jamnagar-gramya-085"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Dhinchda",
+      "gu": "ઢીંચડા",
+      "key": "jamnagar-jamnagar-gramya-114"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Tamachan",
+      "gu": "તમાચન",
+      "key": "jamnagar-jamnagar-gramya-037"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Dadiya",
+      "gu": "દડીયા",
+      "key": "jamnagar-jamnagar-gramya-058"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Dared",
+      "gu": "દરેડ",
+      "key": "jamnagar-jamnagar-gramya-028"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Dodhiya",
+      "gu": "દોઢીયા",
+      "key": "jamnagar-jamnagar-gramya-074"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Dhudsiya",
+      "gu": "ધુડસીયા",
+      "key": "jamnagar-jamnagar-gramya-099"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Nava Nagna",
+      "gu": "નવા નાગના",
+      "key": "jamnagar-jamnagar-gramya-005"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Naghedi",
+      "gu": "નાઘેડી",
+      "key": "jamnagar-jamnagar-gramya-026"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Naghuna",
+      "gu": "નાઘુના",
+      "key": "jamnagar-jamnagar-gramya-081"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Nana Thavariya",
+      "gu": "નાના થાવરીયા",
+      "key": "jamnagar-jamnagar-gramya-091"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Nani Khavdi",
+      "gu": "નાની ખાવડી",
+      "key": "jamnagar-jamnagar-gramya-051"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Nani Banugar",
+      "gu": "નાની બાણુંગાર",
+      "key": "jamnagar-jamnagar-gramya-019"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Nani Matli",
+      "gu": "નાની માટલી",
+      "key": "jamnagar-jamnagar-gramya-095"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Naranpar",
+      "gu": "નારણપર",
+      "key": "jamnagar-jamnagar-gramya-072"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Pasaya",
+      "gu": "પસાથા",
+      "key": "jamnagar-jamnagar-gramya-068"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Falla",
+      "gu": "ફલા",
+      "key": "jamnagar-jamnagar-gramya-012"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Fayariya",
+      "gu": "ફાયરીયા",
+      "key": "jamnagar-jamnagar-gramya-093"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Bed",
+      "gu": "બેડ",
+      "key": "jamnagar-jamnagar-gramya-047"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Beraja",
+      "gu": "બેરાજા",
+      "key": "jamnagar-jamnagar-gramya-062"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Bada",
+      "gu": "બાડા",
+      "key": "jamnagar-jamnagar-gramya-034"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Balambhdi",
+      "gu": "બાલંભડી",
+      "key": "jamnagar-jamnagar-gramya-055"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Bavariya",
+      "gu": "બાવરીયા",
+      "key": "jamnagar-jamnagar-gramya-079"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Makvana",
+      "gu": "મકવાણા",
+      "key": "jamnagar-jamnagar-gramya-084"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Mungani",
+      "gu": "મુંગણી",
+      "key": "jamnagar-jamnagar-gramya-048"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Medi",
+      "gu": "મેડી",
+      "key": "jamnagar-jamnagar-gramya-067"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Matva",
+      "gu": "મતવા",
+      "key": "jamnagar-jamnagar-gramya-094"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Masitiya",
+      "gu": "મસીતીયા",
+      "key": "jamnagar-jamnagar-gramya-044"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Miyatra",
+      "gu": "મીયાત્રા",
+      "key": "jamnagar-jamnagar-gramya-070"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Mokhana",
+      "gu": "મોખાણા",
+      "key": "jamnagar-jamnagar-gramya-059"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Mota Thavariya",
+      "gu": "મોટા થાવરીયા",
+      "key": "jamnagar-jamnagar-gramya-032"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Moti Khavdi",
+      "gu": "મોટી ખાવડી",
+      "key": "jamnagar-jamnagar-gramya-050"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Moti Banugar",
+      "gu": "મોટી બાણુંગાર",
+      "key": "jamnagar-jamnagar-gramya-011"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Moti Bhalsan",
+      "gu": "મોટી ભાલસણ",
+      "key": "jamnagar-jamnagar-gramya-090"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Modpar",
+      "gu": "મોડપર",
+      "key": "jamnagar-jamnagar-gramya-069"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Moda",
+      "gu": "મોડા",
+      "key": "jamnagar-jamnagar-gramya-040"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Morkanda",
+      "gu": "મોરકંડા",
+      "key": "jamnagar-jamnagar-gramya-029"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Ranjitpar",
+      "gu": "રણજીતપર",
+      "key": "jamnagar-jamnagar-gramya-018"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Rampar",
+      "gu": "રામપર",
+      "key": "jamnagar-jamnagar-gramya-010"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Ravalsar",
+      "gu": "રાવલસર",
+      "key": "jamnagar-jamnagar-gramya-025"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Rozibet",
+      "gu": "રોઝીબેટ",
+      "key": "jamnagar-jamnagar-gramya-002"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Lakha Baval",
+      "gu": "લાખા બાવળ",
+      "key": "jamnagar-jamnagar-gramya-045"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Lakhani Nanovas",
+      "gu": "લાખાણી નાનોવાસ",
+      "key": "jamnagar-jamnagar-gramya-036"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Lakhani Motovas",
+      "gu": "લાખાણી મોટોવાસ",
+      "key": "jamnagar-jamnagar-gramya-035"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Lavdiya",
+      "gu": "લાવડીયા",
+      "key": "jamnagar-jamnagar-gramya-083"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Lonthiya",
+      "gu": "લौंઢીયા",
+      "key": "jamnagar-jamnagar-gramya-078"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Varna",
+      "gu": "વરણા",
+      "key": "jamnagar-jamnagar-gramya-064"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Veratiya",
+      "gu": "વેરતીયા",
+      "key": "jamnagar-jamnagar-gramya-066"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Vasai",
+      "gu": "વસઈ",
+      "key": "jamnagar-jamnagar-gramya-046"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Vagadiya",
+      "gu": "વાગડીયા",
+      "key": "jamnagar-jamnagar-gramya-088"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Vaniyagam",
+      "gu": "વાણીયાગામ",
+      "key": "jamnagar-jamnagar-gramya-087"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Vav Beraja",
+      "gu": "વાવ બેરાજા",
+      "key": "jamnagar-jamnagar-gramya-056"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Vibhapar",
+      "gu": "વિભાપર",
+      "key": "jamnagar-jamnagar-gramya-004"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Vijarkhi",
+      "gu": "વીજરખી",
+      "key": "jamnagar-jamnagar-gramya-042"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Virpar",
+      "gu": "વીરપર",
+      "key": "jamnagar-jamnagar-gramya-065"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Shokhad",
+      "gu": "શોખપાટ",
+      "key": "jamnagar-jamnagar-gramya-020"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Sachana",
+      "gu": "સચાણા",
+      "key": "jamnagar-jamnagar-gramya-009"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Sapda",
+      "gu": "સપડા",
+      "key": "jamnagar-jamnagar-gramya-061"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Sumri (Dhutarpar)",
+      "gu": "સુમરી (ધુતારપર)",
+      "key": "jamnagar-jamnagar-gramya-097"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Sumri (Bhalsan)",
+      "gu": "સુમરી (ભાલસણ)",
+      "key": "jamnagar-jamnagar-gramya-089"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Sarmat",
+      "gu": "સરમત",
+      "key": "jamnagar-jamnagar-gramya-024"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Suryapara",
+      "gu": "સુર્થપરા",
+      "key": "jamnagar-jamnagar-gramya-117"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Suvarda",
+      "gu": "સુવારડા",
+      "key": "jamnagar-jamnagar-gramya-060"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Sapar",
+      "gu": "સાપર",
+      "key": "jamnagar-jamnagar-gramya-052"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Sikka",
+      "gu": "સીક્કા",
+      "key": "jamnagar-jamnagar-gramya-115"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Hadmatiya",
+      "gu": "હડમતીયા",
+      "key": "jamnagar-jamnagar-gramya-092"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Harshdpar",
+      "gu": "હર્ષદપર",
+      "key": "jamnagar-jamnagar-gramya-071"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Hapa",
+      "gu": "હાપા",
+      "key": "jamnagar-jamnagar-gramya-031"
+    }
+  ]
+}

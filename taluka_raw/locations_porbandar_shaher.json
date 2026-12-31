@@ -1,0 +1,50 @@
+{
+  "id": "porbandar_shaher",
+  "district": {
+    "en": "Porbandar",
+    "gu": "પોરબંદર"
+  },
+  "taluka": {
+    "id": "porbandar_shaher",
+    "en": "Porbandar Shaher",
+    "gu": "પોરબંદર શહેર"
+  },
+  "count": 5,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Chhaya",
+      "gu": "છાયાં",
+      "key": "porbandar-porbandar-shaher-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Porbandar",
+      "gu": "પોરબંદર",
+      "key": "porbandar-porbandar-shaher-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Bokhira",
+      "gu": "બોખીરા",
+      "key": "porbandar-porbandar-shaher-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Khapat",
+      "gu": "ખાપટ",
+      "key": "porbandar-porbandar-shaher-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Dharampur",
+      "gu": "ધરમપુર",
+      "key": "porbandar-porbandar-shaher-005"
+    }
+  ]
+}

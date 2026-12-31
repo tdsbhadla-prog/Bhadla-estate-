@@ -1,0 +1,407 @@
+{
+  "id": "sidhpur",
+  "district": {
+    "en": "Patan",
+    "gu": "પાટણ"
+  },
+  "taluka": {
+    "id": "sidhpur",
+    "en": "Sidhpur",
+    "gu": "સિદ્ધપુર"
+  },
+  "count": 56,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Pachkwada",
+      "gu": "પચકવાડા",
+      "key": "patan-sidhpur-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Vaghrol",
+      "gu": "વાઘરોલ",
+      "key": "patan-sidhpur-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Mudwada",
+      "gu": "મુડવાડા",
+      "key": "patan-sidhpur-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Dhumad",
+      "gu": "ધુમડ",
+      "key": "patan-sidhpur-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Methan",
+      "gu": "મેથાણ",
+      "key": "patan-sidhpur-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Dindrol",
+      "gu": "ડીંડરોલ",
+      "key": "patan-sidhpur-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Mamwada",
+      "gu": "મામવાડા",
+      "key": "patan-sidhpur-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Jafripura",
+      "gu": "જાફરીપુરા",
+      "key": "patan-sidhpur-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Kakoshi",
+      "gu": "કાકોશી",
+      "key": "patan-sidhpur-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Dhanawada",
+      "gu": "ધનાવાડા",
+      "key": "patan-sidhpur-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Kaleda",
+      "gu": "કાલેડા",
+      "key": "patan-sidhpur-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Dashawada",
+      "gu": "દશાવાડા",
+      "key": "patan-sidhpur-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Lawara",
+      "gu": "લવારા",
+      "key": "patan-sidhpur-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Kunwara",
+      "gu": "કુંવારા",
+      "key": "patan-sidhpur-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Metrana",
+      "gu": "મેત્રાણા",
+      "key": "patan-sidhpur-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Sadensa",
+      "gu": "સદૅંસા",
+      "key": "patan-sidhpur-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Dungariyasan",
+      "gu": "ડુંગરીયાસણ",
+      "key": "patan-sidhpur-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Sedrana",
+      "gu": "સેદ્રાણા",
+      "key": "patan-sidhpur-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Khadiyasan",
+      "gu": "ખડીયાસણ",
+      "key": "patan-sidhpur-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Rasulpur",
+      "gu": "રસુલપુર",
+      "key": "patan-sidhpur-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Kalyana",
+      "gu": "કલ્યાણા",
+      "key": "patan-sidhpur-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Nidroda",
+      "gu": "નિદ્રોડા",
+      "key": "patan-sidhpur-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Varsila",
+      "gu": "વરસીલા",
+      "key": "patan-sidhpur-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Vaghna",
+      "gu": "વાઘણા",
+      "key": "patan-sidhpur-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Umru",
+      "gu": "ઊમરૂ",
+      "key": "patan-sidhpur-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Ganglasan",
+      "gu": "ગાંગલાસણ",
+      "key": "patan-sidhpur-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Sujanpur",
+      "gu": "સુજાણપુર",
+      "key": "patan-sidhpur-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Meloj",
+      "gu": "મેળોજ",
+      "key": "patan-sidhpur-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Ankvi",
+      "gu": "આંકવી",
+      "key": "patan-sidhpur-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Tavdiya",
+      "gu": "તાવડીયા",
+      "key": "patan-sidhpur-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Thakrasan",
+      "gu": "ઠાકરાસણ",
+      "key": "patan-sidhpur-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Nadotri",
+      "gu": "નાદ્રોત્રી",
+      "key": "patan-sidhpur-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Sewalni",
+      "gu": "સેવાલણી",
+      "key": "patan-sidhpur-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Hisor",
+      "gu": "હીસોર",
+      "key": "patan-sidhpur-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Chandansar",
+      "gu": "ચાંદણસર",
+      "key": "patan-sidhpur-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Dethli",
+      "gu": "દેથળી",
+      "key": "patan-sidhpur-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Kholwada",
+      "gu": "ખોલવાડા",
+      "key": "patan-sidhpur-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Kot",
+      "gu": "કોટ",
+      "key": "patan-sidhpur-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Mudana",
+      "gu": "મુડાણા",
+      "key": "patan-sidhpur-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Sandesri",
+      "gu": "સંડેસરી",
+      "key": "patan-sidhpur-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Lukhasan",
+      "gu": "લુખાસણ",
+      "key": "patan-sidhpur-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Nagwasan",
+      "gu": "નાગવાસણ",
+      "key": "patan-sidhpur-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Ganwada",
+      "gu": "ગણવાડા",
+      "key": "patan-sidhpur-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Samoda",
+      "gu": "સમોડા",
+      "key": "patan-sidhpur-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Chatawada",
+      "gu": "ચાટાવાડા",
+      "key": "patan-sidhpur-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Lalpur",
+      "gu": "લાલપુર",
+      "key": "patan-sidhpur-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Khali",
+      "gu": "ખળી",
+      "key": "patan-sidhpur-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Kanesra",
+      "gu": "કનેસરા",
+      "key": "patan-sidhpur-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Nedra",
+      "gu": "નેદરા",
+      "key": "patan-sidhpur-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Karna",
+      "gu": "કારણ",
+      "key": "patan-sidhpur-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Punasan",
+      "gu": "પુનાસણ",
+      "key": "patan-sidhpur-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Vanasan",
+      "gu": "વનાસણ",
+      "key": "patan-sidhpur-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Chandravati",
+      "gu": "ચંદ્રાવતી",
+      "key": "patan-sidhpur-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Sidhpur",
+      "gu": "સિધ્ધપુર",
+      "key": "patan-sidhpur-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Ganeshpura",
+      "gu": "ગણેશપુરા",
+      "key": "patan-sidhpur-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Biliya",
+      "gu": "બીલીયા",
+      "key": "patan-sidhpur-056"
+    }
+  ]
+}

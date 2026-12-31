@@ -1,0 +1,309 @@
+{
+  "id": "tankara",
+  "district": {
+    "en": "Morbi",
+    "gu": "મોરબી"
+  },
+  "taluka": {
+    "id": "tankara",
+    "en": "Tankara",
+    "gu": "ટંકારા"
+  },
+  "count": 42,
+  "villages": [
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Amrapar (Tol)",
+      "gu": "અમરાપર (ટોળ)",
+      "key": "morbi-tankara-027"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Otala",
+      "gu": "ઓટાળા",
+      "key": "morbi-tankara-008"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Kalyanpar",
+      "gu": "કલ્યાણપર",
+      "key": "morbi-tankara-043"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Khakhara",
+      "gu": "ખાખરા",
+      "key": "morbi-tankara-010"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Gajdi",
+      "gu": "ગજડી",
+      "key": "morbi-tankara-048"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Ghunda Khanpar",
+      "gu": "ઘુનડા ખાનપર",
+      "key": "morbi-tankara-032"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Chhattar",
+      "gu": "છત્તર",
+      "key": "morbi-tankara-025"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Jabalpur",
+      "gu": "જબલપુર",
+      "key": "morbi-tankara-031"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Jivapar Tankara",
+      "gu": "જીવાપર ટંકારા",
+      "key": "morbi-tankara-004"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Jodhpur (Jhala)",
+      "gu": "જોધપર (ઝાલા)",
+      "key": "morbi-tankara-012"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Tankara",
+      "gu": "ટંકારા",
+      "key": "morbi-tankara-028"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Tol",
+      "gu": "ટોળ",
+      "key": "morbi-tankara-026"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Devaliya",
+      "gu": "દેવળીયા",
+      "key": "morbi-tankara-007"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Dhroliya",
+      "gu": "ધ્રોળીયા",
+      "key": "morbi-tankara-021"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Neknam",
+      "gu": "નેકનામ",
+      "key": "morbi-tankara-016"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Nesda Khanpar",
+      "gu": "નેસડા ખાનપર",
+      "key": "morbi-tankara-033"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Nesda Suraj",
+      "gu": "નેસડા સુરજી",
+      "key": "morbi-tankara-005"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Nasitpar",
+      "gu": "નસીતપર",
+      "key": "morbi-tankara-001"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Nana Khijdiya",
+      "gu": "નાના ખીજડીયા",
+      "key": "morbi-tankara-036"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Nana Rampar",
+      "gu": "નાના રામપર",
+      "key": "morbi-tankara-046"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Bangavdi",
+      "gu": "બંગાવડી",
+      "key": "morbi-tankara-009"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Bhutkotda",
+      "gu": "ભુતકોટડા",
+      "key": "morbi-tankara-040"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Meghpar Jhala",
+      "gu": "મેઘપર ઝાલા",
+      "key": "morbi-tankara-035"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Mahendrapur",
+      "gu": "મહેન્દ્રપુર",
+      "key": "morbi-tankara-047"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Mitana",
+      "gu": "મીતાણા",
+      "key": "morbi-tankara-030"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Mota Khijdiya",
+      "gu": "મોટા ખીજડીયા",
+      "key": "morbi-tankara-013"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Rajavad",
+      "gu": "રાજાવડ",
+      "key": "morbi-tankara-019"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Rohishala",
+      "gu": "રોહીશાળા",
+      "key": "morbi-tankara-011"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Lakhdhirgadh",
+      "gu": "લખધીરગઢ",
+      "key": "morbi-tankara-018"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Lajai",
+      "gu": "લજાઈ",
+      "key": "morbi-tankara-037"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Vaghgadh",
+      "gu": "વાઘગઢ",
+      "key": "morbi-tankara-034"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Vachhakpar",
+      "gu": "વાછકપર",
+      "key": "morbi-tankara-042"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Virpar",
+      "gu": "વીરપર",
+      "key": "morbi-tankara-003"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Virvav",
+      "gu": "વીરવાવ",
+      "key": "morbi-tankara-020"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Sakhpar",
+      "gu": "સખપર",
+      "key": "morbi-tankara-045"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Sajjanpar",
+      "gu": "સજનપર",
+      "key": "morbi-tankara-017"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Saraya",
+      "gu": "સરાયા",
+      "key": "morbi-tankara-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Savdi",
+      "gu": "સાવડી",
+      "key": "morbi-tankara-024"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Hadmatiya",
+      "gu": "હડમતીયા",
+      "key": "morbi-tankara-002"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Hamirpar",
+      "gu": "હમીરપર",
+      "key": "morbi-tankara-006"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Harbatiyali",
+      "gu": "હરબટીયાળી",
+      "key": "morbi-tankara-039"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Hirapar",
+      "gu": "હીરાપર",
+      "key": "morbi-tankara-022"
+    }
+  ]
+}

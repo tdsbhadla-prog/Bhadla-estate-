@@ -1,0 +1,57 @@
+{
+  "id": "bhuj-shaher",
+  "district": {
+    "en": "Kachchh",
+    "gu": "કચ્છ"
+  },
+  "taluka": {
+    "id": "bhuj-shaher",
+    "en": "Bhuj Shaher",
+    "gu": "ભુજ શહેર"
+  },
+  "count": 6,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Mirzapar",
+      "gu": "મીરઝાપર",
+      "key": "kachchh-bhuj-shaher-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Sukhpar",
+      "gu": "સુખપર",
+      "key": "kachchh-bhuj-shaher-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Palara",
+      "gu": "પાલારા",
+      "key": "kachchh-bhuj-shaher-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Madhapar",
+      "gu": "માધાપર",
+      "key": "kachchh-bhuj-shaher-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Bhuj Sim",
+      "gu": "ભુજ સીમ",
+      "key": "kachchh-bhuj-shaher-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Bhuj Shaher",
+      "gu": "ભુજ શહેર",
+      "key": "kachchh-bhuj-shaher-006"
+    }
+  ]
+}

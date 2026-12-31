@@ -1,0 +1,736 @@
+{
+  "id": "santrampur",
+  "district": {
+    "en": "Mahisagar",
+    "gu": "મહિસાગર"
+  },
+  "taluka": {
+    "id": "santrampur",
+    "en": "Santrampur",
+    "gu": "સંતરામપુર"
+  },
+  "count": 103,
+  "villages": [
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Amba",
+      "gu": "આંબા",
+      "key": "mahisagar-santrampur-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Asiwada",
+      "gu": "આસીવાડા",
+      "key": "mahisagar-santrampur-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Bhawanpura",
+      "gu": "ભવાનપુરા",
+      "key": "mahisagar-santrampur-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Bhotwa (Purva)",
+      "gu": "ભોટવા (પૂર્વ)",
+      "key": "mahisagar-santrampur-007"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Benada",
+      "gu": "બેણદા",
+      "key": "mahisagar-santrampur-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Babarol",
+      "gu": "બાબરોલ",
+      "key": "mahisagar-santrampur-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Babarai",
+      "gu": "બબરાઈ",
+      "key": "mahisagar-santrampur-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Batkwada",
+      "gu": "બટકવાડા",
+      "key": "mahisagar-santrampur-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Bhamri",
+      "gu": "ભમરી",
+      "key": "mahisagar-santrampur-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Bhanasimal",
+      "gu": "ભાણાસીમલ",
+      "key": "mahisagar-santrampur-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Bhendra",
+      "gu": "ભેણદ્રા",
+      "key": "mahisagar-santrampur-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Barikota",
+      "gu": "બારીકોટા",
+      "key": "mahisagar-santrampur-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Bugadna Muwada",
+      "gu": "બુગડના મુવાડા",
+      "key": "mahisagar-santrampur-017"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Bhandara",
+      "gu": "ભંડારા",
+      "key": "mahisagar-santrampur-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Bugad",
+      "gu": "બુગડ",
+      "key": "mahisagar-santrampur-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Babari",
+      "gu": "બાબરી",
+      "key": "mahisagar-santrampur-024"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Chitwa",
+      "gu": "ચીતવા",
+      "key": "mahisagar-santrampur-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Chiyani",
+      "gu": "ચીયાણી",
+      "key": "mahisagar-santrampur-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Dotawada",
+      "gu": "દોટાવાડા",
+      "key": "mahisagar-santrampur-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Daliyati",
+      "gu": "દલીયાટી",
+      "key": "mahisagar-santrampur-032"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Doli",
+      "gu": "ડોળી",
+      "key": "mahisagar-santrampur-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Endra",
+      "gu": "એન્દ્રરા",
+      "key": "mahisagar-santrampur-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Falwa",
+      "gu": "ફળવા",
+      "key": "mahisagar-santrampur-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Godhibda",
+      "gu": "ગોઠીબડા",
+      "key": "mahisagar-santrampur-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Garadiya",
+      "gu": "ગરાડીયા",
+      "key": "mahisagar-santrampur-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Godhib",
+      "gu": "ગોઠીબ",
+      "key": "mahisagar-santrampur-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Galakhedi",
+      "gu": "ગલાખેડી",
+      "key": "mahisagar-santrampur-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Gada",
+      "gu": "ગડા",
+      "key": "mahisagar-santrampur-042"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Gadiya",
+      "gu": "ગાડીયા",
+      "key": "mahisagar-santrampur-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Hirapur",
+      "gu": "હીરાપુર",
+      "key": "mahisagar-santrampur-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Hathipura",
+      "gu": "હઠીપુરા",
+      "key": "mahisagar-santrampur-050"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Janwad",
+      "gu": "જાનવડ",
+      "key": "mahisagar-santrampur-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Kaduchi",
+      "gu": "કડુચી",
+      "key": "mahisagar-santrampur-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Kaliya Amba",
+      "gu": "કાળીયા આંબા",
+      "key": "mahisagar-santrampur-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Kherwa",
+      "gu": "ખેરવા",
+      "key": "mahisagar-santrampur-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Kunda",
+      "gu": "કુંડા",
+      "key": "mahisagar-santrampur-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Khedapa",
+      "gu": "ખેડાપા",
+      "key": "mahisagar-santrampur-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Kotra",
+      "gu": "કોતરા",
+      "key": "mahisagar-santrampur-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Kanajara",
+      "gu": "કણઝારા",
+      "key": "mahisagar-santrampur-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Kasalpur",
+      "gu": "કસલપુર",
+      "key": "mahisagar-santrampur-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Kenapur",
+      "gu": "કેણપુર",
+      "key": "mahisagar-santrampur-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Kosamba",
+      "gu": "કોસંબા",
+      "key": "mahisagar-santrampur-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Kotwat",
+      "gu": "કોટવટ",
+      "key": "mahisagar-santrampur-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Khodadra",
+      "gu": "ખોડદ્રા",
+      "key": "mahisagar-santrampur-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Kanajara",
+      "gu": "કણજરા",
+      "key": "mahisagar-santrampur-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Kathariya",
+      "gu": "કથારીયા",
+      "key": "mahisagar-santrampur-067"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Kansiya",
+      "gu": "કાંસીયા",
+      "key": "mahisagar-santrampur-069"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Lalkpur",
+      "gu": "લલકપુર",
+      "key": "mahisagar-santrampur-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Limdi",
+      "gu": "લીમડી",
+      "key": "mahisagar-santrampur-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Malnanpur",
+      "gu": "માલણપુર",
+      "key": "mahisagar-santrampur-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Mota Ambela",
+      "gu": "મોટા અંબેલા",
+      "key": "mahisagar-santrampur-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Molara",
+      "gu": "મોલારા",
+      "key": "mahisagar-santrampur-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Mota Sarnaitha",
+      "gu": "મોટા સરણૈયા",
+      "key": "mahisagar-santrampur-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Moti Kathiyar",
+      "gu": "મોટી કથ્યાર",
+      "key": "mahisagar-santrampur-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Metana Muwada",
+      "gu": "મેતાના મુવાડા",
+      "key": "mahisagar-santrampur-081"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Moti Kharsoli",
+      "gu": "મોટી ખરસોલી",
+      "key": "mahisagar-santrampur-083"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Moti Bhugedi",
+      "gu": "મોટી ભુગેડી",
+      "key": "mahisagar-santrampur-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Morlnaka",
+      "gu": "મોરલનાકા",
+      "key": "mahisagar-santrampur-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Motirel (Pashchim)",
+      "gu": "મોટીરેલ (પશ્ચિમ)",
+      "key": "mahisagar-santrampur-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Narsingpur",
+      "gu": "નરસીંગપુર",
+      "key": "mahisagar-santrampur-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Nana Natwa",
+      "gu": "નાના નટવા",
+      "key": "mahisagar-santrampur-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Nana Ambela",
+      "gu": "નાના અંબેલા",
+      "key": "mahisagar-santrampur-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Nesh",
+      "gu": "નેશ",
+      "key": "mahisagar-santrampur-094"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Nani Kathiyar",
+      "gu": "નાની કથ્યાર",
+      "key": "mahisagar-santrampur-095"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Nani Bhugedi",
+      "gu": "નાની ભુગેડી",
+      "key": "mahisagar-santrampur-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Nanirel (Pashchim)",
+      "gu": "નાનીરેલ (પશ્ચિમ)",
+      "key": "mahisagar-santrampur-101"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Pancha Muwadi",
+      "gu": "પાંચા મુવાડી",
+      "key": "mahisagar-santrampur-103"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Paniyar",
+      "gu": "પાણીયાર",
+      "key": "mahisagar-santrampur-104"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Borwada Pithapur",
+      "gu": "બોરવાડા પીથાપુર",
+      "key": "mahisagar-santrampur-108"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Padedi Ador",
+      "gu": "પાદેડી અડોર",
+      "key": "mahisagar-santrampur-109"
+    },
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Parthampur",
+      "gu": "પરથમપુર",
+      "key": "mahisagar-santrampur-110"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Rampur",
+      "gu": "રામપુર",
+      "key": "mahisagar-santrampur-111"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Ranijini Padedi",
+      "gu": "રાણીજીની પાદેડી",
+      "key": "mahisagar-santrampur-113"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Ranela",
+      "gu": "રનેલા",
+      "key": "mahisagar-santrampur-116"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Rayaniya",
+      "gu": "રાયણીયા",
+      "key": "mahisagar-santrampur-117"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Ratanpur",
+      "gu": "રતનપુર",
+      "key": "mahisagar-santrampur-118"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Sant",
+      "gu": "સંત",
+      "key": "mahisagar-santrampur-119"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Sada",
+      "gu": "સડા",
+      "key": "mahisagar-santrampur-120"
+    },
+    {
+      "sr": "121",
+      "code": "121",
+      "en": "Surpur",
+      "gu": "સુરપુર",
+      "key": "mahisagar-santrampur-121"
+    },
+    {
+      "sr": "122",
+      "code": "122",
+      "en": "Simliya",
+      "gu": "સીમલીયા",
+      "key": "mahisagar-santrampur-122"
+    },
+    {
+      "sr": "123",
+      "code": "123",
+      "en": "Sarad",
+      "gu": "સરાડ",
+      "key": "mahisagar-santrampur-123"
+    },
+    {
+      "sr": "124",
+      "code": "124",
+      "en": "Sangawada",
+      "gu": "સાંગાવાડા",
+      "key": "mahisagar-santrampur-124"
+    },
+    {
+      "sr": "125",
+      "code": "125",
+      "en": "Sagwadiya",
+      "gu": "સગવાડીયા",
+      "key": "mahisagar-santrampur-125"
+    },
+    {
+      "sr": "129",
+      "code": "129",
+      "en": "Sagan Faliya",
+      "gu": "સાગણ ફળીયા",
+      "key": "mahisagar-santrampur-129"
+    },
+    {
+      "sr": "130",
+      "code": "130",
+      "en": "Shir",
+      "gu": "શીર",
+      "key": "mahisagar-santrampur-130"
+    },
+    {
+      "sr": "131",
+      "code": "131",
+      "en": "Singalgadh",
+      "gu": "સીંગલગઢ",
+      "key": "mahisagar-santrampur-131"
+    },
+    {
+      "sr": "132",
+      "code": "132",
+      "en": "Shanbar",
+      "gu": "શણબાર",
+      "key": "mahisagar-santrampur-132"
+    },
+    {
+      "sr": "133",
+      "code": "133",
+      "en": "Sukatimba",
+      "gu": "સુકાટીંબા",
+      "key": "mahisagar-santrampur-133"
+    },
+    {
+      "sr": "135",
+      "code": "135",
+      "en": "Timbla",
+      "gu": "ટીંબલા",
+      "key": "mahisagar-santrampur-135"
+    },
+    {
+      "sr": "137",
+      "code": "137",
+      "en": "Taladra",
+      "gu": "તલાદરા",
+      "key": "mahisagar-santrampur-137"
+    },
+    {
+      "sr": "138",
+      "code": "138",
+      "en": "Timbarwa",
+      "gu": "ટીંભરવા",
+      "key": "mahisagar-santrampur-138"
+    },
+    {
+      "sr": "139",
+      "code": "139",
+      "en": "Ukhreli",
+      "gu": "ઉખરેલી",
+      "key": "mahisagar-santrampur-139"
+    },
+    {
+      "sr": "140",
+      "code": "140",
+      "en": "Umber",
+      "gu": "ઉંબેર",
+      "key": "mahisagar-santrampur-140"
+    },
+    {
+      "sr": "141",
+      "code": "141",
+      "en": "Wanjiyakhunt",
+      "gu": "વાંજીયાખૂંટ",
+      "key": "mahisagar-santrampur-141"
+    },
+    {
+      "sr": "142",
+      "code": "142",
+      "en": "Wadiya",
+      "gu": "વડીયા",
+      "key": "mahisagar-santrampur-142"
+    },
+    {
+      "sr": "143",
+      "code": "143",
+      "en": "Wyar",
+      "gu": "વ્યાર",
+      "key": "mahisagar-santrampur-143"
+    },
+    {
+      "sr": "144",
+      "code": "144",
+      "en": "Wawiya Muwada",
+      "gu": "વાવીયા મુવાડા",
+      "key": "mahisagar-santrampur-144"
+    },
+    {
+      "sr": "145",
+      "code": "145",
+      "en": "Wanta Metana",
+      "gu": "વાંટા મેતાના",
+      "key": "mahisagar-santrampur-145"
+    },
+    {
+      "sr": "150",
+      "code": "150",
+      "en": "Wandariya (Pashchim)",
+      "gu": "વાંદરીયા (પશ્ચિમ)",
+      "key": "mahisagar-santrampur-150"
+    },
+    {
+      "sr": "151",
+      "code": "151",
+      "en": "Walakhedi",
+      "gu": "વાલાખેડી",
+      "key": "mahisagar-santrampur-151"
+    },
+    {
+      "sr": "152",
+      "code": "152",
+      "en": "Zhab (Pashchim)",
+      "gu": "ઝાબ (પશ્ચિમ)",
+      "key": "mahisagar-santrampur-152"
+    },
+    {
+      "sr": "153",
+      "code": "153",
+      "en": "Zalda",
+      "gu": "ઝાલદડા",
+      "key": "mahisagar-santrampur-153"
+    },
+    {
+      "sr": "154",
+      "code": "154",
+      "en": "Borwala Pithapur",
+      "gu": "બોરવાળા પીથાપુર",
+      "key": "mahisagar-santrampur-154"
+    }
+  ]
+}

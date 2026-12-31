@@ -1,0 +1,498 @@
+{
+  "id": "kalol",
+  "district": {
+    "en": "Panchmahal",
+    "gu": "પંચમહાલ"
+  },
+  "taluka": {
+    "id": "kalol",
+    "en": "Kalol",
+    "gu": "કાલોલ"
+  },
+  "count": 69,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Sansoli",
+      "gu": "સણસોલી",
+      "key": "panchmahal-kalol-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Ambala",
+      "gu": "અંબાલા",
+      "key": "panchmahal-kalol-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Zerna Muvada",
+      "gu": "ઝેરના મુવાડા",
+      "key": "panchmahal-kalol-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Bhelidra",
+      "gu": "ભેલીદ્રા",
+      "key": "panchmahal-kalol-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Mokal",
+      "gu": "મોકળ",
+      "key": "panchmahal-kalol-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Kanod",
+      "gu": "કાનોડ",
+      "key": "panchmahal-kalol-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Bhadroli Khurd",
+      "gu": "ભાદરોલીખુર્દ",
+      "key": "panchmahal-kalol-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Kharsaliya",
+      "gu": "ખરસાલીયા",
+      "key": "panchmahal-kalol-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Vejalpur",
+      "gu": "વેજલપુર",
+      "key": "panchmahal-kalol-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Chimnapura",
+      "gu": "ચીમનાપુરા",
+      "key": "panchmahal-kalol-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Kalantra",
+      "gu": "કાલંત્રા",
+      "key": "panchmahal-kalol-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Nandarkha",
+      "gu": "નાંદરખા",
+      "key": "panchmahal-kalol-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Rinchhiya",
+      "gu": "રીંછીયા",
+      "key": "panchmahal-kalol-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Karoli",
+      "gu": "કરોલી",
+      "key": "panchmahal-kalol-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Chalali",
+      "gu": "ચલાલી",
+      "key": "panchmahal-kalol-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Nawagam",
+      "gu": "નવાગામ",
+      "key": "panchmahal-kalol-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Royan",
+      "gu": "રોયણ",
+      "key": "panchmahal-kalol-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Ghusar",
+      "gu": "ઘુસર",
+      "key": "panchmahal-kalol-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Sureli",
+      "gu": "સુરેલી",
+      "key": "panchmahal-kalol-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Bethiya",
+      "gu": "બેઠીયા",
+      "key": "panchmahal-kalol-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Karada",
+      "gu": "કરાડા",
+      "key": "panchmahal-kalol-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Bodidra",
+      "gu": "બોડીદ્રા",
+      "key": "panchmahal-kalol-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Satmana",
+      "gu": "સાતમણા",
+      "key": "panchmahal-kalol-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Naranpura",
+      "gu": "નારણપુરા",
+      "key": "panchmahal-kalol-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Pingali",
+      "gu": "પીંગળી",
+      "key": "panchmahal-kalol-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Baletiya",
+      "gu": "બલેટીયા",
+      "key": "panchmahal-kalol-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Jeli",
+      "gu": "જેલી",
+      "key": "panchmahal-kalol-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Nesda",
+      "gu": "નેસડા",
+      "key": "panchmahal-kalol-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Khadki",
+      "gu": "ખડકી",
+      "key": "panchmahal-kalol-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Chora Dungri",
+      "gu": "ચોરાડુંગરી",
+      "key": "panchmahal-kalol-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Paruna",
+      "gu": "પરુણા",
+      "key": "panchmahal-kalol-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Fanasi",
+      "gu": "ફણસી",
+      "key": "panchmahal-kalol-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Adadra",
+      "gu": "અડાદરા",
+      "key": "panchmahal-kalol-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Bhukhi",
+      "gu": "ભુખી",
+      "key": "panchmahal-kalol-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Vyasda",
+      "gu": "વ્યાસડા",
+      "key": "panchmahal-kalol-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Alali",
+      "gu": "અલાલી",
+      "key": "panchmahal-kalol-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Delol",
+      "gu": "દેલોલ",
+      "key": "panchmahal-kalol-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Khandewal",
+      "gu": "ખંડેવાળ",
+      "key": "panchmahal-kalol-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Shamaldevi",
+      "gu": "શામળદેવી",
+      "key": "panchmahal-kalol-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Derol Gam",
+      "gu": "ડેરોલ ગામ",
+      "key": "panchmahal-kalol-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Kanetiya",
+      "gu": "કણેટીયા",
+      "key": "panchmahal-kalol-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Khandoli",
+      "gu": "ખંડોળી",
+      "key": "panchmahal-kalol-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Jantral",
+      "gu": "જંત્રાલ",
+      "key": "panchmahal-kalol-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Sama",
+      "gu": "સમા",
+      "key": "panchmahal-kalol-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Zardka",
+      "gu": "ઝરડકા",
+      "key": "panchmahal-kalol-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Bhadroli Bujarg",
+      "gu": "ભાદરોલી બુઝર્ગ",
+      "key": "panchmahal-kalol-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Boru",
+      "gu": "બોરુ",
+      "key": "panchmahal-kalol-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Ghoda",
+      "gu": "ઘોડા",
+      "key": "panchmahal-kalol-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Kandach",
+      "gu": "કંડાચ",
+      "key": "panchmahal-kalol-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Utarediya",
+      "gu": "ઉતરેડીયા",
+      "key": "panchmahal-kalol-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Devpura",
+      "gu": "દેવપુરા",
+      "key": "panchmahal-kalol-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Rabod",
+      "gu": "રાબોડ",
+      "key": "panchmahal-kalol-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Malav",
+      "gu": "મલાવ",
+      "key": "panchmahal-kalol-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Alwa",
+      "gu": "અલવા",
+      "key": "panchmahal-kalol-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Jetpur",
+      "gu": "જેતપુર",
+      "key": "panchmahal-kalol-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Katol",
+      "gu": "કાતોલ",
+      "key": "panchmahal-kalol-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Palasa",
+      "gu": "પલાસા",
+      "key": "panchmahal-kalol-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Nevariya",
+      "gu": "નેવરીયા",
+      "key": "panchmahal-kalol-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Bakrol",
+      "gu": "બાકરોલ",
+      "key": "panchmahal-kalol-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Ratanpura",
+      "gu": "રતનપુરા",
+      "key": "panchmahal-kalol-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Barola",
+      "gu": "બરોલા",
+      "key": "panchmahal-kalol-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Madhwas",
+      "gu": "મધવાસ",
+      "key": "panchmahal-kalol-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Alindra",
+      "gu": "અલીન્દ્રા",
+      "key": "panchmahal-kalol-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Mendapur",
+      "gu": "મેંદાપુર",
+      "key": "panchmahal-kalol-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Salithav",
+      "gu": "સાલીયાથવ",
+      "key": "panchmahal-kalol-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Varwada",
+      "gu": "વરવાડા",
+      "key": "panchmahal-kalol-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Eral",
+      "gu": "એરાલ",
+      "key": "panchmahal-kalol-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Derol Station",
+      "gu": "ડેરોલ સ્ટેશન",
+      "key": "panchmahal-kalol-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Kalol",
+      "gu": "કાલોલ",
+      "key": "panchmahal-kalol-069"
+    }
+  ]
+}

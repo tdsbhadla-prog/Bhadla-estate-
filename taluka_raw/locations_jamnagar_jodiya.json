@@ -1,0 +1,274 @@
+{
+  "id": "jodiya",
+  "district": {
+    "en": "Jamnagar",
+    "gu": "જામનગર"
+  },
+  "taluka": {
+    "id": "jodiya",
+    "en": "Jodiya",
+    "gu": "જોડીયા"
+  },
+  "count": 37,
+  "villages": [
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Ambala",
+      "gu": "અંબાલા",
+      "key": "jamnagar-jodiya-021"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Ananda",
+      "gu": "આણંદા",
+      "key": "jamnagar-jodiya-041"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Kunad",
+      "gu": "કુનડ",
+      "key": "jamnagar-jodiya-040"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Keshiya",
+      "gu": "કેશીયા",
+      "key": "jamnagar-jodiya-037"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Kothariya",
+      "gu": "કોઠારીયા",
+      "key": "jamnagar-jodiya-007"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Khiri",
+      "gu": "ખીરી",
+      "key": "jamnagar-jodiya-048"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Jasapar",
+      "gu": "જસાપર",
+      "key": "jamnagar-jodiya-033"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Jamsar",
+      "gu": "જામસર",
+      "key": "jamnagar-jodiya-019"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Jiragadh",
+      "gu": "જીરાગઢ",
+      "key": "jamnagar-jodiya-027"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Jodiya",
+      "gu": "જોડીયા",
+      "key": "jamnagar-jodiya-052"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Timbdi",
+      "gu": "ટીંબડી",
+      "key": "jamnagar-jodiya-032"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Tarana",
+      "gu": "તારાણા",
+      "key": "jamnagar-jodiya-026"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Dudhai",
+      "gu": "દુધઈ",
+      "key": "jamnagar-jodiya-016"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Nesda",
+      "gu": "નેસડા",
+      "key": "jamnagar-jodiya-043"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Padana",
+      "gu": "પડાણા",
+      "key": "jamnagar-jodiya-023"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Pithad",
+      "gu": "પીઢડ",
+      "key": "jamnagar-jodiya-029"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Beraja",
+      "gu": "બેરાજા",
+      "key": "jamnagar-jodiya-050"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Badanpar (Jodiya)",
+      "gu": "બાદનપર (જોડીયા)",
+      "key": "jamnagar-jodiya-039"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Baradi",
+      "gu": "બારાડી",
+      "key": "jamnagar-jodiya-049"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Balambha",
+      "gu": "બાલંભા",
+      "key": "jamnagar-jodiya-025"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Balachdi",
+      "gu": "બાલાચડી",
+      "key": "jamnagar-jodiya-047"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Bodka",
+      "gu": "બોડકા",
+      "key": "jamnagar-jodiya-028"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Bhadra",
+      "gu": "ભાદરા",
+      "key": "jamnagar-jodiya-038"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Bhimkata",
+      "gu": "ભીમકટા",
+      "key": "jamnagar-jodiya-018"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Meghpar",
+      "gu": "મેઘપર",
+      "key": "jamnagar-jodiya-034"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Manamora",
+      "gu": "માણામોરા",
+      "key": "jamnagar-jodiya-017"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Madhapar",
+      "gu": "માધાપર",
+      "key": "jamnagar-jodiya-024"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Manpar",
+      "gu": "માનપર",
+      "key": "jamnagar-jodiya-036"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Mavnungam",
+      "gu": "માવનુંગામ",
+      "key": "jamnagar-jodiya-015"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Morana",
+      "gu": "મોરાણા",
+      "key": "jamnagar-jodiya-035"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Ranjitpar",
+      "gu": "રણજીતપર",
+      "key": "jamnagar-jodiya-051"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Rasnal",
+      "gu": "રસનાળ",
+      "key": "jamnagar-jodiya-031"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Lakhtar",
+      "gu": "લખતર",
+      "key": "jamnagar-jodiya-042"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Limbuda",
+      "gu": "લીંબુડા",
+      "key": "jamnagar-jodiya-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Vavdi",
+      "gu": "વાવડી",
+      "key": "jamnagar-jodiya-045"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Sampar",
+      "gu": "સામપર",
+      "key": "jamnagar-jodiya-020"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Hadiyana",
+      "gu": "હડીયાણા",
+      "key": "jamnagar-jodiya-046"
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "id": "virpur",
+  "district": {
+    "en": "Mahisagar",
+    "gu": "મહિસાગર"
+  },
+  "taluka": {
+    "id": "virpur",
+    "en": "Virpur",
+    "gu": "વિરપુર"
+  },
+  "count": 52,
+  "villages": [
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Chikhli Zoz",
+      "gu": "ચીખલી ઝોઝા",
+      "key": "mahisagar-virpur-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Khata",
+      "gu": "ખાટા",
+      "key": "mahisagar-virpur-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Ghatda",
+      "gu": "ઘાટડા",
+      "key": "mahisagar-virpur-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Debhari",
+      "gu": "ડેભારી",
+      "key": "mahisagar-virpur-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Bagharpura",
+      "gu": "બાઘરપુરા",
+      "key": "mahisagar-virpur-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Chharwangi",
+      "gu": "છરવંગી",
+      "key": "mahisagar-virpur-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Koyla",
+      "gu": "કોયલા",
+      "key": "mahisagar-virpur-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Rampura",
+      "gu": "રામપુરા",
+      "key": "mahisagar-virpur-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Gandhari",
+      "gu": "ગંધારી",
+      "key": "mahisagar-virpur-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Alampura",
+      "gu": "આલમપુરા",
+      "key": "mahisagar-virpur-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Umariya",
+      "gu": "ઉમરીયા",
+      "key": "mahisagar-virpur-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Kothdam",
+      "gu": "કોથડમ",
+      "key": "mahisagar-virpur-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Bhatpur",
+      "gu": "ભાટપુર",
+      "key": "mahisagar-virpur-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Raliyatha (Virpur)",
+      "gu": "રળીયાતા(વિરપુર)",
+      "key": "mahisagar-virpur-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Bharodi",
+      "gu": "ભરોડી",
+      "key": "mahisagar-virpur-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Baroda",
+      "gu": "બારોડા",
+      "key": "mahisagar-virpur-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Kumbharwadi",
+      "gu": "કુંભરવાડી",
+      "key": "mahisagar-virpur-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Kasodi",
+      "gu": "કાસોડી",
+      "key": "mahisagar-virpur-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Rajpur (Virpur)",
+      "gu": "રાજપુર(વિરપુર)",
+      "key": "mahisagar-virpur-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Salaiya",
+      "gu": "સાલૈયા",
+      "key": "mahisagar-virpur-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Wadhas",
+      "gu": "વધાસ",
+      "key": "mahisagar-virpur-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Chorsa",
+      "gu": "ચોરસા",
+      "key": "mahisagar-virpur-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Rozaw",
+      "gu": "રોઝાવ",
+      "key": "mahisagar-virpur-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Gomwadi",
+      "gu": "ગોમવાડી",
+      "key": "mahisagar-virpur-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Rajena",
+      "gu": "રાજેણા",
+      "key": "mahisagar-virpur-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Dhorawada",
+      "gu": "ધોરાવાડા",
+      "key": "mahisagar-virpur-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Jamalpur",
+      "gu": "જમાલપુર",
+      "key": "mahisagar-virpur-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Rasulpur",
+      "gu": "રસુલપુર",
+      "key": "mahisagar-virpur-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Gopalpura",
+      "gu": "ગોપાલપુરા",
+      "key": "mahisagar-virpur-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Kaslawati",
+      "gu": "કસલાવટી",
+      "key": "mahisagar-virpur-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Nasroli",
+      "gu": "નાસરોલી",
+      "key": "mahisagar-virpur-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Kheroli",
+      "gu": "ખેરોલી",
+      "key": "mahisagar-virpur-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Limbarwada",
+      "gu": "લીંબરવાડા",
+      "key": "mahisagar-virpur-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Handiya (Virpur)",
+      "gu": "હાંડીયા(વિરપુર)",
+      "key": "mahisagar-virpur-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Sariya",
+      "gu": "સારીયા",
+      "key": "mahisagar-virpur-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Balwa Khantna Muwada",
+      "gu": "બલવાખાંટના મુવાડા",
+      "key": "mahisagar-virpur-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Kharod",
+      "gu": "ખરોડ",
+      "key": "mahisagar-virpur-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Jambudi",
+      "gu": "જાંબુડી",
+      "key": "mahisagar-virpur-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Pansroda",
+      "gu": "પાંસરોડા",
+      "key": "mahisagar-virpur-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Zawar Khantna Muwada",
+      "gu": "ઝવરખાંટના મુવાડા",
+      "key": "mahisagar-virpur-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Wardhara",
+      "gu": "વરધરા",
+      "key": "mahisagar-virpur-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Bhanji Ni Vav",
+      "gu": "ભાણજી ની વાવ",
+      "key": "mahisagar-virpur-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Panta",
+      "gu": "પાંટા",
+      "key": "mahisagar-virpur-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Gandheli",
+      "gu": "ગાંધેલી",
+      "key": "mahisagar-virpur-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Saradiya",
+      "gu": "સરાડીયા",
+      "key": "mahisagar-virpur-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Ratankuwa",
+      "gu": "રતનકુવા",
+      "key": "mahisagar-virpur-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Asundariya",
+      "gu": "આસુંદરીયા",
+      "key": "mahisagar-virpur-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Bar",
+      "gu": "બાર",
+      "key": "mahisagar-virpur-049"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Jodhpur",
+      "gu": "જોધપુર",
+      "key": "mahisagar-virpur-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Aspur",
+      "gu": "આસપુર",
+      "key": "mahisagar-virpur-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Tajpur",
+      "gu": "તાજપુર",
+      "key": "mahisagar-virpur-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Virpur",
+      "gu": "વિરપુર",
+      "key": "mahisagar-virpur-054"
+    }
+  ]
+}

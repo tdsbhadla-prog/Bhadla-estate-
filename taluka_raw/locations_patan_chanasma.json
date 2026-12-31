@@ -1,0 +1,442 @@
+{
+  "id": "chanasma",
+  "district": {
+    "en": "Patan",
+    "gu": "પાટણ"
+  },
+  "taluka": {
+    "id": "chanasma",
+    "en": "Chanasma",
+    "gu": "ચાણસ્મા"
+  },
+  "count": 61,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Sewala",
+      "gu": "સેવાળા",
+      "key": "patan-chanasma-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Galoliwasana",
+      "gu": "ગલોલીવાસણા",
+      "key": "patan-chanasma-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Sendha",
+      "gu": "સેંધા",
+      "key": "patan-chanasma-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Ruppur",
+      "gu": "રૂપપુર",
+      "key": "patan-chanasma-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Sardarpura",
+      "gu": "સરદારપુરા",
+      "key": "patan-chanasma-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Jakhana",
+      "gu": "જાખાના",
+      "key": "patan-chanasma-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Sojitra",
+      "gu": "સોજીત્રા",
+      "key": "patan-chanasma-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Islampura",
+      "gu": "ઈસ્લામપુરા",
+      "key": "patan-chanasma-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Finchal",
+      "gu": "ફીંચાલ",
+      "key": "patan-chanasma-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Vasai",
+      "gu": "વસાઈ",
+      "key": "patan-chanasma-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Ganget",
+      "gu": "ગંગેટ",
+      "key": "patan-chanasma-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Jutoda",
+      "gu": "જીતોડા",
+      "key": "patan-chanasma-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Khari Ghariyal",
+      "gu": "ખારી ઘારીયાલ",
+      "key": "patan-chanasma-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Sendhal",
+      "gu": "સેંઢાલ",
+      "key": "patan-chanasma-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Jasalpur",
+      "gu": "જસલપુર",
+      "key": "patan-chanasma-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Dhanodharda",
+      "gu": "ધાણોઘરડા",
+      "key": "patan-chanasma-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Kesani",
+      "gu": "કેસણી",
+      "key": "patan-chanasma-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Pipal",
+      "gu": "પીંપળ",
+      "key": "patan-chanasma-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Sarsav",
+      "gu": "સરસાવ",
+      "key": "patan-chanasma-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Dantkarodi",
+      "gu": "દાંતકરોડી",
+      "key": "patan-chanasma-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Pitharpura",
+      "gu": "પીંઠારપુરા",
+      "key": "patan-chanasma-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Selavi",
+      "gu": "સેલાવી",
+      "key": "patan-chanasma-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Chanasma",
+      "gu": "ચાણસ્મા",
+      "key": "patan-chanasma-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Vasai Pura",
+      "gu": "વસઈપુરા",
+      "key": "patan-chanasma-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Plasar",
+      "gu": "પલાસર",
+      "key": "patan-chanasma-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Multhaniyu",
+      "gu": "મુલથાનીયા",
+      "key": "patan-chanasma-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Lanwa",
+      "gu": "લણવા",
+      "key": "patan-chanasma-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Khara Dharva",
+      "gu": "ખારા ઘરવા",
+      "key": "patan-chanasma-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Rampura",
+      "gu": "રામપુરા",
+      "key": "patan-chanasma-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Ziliya",
+      "gu": "ઝીલીયા",
+      "key": "patan-chanasma-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Ziliya Wasana",
+      "gu": "ઝીલીયા વાસણા",
+      "key": "patan-chanasma-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Faroda",
+      "gu": "ફારોડા",
+      "key": "patan-chanasma-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Mandlop",
+      "gu": "મંડલોપ",
+      "key": "patan-chanasma-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Dharmoda",
+      "gu": "ધરમોડા",
+      "key": "patan-chanasma-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Kamboi",
+      "gu": "કંબોઈ",
+      "key": "patan-chanasma-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Naranpura",
+      "gu": "નારણપુરા",
+      "key": "patan-chanasma-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Gokharwa",
+      "gu": "ગોખરવા",
+      "key": "patan-chanasma-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Khorsam",
+      "gu": "ખોરસમ",
+      "key": "patan-chanasma-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Brahmanwada",
+      "gu": "બ્રાહ્મણવાડા",
+      "key": "patan-chanasma-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Wadavli",
+      "gu": "વડાવલી",
+      "key": "patan-chanasma-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Ranasana",
+      "gu": "રણાસણ",
+      "key": "patan-chanasma-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Dharpuri",
+      "gu": "ધારપુરી",
+      "key": "patan-chanasma-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Chaveli",
+      "gu": "ચવેલી",
+      "key": "patan-chanasma-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Merwada",
+      "gu": "મેરવાડા",
+      "key": "patan-chanasma-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Sunsar",
+      "gu": "સુણસર",
+      "key": "patan-chanasma-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Mithadharva",
+      "gu": "મીઠાઘરવા",
+      "key": "patan-chanasma-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Danodarda",
+      "gu": "દાણોદરડા",
+      "key": "patan-chanasma-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Dhinoj",
+      "gu": "ધીણોજ",
+      "key": "patan-chanasma-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Kamalpur",
+      "gu": "કમાલપુર",
+      "key": "patan-chanasma-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Takodi",
+      "gu": "ટાકોદી",
+      "key": "patan-chanasma-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Mesra",
+      "gu": "મેસરા",
+      "key": "patan-chanasma-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Chhamichha",
+      "gu": "છમીછા",
+      "key": "patan-chanasma-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Bhatwasana",
+      "gu": "ભાટવાસણા",
+      "key": "patan-chanasma-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Bhatsar",
+      "gu": "ભાટસર",
+      "key": "patan-chanasma-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Itoda",
+      "gu": "ઈટોદા",
+      "key": "patan-chanasma-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Delmal",
+      "gu": "દેલમાલ",
+      "key": "patan-chanasma-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Maniyari",
+      "gu": "મણીયારી",
+      "key": "patan-chanasma-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Khokhla",
+      "gu": "ખોખલા",
+      "key": "patan-chanasma-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Panchasar",
+      "gu": "પંચાસર",
+      "key": "patan-chanasma-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Mithi Ghariyal",
+      "gu": "મીઠી ઘારીયાલ",
+      "key": "patan-chanasma-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Railwaypura",
+      "gu": "રેલવેપુરા",
+      "key": "patan-chanasma-061"
+    }
+  ]
+}

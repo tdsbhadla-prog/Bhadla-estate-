@@ -1,0 +1,631 @@
+{
+  "id": "garudeshwar",
+  "district": {
+    "en": "Narmada",
+    "gu": "નર્મદા"
+  },
+  "taluka": {
+    "id": "garudeshwar",
+    "en": "Garudeshwar",
+    "gu": "ગરૂડેશ્વર"
+  },
+  "count": 88,
+  "villages": [
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Thawdiya",
+      "gu": "થવડીયા",
+      "key": "narmada-garudeshwar-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Dhirkhadi",
+      "gu": "ધીરખાડી",
+      "key": "narmada-garudeshwar-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Nana Jhunda",
+      "gu": "નાના ઝુંડા",
+      "key": "narmada-garudeshwar-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Galupura",
+      "gu": "ગલુપુરા",
+      "key": "narmada-garudeshwar-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Nani Rawal Gam",
+      "gu": "નાની રાવલ ગામ",
+      "key": "narmada-garudeshwar-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Dhobisal",
+      "gu": "ધોબીસલ",
+      "key": "narmada-garudeshwar-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Welchhandi",
+      "gu": "વેલછંડી",
+      "key": "narmada-garudeshwar-014"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Kumbhiya",
+      "gu": "કુભીંયા",
+      "key": "narmada-garudeshwar-019"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Navapura Garudeshwar",
+      "gu": "નવાપુરા ગરૂડેશ્વર",
+      "key": "narmada-garudeshwar-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Walpara",
+      "gu": "વાલપરા",
+      "key": "narmada-garudeshwar-027"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Surajwad",
+      "gu": "સુરજવડ",
+      "key": "narmada-garudeshwar-035"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Kothi",
+      "gu": "કોઠી",
+      "key": "narmada-garudeshwar-037"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Orpa",
+      "gu": "ઓરપા",
+      "key": "narmada-garudeshwar-042"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Bhenkdiya",
+      "gu": "ભેંખડીયા",
+      "key": "narmada-garudeshwar-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Gambhirpura",
+      "gu": "ગંભીરપુરા",
+      "key": "narmada-garudeshwar-046"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Bhilthana",
+      "gu": "બીલથાણાં",
+      "key": "narmada-garudeshwar-048"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Gadkoi",
+      "gu": "ગાડકોઈ",
+      "key": "narmada-garudeshwar-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Junvad",
+      "gu": "જુનવદ",
+      "key": "narmada-garudeshwar-051"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Dhaniyara",
+      "gu": "ધનીયારા",
+      "key": "narmada-garudeshwar-053"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Amdala",
+      "gu": "આમદલા",
+      "key": "narmada-garudeshwar-055"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Boriya",
+      "gu": "બોરીયા",
+      "key": "narmada-garudeshwar-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Sajanpura",
+      "gu": "સજાણપુરા",
+      "key": "narmada-garudeshwar-060"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Mankuwa",
+      "gu": "માણકુવા",
+      "key": "narmada-garudeshwar-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Wansla (Gam)",
+      "gu": "વાંસલા(ગામ)",
+      "key": "narmada-garudeshwar-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Pani Sadadiya",
+      "gu": "પાણી સાદડીઆ",
+      "key": "narmada-garudeshwar-065"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Jharwani",
+      "gu": "ઝરવાણી",
+      "key": "narmada-garudeshwar-069"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Songam",
+      "gu": "સોનગામ",
+      "key": "narmada-garudeshwar-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Galhana",
+      "gu": "ગભાણા",
+      "key": "narmada-garudeshwar-072"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Bhumliya",
+      "gu": "ભુમલીયા",
+      "key": "narmada-garudeshwar-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Sultanpura",
+      "gu": "સુલતાનપુરા",
+      "key": "narmada-garudeshwar-081"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Nasri",
+      "gu": "નાસરી",
+      "key": "narmada-garudeshwar-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Vasantpura",
+      "gu": "વસંતપુરા",
+      "key": "narmada-garudeshwar-084"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Kareli",
+      "gu": "કારેલી",
+      "key": "narmada-garudeshwar-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Timarwa",
+      "gu": "ટીમરવા",
+      "key": "narmada-garudeshwar-090"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Kevdiya",
+      "gu": "કેવડીયા",
+      "key": "narmada-garudeshwar-092"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Garudeshwar",
+      "gu": "ગરૂડેશ્વર",
+      "key": "narmada-garudeshwar-096"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Gora",
+      "gu": "ગોરા",
+      "key": "narmada-garudeshwar-097"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Mota Amba",
+      "gu": "મોટાઆંબા",
+      "key": "narmada-garudeshwar-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Mandan",
+      "gu": "માંડણ",
+      "key": "narmada-garudeshwar-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Waviwala",
+      "gu": "વવીઆલા",
+      "key": "narmada-garudeshwar-101"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Wanjnitad",
+      "gu": "વાંઝણીતાડ",
+      "key": "narmada-garudeshwar-104"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Fulwadi",
+      "gu": "ફુલવાડી",
+      "key": "narmada-garudeshwar-107"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Waghrali",
+      "gu": "વઘરાલી",
+      "key": "narmada-garudeshwar-108"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Mithiwav",
+      "gu": "મીઠીવાવ",
+      "key": "narmada-garudeshwar-112"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Wanji",
+      "gu": "વણજી",
+      "key": "narmada-garudeshwar-113"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Haripura",
+      "gu": "હરીપુરા",
+      "key": "narmada-garudeshwar-114"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Panchla",
+      "gu": "પંચલા",
+      "key": "narmada-garudeshwar-115"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Mota Pipariya",
+      "gu": "મોટા પીપરીયા",
+      "key": "narmada-garudeshwar-116"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Khadgada",
+      "gu": "ખડગદા",
+      "key": "narmada-garudeshwar-120"
+    },
+    {
+      "sr": "125",
+      "code": "125",
+      "en": "Nava Waghpur",
+      "gu": "નવા વાઘપુરા",
+      "key": "narmada-garudeshwar-125"
+    },
+    {
+      "sr": "126",
+      "code": "126",
+      "en": "Dhamdra",
+      "gu": "ધામદરા",
+      "key": "narmada-garudeshwar-126"
+    },
+    {
+      "sr": "127",
+      "code": "127",
+      "en": "Surwani",
+      "gu": "સુરવાણી",
+      "key": "narmada-garudeshwar-127"
+    },
+    {
+      "sr": "128",
+      "code": "128",
+      "en": "Jetpor",
+      "gu": "જેતપોર",
+      "key": "narmada-garudeshwar-128"
+    },
+    {
+      "sr": "129",
+      "code": "129",
+      "en": "Chhindiyapara",
+      "gu": "છીંડીયાપરા",
+      "key": "narmada-garudeshwar-129"
+    },
+    {
+      "sr": "130",
+      "code": "130",
+      "en": "Gulwani",
+      "gu": "ગુલવાણી",
+      "key": "narmada-garudeshwar-130"
+    },
+    {
+      "sr": "132",
+      "code": "132",
+      "en": "Wadi",
+      "gu": "વાડી",
+      "key": "narmada-garudeshwar-132"
+    },
+    {
+      "sr": "134",
+      "code": "134",
+      "en": "Bakhar",
+      "gu": "બખર",
+      "key": "narmada-garudeshwar-134"
+    },
+    {
+      "sr": "135",
+      "code": "135",
+      "en": "Akteshwar",
+      "gu": "અકતેશ્વર",
+      "key": "narmada-garudeshwar-135"
+    },
+    {
+      "sr": "136",
+      "code": "136",
+      "en": "Sanjroli",
+      "gu": "સાંજરોલી",
+      "key": "narmada-garudeshwar-136"
+    },
+    {
+      "sr": "141",
+      "code": "141",
+      "en": "Sakwa",
+      "gu": "સાકવા",
+      "key": "narmada-garudeshwar-141"
+    },
+    {
+      "sr": "142",
+      "code": "142",
+      "en": "Gunetha",
+      "gu": "ગુણેથા",
+      "key": "narmada-garudeshwar-142"
+    },
+    {
+      "sr": "143",
+      "code": "143",
+      "en": "Bhilwasi",
+      "gu": "ભીલવસી",
+      "key": "narmada-garudeshwar-143"
+    },
+    {
+      "sr": "144",
+      "code": "144",
+      "en": "Mankadamba",
+      "gu": "માંકડઆબા",
+      "key": "narmada-garudeshwar-144"
+    },
+    {
+      "sr": "145",
+      "code": "145",
+      "en": "Umarwa (Joshi)",
+      "gu": "ઉમરવા (જોષી)",
+      "key": "narmada-garudeshwar-145"
+    },
+    {
+      "sr": "151",
+      "code": "151",
+      "en": "Bhandra",
+      "gu": "ભાણદ્રા",
+      "key": "narmada-garudeshwar-151"
+    },
+    {
+      "sr": "152",
+      "code": "152",
+      "en": "Limkhetar",
+      "gu": "લીમખેતર",
+      "key": "narmada-garudeshwar-152"
+    },
+    {
+      "sr": "154",
+      "code": "154",
+      "en": "Sengpara",
+      "gu": "સેંગપરા",
+      "key": "narmada-garudeshwar-154"
+    },
+    {
+      "sr": "156",
+      "code": "156",
+      "en": "Samsherpura",
+      "gu": "સમસેરપુરા",
+      "key": "narmada-garudeshwar-156"
+    },
+    {
+      "sr": "158",
+      "code": "158",
+      "en": "Pinchhipura",
+      "gu": "પીંછીપુરા",
+      "key": "narmada-garudeshwar-158"
+    },
+    {
+      "sr": "159",
+      "code": "159",
+      "en": "Pan Talavdi",
+      "gu": "પાન તલાવડી",
+      "key": "narmada-garudeshwar-159"
+    },
+    {
+      "sr": "160",
+      "code": "160",
+      "en": "Kali Makwana",
+      "gu": "કલી મકવાણા",
+      "key": "narmada-garudeshwar-160"
+    },
+    {
+      "sr": "165",
+      "code": "165",
+      "en": "Bor Utar",
+      "gu": "બોર ઉતાર",
+      "key": "narmada-garudeshwar-165"
+    },
+    {
+      "sr": "166",
+      "code": "166",
+      "en": "Sandhiya",
+      "gu": "સાંઢીયા",
+      "key": "narmada-garudeshwar-166"
+    },
+    {
+      "sr": "168",
+      "code": "168",
+      "en": "Suka",
+      "gu": "સુકા",
+      "key": "narmada-garudeshwar-168"
+    },
+    {
+      "sr": "169",
+      "code": "169",
+      "en": "Nana Pipariya",
+      "gu": "નાના પીપરીયા",
+      "key": "narmada-garudeshwar-169"
+    },
+    {
+      "sr": "171",
+      "code": "171",
+      "en": "Jher",
+      "gu": "ઝેર",
+      "key": "narmada-garudeshwar-171"
+    },
+    {
+      "sr": "172",
+      "code": "172",
+      "en": "Jhariya",
+      "gu": "ઝરીયા",
+      "key": "narmada-garudeshwar-172"
+    },
+    {
+      "sr": "173",
+      "code": "173",
+      "en": "Dhekda",
+      "gu": "ઢેફા",
+      "key": "narmada-garudeshwar-173"
+    },
+    {
+      "sr": "176",
+      "code": "176",
+      "en": "Chichdiya",
+      "gu": "ચીચડીયા",
+      "key": "narmada-garudeshwar-176"
+    },
+    {
+      "sr": "178",
+      "code": "178",
+      "en": "Samariya",
+      "gu": "સમારીયા",
+      "key": "narmada-garudeshwar-178"
+    },
+    {
+      "sr": "179",
+      "code": "179",
+      "en": "Moti Rawal",
+      "gu": "મોટીરાવલ",
+      "key": "narmada-garudeshwar-179"
+    },
+    {
+      "sr": "180",
+      "code": "180",
+      "en": "Gadod",
+      "gu": "ગડોદ",
+      "key": "narmada-garudeshwar-180"
+    },
+    {
+      "sr": "181",
+      "code": "181",
+      "en": "Naghatpor",
+      "gu": "નઘાતપોર",
+      "key": "narmada-garudeshwar-181"
+    },
+    {
+      "sr": "182",
+      "code": "182",
+      "en": "Indravarna",
+      "gu": "ઈન્દ્રવર્ણા",
+      "key": "narmada-garudeshwar-182"
+    },
+    {
+      "sr": "184",
+      "code": "184",
+      "en": "Navagam",
+      "gu": "નવાગામ",
+      "key": "narmada-garudeshwar-184"
+    },
+    {
+      "sr": "186",
+      "code": "186",
+      "en": "Undwa",
+      "gu": "ઉંડવા",
+      "key": "narmada-garudeshwar-186"
+    },
+    {
+      "sr": "188",
+      "code": "188",
+      "en": "Limdi",
+      "gu": "લીમડી",
+      "key": "narmada-garudeshwar-188"
+    },
+    {
+      "sr": "189",
+      "code": "189",
+      "en": "Surpan",
+      "gu": "સુરપાણ",
+      "key": "narmada-garudeshwar-189"
+    }
+  ]
+}

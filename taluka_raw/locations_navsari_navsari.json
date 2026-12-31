@@ -1,0 +1,449 @@
+{
+  "id": "navsari",
+  "district": {
+    "en": "Navsari",
+    "gu": "નવસારી"
+  },
+  "taluka": {
+    "id": "navsari",
+    "en": "Navsari",
+    "gu": "નવસારી"
+  },
+  "count": 62,
+  "villages": [
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Arsan",
+      "gu": "અરસાણ",
+      "key": "navsari-navsari-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Asundar",
+      "gu": "આસુંદર",
+      "key": "navsari-navsari-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Sarai",
+      "gu": "સરઈ",
+      "key": "navsari-navsari-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Parthan",
+      "gu": "પરથાણ",
+      "key": "navsari-navsari-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Sarona",
+      "gu": "સરોણા",
+      "key": "navsari-navsari-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Pera",
+      "gu": "પેરા",
+      "key": "navsari-navsari-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Supa",
+      "gu": "સુપા",
+      "key": "navsari-navsari-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Pinsad",
+      "gu": "પીનસાડ",
+      "key": "navsari-navsari-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Telada",
+      "gu": "તેલાડા",
+      "key": "navsari-navsari-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Amadpor",
+      "gu": "આમડપોર",
+      "key": "navsari-navsari-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Padgha",
+      "gu": "પડઘા",
+      "key": "navsari-navsari-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Amri",
+      "gu": "આમરી",
+      "key": "navsari-navsari-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Kadipor",
+      "gu": "કાદીપોર",
+      "key": "navsari-navsari-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Kasbapar",
+      "gu": "કસ્બાપાર",
+      "key": "navsari-navsari-015"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Dharagiri",
+      "gu": "ધારાગીરી",
+      "key": "navsari-navsari-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Virwadi",
+      "gu": "વીરવાડી",
+      "key": "navsari-navsari-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Moldhara",
+      "gu": "મોલધરા",
+      "key": "navsari-navsari-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Dandeshwar",
+      "gu": "દંડેશ્વર",
+      "key": "navsari-navsari-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Onchi",
+      "gu": "ઓણથી",
+      "key": "navsari-navsari-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Tarsadi",
+      "gu": "તરસાડી",
+      "key": "navsari-navsari-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Khergam",
+      "gu": "ખેરગામ",
+      "key": "navsari-navsari-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Kurel",
+      "gu": "કુરેલ",
+      "key": "navsari-navsari-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Vachharwad",
+      "gu": "વચ્છરવાડ",
+      "key": "navsari-navsari-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Shahu",
+      "gu": "શાહુ",
+      "key": "navsari-navsari-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Ambada",
+      "gu": "અંબાડા",
+      "key": "navsari-navsari-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Singod",
+      "gu": "સીંગોદ",
+      "key": "navsari-navsari-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Vasar",
+      "gu": "વસર",
+      "key": "navsari-navsari-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Bhatai",
+      "gu": "ભટાઈ",
+      "key": "navsari-navsari-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Nashilpor",
+      "gu": "નશીલપોર",
+      "key": "navsari-navsari-032"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Dantej",
+      "gu": "દાંતેજ",
+      "key": "navsari-navsari-036"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Wada (Adada)",
+      "gu": "વાડા(અડદા)",
+      "key": "navsari-navsari-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Sisodra (Ganesh)",
+      "gu": "સીસોદ્રા(ગણેશ)",
+      "key": "navsari-navsari-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Un",
+      "gu": "ઉન",
+      "key": "navsari-navsari-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Munsad",
+      "gu": "મુનસાડ",
+      "key": "navsari-navsari-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Sadlav",
+      "gu": "સદલાવ",
+      "key": "navsari-navsari-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Toli",
+      "gu": "ટોળી",
+      "key": "navsari-navsari-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Ugat",
+      "gu": "ઉગત",
+      "key": "navsari-navsari-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Nawapara",
+      "gu": "નવાપરા",
+      "key": "navsari-navsari-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Satem",
+      "gu": "સાતેમ",
+      "key": "navsari-navsari-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Pardi",
+      "gu": "પારડી",
+      "key": "navsari-navsari-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Sarpor",
+      "gu": "સરપોર",
+      "key": "navsari-navsari-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Khadsupa",
+      "gu": "ખડસુપા",
+      "key": "navsari-navsari-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Kachhol",
+      "gu": "કછોલ",
+      "key": "navsari-navsari-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Adada",
+      "gu": "અડદા",
+      "key": "navsari-navsari-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Partapor",
+      "gu": "પરતાપોર",
+      "key": "navsari-navsari-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Mogar",
+      "gu": "મોગાર",
+      "key": "navsari-navsari-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Chandwasan Supa",
+      "gu": "ચંદ્રવાસણસુપા",
+      "key": "navsari-navsari-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Ashtgam",
+      "gu": "અષ્ટગામ",
+      "key": "navsari-navsari-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Bhulafaliya",
+      "gu": "ભુલાફળિયા",
+      "key": "navsari-navsari-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Kanbad",
+      "gu": "કણબાડ",
+      "key": "navsari-navsari-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Butlav",
+      "gu": "બુટલાવ",
+      "key": "navsari-navsari-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Dabhlai",
+      "gu": "ડભલાઈ",
+      "key": "navsari-navsari-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Nagdhara",
+      "gu": "નાગધરા",
+      "key": "navsari-navsari-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Kumbharfaliya",
+      "gu": "કુંભારફળીયા",
+      "key": "navsari-navsari-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Bhunwadi",
+      "gu": "ભુનવાડી",
+      "key": "navsari-navsari-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Puni",
+      "gu": "પુણી",
+      "key": "navsari-navsari-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Mahudi",
+      "gu": "મહુડી",
+      "key": "navsari-navsari-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Kambada",
+      "gu": "કંબાડા",
+      "key": "navsari-navsari-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Rajwada",
+      "gu": "રજવાડા",
+      "key": "navsari-navsari-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Boriachh",
+      "gu": "બોરીયાચ",
+      "key": "navsari-navsari-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Dhaman",
+      "gu": "ધામણ",
+      "key": "navsari-navsari-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Vejalpor",
+      "gu": "વેજલપોર",
+      "key": "navsari-navsari-069"
+    }
+  ]
+}

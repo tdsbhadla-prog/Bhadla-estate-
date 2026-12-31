@@ -1,0 +1,680 @@
+{
+  "id": "ghoghamba",
+  "district": {
+    "en": "Panchmahal",
+    "gu": "પંચમહાલ"
+  },
+  "taluka": {
+    "id": "ghoghamba",
+    "en": "Ghoghamba",
+    "gu": "ઘોઘંબા"
+  },
+  "count": 95,
+  "villages": [
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Jorapura (Vangarwa)",
+      "gu": "જોરાપૂરા(વાંગરવા)",
+      "key": "panchmahal-ghoghamba-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Vangarwa",
+      "gu": "વાંગરવા",
+      "key": "panchmahal-ghoghamba-015"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Shaniyada",
+      "gu": "શનિયાડા",
+      "key": "panchmahal-ghoghamba-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Khilodi",
+      "gu": "ખિલોડી",
+      "key": "panchmahal-ghoghamba-032"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Damawav",
+      "gu": "દામાવાવ",
+      "key": "panchmahal-ghoghamba-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Albeta",
+      "gu": "આલબેટા",
+      "key": "panchmahal-ghoghamba-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Richhwani",
+      "gu": "રીછવાણી",
+      "key": "panchmahal-ghoghamba-036"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Khanpatla",
+      "gu": "ખાનપાટલા",
+      "key": "panchmahal-ghoghamba-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Sajora",
+      "gu": "સાજોરા",
+      "key": "panchmahal-ghoghamba-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Padrdi",
+      "gu": "પાદરડી",
+      "key": "panchmahal-ghoghamba-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Simliya",
+      "gu": "સીમલીઆ",
+      "key": "panchmahal-ghoghamba-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Sherpura",
+      "gu": "શેરપુરા",
+      "key": "panchmahal-ghoghamba-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Kothaydi",
+      "gu": "કોઠાયડી",
+      "key": "panchmahal-ghoghamba-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Zabwaniya",
+      "gu": "ઝાબવણીયા",
+      "key": "panchmahal-ghoghamba-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Bhojapura",
+      "gu": "ભોજાપુરા",
+      "key": "panchmahal-ghoghamba-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Gothasundal",
+      "gu": "ગોથાસુંડલ",
+      "key": "panchmahal-ghoghamba-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Vavkulli",
+      "gu": "વાવકુલ્લી",
+      "key": "panchmahal-ghoghamba-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Vav",
+      "gu": "વાવ",
+      "key": "panchmahal-ghoghamba-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Chathi",
+      "gu": "ચાઠી",
+      "key": "panchmahal-ghoghamba-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Bor",
+      "gu": "બોર",
+      "key": "panchmahal-ghoghamba-063"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Chatha",
+      "gu": "ચાઠા",
+      "key": "panchmahal-ghoghamba-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Kantaweda",
+      "gu": "કાંટાવેડા",
+      "key": "panchmahal-ghoghamba-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Kothara",
+      "gu": "કોઠારા",
+      "key": "panchmahal-ghoghamba-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Damanpura",
+      "gu": "દામણપુરા",
+      "key": "panchmahal-ghoghamba-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Dantol",
+      "gu": "દાંતોલ",
+      "key": "panchmahal-ghoghamba-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Bhilod",
+      "gu": "ભિલોડ",
+      "key": "panchmahal-ghoghamba-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Gajapura (Kanpur)",
+      "gu": "ગજાપુરા (કાનપુર)",
+      "key": "panchmahal-ghoghamba-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Malu",
+      "gu": "માલુ",
+      "key": "panchmahal-ghoghamba-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Kantu",
+      "gu": "કાંટુ",
+      "key": "panchmahal-ghoghamba-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Gajapura (Kantu)",
+      "gu": "ગજાપુરા(કાંટુ)",
+      "key": "panchmahal-ghoghamba-091"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Gundi",
+      "gu": "ગુંદી",
+      "key": "panchmahal-ghoghamba-106"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Mulani Kapdi",
+      "gu": "મૂળાની કાપડી",
+      "key": "panchmahal-ghoghamba-107"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Daudra",
+      "gu": "દાઉદ્રા",
+      "key": "panchmahal-ghoghamba-108"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Kanpur",
+      "gu": "કાનપુર",
+      "key": "panchmahal-ghoghamba-109"
+    },
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Paroli",
+      "gu": "પરોલી",
+      "key": "panchmahal-ghoghamba-110"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Nawagam",
+      "gu": "નવાગામ",
+      "key": "panchmahal-ghoghamba-111"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Kumbharpalli",
+      "gu": "કુંભારપાલ્લી",
+      "key": "panchmahal-ghoghamba-112"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Jorapura (Daudra)",
+      "gu": "જોરાપુરા(દાઉદ્રા)",
+      "key": "panchmahal-ghoghamba-113"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Kanbipalli",
+      "gu": "કણબીપાલ્લી",
+      "key": "panchmahal-ghoghamba-114"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Math",
+      "gu": "મઠ",
+      "key": "panchmahal-ghoghamba-115"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Gambhirpura",
+      "gu": "ગમીરપુરા",
+      "key": "panchmahal-ghoghamba-116"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Unchabeda",
+      "gu": "ઉંચાબેડા",
+      "key": "panchmahal-ghoghamba-117"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Ambakhunt",
+      "gu": "આંબાખુંટ",
+      "key": "panchmahal-ghoghamba-118"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Khadpa",
+      "gu": "ખડપા",
+      "key": "panchmahal-ghoghamba-119"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Gorada",
+      "gu": "ગોરાડા",
+      "key": "panchmahal-ghoghamba-120"
+    },
+    {
+      "sr": "121",
+      "code": "121",
+      "en": "Wanskot",
+      "gu": "વાંસકોટ",
+      "key": "panchmahal-ghoghamba-121"
+    },
+    {
+      "sr": "122",
+      "code": "122",
+      "en": "Ghogha",
+      "gu": "ઘોઘા",
+      "key": "panchmahal-ghoghamba-122"
+    },
+    {
+      "sr": "123",
+      "code": "123",
+      "en": "Nurapura",
+      "gu": "નુરાપૂરા",
+      "key": "panchmahal-ghoghamba-123"
+    },
+    {
+      "sr": "141",
+      "code": "141",
+      "en": "Godli",
+      "gu": "ગોદલી",
+      "key": "panchmahal-ghoghamba-141"
+    },
+    {
+      "sr": "142",
+      "code": "142",
+      "en": "Galibili",
+      "gu": "ગલીબીલી",
+      "key": "panchmahal-ghoghamba-142"
+    },
+    {
+      "sr": "143",
+      "code": "143",
+      "en": "Gamani",
+      "gu": "ગમાણી",
+      "key": "panchmahal-ghoghamba-143"
+    },
+    {
+      "sr": "144",
+      "code": "144",
+      "en": "Zoz",
+      "gu": "ઝોઝ",
+      "key": "panchmahal-ghoghamba-144"
+    },
+    {
+      "sr": "145",
+      "code": "145",
+      "en": "Kharod",
+      "gu": "ખરોડ",
+      "key": "panchmahal-ghoghamba-145"
+    },
+    {
+      "sr": "146",
+      "code": "146",
+      "en": "Adhepur",
+      "gu": "અધેપુર",
+      "key": "panchmahal-ghoghamba-146"
+    },
+    {
+      "sr": "147",
+      "code": "147",
+      "en": "Boriya",
+      "gu": "બોરીયા",
+      "key": "panchmahal-ghoghamba-147"
+    },
+    {
+      "sr": "148",
+      "code": "148",
+      "en": "Palla",
+      "gu": "પાલ્લા",
+      "key": "panchmahal-ghoghamba-148"
+    },
+    {
+      "sr": "149",
+      "code": "149",
+      "en": "Rajgadh",
+      "gu": "રાજગઢ",
+      "key": "panchmahal-ghoghamba-149"
+    },
+    {
+      "sr": "150",
+      "code": "150",
+      "en": "Goth",
+      "gu": "ગોઠ",
+      "key": "panchmahal-ghoghamba-150"
+    },
+    {
+      "sr": "151",
+      "code": "151",
+      "en": "Ghoghamba",
+      "gu": "ઘોઘંબા",
+      "key": "panchmahal-ghoghamba-151"
+    },
+    {
+      "sr": "152",
+      "code": "152",
+      "en": "Farod",
+      "gu": "ફરોડ",
+      "key": "panchmahal-ghoghamba-152"
+    },
+    {
+      "sr": "153",
+      "code": "153",
+      "en": "Welkotar",
+      "gu": "વેલકોતર",
+      "key": "panchmahal-ghoghamba-153"
+    },
+    {
+      "sr": "154",
+      "code": "154",
+      "en": "Lalpari",
+      "gu": "લાલપરી",
+      "key": "panchmahal-ghoghamba-154"
+    },
+    {
+      "sr": "155",
+      "code": "155",
+      "en": "Jagana Muvada",
+      "gu": "જાગાના મુવાડા",
+      "key": "panchmahal-ghoghamba-155"
+    },
+    {
+      "sr": "156",
+      "code": "156",
+      "en": "Wadinath",
+      "gu": "વાડીનાથ",
+      "key": "panchmahal-ghoghamba-156"
+    },
+    {
+      "sr": "157",
+      "code": "157",
+      "en": "Kharkhadi",
+      "gu": "ખરખડી",
+      "key": "panchmahal-ghoghamba-157"
+    },
+    {
+      "sr": "158",
+      "code": "158",
+      "en": "Bhanpura",
+      "gu": "ભાણપુરા",
+      "key": "panchmahal-ghoghamba-158"
+    },
+    {
+      "sr": "159",
+      "code": "159",
+      "en": "Rayannmuvada",
+      "gu": "રાયણમુવાડા",
+      "key": "panchmahal-ghoghamba-159"
+    },
+    {
+      "sr": "160",
+      "code": "160",
+      "en": "Dhaneshwar",
+      "gu": "ધનેશ્વર",
+      "key": "panchmahal-ghoghamba-160"
+    },
+    {
+      "sr": "161",
+      "code": "161",
+      "en": "Sawapura",
+      "gu": "સવાપુરા",
+      "key": "panchmahal-ghoghamba-161"
+    },
+    {
+      "sr": "162",
+      "code": "162",
+      "en": "Paghora",
+      "gu": "પાઘોરા",
+      "key": "panchmahal-ghoghamba-162"
+    },
+    {
+      "sr": "163",
+      "code": "163",
+      "en": "Mol",
+      "gu": "મોલ",
+      "key": "panchmahal-ghoghamba-163"
+    },
+    {
+      "sr": "164",
+      "code": "164",
+      "en": "Garmotiya",
+      "gu": "ગરમોટીયા",
+      "key": "panchmahal-ghoghamba-164"
+    },
+    {
+      "sr": "165",
+      "code": "165",
+      "en": "Udwa",
+      "gu": "ઉડવા",
+      "key": "panchmahal-ghoghamba-165"
+    },
+    {
+      "sr": "166",
+      "code": "166",
+      "en": "Shamalkuva",
+      "gu": "શામળકુવા",
+      "key": "panchmahal-ghoghamba-166"
+    },
+    {
+      "sr": "167",
+      "code": "167",
+      "en": "Kankodakui",
+      "gu": "કંકોડાકુઈ",
+      "key": "panchmahal-ghoghamba-167"
+    },
+    {
+      "sr": "168",
+      "code": "168",
+      "en": "Jitpura",
+      "gu": "જિતપુરા",
+      "key": "panchmahal-ghoghamba-168"
+    },
+    {
+      "sr": "169",
+      "code": "169",
+      "en": "Nathkuva",
+      "gu": "નાથકુવા",
+      "key": "panchmahal-ghoghamba-169"
+    },
+    {
+      "sr": "170",
+      "code": "170",
+      "en": "Chandranagar",
+      "gu": "ચંદ્રનગર",
+      "key": "panchmahal-ghoghamba-170"
+    },
+    {
+      "sr": "171",
+      "code": "171",
+      "en": "Richhiya",
+      "gu": "રીછીયા",
+      "key": "panchmahal-ghoghamba-171"
+    },
+    {
+      "sr": "172",
+      "code": "172",
+      "en": "Tadkundla",
+      "gu": "તાડકુંડલા",
+      "key": "panchmahal-ghoghamba-172"
+    },
+    {
+      "sr": "173",
+      "code": "173",
+      "en": "Kalsar",
+      "gu": "કાલસર",
+      "key": "panchmahal-ghoghamba-173"
+    },
+    {
+      "sr": "174",
+      "code": "174",
+      "en": "Virapura",
+      "gu": "વીરાપુરા",
+      "key": "panchmahal-ghoghamba-174"
+    },
+    {
+      "sr": "175",
+      "code": "175",
+      "en": "Ranjitnagar",
+      "gu": "રણજીતનગર",
+      "key": "panchmahal-ghoghamba-175"
+    },
+    {
+      "sr": "176",
+      "code": "176",
+      "en": "Chelawada",
+      "gu": "ચેલાવાડા",
+      "key": "panchmahal-ghoghamba-176"
+    },
+    {
+      "sr": "177",
+      "code": "177",
+      "en": "Dudhapura",
+      "gu": "દૂધાપુરા",
+      "key": "panchmahal-ghoghamba-177"
+    },
+    {
+      "sr": "178",
+      "code": "178",
+      "en": "Zinzari",
+      "gu": "ઝીંઝરી",
+      "key": "panchmahal-ghoghamba-178"
+    },
+    {
+      "sr": "179",
+      "code": "179",
+      "en": "Labdadra",
+      "gu": "લાબડાધરા",
+      "key": "panchmahal-ghoghamba-179"
+    },
+    {
+      "sr": "180",
+      "code": "180",
+      "en": "Wakod",
+      "gu": "વાકોડ",
+      "key": "panchmahal-ghoghamba-180"
+    },
+    {
+      "sr": "181",
+      "code": "181",
+      "en": "Bakrol",
+      "gu": "બાકરોલ",
+      "key": "panchmahal-ghoghamba-181"
+    },
+    {
+      "sr": "182",
+      "code": "182",
+      "en": "Zab (Vav)",
+      "gu": "ઝાબ(વાવ)",
+      "key": "panchmahal-ghoghamba-182"
+    },
+    {
+      "sr": "183",
+      "code": "183",
+      "en": "Nathpura",
+      "gu": "નાથપુરા",
+      "key": "panchmahal-ghoghamba-183"
+    },
+    {
+      "sr": "184",
+      "code": "184",
+      "en": "Pothli",
+      "gu": "પોયલી",
+      "key": "panchmahal-ghoghamba-184"
+    },
+    {
+      "sr": "185",
+      "code": "185",
+      "en": "Sarswa",
+      "gu": "સરસવા",
+      "key": "panchmahal-ghoghamba-185"
+    },
+    {
+      "sr": "186",
+      "code": "186",
+      "en": "Guneshiya",
+      "gu": "ગુણેશીયા",
+      "key": "panchmahal-ghoghamba-186"
+    },
+    {
+      "sr": "187",
+      "code": "187",
+      "en": "Ranipura",
+      "gu": "રાનીપુરા",
+      "key": "panchmahal-ghoghamba-187"
+    }
+  ]
+}

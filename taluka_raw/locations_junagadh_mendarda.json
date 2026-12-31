@@ -1,0 +1,344 @@
+{
+  "id": "mendarda",
+  "district": {
+    "en": "Junagadh",
+    "gu": "જુનાગઢ"
+  },
+  "taluka": {
+    "id": "mendarda",
+    "en": "Mendarda",
+    "gu": "મેંદરડા"
+  },
+  "count": 47,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Mithapur",
+      "gu": "મીઠાપુર",
+      "key": "junagadh-mendarda-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Khadpipli",
+      "gu": "ખડપીપળી",
+      "key": "junagadh-mendarda-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Khimpader",
+      "gu": "ખીમપાદર",
+      "key": "junagadh-mendarda-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Nagalpur",
+      "gu": "નાગલપુર",
+      "key": "junagadh-mendarda-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Datrana",
+      "gu": "દાત્રાણા",
+      "key": "junagadh-mendarda-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Alidhra",
+      "gu": "આલીધ્રા",
+      "key": "junagadh-mendarda-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Simasi",
+      "gu": "સીમાસી",
+      "key": "junagadh-mendarda-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Arniyala",
+      "gu": "અરણીયાળા",
+      "key": "junagadh-mendarda-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Barwala",
+      "gu": "બરવાળા",
+      "key": "junagadh-mendarda-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Samdhiyala",
+      "gu": "સમઢીયાળા",
+      "key": "junagadh-mendarda-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Najapur",
+      "gu": "નાજાપુર",
+      "key": "junagadh-mendarda-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Chiroda",
+      "gu": "ચીરોડા",
+      "key": "junagadh-mendarda-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Gundala",
+      "gu": "ગુંદાળા",
+      "key": "junagadh-mendarda-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Nani Khodiyar",
+      "gu": "નાનીખોડીયાર",
+      "key": "junagadh-mendarda-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Zinzuda",
+      "gu": "ઝીંઝુડા",
+      "key": "junagadh-mendarda-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Manpur",
+      "gu": "માનપુર",
+      "key": "junagadh-mendarda-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Amargadh",
+      "gu": "અમરગઢ",
+      "key": "junagadh-mendarda-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Devgadh",
+      "gu": "દેવગઢ",
+      "key": "junagadh-mendarda-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Rajesar",
+      "gu": "રાજેસર",
+      "key": "junagadh-mendarda-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Dhandhavada",
+      "gu": "ઢાંઢાવાડા",
+      "key": "junagadh-mendarda-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Ambla",
+      "gu": "આંબલા",
+      "key": "junagadh-mendarda-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Rajavad",
+      "gu": "રાજાવડ",
+      "key": "junagadh-mendarda-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Khijadiya",
+      "gu": "ખીજડીયા",
+      "key": "junagadh-mendarda-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Babar Tirath",
+      "gu": "બાબર તીરથ",
+      "key": "junagadh-mendarda-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Moti Khodiyar",
+      "gu": "મોટીખોડીયાર",
+      "key": "junagadh-mendarda-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Nataliya",
+      "gu": "નતાલીયા",
+      "key": "junagadh-mendarda-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Itali",
+      "gu": "ઈટાળી",
+      "key": "junagadh-mendarda-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Kennedipur",
+      "gu": "કેનેડીપુર",
+      "key": "junagadh-mendarda-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Ambala",
+      "gu": "અંબાળા",
+      "key": "junagadh-mendarda-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Lilva",
+      "gu": "લીલવા",
+      "key": "junagadh-mendarda-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Gadhali",
+      "gu": "ગઢાળી",
+      "key": "junagadh-mendarda-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Patrama",
+      "gu": "પાટરામા",
+      "key": "junagadh-mendarda-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Dedkiyali",
+      "gu": "ડેડકિયાળી",
+      "key": "junagadh-mendarda-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Timbi",
+      "gu": "ટીંબી",
+      "key": "junagadh-mendarda-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Malanka",
+      "gu": "માલણકા",
+      "key": "junagadh-mendarda-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Karshangadh",
+      "gu": "કરશનગઢ",
+      "key": "junagadh-mendarda-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Ranidhar",
+      "gu": "રાણીધાર",
+      "key": "junagadh-mendarda-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Gundiyali",
+      "gu": "ગુંદીયાળી",
+      "key": "junagadh-mendarda-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Chandravadi",
+      "gu": "ચાંદ્રાવાડી",
+      "key": "junagadh-mendarda-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Amrapur",
+      "gu": "અમરાપુર",
+      "key": "junagadh-mendarda-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Gadkiya",
+      "gu": "ગડકિયા",
+      "key": "junagadh-mendarda-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Surajgadh",
+      "gu": "સુરજગઢ",
+      "key": "junagadh-mendarda-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Najapur (Chhatriya)",
+      "gu": "નાજાપુર(છતરીયા)",
+      "key": "junagadh-mendarda-043"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Mendarda",
+      "gu": "મેંદરડા",
+      "key": "junagadh-mendarda-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Bhalchhel",
+      "gu": "ભાલછેલ",
+      "key": "junagadh-mendarda-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Haripur",
+      "gu": "હરીપુર",
+      "key": "junagadh-mendarda-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Sasan",
+      "gu": "સાસણ",
+      "key": "junagadh-mendarda-051"
+    }
+  ]
+}

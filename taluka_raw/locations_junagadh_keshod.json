@@ -1,0 +1,393 @@
+{
+  "id": "keshod",
+  "district": {
+    "en": "Junagadh",
+    "gu": "જુનાગઢ"
+  },
+  "taluka": {
+    "id": "keshod",
+    "en": "Keshod",
+    "gu": "કેશોદ"
+  },
+  "count": 54,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Indrana",
+      "gu": "ઈંદ્રાણા",
+      "key": "junagadh-keshod-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Balagam",
+      "gu": "બાલાગામ",
+      "key": "junagadh-keshod-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Sarod",
+      "gu": "સરોડ",
+      "key": "junagadh-keshod-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Bamnasa",
+      "gu": "બામણાસા",
+      "key": "junagadh-keshod-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Mathda",
+      "gu": "મઢડા",
+      "key": "junagadh-keshod-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Muliyasa",
+      "gu": "મુળીયાસા",
+      "key": "junagadh-keshod-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Jonpur",
+      "gu": "જોનપુર",
+      "key": "junagadh-keshod-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Pasvaliya",
+      "gu": "પસવળીયા",
+      "key": "junagadh-keshod-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Mangalpur",
+      "gu": "મંગલપુર",
+      "key": "junagadh-keshod-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Manekvada",
+      "gu": "માણેકવાડા",
+      "key": "junagadh-keshod-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Derwan",
+      "gu": "ડેરવાણ",
+      "key": "junagadh-keshod-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Madharwada",
+      "gu": "મધરવાડા",
+      "key": "junagadh-keshod-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Agatray",
+      "gu": "અગતરાય",
+      "key": "junagadh-keshod-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Handla",
+      "gu": "હાંડલા",
+      "key": "junagadh-keshod-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Chandigadh",
+      "gu": "ચાંદીગઢ",
+      "key": "junagadh-keshod-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Padodar",
+      "gu": "પાડોદર",
+      "key": "junagadh-keshod-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Akhodad",
+      "gu": "અખોદડ",
+      "key": "junagadh-keshod-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Panchala",
+      "gu": "પંચાળા",
+      "key": "junagadh-keshod-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Sutrej",
+      "gu": "સુત્રેજ",
+      "key": "junagadh-keshod-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Khirsara",
+      "gu": "ખીરસરા",
+      "key": "junagadh-keshod-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Khamidana",
+      "gu": "ખમીદાણા",
+      "key": "junagadh-keshod-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Ishara",
+      "gu": "ઈશરા",
+      "key": "junagadh-keshod-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Pipli",
+      "gu": "પીપળી",
+      "key": "junagadh-keshod-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Movana",
+      "gu": "મોવાણા",
+      "key": "junagadh-keshod-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Bador",
+      "gu": "બડોદર",
+      "key": "junagadh-keshod-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Fagli",
+      "gu": "ફાગળી",
+      "key": "junagadh-keshod-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Chitri",
+      "gu": "ચીત્રી",
+      "key": "junagadh-keshod-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Sangar Sol",
+      "gu": "સાંગરસોલા",
+      "key": "junagadh-keshod-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Nojhanvav",
+      "gu": "નોઝણવાવ",
+      "key": "junagadh-keshod-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Dhrabavad",
+      "gu": "ધ્રાબાવડ",
+      "key": "junagadh-keshod-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Nani Ghansari",
+      "gu": "નાની ઘંસારી",
+      "key": "junagadh-keshod-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Titodi",
+      "gu": "ટીટોડી",
+      "key": "junagadh-keshod-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Nunarda",
+      "gu": "નુનારડા",
+      "key": "junagadh-keshod-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Moti Ghansari",
+      "gu": "મોટી ઘંસારી",
+      "key": "junagadh-keshod-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Raningpara",
+      "gu": "રાનીંગપરા",
+      "key": "junagadh-keshod-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Kaneri",
+      "gu": "કણેરી",
+      "key": "junagadh-keshod-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Pransli",
+      "gu": "પ્રાંસલી",
+      "key": "junagadh-keshod-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Ajab",
+      "gu": "અજાબ",
+      "key": "junagadh-keshod-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Mesvan",
+      "gu": "મેસવાણ",
+      "key": "junagadh-keshod-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Sondarda",
+      "gu": "સૌંદરડા",
+      "key": "junagadh-keshod-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Kevadra",
+      "gu": "કેવદ્રા",
+      "key": "junagadh-keshod-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Char",
+      "gu": "ચર",
+      "key": "junagadh-keshod-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Bava Simroli",
+      "gu": "બાવા સિમરોળી",
+      "key": "junagadh-keshod-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Silodar",
+      "gu": "સીલોદર",
+      "key": "junagadh-keshod-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Bhat Simroli",
+      "gu": "ભાટ સિમરોળી",
+      "key": "junagadh-keshod-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Eklera",
+      "gu": "એકલેરા",
+      "key": "junagadh-keshod-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Pankhan",
+      "gu": "પાણખાણ",
+      "key": "junagadh-keshod-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Gelana",
+      "gu": "ગેલાણા",
+      "key": "junagadh-keshod-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Revadra",
+      "gu": "રેવદ્રા",
+      "key": "junagadh-keshod-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Kalvani",
+      "gu": "કાલવાણી",
+      "key": "junagadh-keshod-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Koylaana Lathi",
+      "gu": "કોયલાણા લાઠીયા",
+      "key": "junagadh-keshod-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Rangpur",
+      "gu": "રંગપુર",
+      "key": "junagadh-keshod-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Shergadh",
+      "gu": "શેરગઢ",
+      "key": "junagadh-keshod-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Keshod",
+      "gu": "કેશોદ",
+      "key": "junagadh-keshod-054"
+    }
+  ]
+}

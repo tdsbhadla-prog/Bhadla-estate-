@@ -1,0 +1,351 @@
+{
+  "id": "balasinor",
+  "district": {
+    "en": "Mahisagar",
+    "gu": "મહિસાગર"
+  },
+  "taluka": {
+    "id": "balasinor",
+    "en": "Balasinor",
+    "gu": "બાલાસિનોર"
+  },
+  "count": 48,
+  "villages": [
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Alela",
+      "gu": "આલેલા",
+      "key": "mahisagar-balasinor-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Gundela",
+      "gu": "ગુંદેલા",
+      "key": "mahisagar-balasinor-055"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Dolat Porda",
+      "gu": "દોલત પોરડા",
+      "key": "mahisagar-balasinor-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Dhanela",
+      "gu": "ધનેલા",
+      "key": "mahisagar-balasinor-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Kambopa",
+      "gu": "કંબોપા",
+      "key": "mahisagar-balasinor-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Wasadra",
+      "gu": "વસાદરા",
+      "key": "mahisagar-balasinor-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Pandwa",
+      "gu": "પાંડવા",
+      "key": "mahisagar-balasinor-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Jetholi",
+      "gu": "જેઠોલી",
+      "key": "mahisagar-balasinor-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Raiyoli",
+      "gu": "રૈયોલી",
+      "key": "mahisagar-balasinor-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Sutariya",
+      "gu": "સુતારીયા",
+      "key": "mahisagar-balasinor-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Dev",
+      "gu": "દેવ",
+      "key": "mahisagar-balasinor-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Ghughliya",
+      "gu": "ઘુંઘલિયા",
+      "key": "mahisagar-balasinor-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Khandiwav",
+      "gu": "ખાંડીવાવ",
+      "key": "mahisagar-balasinor-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Bhanthla",
+      "gu": "ભાંથલા",
+      "key": "mahisagar-balasinor-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Felsani",
+      "gu": "ફેલસાણી",
+      "key": "mahisagar-balasinor-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Guthli",
+      "gu": "ગુંથલી",
+      "key": "mahisagar-balasinor-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Jorapura",
+      "gu": "જોરાપુરા",
+      "key": "mahisagar-balasinor-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Limbdi",
+      "gu": "લિંબડી",
+      "key": "mahisagar-balasinor-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Dhathi",
+      "gu": "ઢાઠી",
+      "key": "mahisagar-balasinor-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Kathaiya",
+      "gu": "કઠૈયા",
+      "key": "mahisagar-balasinor-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Janod",
+      "gu": "જનોડ",
+      "key": "mahisagar-balasinor-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Meghliya",
+      "gu": "મેઘલીયા",
+      "key": "mahisagar-balasinor-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Gadhawada",
+      "gu": "ગધાવાડા",
+      "key": "mahisagar-balasinor-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Gajapagina Muwada",
+      "gu": "ગજાપગીનામુવાડા",
+      "key": "mahisagar-balasinor-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Manwarpura",
+      "gu": "મનવરપુરા",
+      "key": "mahisagar-balasinor-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Othwad",
+      "gu": "ઓથવાડ",
+      "key": "mahisagar-balasinor-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Parbiya",
+      "gu": "પરબીયા",
+      "key": "mahisagar-balasinor-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Saroda",
+      "gu": "સરોડા",
+      "key": "mahisagar-balasinor-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Dakhariya",
+      "gu": "ડખરીયા",
+      "key": "mahisagar-balasinor-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Kotarbor",
+      "gu": "કોતરબોર",
+      "key": "mahisagar-balasinor-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Gadhna Muwada",
+      "gu": "ગઢના મુવાડા",
+      "key": "mahisagar-balasinor-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Pilodra",
+      "gu": "પિલોદરા",
+      "key": "mahisagar-balasinor-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Saliyavadi",
+      "gu": "સલિયાવાડી",
+      "key": "mahisagar-balasinor-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Karanpur",
+      "gu": "કરણપુર",
+      "key": "mahisagar-balasinor-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Baliadev",
+      "gu": "બળિયાદેવ",
+      "key": "mahisagar-balasinor-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Bodeli",
+      "gu": "બોડેલી",
+      "key": "mahisagar-balasinor-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Nawagama",
+      "gu": "નવગામા",
+      "key": "mahisagar-balasinor-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Kunjara",
+      "gu": "કુંજરા",
+      "key": "mahisagar-balasinor-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Jamiyatpura",
+      "gu": "જમીયતપુરા",
+      "key": "mahisagar-balasinor-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Sakariya",
+      "gu": "સાકરીયા",
+      "key": "mahisagar-balasinor-094"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Raliyatha (Bala)",
+      "gu": "રળિયાતા (બાલા)",
+      "key": "mahisagar-balasinor-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Wanakbori",
+      "gu": "વણાકબોરી",
+      "key": "mahisagar-balasinor-096"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Rajpur (Balasinor)",
+      "gu": "રાજપુર (બાલાસિનોર)",
+      "key": "mahisagar-balasinor-097"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Wadla",
+      "gu": "વડદલા",
+      "key": "mahisagar-balasinor-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Handiya (Bala)",
+      "gu": "હાંડીયા (બાલા)",
+      "key": "mahisagar-balasinor-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Parpadiya",
+      "gu": "પરપડીયા",
+      "key": "mahisagar-balasinor-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Balasinor",
+      "gu": "બાલાસિનોર",
+      "key": "mahisagar-balasinor-101"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Natwarpura",
+      "gu": "નટવરપુરા",
+      "key": "mahisagar-balasinor-102"
+    }
+  ]
+}

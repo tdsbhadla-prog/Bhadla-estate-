@@ -1,0 +1,295 @@
+{
+  "id": "chikda",
+  "district": {
+    "en": "Narmada",
+    "gu": "નર્મદા"
+  },
+  "taluka": {
+    "id": "chikda",
+    "en": "Chikda",
+    "gu": "ચીકદા"
+  },
+  "count": 40,
+  "villages": [
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Anjanwai",
+      "gu": "આંજણવાઈ",
+      "key": "narmada-chikda-007"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Sajanwav",
+      "gu": "સજનવાવ",
+      "key": "narmada-chikda-025"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Shiyali",
+      "gu": "શિયાલી",
+      "key": "narmada-chikda-030"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Dewipada",
+      "gu": "દેવીપાડા",
+      "key": "narmada-chikda-032"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Rozghat",
+      "gu": "રોઝઘાટ",
+      "key": "narmada-chikda-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Ambawadi",
+      "gu": "આંબાવાડી",
+      "key": "narmada-chikda-036"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Samarpada (Sidhi)",
+      "gu": "સામરપાડા (સીદ્દી)",
+      "key": "narmada-chikda-043"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Kewdi",
+      "gu": "કેવડી",
+      "key": "narmada-chikda-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Haripura",
+      "gu": "હરીપુરા",
+      "key": "narmada-chikda-047"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Wadiwav",
+      "gu": "વડીવાવ",
+      "key": "narmada-chikda-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Kundi Amba",
+      "gu": "કુંડીઆંબા",
+      "key": "narmada-chikda-051"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Gopaliya",
+      "gu": "ગોપાલીથા",
+      "key": "narmada-chikda-055"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Tilipada",
+      "gu": "ટીલીપાડા",
+      "key": "narmada-chikda-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Khupar Barsan",
+      "gu": "ખુપર બરસણ",
+      "key": "narmada-chikda-058"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Gangapur",
+      "gu": "ગંગાપુર",
+      "key": "narmada-chikda-065"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Jamni",
+      "gu": "જામની",
+      "key": "narmada-chikda-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Pipripada",
+      "gu": "પીપરીપાડા",
+      "key": "narmada-chikda-068"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Kumbhkhadi",
+      "gu": "કુંભખાડી",
+      "key": "narmada-chikda-070"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Kakarpada",
+      "gu": "કાકરપાડા",
+      "key": "narmada-chikda-072"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Jhank",
+      "gu": "ઝાંક",
+      "key": "narmada-chikda-077"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Mulkapa",
+      "gu": "મુલ્કાપાડા",
+      "key": "narmada-chikda-081"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Nani Bedwan",
+      "gu": "નાની ભેડવાણ",
+      "key": "narmada-chikda-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Relwa",
+      "gu": "રેલ્વા",
+      "key": "narmada-chikda-096"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Chikda",
+      "gu": "ચીકદા",
+      "key": "narmada-chikda-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Bharada (Relwa)",
+      "gu": "ભરાડા (રેલ્વા)",
+      "key": "narmada-chikda-100"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Barsan",
+      "gu": "બરસણ",
+      "key": "narmada-chikda-102"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Moti Bedwan",
+      "gu": "મોટીભેડવાણ",
+      "key": "narmada-chikda-106"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Indlawi",
+      "gu": "ઈંદલાવી",
+      "key": "narmada-chikda-107"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Umran",
+      "gu": "ઉમરાણ",
+      "key": "narmada-chikda-109"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Piparwati",
+      "gu": "પીપરવટી",
+      "key": "narmada-chikda-112"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Sabuti",
+      "gu": "સાબુટી",
+      "key": "narmada-chikda-116"
+    },
+    {
+      "sr": "121",
+      "code": "121",
+      "en": "Wadpada",
+      "gu": "વડપાડા",
+      "key": "narmada-chikda-121"
+    },
+    {
+      "sr": "122",
+      "code": "122",
+      "en": "Moskut",
+      "gu": "મોસ્કુટ",
+      "key": "narmada-chikda-122"
+    },
+    {
+      "sr": "123",
+      "code": "123",
+      "en": "Wadwa",
+      "gu": "વાડવા",
+      "key": "narmada-chikda-123"
+    },
+    {
+      "sr": "125",
+      "code": "125",
+      "en": "Belda",
+      "gu": "બેળદા",
+      "key": "narmada-chikda-125"
+    },
+    {
+      "sr": "128",
+      "code": "128",
+      "en": "Patdi",
+      "gu": "પાટડી",
+      "key": "narmada-chikda-128"
+    },
+    {
+      "sr": "129",
+      "code": "129",
+      "en": "Jargam",
+      "gu": "જરગામ",
+      "key": "narmada-chikda-129"
+    },
+    {
+      "sr": "132",
+      "code": "132",
+      "en": "Dalwan",
+      "gu": "ડાભવણ",
+      "key": "narmada-chikda-132"
+    },
+    {
+      "sr": "133",
+      "code": "133",
+      "en": "Kukda",
+      "gu": "કુકળદા",
+      "key": "narmada-chikda-133"
+    },
+    {
+      "sr": "134",
+      "code": "134",
+      "en": "Babda",
+      "gu": "બાબદા",
+      "key": "narmada-chikda-134"
+    }
+  ]
+}

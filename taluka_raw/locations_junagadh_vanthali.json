@@ -1,0 +1,344 @@
+{
+  "id": "vanthali",
+  "district": {
+    "en": "Junagadh",
+    "gu": "જુનાગઢ"
+  },
+  "taluka": {
+    "id": "vanthali",
+    "en": "Vanthali",
+    "gu": "વંથલી"
+  },
+  "count": 47,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Dungari",
+      "gu": "ડુંગરી",
+      "key": "junagadh-vanthali-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Zampodad",
+      "gu": "ઝાંપોદડ",
+      "key": "junagadh-vanthali-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Bantiya",
+      "gu": "બંટીયા",
+      "key": "junagadh-vanthali-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Barwala",
+      "gu": "બરવાળા",
+      "key": "junagadh-vanthali-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Ravni",
+      "gu": "રવની",
+      "key": "junagadh-vanthali-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Dhandhusar",
+      "gu": "ધંધુસર",
+      "key": "junagadh-vanthali-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Umatvada",
+      "gu": "ઉમટવાડા",
+      "key": "junagadh-vanthali-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Nandarkhi",
+      "gu": "નાંદરખી",
+      "key": "junagadh-vanthali-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Koyli",
+      "gu": "કોયલી",
+      "key": "junagadh-vanthali-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Balot",
+      "gu": "બાલોટ",
+      "key": "junagadh-vanthali-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Navlakhi",
+      "gu": "નવલખી",
+      "key": "junagadh-vanthali-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Ghantiya",
+      "gu": "ઘંટીયા",
+      "key": "junagadh-vanthali-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Naredi",
+      "gu": "નરેડી",
+      "key": "junagadh-vanthali-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Meghpur",
+      "gu": "મેઘપુર",
+      "key": "junagadh-vanthali-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Santalpur",
+      "gu": "સાંતલપુર",
+      "key": "junagadh-vanthali-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Vadla",
+      "gu": "વાડલા",
+      "key": "junagadh-vanthali-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Luvarsar",
+      "gu": "લુવારસર",
+      "key": "junagadh-vanthali-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Selra",
+      "gu": "સેલરા",
+      "key": "junagadh-vanthali-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Ghudvadar",
+      "gu": "ઘુડવદર",
+      "key": "junagadh-vanthali-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Raypur",
+      "gu": "રાયપુર",
+      "key": "junagadh-vanthali-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Sonardi",
+      "gu": "સોનારડી",
+      "key": "junagadh-vanthali-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Ghanfuliya",
+      "gu": "ઘણફુલીયા",
+      "key": "junagadh-vanthali-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Kajaliyala-Nana",
+      "gu": "કાજલીયાળા-નાના",
+      "key": "junagadh-vanthali-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Bandhda",
+      "gu": "બંધડા",
+      "key": "junagadh-vanthali-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Kajaliyala-Mota",
+      "gu": "કાજલીયાળા-મોટા",
+      "key": "junagadh-vanthali-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Kanjhadi",
+      "gu": "કણઝડી",
+      "key": "junagadh-vanthali-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Kanja",
+      "gu": "કણજા",
+      "key": "junagadh-vanthali-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Navda",
+      "gu": "નાવડા",
+      "key": "junagadh-vanthali-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Tikar-Padardi",
+      "gu": "ટીકર-પાદરડી",
+      "key": "junagadh-vanthali-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Akha",
+      "gu": "આખા",
+      "key": "junagadh-vanthali-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Senderda",
+      "gu": "સેંદરડા",
+      "key": "junagadh-vanthali-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Tinmas",
+      "gu": "ટીનમસ",
+      "key": "junagadh-vanthali-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Gadoi",
+      "gu": "ગાદોઈ",
+      "key": "junagadh-vanthali-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Khokharda",
+      "gu": "ખોખરડા",
+      "key": "junagadh-vanthali-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Khumbhadi",
+      "gu": "ખુંભડી",
+      "key": "junagadh-vanthali-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Lushala",
+      "gu": "લુશાળા",
+      "key": "junagadh-vanthali-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Khorasa (Ahir)",
+      "gu": "ખોરાસા(આહીર)",
+      "key": "junagadh-vanthali-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Thana Pipli",
+      "gu": "થાણાપીપળી",
+      "key": "junagadh-vanthali-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Nagadiya",
+      "gu": "નગડીયા",
+      "key": "junagadh-vanthali-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Vaspada",
+      "gu": "વસપડા",
+      "key": "junagadh-vanthali-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Bhatiya",
+      "gu": "ભાટીયા",
+      "key": "junagadh-vanthali-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Bodka",
+      "gu": "બોડકા",
+      "key": "junagadh-vanthali-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Ganthila",
+      "gu": "ગાંઠીલા",
+      "key": "junagadh-vanthali-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Mohbatpur",
+      "gu": "મહોબતપુર",
+      "key": "junagadh-vanthali-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Shahpur",
+      "gu": "શાપુર",
+      "key": "junagadh-vanthali-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Vanthali",
+      "gu": "વંથલી",
+      "key": "junagadh-vanthali-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Sukhpur",
+      "gu": "સુખપુર",
+      "key": "junagadh-vanthali-047"
+    }
+  ]
+}

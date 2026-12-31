@@ -1,0 +1,64 @@
+{
+  "id": "nadiad_shaher",
+  "district": {
+    "en": "Kheda",
+    "gu": "ખેડા"
+  },
+  "taluka": {
+    "id": "nadiad_shaher",
+    "en": "Nadiad Shaher",
+    "gu": "નડિયાદ શહેર"
+  },
+  "count": 7,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Chaklasi Parti",
+      "gu": "ચકલાસી પાર્ટી",
+      "key": "kheda-nadiad-shaher-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Lakhwad Parti",
+      "gu": "લખવાડ પાર્ટી",
+      "key": "kheda-nadiad-shaher-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Kakarkhad Parti",
+      "gu": "કાકરખાડ પાર્ટી",
+      "key": "kheda-nadiad-shaher-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Killedar Parti",
+      "gu": "કિલ્લેદાર પાર્ટી",
+      "key": "kheda-nadiad-shaher-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Hirji Parti",
+      "gu": "હિરજી પાર્ટી",
+      "key": "kheda-nadiad-shaher-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Ratanji Parti",
+      "gu": "રતનજી પાર્ટી",
+      "key": "kheda-nadiad-shaher-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Alad Parti",
+      "gu": "અલાદ પાર્ટી",
+      "key": "kheda-nadiad-shaher-007"
+    }
+  ]
+}

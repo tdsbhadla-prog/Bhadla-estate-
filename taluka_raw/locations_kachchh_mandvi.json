@@ -1,0 +1,646 @@
+{
+  "id": "mandvi",
+  "district": {
+    "en": "Kachchh",
+    "gu": "કચ્છ"
+  },
+  "taluka": {
+    "id": "mandvi",
+    "en": "Mandvi",
+    "gu": "માંડવી"
+  },
+  "count": 90,
+  "partial": true,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Traya",
+      "gu": "ત્રાયા",
+      "key": "kachchh-mandvi-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Makda",
+      "gu": "મકડા",
+      "key": "kachchh-mandvi-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Mau Moti",
+      "gu": "મઉ મોટી",
+      "key": "kachchh-mandvi-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Mau Nani",
+      "gu": "મઉ નાની",
+      "key": "kachchh-mandvi-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Devpar",
+      "gu": "દેવપર",
+      "key": "kachchh-mandvi-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Dujapar",
+      "gu": "દુજાપર",
+      "key": "kachchh-mandvi-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Gadhshisha",
+      "gu": "ગઢશીશા",
+      "key": "kachchh-mandvi-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Virani Nani",
+      "gu": "વીરાણી નાની",
+      "key": "kachchh-mandvi-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Filon",
+      "gu": "ફીલોણ",
+      "key": "kachchh-mandvi-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Nalboi",
+      "gu": "નાભોઈ",
+      "key": "kachchh-mandvi-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Ajapar",
+      "gu": "અજાપર",
+      "key": "kachchh-mandvi-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Vingadiya",
+      "gu": "વીંગડીયા",
+      "key": "kachchh-mandvi-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Vekra",
+      "gu": "વેકરા",
+      "key": "kachchh-mandvi-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Rampar",
+      "gu": "રામપર",
+      "key": "kachchh-mandvi-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Ludva",
+      "gu": "લુડવા",
+      "key": "kachchh-mandvi-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Jamthada",
+      "gu": "જામથડા",
+      "key": "kachchh-mandvi-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Bheraiya",
+      "gu": "ભેરૈયા",
+      "key": "kachchh-mandvi-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Rajpar",
+      "gu": "રાજપર",
+      "key": "kachchh-mandvi-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Asharani",
+      "gu": "આશારાણી",
+      "key": "kachchh-mandvi-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Manjal",
+      "gu": "મંઝલ",
+      "key": "kachchh-mandvi-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Pyaka",
+      "gu": "પ્યાકા",
+      "key": "kachchh-mandvi-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Poldiya",
+      "gu": "પોલડીયા",
+      "key": "kachchh-mandvi-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Kotdi",
+      "gu": "કોટડી",
+      "key": "kachchh-mandvi-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Halapar-Sabrai",
+      "gu": "હાલાપર-સાભરાઈ",
+      "key": "kachchh-mandvi-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Kotaya",
+      "gu": "કોટાયા",
+      "key": "kachchh-mandvi-025"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Bhojay",
+      "gu": "ભોજાય",
+      "key": "kachchh-mandvi-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Nagrecha",
+      "gu": "નાગ્રેચા",
+      "key": "kachchh-mandvi-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Ratadiya Nana",
+      "gu": "રતાડીયા નાના",
+      "key": "kachchh-mandvi-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Hamla",
+      "gu": "હમલા",
+      "key": "kachchh-mandvi-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Sherdi",
+      "gu": "શેરડી",
+      "key": "kachchh-mandvi-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Vandh",
+      "gu": "વાંઢ",
+      "key": "kachchh-mandvi-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Darshadi",
+      "gu": "દરશડી",
+      "key": "kachchh-mandvi-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Mamaymora",
+      "gu": "મમાયમોરા",
+      "key": "kachchh-mandvi-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Kojayora",
+      "gu": "કોજાયોરા",
+      "key": "kachchh-mandvi-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Ghunai",
+      "gu": "ઘુણાઈ",
+      "key": "kachchh-mandvi-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Pundi",
+      "gu": "પુનડી",
+      "key": "kachchh-mandvi-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Faradi",
+      "gu": "ફરાદી",
+      "key": "kachchh-mandvi-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Asambiya Mota",
+      "gu": "આસંબીયા મોટા",
+      "key": "kachchh-mandvi-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Asambiya Nana",
+      "gu": "આસંબીયા નાના",
+      "key": "kachchh-mandvi-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Goniyasar Mota",
+      "gu": "ગોણીયાસર મોટા",
+      "key": "kachchh-mandvi-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Goniyasar Nana",
+      "gu": "ગોણીયાસર નાના",
+      "key": "kachchh-mandvi-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Dhokda",
+      "gu": "ધોકડા",
+      "key": "kachchh-mandvi-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Bhadai Moti",
+      "gu": "ભાડાઈ મોટી",
+      "key": "kachchh-mandvi-045"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Ratadiya Mota",
+      "gu": "રતાડીયા મોટા",
+      "key": "kachchh-mandvi-047"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Undoth Moti",
+      "gu": "ઉનડોઠ મોટી",
+      "key": "kachchh-mandvi-050"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Bayath",
+      "gu": "બાયઠ",
+      "key": "kachchh-mandvi-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Dedhiya",
+      "gu": "દેઢીયા",
+      "key": "kachchh-mandvi-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Kokliya",
+      "gu": "કોકલીયા",
+      "key": "kachchh-mandvi-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Vindh",
+      "gu": "વીંઢ",
+      "key": "kachchh-mandvi-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Modkuba",
+      "gu": "મોડકુબા",
+      "key": "kachchh-mandvi-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Bambhdai",
+      "gu": "બાંભડાઈ",
+      "key": "kachchh-mandvi-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Changdai",
+      "gu": "ચાંગડાઈ",
+      "key": "kachchh-mandvi-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Mapar",
+      "gu": "માપર",
+      "key": "kachchh-mandvi-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Bada",
+      "gu": "બાડા",
+      "key": "kachchh-mandvi-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Bhinsara",
+      "gu": "ભીંસરા",
+      "key": "kachchh-mandvi-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Layja Mota",
+      "gu": "લાયજા મોટા",
+      "key": "kachchh-mandvi-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Godhra",
+      "gu": "ગોધરા",
+      "key": "kachchh-mandvi-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Rajda",
+      "gu": "રાજડા",
+      "key": "kachchh-mandvi-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Don",
+      "gu": "ડોણ",
+      "key": "kachchh-mandvi-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Koday",
+      "gu": "કોડાય",
+      "key": "kachchh-mandvi-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Jakhaniya",
+      "gu": "જખણીયા",
+      "key": "kachchh-mandvi-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Talvana",
+      "gu": "તલવાણા",
+      "key": "kachchh-mandvi-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Bidada",
+      "gu": "બીદડા",
+      "key": "kachchh-mandvi-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Nani Khakhar",
+      "gu": "નાની ખાખર",
+      "key": "kachchh-mandvi-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Mota Bhadiya",
+      "gu": "મોટા ભાડીયા",
+      "key": "kachchh-mandvi-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Pipri",
+      "gu": "પીપરી",
+      "key": "kachchh-mandvi-072"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Raynan Nani",
+      "gu": "રાયણ નાની",
+      "key": "kachchh-mandvi-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Rajpar Timbo",
+      "gu": "રાજપર ટીંબો",
+      "key": "kachchh-mandvi-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Raynan Moti",
+      "gu": "રાયણ મોટી",
+      "key": "kachchh-mandvi-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Durgapar",
+      "gu": "દુર્ગાપર",
+      "key": "kachchh-mandvi-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Vada",
+      "gu": "વાડા",
+      "key": "kachchh-mandvi-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Merau",
+      "gu": "મેરાઉ",
+      "key": "kachchh-mandvi-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Panchotiya",
+      "gu": "પાંચોટીયા",
+      "key": "kachchh-mandvi-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Bhada",
+      "gu": "ભાડા",
+      "key": "kachchh-mandvi-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Layja Nana",
+      "gu": "લાયજા નાના",
+      "key": "kachchh-mandvi-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Kathda",
+      "gu": "કાઠડા",
+      "key": "kachchh-mandvi-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Shirva",
+      "gu": "શીરવા",
+      "key": "kachchh-mandvi-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Bharapar",
+      "gu": "ભારાપર",
+      "key": "kachchh-mandvi-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Nagalpar",
+      "gu": "નાગલપર",
+      "key": "kachchh-mandvi-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Maska",
+      "gu": "મસ્કા",
+      "key": "kachchh-mandvi-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Gudiyali",
+      "gu": "ગુદીયાલી",
+      "key": "kachchh-mandvi-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Tragdi",
+      "gu": "ત્રગડી",
+      "key": "kachchh-mandvi-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Nana Bhadiya",
+      "gu": "નાના ભાડીયા",
+      "key": "kachchh-mandvi-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Mandvi - Rural",
+      "gu": "માંડવી - રૂરલ",
+      "key": "kachchh-mandvi-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Gandhigram",
+      "gu": "ગાંધીગ્રામ",
+      "key": "kachchh-mandvi-092"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Gangapar",
+      "gu": "ગંગાપર",
+      "key": "kachchh-mandvi-096"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Vindh Timbo",
+      "gu": "વીંઢ ટીંબો",
+      "key": "kachchh-mandvi-097"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Durgapur Navavas",
+      "gu": "દુર્ગાપુર નવાવાસ",
+      "key": "kachchh-mandvi-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Changalpar",
+      "gu": "ચાંગલપર",
+      "key": "kachchh-mandvi-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Bidada Padhar",
+      "gu": "બિદડાપાદર",
+      "key": "kachchh-mandvi-101"
+    }
+  ]
+}

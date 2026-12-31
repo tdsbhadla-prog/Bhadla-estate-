@@ -1,0 +1,428 @@
+{
+  "id": "gandevi",
+  "district": {
+    "en": "Navsari",
+    "gu": "નવસારી"
+  },
+  "taluka": {
+    "id": "gandevi",
+    "en": "Gandevi",
+    "gu": "ગણદેવી"
+  },
+  "count": 59,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Kolva",
+      "gu": "કોલવા",
+      "key": "navsari-gandevi-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Salej",
+      "gu": "સાલેજ",
+      "key": "navsari-gandevi-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Ichhapor",
+      "gu": "ઈચ્છાપોર",
+      "key": "navsari-gandevi-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Pinjra",
+      "gu": "પીંજરા",
+      "key": "navsari-gandevi-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Vegam",
+      "gu": "વેગામ",
+      "key": "navsari-gandevi-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Wagalwad",
+      "gu": "વગલવાડ",
+      "key": "navsari-gandevi-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Khapariya",
+      "gu": "ખાપરીયા",
+      "key": "navsari-gandevi-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Pipaldhara",
+      "gu": "પીપલધરા",
+      "key": "navsari-gandevi-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Matwad",
+      "gu": "મટવાડ",
+      "key": "navsari-gandevi-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Gandeva",
+      "gu": "ગણદેવા",
+      "key": "navsari-gandevi-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Endhal",
+      "gu": "એંધલ",
+      "key": "navsari-gandevi-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Manekpor",
+      "gu": "માણેકપોર",
+      "key": "navsari-gandevi-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Pathari",
+      "gu": "પાથરી",
+      "key": "navsari-gandevi-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Gadat",
+      "gu": "ગડત",
+      "key": "navsari-gandevi-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Sonwadi",
+      "gu": "સોનવાડી",
+      "key": "navsari-gandevi-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Mohanpur",
+      "gu": "મોહનપુર",
+      "key": "navsari-gandevi-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Ancheli",
+      "gu": "અંયેલી",
+      "key": "navsari-gandevi-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Gandhor",
+      "gu": "ગંધોર",
+      "key": "navsari-gandevi-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Kachholi",
+      "gu": "કછોલી",
+      "key": "navsari-gandevi-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Khakhwada",
+      "gu": "ખખવાડા",
+      "key": "navsari-gandevi-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Dhanori",
+      "gu": "ધનોરી",
+      "key": "navsari-gandevi-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Duwada",
+      "gu": "દુવાડા",
+      "key": "navsari-gandevi-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Wadsangal",
+      "gu": "વડસાંગળ",
+      "key": "navsari-gandevi-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Rahej",
+      "gu": "રહેજ",
+      "key": "navsari-gandevi-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Ajarai",
+      "gu": "અજરાઈ",
+      "key": "navsari-gandevi-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Dhamdachha",
+      "gu": "ધમડાછા",
+      "key": "navsari-gandevi-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Amalsad",
+      "gu": "અમલસાડ",
+      "key": "navsari-gandevi-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Kotha",
+      "gu": "કોથા",
+      "key": "navsari-gandevi-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Wasan",
+      "gu": "વાસણ",
+      "key": "navsari-gandevi-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Sarikhurd",
+      "gu": "સરીખુર્દ",
+      "key": "navsari-gandevi-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Torangam",
+      "gu": "તોરણગામ",
+      "key": "navsari-gandevi-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Khergam",
+      "gu": "ખેરગામ",
+      "key": "navsari-gandevi-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Falvay",
+      "gu": "ફલવાય",
+      "key": "navsari-gandevi-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Ambheta",
+      "gu": "અંભેટા",
+      "key": "navsari-gandevi-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Desad",
+      "gu": "દેસાડ",
+      "key": "navsari-gandevi-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Waloti",
+      "gu": "વલોટી",
+      "key": "navsari-gandevi-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Devdha",
+      "gu": "દેવધા",
+      "key": "navsari-gandevi-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Bhatha",
+      "gu": "ભાઠા",
+      "key": "navsari-gandevi-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Chhapar",
+      "gu": "છાપર",
+      "key": "navsari-gandevi-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Masa",
+      "gu": "માસા",
+      "key": "navsari-gandevi-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Mendhar",
+      "gu": "મેંધર",
+      "key": "navsari-gandevi-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Kalamtha",
+      "gu": "કલમઠા",
+      "key": "navsari-gandevi-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Morli Faliya",
+      "gu": "મોરલી ફળીયા",
+      "key": "navsari-gandevi-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Dhakwada",
+      "gu": "ધકવાડા",
+      "key": "navsari-gandevi-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Pati",
+      "gu": "પાટી",
+      "key": "navsari-gandevi-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Kesali",
+      "gu": "કેસલી",
+      "key": "navsari-gandevi-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Nandarkha",
+      "gu": "નાંદરખા",
+      "key": "navsari-gandevi-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Antaliya",
+      "gu": "આંતલીયા",
+      "key": "navsari-gandevi-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Waghrech",
+      "gu": "વાઘરેચ",
+      "key": "navsari-gandevi-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Gonthadi Bhadla",
+      "gu": "ગોંથદી ભાઠલા",
+      "key": "navsari-gandevi-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Bigari",
+      "gu": "બીગરી",
+      "key": "navsari-gandevi-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Khaparwada",
+      "gu": "ખાપરવાડા",
+      "key": "navsari-gandevi-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Undach Luharfaliya",
+      "gu": "ઉંડાચ લુહારફળીયા",
+      "key": "navsari-gandevi-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Undach Vaniya F.",
+      "gu": "ઉંડાચ વાણીયા ફ.",
+      "key": "navsari-gandevi-054"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Saribujrang",
+      "gu": "સરીબુજરંગ",
+      "key": "navsari-gandevi-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Gandevi",
+      "gu": "ગણદેવી",
+      "key": "navsari-gandevi-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Desra",
+      "gu": "દેસરા",
+      "key": "navsari-gandevi-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Devsar",
+      "gu": "દેવસર",
+      "key": "navsari-gandevi-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Bilimora",
+      "gu": "બીલીમોરા",
+      "key": "navsari-gandevi-060"
+    }
+  ]
+}

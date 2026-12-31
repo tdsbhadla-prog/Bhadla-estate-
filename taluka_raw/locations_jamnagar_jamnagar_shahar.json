@@ -1,0 +1,64 @@
+{
+  "id": "jamnagar_shahar",
+  "district": {
+    "en": "Jamnagar",
+    "gu": "જામનગર"
+  },
+  "taluka": {
+    "id": "jamnagar_shahar",
+    "en": "Jamnagar Shahar",
+    "gu": "જામનગર શહેર"
+  },
+  "count": 7,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Jamnagar (1)",
+      "gu": "જામનગર (૧)",
+      "key": "jamnagar-jamnagar-shahar-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Jamnagar (2)",
+      "gu": "જામનગર (૨)",
+      "key": "jamnagar-jamnagar-shahar-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Jamnagar (3A)",
+      "gu": "જામનગર (૩એ)",
+      "key": "jamnagar-jamnagar-shahar-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Jamnagar (3B)",
+      "gu": "જામનગર (૩બી)",
+      "key": "jamnagar-jamnagar-shahar-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Jamnagar (4)",
+      "gu": "જામનગર (૪)",
+      "key": "jamnagar-jamnagar-shahar-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Navagam Ghed",
+      "gu": "નવાગામ ઘેડ",
+      "key": "jamnagar-jamnagar-shahar-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Bedi",
+      "gu": "બેડી",
+      "key": "jamnagar-jamnagar-shahar-007"
+    }
+  ]
+}

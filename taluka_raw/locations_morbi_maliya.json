@@ -1,0 +1,323 @@
+{
+  "id": "maliya",
+  "district": {
+    "en": "Morbi",
+    "gu": "મોરબી"
+  },
+  "taluka": {
+    "id": "maliya",
+    "en": "Maliya",
+    "gu": "માળીયા"
+  },
+  "count": 44,
+  "villages": [
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Kuntasi",
+      "gu": "કુંતાસી",
+      "key": "morbi-maliya-035"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Kumbhariya",
+      "gu": "કુંભારીયા",
+      "key": "morbi-maliya-007"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Kajarda",
+      "gu": "કાજરડા",
+      "key": "morbi-maliya-003"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Khakhrechi",
+      "gu": "ખાખરેચી",
+      "key": "morbi-maliya-044"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Khirsara",
+      "gu": "ખીરસરા",
+      "key": "morbi-maliya-036"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Khirai",
+      "gu": "ખીરાઈ",
+      "key": "morbi-maliya-009"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Ghantila",
+      "gu": "ઘાંટીલા",
+      "key": "morbi-maliya-047"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Chamanpar",
+      "gu": "ચમનપર",
+      "key": "morbi-maliya-023"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Chanchavdarda",
+      "gu": "ચાંચાવદરડા",
+      "key": "morbi-maliya-033"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Chikhli",
+      "gu": "ચીખલી",
+      "key": "morbi-maliya-004"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Jasapar",
+      "gu": "જસાપર",
+      "key": "morbi-maliya-019"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Jajasar",
+      "gu": "જાજાસર",
+      "key": "morbi-maliya-012"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Targhadi",
+      "gu": "તરઘડી",
+      "key": "morbi-maliya-028"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Deradi",
+      "gu": "દેરાળા",
+      "key": "morbi-maliya-031"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Dahinsara Nana",
+      "gu": "દહીંસરા નાના",
+      "key": "morbi-maliya-034"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Navagam",
+      "gu": "નવાગામ",
+      "key": "morbi-maliya-018"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Nana Bhela",
+      "gu": "નાના ભેલા",
+      "key": "morbi-maliya-022"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Nani Barar",
+      "gu": "નાની બરાર",
+      "key": "morbi-maliya-015"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Fatepar",
+      "gu": "ફતેપર",
+      "key": "morbi-maliya-010"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Bagsara",
+      "gu": "બગસરા",
+      "key": "morbi-maliya-013"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Bodki",
+      "gu": "બોડકી",
+      "key": "morbi-maliya-037"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Bhavpar",
+      "gu": "ભાવપર",
+      "key": "morbi-maliya-014"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Meghpar",
+      "gu": "મેઘપર",
+      "key": "morbi-maliya-030"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Mandarki",
+      "gu": "મંદારકી",
+      "key": "morbi-maliya-006"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Mahendragadh",
+      "gu": "મહેન્દ્રગઢ",
+      "key": "morbi-maliya-032"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Manaba",
+      "gu": "માણાબા",
+      "key": "morbi-maliya-042"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Maliya",
+      "gu": "માળીયા",
+      "key": "morbi-maliya-011"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Mota Dahinsara",
+      "gu": "મોટા દહીંસરા",
+      "key": "morbi-maliya-027"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Mota Bhela",
+      "gu": "મોટા ભેલા",
+      "key": "morbi-maliya-021"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Moti Barar",
+      "gu": "મોટી બરાર",
+      "key": "morbi-maliya-020"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Rasangpar",
+      "gu": "રાસંગપર",
+      "key": "morbi-maliya-017"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Rohishala",
+      "gu": "રોહીશાળા",
+      "key": "morbi-maliya-045"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Lakshmipura",
+      "gu": "લક્ષ્મીવાસ",
+      "key": "morbi-maliya-025"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Vejalpar",
+      "gu": "વેજલપર",
+      "key": "morbi-maliya-046"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Venasar",
+      "gu": "વેણાસર",
+      "key": "morbi-maliya-005"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Vardhusar",
+      "gu": "વરડુસર",
+      "key": "morbi-maliya-008"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Varshamedi",
+      "gu": "વર્ષામેડી",
+      "key": "morbi-maliya-026"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Vavaniya",
+      "gu": "વવાણીયા",
+      "key": "morbi-maliya-024"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Vadharva",
+      "gu": "વાઘરવા",
+      "key": "morbi-maliya-041"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Virvadarka",
+      "gu": "વીરવદરકા",
+      "key": "morbi-maliya-040"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Sarvad",
+      "gu": "સરવડ",
+      "key": "morbi-maliya-029"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Sultanpur",
+      "gu": "સુલતાનપુર",
+      "key": "morbi-maliya-043"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Sonagadh",
+      "gu": "સોનગઢ",
+      "key": "morbi-maliya-016"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Hariper",
+      "gu": "હરીપર",
+      "key": "morbi-maliya-001"
+    }
+  ]
+}

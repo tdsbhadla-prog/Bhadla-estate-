@@ -1,0 +1,519 @@
+{
+  "id": "jalalpore",
+  "district": {
+    "en": "Navsari",
+    "gu": "નવસારી"
+  },
+  "taluka": {
+    "id": "jalalpore",
+    "en": "Jalalpore",
+    "gu": "જલાલપોર"
+  },
+  "count": 72,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Bhatha",
+      "gu": "ભાઠા",
+      "key": "navsari-jalalpore-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Magob",
+      "gu": "મગોબ",
+      "key": "navsari-jalalpore-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Karankhat",
+      "gu": "કરાંખટ",
+      "key": "navsari-jalalpore-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Maroli",
+      "gu": "મરોલી",
+      "key": "navsari-jalalpore-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Ponsara",
+      "gu": "પૌંસરા",
+      "key": "navsari-jalalpore-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Wada",
+      "gu": "વાડા",
+      "key": "navsari-jalalpore-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Asana",
+      "gu": "આસણા",
+      "key": "navsari-jalalpore-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Dabhel",
+      "gu": "ડાભેલ",
+      "key": "navsari-jalalpore-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Kalakachha",
+      "gu": "કાળાકાછા",
+      "key": "navsari-jalalpore-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Ranodra",
+      "gu": "રણોદ્રા",
+      "key": "navsari-jalalpore-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Sisodra (Arak)",
+      "gu": "સીસોદ્રા (આરક)",
+      "key": "navsari-jalalpore-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Arak",
+      "gu": "આરક",
+      "key": "navsari-jalalpore-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Sadodra",
+      "gu": "સદોદરા",
+      "key": "navsari-jalalpore-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Vesma",
+      "gu": "વેસ્મા",
+      "key": "navsari-jalalpore-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Simlak",
+      "gu": "સીમલક",
+      "key": "navsari-jalalpore-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Chokhad",
+      "gu": "ચોખડ",
+      "key": "navsari-jalalpore-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Kolasana",
+      "gu": "કોલાસણા",
+      "key": "navsari-jalalpore-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Nadod",
+      "gu": "નડોદ",
+      "key": "navsari-jalalpore-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Dalki",
+      "gu": "ડાલકી",
+      "key": "navsari-jalalpore-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Parujan",
+      "gu": "પરુજણ",
+      "key": "navsari-jalalpore-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Mangrol",
+      "gu": "માંગરોળ",
+      "key": "navsari-jalalpore-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Parsoli",
+      "gu": "પરસોલી",
+      "key": "navsari-jalalpore-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Nimhlai",
+      "gu": "નીમલાઈ",
+      "key": "navsari-jalalpore-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Ubhrat",
+      "gu": "ઉંભરાટ",
+      "key": "navsari-jalalpore-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Danti",
+      "gu": "દાંતી",
+      "key": "navsari-jalalpore-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Dipla",
+      "gu": "દિપલા",
+      "key": "navsari-jalalpore-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Wansi",
+      "gu": "વાંસી",
+      "key": "navsari-jalalpore-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Vadoli",
+      "gu": "વડોલી",
+      "key": "navsari-jalalpore-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Simalgam",
+      "gu": "સીમળગામ",
+      "key": "navsari-jalalpore-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Chhinam",
+      "gu": "છીણમ",
+      "key": "navsari-jalalpore-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Kadoli",
+      "gu": "કડોલી",
+      "key": "navsari-jalalpore-031"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Sandalpor",
+      "gu": "સંદલપોર",
+      "key": "navsari-jalalpore-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Kuched",
+      "gu": "કુચેદ",
+      "key": "navsari-jalalpore-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Tankoli",
+      "gu": "ટંકોલી",
+      "key": "navsari-jalalpore-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Manekpor",
+      "gu": "માણેકપોર",
+      "key": "navsari-jalalpore-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Sagra",
+      "gu": "સાગરા",
+      "key": "navsari-jalalpore-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Mirjapor",
+      "gu": "મીરજાપોર",
+      "key": "navsari-jalalpore-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Alura",
+      "gu": "અલુરા",
+      "key": "navsari-jalalpore-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Delwada",
+      "gu": "દેલવાડા",
+      "key": "navsari-jalalpore-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Bhinar",
+      "gu": "ભીનાર",
+      "key": "navsari-jalalpore-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Borsi",
+      "gu": "બોરસી",
+      "key": "navsari-jalalpore-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Tawdi",
+      "gu": "તવડી",
+      "key": "navsari-jalalpore-044"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Bodali",
+      "gu": "બોદાલી",
+      "key": "navsari-jalalpore-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Machhad",
+      "gu": "મછાડ",
+      "key": "navsari-jalalpore-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Karadi",
+      "gu": "કરાડી",
+      "key": "navsari-jalalpore-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Matwad",
+      "gu": "મટવાડ",
+      "key": "navsari-jalalpore-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Pethan",
+      "gu": "પેથાણ",
+      "key": "navsari-jalalpore-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Hansapor",
+      "gu": "હાંસાપોર",
+      "key": "navsari-jalalpore-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Eru",
+      "gu": "એરુ",
+      "key": "navsari-jalalpore-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Ethan",
+      "gu": "એથાણ",
+      "key": "navsari-jalalpore-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Kothmadi",
+      "gu": "કોથમડી",
+      "key": "navsari-jalalpore-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Samapor",
+      "gu": "સામાપોર",
+      "key": "navsari-jalalpore-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Dandi",
+      "gu": "દાંડી",
+      "key": "navsari-jalalpore-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "At",
+      "gu": "આટ",
+      "key": "navsari-jalalpore-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Bhutsad",
+      "gu": "ભુતસાડ",
+      "key": "navsari-jalalpore-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Mandir",
+      "gu": "મંદિર",
+      "key": "navsari-jalalpore-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Dambhar",
+      "gu": "ડાંભર",
+      "key": "navsari-jalalpore-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Vedchha",
+      "gu": "વેડછા",
+      "key": "navsari-jalalpore-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Sarav",
+      "gu": "સરાવ",
+      "key": "navsari-jalalpore-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Abrama",
+      "gu": "અબ્રામા",
+      "key": "navsari-jalalpore-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Kalthan",
+      "gu": "કલથાણ",
+      "key": "navsari-jalalpore-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Sultanpur",
+      "gu": "સુલતાનપુર",
+      "key": "navsari-jalalpore-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Khambhlav",
+      "gu": "ખંભલાવ",
+      "key": "navsari-jalalpore-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Anjal",
+      "gu": "અંજલ",
+      "key": "navsari-jalalpore-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Kanesa",
+      "gu": "કનેરા",
+      "key": "navsari-jalalpore-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Krushnapur",
+      "gu": "કૃષ્ણપુર",
+      "key": "navsari-jalalpore-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Panar",
+      "gu": "પનાર",
+      "key": "navsari-jalalpore-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Thijgam",
+      "gu": "થીજગામ",
+      "key": "navsari-jalalpore-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Kharsad",
+      "gu": "ખરસાડ",
+      "key": "navsari-jalalpore-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Karod Kothwa",
+      "gu": "કરોડ કોઠવા",
+      "key": "navsari-jalalpore-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Pardi (Arak)",
+      "gu": "પારડી (આરક)",
+      "key": "navsari-jalalpore-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Mahuar",
+      "gu": "મહુવર",
+      "key": "navsari-jalalpore-075"
+    }
+  ]
+}

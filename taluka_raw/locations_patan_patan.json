@@ -1,0 +1,449 @@
+{
+  "id": "patan",
+  "district": {
+    "en": "Patan",
+    "gu": "પાટણ"
+  },
+  "taluka": {
+    "id": "patan",
+    "en": "Patan",
+    "gu": "પાટણ"
+  },
+  "count": 62,
+  "villages": [
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Lodhpur",
+      "gu": "લોઢપુર",
+      "key": "patan-patan-066"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Sujnipur",
+      "gu": "સુજનીપુર",
+      "key": "patan-patan-071"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Dudharampura",
+      "gu": "દુધારામપુરા",
+      "key": "patan-patan-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Khanpurda",
+      "gu": "ખાનપુરડા",
+      "key": "patan-patan-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Dharnoj",
+      "gu": "ધારણોજ",
+      "key": "patan-patan-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Hanumanpura",
+      "gu": "હનુમાનપુરા",
+      "key": "patan-patan-078"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Runi",
+      "gu": "રૂની",
+      "key": "patan-patan-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Hajipur",
+      "gu": "હાજીપુર",
+      "key": "patan-patan-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Kamliwada",
+      "gu": "કમલીવાડા",
+      "key": "patan-patan-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Diodarda",
+      "gu": "દીઓદરડા",
+      "key": "patan-patan-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Der",
+      "gu": "ડેર",
+      "key": "patan-patan-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Chadasana",
+      "gu": "ચડાસણા",
+      "key": "patan-patan-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Nana Ramnada",
+      "gu": "નાના રામણદા",
+      "key": "patan-patan-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Santi",
+      "gu": "સાંતી",
+      "key": "patan-patan-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Dharpur",
+      "gu": "ધારપુર",
+      "key": "patan-patan-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Mandotri",
+      "gu": "માંડોત્રી",
+      "key": "patan-patan-089"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Anawada",
+      "gu": "અનાવાડા",
+      "key": "patan-patan-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Vadli",
+      "gu": "વડલી",
+      "key": "patan-patan-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Fulesana",
+      "gu": "ફુલેસણા",
+      "key": "patan-patan-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Bhadrada",
+      "gu": "ભદ્રાડા",
+      "key": "patan-patan-094"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Badipur",
+      "gu": "બાદીપુર",
+      "key": "patan-patan-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Khari Vavdi",
+      "gu": "ખારીવાવડી",
+      "key": "patan-patan-096"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Golapur",
+      "gu": "ગોલાપુર",
+      "key": "patan-patan-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Borsan",
+      "gu": "બોરસણ",
+      "key": "patan-patan-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Khanpur Kodi",
+      "gu": "ખાનપુર કોડી",
+      "key": "patan-patan-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Ambliyasan",
+      "gu": "આંબલીયાસણ",
+      "key": "patan-patan-101"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Dighdi",
+      "gu": "દીઘડી",
+      "key": "patan-patan-102"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Mota Ramnada",
+      "gu": "મોટા રામણદા",
+      "key": "patan-patan-103"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Kuder",
+      "gu": "કુડેર",
+      "key": "patan-patan-104"
+    },
+    {
+      "sr": "105",
+      "code": "105",
+      "en": "Balisana",
+      "gu": "બાલીસણા",
+      "key": "patan-patan-105"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Derasana",
+      "gu": "ડેરાસણા",
+      "key": "patan-patan-106"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Kani",
+      "gu": "કણી",
+      "key": "patan-patan-107"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Visal - Vasana",
+      "gu": "વીસલ - વાસણા",
+      "key": "patan-patan-108"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Babasana",
+      "gu": "બબાસણા",
+      "key": "patan-patan-109"
+    },
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Samoda",
+      "gu": "સમોડા",
+      "key": "patan-patan-110"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Sarwa",
+      "gu": "સરવા",
+      "key": "patan-patan-111"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Norta-Sardarpur",
+      "gu": "નોરતા-સરદારપુર",
+      "key": "patan-patan-112"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Gaja",
+      "gu": "ગજા",
+      "key": "patan-patan-113"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Rajpur",
+      "gu": "રાજપુર",
+      "key": "patan-patan-114"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Katpur",
+      "gu": "કતપુર",
+      "key": "patan-patan-115"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Kunagher",
+      "gu": "કુણઘેર",
+      "key": "patan-patan-116"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Khanpur Rajkuva",
+      "gu": "ખાનપુર રાજકુવા",
+      "key": "patan-patan-117"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Manpur",
+      "gu": "માનપુર",
+      "key": "patan-patan-118"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Chandrumana",
+      "gu": "ચંદ્રુમણા",
+      "key": "patan-patan-119"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Bhalgam",
+      "gu": "ભલગામ",
+      "key": "patan-patan-120"
+    },
+    {
+      "sr": "121",
+      "code": "121",
+      "en": "Ilampur",
+      "gu": "ઈલમપુર",
+      "key": "patan-patan-121"
+    },
+    {
+      "sr": "122",
+      "code": "122",
+      "en": "Mithi Vavdi",
+      "gu": "મીઠીવાવડી",
+      "key": "patan-patan-122"
+    },
+    {
+      "sr": "123",
+      "code": "123",
+      "en": "Sabosan",
+      "gu": "સબોસણ",
+      "key": "patan-patan-123"
+    },
+    {
+      "sr": "124",
+      "code": "124",
+      "en": "Gadosan",
+      "gu": "ગદોસણ",
+      "key": "patan-patan-124"
+    },
+    {
+      "sr": "125",
+      "code": "125",
+      "en": "Mahemdpur",
+      "gu": "મહેમદપુર",
+      "key": "patan-patan-125"
+    },
+    {
+      "sr": "126",
+      "code": "126",
+      "en": "Khimiyana",
+      "gu": "ખીમથાણા",
+      "key": "patan-patan-126"
+    },
+    {
+      "sr": "127",
+      "code": "127",
+      "en": "Sankhari",
+      "gu": "સંખારી",
+      "key": "patan-patan-127"
+    },
+    {
+      "sr": "129",
+      "code": "129",
+      "en": "Hamidpur",
+      "gu": "હમીદપુર",
+      "key": "patan-patan-129"
+    },
+    {
+      "sr": "130",
+      "code": "130",
+      "en": "Ranunj",
+      "gu": "રણુંજ",
+      "key": "patan-patan-130"
+    },
+    {
+      "sr": "131",
+      "code": "131",
+      "en": "Sander",
+      "gu": "સંડેર",
+      "key": "patan-patan-131"
+    },
+    {
+      "sr": "132",
+      "code": "132",
+      "en": "Matpur",
+      "gu": "માતપુર",
+      "key": "patan-patan-132"
+    },
+    {
+      "sr": "133",
+      "code": "133",
+      "en": "Ruwavi",
+      "gu": "રુવાવી",
+      "key": "patan-patan-133"
+    },
+    {
+      "sr": "134",
+      "code": "134",
+      "en": "Dalbdi",
+      "gu": "ડાભડી",
+      "key": "patan-patan-134"
+    },
+    {
+      "sr": "135",
+      "code": "135",
+      "en": "Manund",
+      "gu": "મણુંદ",
+      "key": "patan-patan-135"
+    },
+    {
+      "sr": "136",
+      "code": "136",
+      "en": "Samalpati",
+      "gu": "સમાલપાટી",
+      "key": "patan-patan-136"
+    },
+    {
+      "sr": "139",
+      "code": "139",
+      "en": "Norta",
+      "gu": "નોરતા",
+      "key": "patan-patan-139"
+    },
+    {
+      "sr": "141",
+      "code": "141",
+      "en": "Norta-Vanta",
+      "gu": "નોરતા-વાંટા",
+      "key": "patan-patan-141"
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "id": "morwa_hadaf",
+  "district": {
+    "en": "Panchmahal",
+    "gu": "પંચમહાલ"
+  },
+  "taluka": {
+    "id": "morwa_hadaf",
+    "en": "Morwa (Hadaf)",
+    "gu": "મોરવા (હડફ)"
+  },
+  "count": 52,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Morwa (H)",
+      "gu": "મોરવા(હ)",
+      "key": "panchmahal-morwa-hadaf-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Agarwada",
+      "gu": "અગરવાડા",
+      "key": "panchmahal-morwa-hadaf-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Tajpuri",
+      "gu": "તાજપૂરી",
+      "key": "panchmahal-morwa-hadaf-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Kasanpur",
+      "gu": "કસનપુર",
+      "key": "panchmahal-morwa-hadaf-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Rasulpur",
+      "gu": "રસુલપુર",
+      "key": "panchmahal-morwa-hadaf-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Mojari",
+      "gu": "મોજરી",
+      "key": "panchmahal-morwa-hadaf-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Bhatha",
+      "gu": "ભાઠા",
+      "key": "panchmahal-morwa-hadaf-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Chopda Bujarg",
+      "gu": "ચોપડાબુઝર્ગ",
+      "key": "panchmahal-morwa-hadaf-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Rajayta",
+      "gu": "રજાયતા",
+      "key": "panchmahal-morwa-hadaf-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Sagwada",
+      "gu": "સાગવાડા",
+      "key": "panchmahal-morwa-hadaf-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Bamna",
+      "gu": "બામણા",
+      "key": "panchmahal-morwa-hadaf-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Vadodar",
+      "gu": "વાડોદર",
+      "key": "panchmahal-morwa-hadaf-012"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Kadadra",
+      "gu": "કડાદરા",
+      "key": "panchmahal-morwa-hadaf-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Khanpur",
+      "gu": "ખાનપુર",
+      "key": "panchmahal-morwa-hadaf-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Kelod",
+      "gu": "કેલોદ",
+      "key": "panchmahal-morwa-hadaf-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Naglod",
+      "gu": "નાગલોદ",
+      "key": "panchmahal-morwa-hadaf-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Vejma",
+      "gu": "વેજમા",
+      "key": "panchmahal-morwa-hadaf-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Ganeshmuvadi",
+      "gu": "ગણેશમુવાડી",
+      "key": "panchmahal-morwa-hadaf-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Balukhedi",
+      "gu": "બલુખેડી",
+      "key": "panchmahal-morwa-hadaf-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Kuvazar",
+      "gu": "કુવાઝર",
+      "key": "panchmahal-morwa-hadaf-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Chandpur",
+      "gu": "ચાંદપુર",
+      "key": "panchmahal-morwa-hadaf-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Khudra",
+      "gu": "ખુદરા",
+      "key": "panchmahal-morwa-hadaf-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Parbiya",
+      "gu": "પરબીયા",
+      "key": "panchmahal-morwa-hadaf-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Mora",
+      "gu": "મોરા",
+      "key": "panchmahal-morwa-hadaf-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Deloth",
+      "gu": "દેલોથ",
+      "key": "panchmahal-morwa-hadaf-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Valaitha",
+      "gu": "વાલૈયા",
+      "key": "panchmahal-morwa-hadaf-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Matriya Wadi",
+      "gu": "માતરીયા વાડી",
+      "key": "panchmahal-morwa-hadaf-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Khabda",
+      "gu": "ખાબડા",
+      "key": "panchmahal-morwa-hadaf-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Saliya",
+      "gu": "સાલીયા",
+      "key": "panchmahal-morwa-hadaf-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Suliyat",
+      "gu": "સુલીયાત",
+      "key": "panchmahal-morwa-hadaf-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Nawagam",
+      "gu": "નવાગામ",
+      "key": "panchmahal-morwa-hadaf-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Ratanpur Metral",
+      "gu": "રતનપુર મેત્રાલ",
+      "key": "panchmahal-morwa-hadaf-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Vaneda",
+      "gu": "વનેડા",
+      "key": "panchmahal-morwa-hadaf-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Mekhar",
+      "gu": "મેખર",
+      "key": "panchmahal-morwa-hadaf-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Gajipur",
+      "gu": "ગાજીપુર",
+      "key": "panchmahal-morwa-hadaf-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Chopda Khurd",
+      "gu": "ચોપડાખુર્દ",
+      "key": "panchmahal-morwa-hadaf-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Khatwa",
+      "gu": "ખટવા",
+      "key": "panchmahal-morwa-hadaf-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Hareda",
+      "gu": "હારેડા",
+      "key": "panchmahal-morwa-hadaf-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Metral",
+      "gu": "મેત્રાલ",
+      "key": "panchmahal-morwa-hadaf-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Bhandoi",
+      "gu": "ભંડોઈ",
+      "key": "panchmahal-morwa-hadaf-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Bhilwaniya",
+      "gu": "ભીલવાણીયા",
+      "key": "panchmahal-morwa-hadaf-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Natapur",
+      "gu": "નાટાપુર",
+      "key": "panchmahal-morwa-hadaf-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Vandeli",
+      "gu": "વંદેલી",
+      "key": "panchmahal-morwa-hadaf-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Rampur Kashanpur",
+      "gu": "રામપુર કશનપુર",
+      "key": "panchmahal-morwa-hadaf-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Dangariya",
+      "gu": "ડાંગરીયા",
+      "key": "panchmahal-morwa-hadaf-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Matriya (Vejma)",
+      "gu": "માતરીયા(વેજમા)",
+      "key": "panchmahal-morwa-hadaf-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Bhuvar",
+      "gu": "ભુવર",
+      "key": "panchmahal-morwa-hadaf-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Viraniya",
+      "gu": "વિરણીયા",
+      "key": "panchmahal-morwa-hadaf-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Alun",
+      "gu": "આલું",
+      "key": "panchmahal-morwa-hadaf-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Nasirpur",
+      "gu": "નસીરપુર",
+      "key": "panchmahal-morwa-hadaf-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Vansdeliya",
+      "gu": "વાંસદેલીયા",
+      "key": "panchmahal-morwa-hadaf-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Khedapa Navi Vasahat",
+      "gu": "ખેડાપા નવી વસાહત",
+      "key": "panchmahal-morwa-hadaf-053"
+    }
+  ]
+}

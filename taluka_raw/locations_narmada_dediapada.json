@@ -1,0 +1,673 @@
+{
+  "id": "dediapada",
+  "district": {
+    "en": "Narmada",
+    "gu": "નર્મદા"
+  },
+  "taluka": {
+    "id": "dediapada",
+    "en": "Dediapada",
+    "gu": "ડેડીયાપાડા"
+  },
+  "count": 94,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Vedchha",
+      "gu": "વેડછા",
+      "key": "narmada-dediapada-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Fulsar",
+      "gu": "ફૂલસર",
+      "key": "narmada-dediapada-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Kaltar",
+      "gu": "કલતર",
+      "key": "narmada-dediapada-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Chopdi",
+      "gu": "ચોપડી",
+      "key": "narmada-dediapada-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Juna Mosda",
+      "gu": "જુના મોસદા",
+      "key": "narmada-dediapada-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Samarpada (Thawa)",
+      "gu": "સામરપાડા (થવા)",
+      "key": "narmada-dediapada-006"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Kanjal",
+      "gu": "કંજાલ",
+      "key": "narmada-dediapada-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Bebar",
+      "gu": "બેબાર",
+      "key": "narmada-dediapada-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Khatam",
+      "gu": "ખટામ",
+      "key": "narmada-dediapada-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Dediapada",
+      "gu": "ડેડીયાપાડા",
+      "key": "narmada-dediapada-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Arethi",
+      "gu": "અરેઠી",
+      "key": "narmada-dediapada-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Kharchipada",
+      "gu": "ખરચીપાડા",
+      "key": "narmada-dediapada-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Mathawali",
+      "gu": "માથાવલી",
+      "key": "narmada-dediapada-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Mojra",
+      "gu": "મોજરા",
+      "key": "narmada-dediapada-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Bal",
+      "gu": "બલ",
+      "key": "narmada-dediapada-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Nani Singloti",
+      "gu": "નાની સીગલોટી",
+      "key": "narmada-dediapada-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Kunbar",
+      "gu": "કુનબાર",
+      "key": "narmada-dediapada-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Sejpur",
+      "gu": "સેજપુર",
+      "key": "narmada-dediapada-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Mal",
+      "gu": "માલ",
+      "key": "narmada-dediapada-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Nana Sukaamba",
+      "gu": "નાના સુકાઆંબા",
+      "key": "narmada-dediapada-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Ladwa",
+      "gu": "લાડવા",
+      "key": "narmada-dediapada-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Mathasar",
+      "gu": "માથાસર",
+      "key": "narmada-dediapada-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Wagh Umar",
+      "gu": "વાઘઉમર",
+      "key": "narmada-dediapada-024"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Piplod",
+      "gu": "પિપલોદ",
+      "key": "narmada-dediapada-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Rambhwa",
+      "gu": "રાંભવા",
+      "key": "narmada-dediapada-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Bhutbeda",
+      "gu": "ભુતબેડા",
+      "key": "narmada-dediapada-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Timbapada",
+      "gu": "ટીંબાપાડા",
+      "key": "narmada-dediapada-029"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Pankhla",
+      "gu": "પાનખલા",
+      "key": "narmada-dediapada-031"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Pansar",
+      "gu": "પાનસર",
+      "key": "narmada-dediapada-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Khurdi",
+      "gu": "ખુરદી",
+      "key": "narmada-dediapada-034"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Pipla",
+      "gu": "પીપલા",
+      "key": "narmada-dediapada-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Besna",
+      "gu": "બેસણા",
+      "key": "narmada-dediapada-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Sukwal",
+      "gu": "સુકવાલ",
+      "key": "narmada-dediapada-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Dumkhal",
+      "gu": "ડુમખલ",
+      "key": "narmada-dediapada-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Mohbudi",
+      "gu": "મોહબુડી",
+      "key": "narmada-dediapada-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Patwali",
+      "gu": "પાટવલી.",
+      "key": "narmada-dediapada-042"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Tabda",
+      "gu": "તાબદા",
+      "key": "narmada-dediapada-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Moti Kalbi",
+      "gu": "મોટી કાલબી",
+      "key": "narmada-dediapada-045"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Bharada",
+      "gu": "ભરાડા",
+      "key": "narmada-dediapada-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Khabjidabada",
+      "gu": "ખાબજીદાબડા",
+      "key": "narmada-dediapada-049"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Sorapada",
+      "gu": "સોરાપાડા",
+      "key": "narmada-dediapada-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Medyusag",
+      "gu": "મેડયુસાગ",
+      "key": "narmada-dediapada-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Samot",
+      "gu": "સામોટ",
+      "key": "narmada-dediapada-054"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Sankli",
+      "gu": "સાંકલી",
+      "key": "narmada-dediapada-056"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Thapavi",
+      "gu": "થપાવી",
+      "key": "narmada-dediapada-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Bathdi",
+      "gu": "બથડી",
+      "key": "narmada-dediapada-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Wandri",
+      "gu": "વાંદરી",
+      "key": "narmada-dediapada-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Pomlapada",
+      "gu": "પોમલાપાડા",
+      "key": "narmada-dediapada-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Kokam",
+      "gu": "કોકમ",
+      "key": "narmada-dediapada-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Rukhal",
+      "gu": "રૂખલ",
+      "key": "narmada-dediapada-064"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Kanji",
+      "gu": "કણજી",
+      "key": "narmada-dediapada-066"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Rakhaskundi",
+      "gu": "રાખસકુંડી",
+      "key": "narmada-dediapada-069"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Payumar",
+      "gu": "પાયઉમર",
+      "key": "narmada-dediapada-071"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Moti Singloti",
+      "gu": "મોટીસીંગલોટી",
+      "key": "narmada-dediapada-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Dhankhetar",
+      "gu": "ધનખેતર",
+      "key": "narmada-dediapada-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Koliwada (Bogaj)",
+      "gu": "કોલીવાડા (બોગજ)",
+      "key": "narmada-dediapada-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Kabripadhar",
+      "gu": "કાબરીપઠાર",
+      "key": "narmada-dediapada-076"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Almawadi",
+      "gu": "અલમાવાડી",
+      "key": "narmada-dediapada-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Rohda",
+      "gu": "રોહદા",
+      "key": "narmada-dediapada-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Guldam",
+      "gu": "ગુલ્દાયામ",
+      "key": "narmada-dediapada-080"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Pangam",
+      "gu": "પણગામ",
+      "key": "narmada-dediapada-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Chuli",
+      "gu": "ચુલી",
+      "key": "narmada-dediapada-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Bhatpur",
+      "gu": "ભાટપુર",
+      "key": "narmada-dediapada-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Jambhar",
+      "gu": "જામ્બાર",
+      "key": "narmada-dediapada-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Moskuwa",
+      "gu": "મોસકુવા",
+      "key": "narmada-dediapada-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Manchipada",
+      "gu": "મંછીપાડા",
+      "key": "narmada-dediapada-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Magardev",
+      "gu": "મગરદેવ",
+      "key": "narmada-dediapada-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Dhanor",
+      "gu": "ધનોર",
+      "key": "narmada-dediapada-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Ninghat",
+      "gu": "નિંઘટ",
+      "key": "narmada-dediapada-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Mota Suka Amba",
+      "gu": "મોટા સુકા આંબા",
+      "key": "narmada-dediapada-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Koliwada (Pan)",
+      "gu": "કોલીવાડા(પણ)",
+      "key": "narmada-dediapada-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Kutilpada",
+      "gu": "કુટીલપાડા",
+      "key": "narmada-dediapada-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Khokhraumar",
+      "gu": "ખોખરાઉમર",
+      "key": "narmada-dediapada-094"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Jharnawadi",
+      "gu": "ઝરણાવાડી",
+      "key": "narmada-dediapada-097"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Solitha",
+      "gu": "સોલીથા",
+      "key": "narmada-dediapada-098"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Gadi",
+      "gu": "ગડી",
+      "key": "narmada-dediapada-101"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Mosit",
+      "gu": "મોસીટ",
+      "key": "narmada-dediapada-103"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Morjdi",
+      "gu": "મોરજડી",
+      "key": "narmada-dediapada-104"
+    },
+    {
+      "sr": "105",
+      "code": "105",
+      "en": "Gichad",
+      "gu": "ગીચડ",
+      "key": "narmada-dediapada-105"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Gadh",
+      "gu": "ગઢ",
+      "key": "narmada-dediapada-108"
+    },
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Bogaj",
+      "gu": "બોગજ",
+      "key": "narmada-dediapada-110"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Garda",
+      "gu": "ગારદા",
+      "key": "narmada-dediapada-111"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Panuda",
+      "gu": "પાનુડા",
+      "key": "narmada-dediapada-113"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Gajargota",
+      "gu": "ગાજરગોટા",
+      "key": "narmada-dediapada-114"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Bandi Sherwan",
+      "gu": "બાંડી શેરવાણ",
+      "key": "narmada-dediapada-115"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Navagam (Panuda)",
+      "gu": "નવાગામ (પાનુડા)",
+      "key": "narmada-dediapada-117"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Navagam",
+      "gu": "નવાગામ",
+      "key": "narmada-dediapada-118"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Ghodi",
+      "gu": "ઘોડી",
+      "key": "narmada-dediapada-119"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Boripitha",
+      "gu": "બોરીપીઠા",
+      "key": "narmada-dediapada-120"
+    },
+    {
+      "sr": "124",
+      "code": "124",
+      "en": "Mandala",
+      "gu": "મંડાળા",
+      "key": "narmada-dediapada-124"
+    },
+    {
+      "sr": "126",
+      "code": "126",
+      "en": "Ghantoli",
+      "gu": "ઘાંટોલી",
+      "key": "narmada-dediapada-126"
+    },
+    {
+      "sr": "127",
+      "code": "127",
+      "en": "Niwalda",
+      "gu": "નિવાલ્દા",
+      "key": "narmada-dediapada-127"
+    },
+    {
+      "sr": "130",
+      "code": "130",
+      "en": "Kanbudi",
+      "gu": "કનબુડી",
+      "key": "narmada-dediapada-130"
+    },
+    {
+      "sr": "131",
+      "code": "131",
+      "en": "Khaidipada",
+      "gu": "ખૈડીપાડા",
+      "key": "narmada-dediapada-131"
+    }
+  ]
+}

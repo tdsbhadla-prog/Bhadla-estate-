@@ -1,0 +1,309 @@
+{
+  "id": "dhrol",
+  "district": {
+    "en": "Jamnagar",
+    "gu": "જામનગર"
+  },
+  "taluka": {
+    "id": "dhrol",
+    "en": "Dhrol",
+    "gu": "ધ્રોલ"
+  },
+  "count": 42,
+  "villages": [
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Katda",
+      "gu": "કાતડા",
+      "key": "jamnagar-dhrol-035"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Khengarka",
+      "gu": "ખેંગારકા",
+      "key": "jamnagar-dhrol-038"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Khakhra",
+      "gu": "ખાખરા",
+      "key": "jamnagar-dhrol-041"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Kharva",
+      "gu": "ખારવા",
+      "key": "jamnagar-dhrol-020"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Khijadiya",
+      "gu": "ખીજડીયા",
+      "key": "jamnagar-dhrol-037"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Gadhada",
+      "gu": "ગઢડા",
+      "key": "jamnagar-dhrol-027"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Golita",
+      "gu": "ગોલીટા",
+      "key": "jamnagar-dhrol-039"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Dharampur",
+      "gu": "ધરમપુર",
+      "key": "jamnagar-dhrol-016"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Dhrol",
+      "gu": "ધ્રોલ",
+      "key": "jamnagar-dhrol-042"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Chhalla",
+      "gu": "છલ્લા",
+      "key": "jamnagar-dhrol-034"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Jabida",
+      "gu": "જાબીડા",
+      "key": "jamnagar-dhrol-033"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Jayva",
+      "gu": "જાયવા",
+      "key": "jamnagar-dhrol-019"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Jaliya (Mansar)",
+      "gu": "જાળીયા(માનસર)",
+      "key": "jamnagar-dhrol-030"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Dangra",
+      "gu": "ડાંગરા",
+      "key": "jamnagar-dhrol-040"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Dedakdad",
+      "gu": "દેડકદડ",
+      "key": "jamnagar-dhrol-025"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Nathuvadla",
+      "gu": "નથુવડલા",
+      "key": "jamnagar-dhrol-010"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Nana Garediya",
+      "gu": "નાના ગરેડીયા",
+      "key": "jamnagar-dhrol-002"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Nana Vagudad",
+      "gu": "નાના વાગુદડ",
+      "key": "jamnagar-dhrol-013"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Pipar toda",
+      "gu": "પીપરટોડા",
+      "key": "jamnagar-dhrol-036"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Bijalka",
+      "gu": "બીજલકા",
+      "key": "jamnagar-dhrol-022"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Bhensdad",
+      "gu": "ભેંસદડ",
+      "key": "jamnagar-dhrol-005"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Majoth",
+      "gu": "મજોઠ",
+      "key": "jamnagar-dhrol-001"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Manekpar",
+      "gu": "માણેકપર",
+      "key": "jamnagar-dhrol-007"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Mavapar",
+      "gu": "માવાપર",
+      "key": "jamnagar-dhrol-012"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Mota Itala",
+      "gu": "મોટા ઈટાળા",
+      "key": "jamnagar-dhrol-023"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Mota Garediya",
+      "gu": "મોટા ગરેડીયા",
+      "key": "jamnagar-dhrol-009"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Mota Vagudad",
+      "gu": "મોટા વાગુદડ",
+      "key": "jamnagar-dhrol-014"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Modpar",
+      "gu": "મોડપર",
+      "key": "jamnagar-dhrol-017"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Rajpar",
+      "gu": "રાજપર",
+      "key": "jamnagar-dhrol-032"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Roziya",
+      "gu": "રોઝીયા",
+      "key": "jamnagar-dhrol-029"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Latipur",
+      "gu": "લતીપુર",
+      "key": "jamnagar-dhrol-006"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Laiyala",
+      "gu": "લૈયાળા",
+      "key": "jamnagar-dhrol-024"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Vankiya",
+      "gu": "વાંકીયા",
+      "key": "jamnagar-dhrol-021"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Sagaliya",
+      "gu": "સગાળીયા",
+      "key": "jamnagar-dhrol-015"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Sudhadhuna",
+      "gu": "સુધાધુના",
+      "key": "jamnagar-dhrol-018"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Sanosara",
+      "gu": "સણોસરા",
+      "key": "jamnagar-dhrol-026"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Sumra",
+      "gu": "સુમરા",
+      "key": "jamnagar-dhrol-031"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Soyal",
+      "gu": "સોયલ",
+      "key": "jamnagar-dhrol-011"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Hajamchora",
+      "gu": "હજામચોરા",
+      "key": "jamnagar-dhrol-004"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Hamapar",
+      "gu": "હમાપર",
+      "key": "jamnagar-dhrol-028"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Haripar",
+      "gu": "હરીપર",
+      "key": "jamnagar-dhrol-008"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Hadatoda",
+      "gu": "હાડાટોડા",
+      "key": "jamnagar-dhrol-003"
+    }
+  ]
+}

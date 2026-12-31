@@ -1,0 +1,169 @@
+{
+  "id": "khergam",
+  "district": {
+    "en": "Navsari",
+    "gu": "નવસારી"
+  },
+  "taluka": {
+    "id": "khergam",
+    "en": "Khergam",
+    "gu": "ખેરગામ"
+  },
+  "count": 22,
+  "villages": [
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Wad",
+      "gu": "વાડ",
+      "key": "navsari-khergam-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Pananj",
+      "gu": "પણંજ",
+      "key": "navsari-khergam-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Achhawani",
+      "gu": "આછવણી",
+      "key": "navsari-khergam-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Nadghari",
+      "gu": "નડગધરી",
+      "key": "navsari-khergam-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Dhamdhuma",
+      "gu": "ધામધુમા",
+      "key": "navsari-khergam-067"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Panikhadak",
+      "gu": "પાણીખડક",
+      "key": "navsari-khergam-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Debarpada",
+      "gu": "ડેબરપાડા",
+      "key": "navsari-khergam-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Ruzwani",
+      "gu": "રૂઝવણી",
+      "key": "navsari-khergam-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Waw",
+      "gu": "વાવ",
+      "key": "navsari-khergam-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Khergam",
+      "gu": "ખેરગામ",
+      "key": "navsari-khergam-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Gauri",
+      "gu": "ગૌરી",
+      "key": "navsari-khergam-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Jamanpada",
+      "gu": "જામનપાડા",
+      "key": "navsari-khergam-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Toranvera",
+      "gu": "તોરણવેરા",
+      "key": "navsari-khergam-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Kakadveri",
+      "gu": "કાકડવેરી",
+      "key": "navsari-khergam-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Chhimanpada",
+      "gu": "ચીમનપાડા",
+      "key": "navsari-khergam-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Bhej",
+      "gu": "બ્હેજ",
+      "key": "navsari-khergam-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Bhairvi",
+      "gu": "ભૈરવી",
+      "key": "navsari-khergam-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Peladi Bhairvi",
+      "gu": "પેલાડી ભૈરવી",
+      "key": "navsari-khergam-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Naranpor",
+      "gu": "નારણપોર",
+      "key": "navsari-khergam-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Nandhai",
+      "gu": "નાંઘઈ",
+      "key": "navsari-khergam-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Vadpada",
+      "gu": "વડપાડા",
+      "key": "navsari-khergam-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Pati",
+      "gu": "પાટી",
+      "key": "navsari-khergam-087"
+    }
+  ]
+}

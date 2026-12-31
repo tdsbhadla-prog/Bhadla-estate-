@@ -1,0 +1,701 @@
+{
+  "id": "kalavad",
+  "district": {
+    "en": "Jamnagar",
+    "gu": "જામનગર"
+  },
+  "taluka": {
+    "id": "kalavad",
+    "en": "Kalavad",
+    "gu": "કાલાવડ"
+  },
+  "count": 98,
+  "villages": [
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Arla",
+      "gu": "અરલા",
+      "key": "jamnagar-kalavad-069"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Anandpar",
+      "gu": "આણંદપર",
+      "key": "jamnagar-kalavad-034"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Umrala",
+      "gu": "ઉમરાળા",
+      "key": "jamnagar-kalavad-088"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Kalmeghda",
+      "gu": "કાલમેઘડા",
+      "key": "jamnagar-kalavad-097"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Kalavad",
+      "gu": "કાલાવડ",
+      "key": "jamnagar-kalavad-100"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Kotha Bhadukiya",
+      "gu": "કોઠા ભડુકીયા",
+      "key": "jamnagar-kalavad-054"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Khad Dhoraji",
+      "gu": "ખડ ધોરાજી",
+      "key": "jamnagar-kalavad-056"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Khandhera",
+      "gu": "ખંઢેરા",
+      "key": "jamnagar-kalavad-005"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Kharedi",
+      "gu": "ખરેડી",
+      "key": "jamnagar-kalavad-094"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Khankotda",
+      "gu": "ખાનકોટડા",
+      "key": "jamnagar-kalavad-002"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Khimani Sanosara",
+      "gu": "ખીમાણી સણોસરા",
+      "key": "jamnagar-kalavad-051"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Gunda",
+      "gu": "ગુંદા",
+      "key": "jamnagar-kalavad-095"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Galpadar",
+      "gu": "ગલપાદર",
+      "key": "jamnagar-kalavad-043"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Golaniya",
+      "gu": "ગોલણીયા",
+      "key": "jamnagar-kalavad-029"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Dhun Dhoraji",
+      "gu": "ધુન ધોરાજી",
+      "key": "jamnagar-kalavad-085"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Chela Bedi",
+      "gu": "ચેલા બેડી",
+      "key": "jamnagar-kalavad-046"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Chapra",
+      "gu": "ચાપરા",
+      "key": "jamnagar-kalavad-053"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Chhatar",
+      "gu": "છત્તર",
+      "key": "jamnagar-kalavad-068"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Juvanpar",
+      "gu": "જુવાનપર",
+      "key": "jamnagar-kalavad-015"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Jashapar",
+      "gu": "જશાપર",
+      "key": "jamnagar-kalavad-038"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Jamvali",
+      "gu": "જામવાળી",
+      "key": "jamnagar-kalavad-070"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Jalansar",
+      "gu": "જાલણસર",
+      "key": "jamnagar-kalavad-062"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Jivapar",
+      "gu": "જીવાપર",
+      "key": "jamnagar-kalavad-031"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Toda",
+      "gu": "ટોડા",
+      "key": "jamnagar-kalavad-091"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Dungarali Devliya",
+      "gu": "ડુંગરાળી દેવળીયા",
+      "key": "jamnagar-kalavad-025"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Deri",
+      "gu": "ડેરી",
+      "key": "jamnagar-kalavad-077"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Dangarvada",
+      "gu": "ડાંગરવડા",
+      "key": "jamnagar-kalavad-075"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Dhedh Khijadiya",
+      "gu": "ઢેઢ ખીજડીયા",
+      "key": "jamnagar-kalavad-037"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Dudhala",
+      "gu": "દુધાળા",
+      "key": "jamnagar-kalavad-028"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Davli",
+      "gu": "દાવલી",
+      "key": "jamnagar-kalavad-042"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Napaniya Khijadiya",
+      "gu": "નપાણીયા ખીજડીયા",
+      "key": "jamnagar-kalavad-079"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Navagam",
+      "gu": "નવાગામ",
+      "key": "jamnagar-kalavad-089"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Navaniya Khakhariya",
+      "gu": "નવાણીયા ખાખરીયા",
+      "key": "jamnagar-kalavad-017"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Nagpur",
+      "gu": "નાગપુર",
+      "key": "jamnagar-kalavad-021"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Nana Panchdevda",
+      "gu": "નાના પાંચદેવડા",
+      "key": "jamnagar-kalavad-067"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Nana Badanpar",
+      "gu": "નાના બાદનપર",
+      "key": "jamnagar-kalavad-004"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Nana Vadala",
+      "gu": "નાના વડાલા",
+      "key": "jamnagar-kalavad-074"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Nani Nagajar",
+      "gu": "નાની નાગાજર",
+      "key": "jamnagar-kalavad-011"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Nani Bhagedi",
+      "gu": "નાની ભગેડી",
+      "key": "jamnagar-kalavad-040"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Nani Bhalsan",
+      "gu": "નાની ભલસાણ",
+      "key": "jamnagar-kalavad-024"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Nani Vavdi",
+      "gu": "નાની વાવડી",
+      "key": "jamnagar-kalavad-030"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Nikava",
+      "gu": "નીકાવા",
+      "key": "jamnagar-kalavad-035"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Prabhuji Pipliya",
+      "gu": "પ્રભુજી પીપળીયા",
+      "key": "jamnagar-kalavad-099"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Pata Meghpar",
+      "gu": "પાતા મેઘપર",
+      "key": "jamnagar-kalavad-033"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Pithadiya",
+      "gu": "પીઠડીયા",
+      "key": "jamnagar-kalavad-012"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Pipar",
+      "gu": "પીપર",
+      "key": "jamnagar-kalavad-073"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Pipliya (Dhandhaliya)",
+      "gu": "પીપળીયા (ધાંધલીયા)",
+      "key": "jamnagar-kalavad-057"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Fagas",
+      "gu": "ફગાસ",
+      "key": "jamnagar-kalavad-081"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Bediya",
+      "gu": "બેડીયા",
+      "key": "jamnagar-kalavad-058"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Beraja",
+      "gu": "બેરાજા",
+      "key": "jamnagar-kalavad-023"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Banga",
+      "gu": "બાંગા",
+      "key": "jamnagar-kalavad-022"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Bamangam",
+      "gu": "બામણગામ",
+      "key": "jamnagar-kalavad-092"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Balambhdi",
+      "gu": "બાલંભડી",
+      "key": "jamnagar-kalavad-060"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Bava Khakhariya",
+      "gu": "બાવા ખાખરીયા",
+      "key": "jamnagar-kalavad-018"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Bodi",
+      "gu": "બોડી",
+      "key": "jamnagar-kalavad-065"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Bhangda",
+      "gu": "ભંગડા",
+      "key": "jamnagar-kalavad-090"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Bhagat Khijadiya",
+      "gu": "ભગત ખીજડીયા",
+      "key": "jamnagar-kalavad-078"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Bhayu Khakhariya",
+      "gu": "ભાયુ ખાખરીયા",
+      "key": "jamnagar-kalavad-032"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Bhavabhi Khijadiya",
+      "gu": "ભાવાભી ખીજડીયા",
+      "key": "jamnagar-kalavad-093"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Bhimanu Gam",
+      "gu": "ભીમાનુ ગામ",
+      "key": "jamnagar-kalavad-007"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Makrani Sanosara",
+      "gu": "મકરાણી સણોસરા",
+      "key": "jamnagar-kalavad-061"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Makaji Meghpar",
+      "gu": "મકાજી મેઘપર",
+      "key": "jamnagar-kalavad-013"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Machhlivad",
+      "gu": "મછલીવડ",
+      "key": "jamnagar-kalavad-048"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Metiya",
+      "gu": "મેટીયા",
+      "key": "jamnagar-kalavad-076"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Mulila",
+      "gu": "મુળીલા",
+      "key": "jamnagar-kalavad-071"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Makhakarod",
+      "gu": "માખાકરોડ",
+      "key": "jamnagar-kalavad-096"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Machharda",
+      "gu": "માછરડા",
+      "key": "jamnagar-kalavad-082"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Mota Panchdevda",
+      "gu": "મોટા પાંચદેવડા",
+      "key": "jamnagar-kalavad-066"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Mota Bhadukiya",
+      "gu": "મોટા ભાડુકીયા",
+      "key": "jamnagar-kalavad-059"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Mota Vadala",
+      "gu": "મોટા વડાલા",
+      "key": "jamnagar-kalavad-016"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Moti Nagajar",
+      "gu": "મોટી નાગાઝર",
+      "key": "jamnagar-kalavad-010"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Moti Bhagedi",
+      "gu": "મોટી ભગેડી",
+      "key": "jamnagar-kalavad-041"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Moti Matli",
+      "gu": "મોટી માટલી",
+      "key": "jamnagar-kalavad-003"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Moti Vavdi",
+      "gu": "મોટી વાવડી",
+      "key": "jamnagar-kalavad-083"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Morvadi",
+      "gu": "મોરવાડી",
+      "key": "jamnagar-kalavad-064"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Moridad",
+      "gu": "મોરીદડ",
+      "key": "jamnagar-kalavad-098"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Ravashiya",
+      "gu": "રવશીયા",
+      "key": "jamnagar-kalavad-026"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Rajda",
+      "gu": "રાજડા",
+      "key": "jamnagar-kalavad-055"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Rajsthali",
+      "gu": "રાજસ્થાલી",
+      "key": "jamnagar-kalavad-052"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Rampar",
+      "gu": "રામપર",
+      "key": "jamnagar-kalavad-044"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Rinari",
+      "gu": "રીનારી",
+      "key": "jamnagar-kalavad-080"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Labukiya Bhadukiya",
+      "gu": "લબુકીયા ભાડુકીયા",
+      "key": "jamnagar-kalavad-072"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Laloi",
+      "gu": "લલોઈ",
+      "key": "jamnagar-kalavad-027"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Vazir Khakhariya",
+      "gu": "વઝીર ખાખરીયા",
+      "key": "jamnagar-kalavad-063"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Vibhaniya",
+      "gu": "વીભાણીયા",
+      "key": "jamnagar-kalavad-014"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Virvav",
+      "gu": "વીરવાવ",
+      "key": "jamnagar-kalavad-019"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Vodisang",
+      "gu": "વોડીસાંગ",
+      "key": "jamnagar-kalavad-006"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Shishang",
+      "gu": "શીશાંગ",
+      "key": "jamnagar-kalavad-036"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Satiya",
+      "gu": "સતીયા",
+      "key": "jamnagar-kalavad-008"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Sanala",
+      "gu": "સનાળા",
+      "key": "jamnagar-kalavad-039"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Sarvaniya",
+      "gu": "સરવાણીયા",
+      "key": "jamnagar-kalavad-050"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Sarapadar",
+      "gu": "સરાપાદર",
+      "key": "jamnagar-kalavad-001"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Savli",
+      "gu": "સાવલી",
+      "key": "jamnagar-kalavad-047"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Sortha",
+      "gu": "સોરઠા",
+      "key": "jamnagar-kalavad-009"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Hukumati Sarvaniya",
+      "gu": "હકુમતી સરવાણીયા",
+      "key": "jamnagar-kalavad-084"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Haripar (Khandhera)",
+      "gu": "હરીપર (ખંઢેરા)",
+      "key": "jamnagar-kalavad-020"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Haripar (Mevasa)",
+      "gu": "હરીપર (મેવાસા)",
+      "key": "jamnagar-kalavad-086"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Hansthal",
+      "gu": "હંસ્થલ",
+      "key": "jamnagar-kalavad-045"
+    }
+  ]
+}

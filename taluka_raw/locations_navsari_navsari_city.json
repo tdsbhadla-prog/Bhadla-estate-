@@ -1,0 +1,92 @@
+{
+  "id": "navsari-city",
+  "district": {
+    "en": "Navsari",
+    "gu": "નવસારી"
+  },
+  "taluka": {
+    "id": "navsari-city",
+    "en": "Navsari City",
+    "gu": "નવસારી શહેર"
+  },
+  "count": 11,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Navsari (City)",
+      "gu": "નવસારી(શહેર)",
+      "key": "navsari-navsari-city-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Viraval",
+      "gu": "વિરાવળ",
+      "key": "navsari-navsari-city-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Kabilpore",
+      "gu": "કબીલપોર",
+      "key": "navsari-navsari-city-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Tighra",
+      "gu": "તીઘરા",
+      "key": "navsari-navsari-city-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Chovisi",
+      "gu": "ચોવીસી",
+      "key": "navsari-navsari-city-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Chhapra",
+      "gu": "છાપરા",
+      "key": "navsari-navsari-city-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Italva",
+      "gu": "ઈટાળવા",
+      "key": "navsari-navsari-city-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Jamalpore",
+      "gu": "જમાલપોર",
+      "key": "navsari-navsari-city-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Kaliyavadi",
+      "gu": "કાલીયાવાડી",
+      "key": "navsari-navsari-city-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Vijalpor",
+      "gu": "વિજલપોર",
+      "key": "navsari-navsari-city-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Jalalpore",
+      "gu": "જલાલપોર",
+      "key": "navsari-navsari-city-011"
+    }
+  ]
+}

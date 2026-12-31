@@ -1,0 +1,366 @@
+{
+  "id": "halvad",
+  "district": {
+    "en": "Morbi",
+    "gu": "મોરબી"
+  },
+  "taluka": {
+    "id": "halvad",
+    "en": "Halvad",
+    "gu": "હળવદ"
+  },
+  "count": 50,
+  "villages": [
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Ajitgadh",
+      "gu": "અજીતગઢ",
+      "key": "morbi-halvad-004"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Ingorala",
+      "gu": "ઈંગોરાળા",
+      "key": "morbi-halvad-013"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Ishanpur",
+      "gu": "ઈશનપુર",
+      "key": "morbi-halvad-012"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Kadiyana",
+      "gu": "કડીયાણા",
+      "key": "morbi-halvad-045"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Kedariya",
+      "gu": "કેદારીયા",
+      "key": "morbi-halvad-031"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Kavadiya",
+      "gu": "કવાડીયા",
+      "key": "morbi-halvad-033"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Kidi",
+      "gu": "કીડી",
+      "key": "morbi-halvad-011"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Koyba",
+      "gu": "કોયબા",
+      "key": "morbi-halvad-035"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Khetardi",
+      "gu": "ખેતરડી",
+      "key": "morbi-halvad-067"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Khod",
+      "gu": "ખોડ",
+      "key": "morbi-halvad-005"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Golsan",
+      "gu": "ગોલાસણ",
+      "key": "morbi-halvad-048"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Ghanad",
+      "gu": "ઘણાદ",
+      "key": "morbi-halvad-009"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Ghanshyampur",
+      "gu": "ઘનશ્યામપુર",
+      "key": "morbi-halvad-036"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Chandragadh",
+      "gu": "ચંદ્રગઢ",
+      "key": "morbi-halvad-023"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Chumpani",
+      "gu": "ચુંપણી",
+      "key": "morbi-halvad-065"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Charadva",
+      "gu": "ચરાડવા",
+      "key": "morbi-halvad-043"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Chadadra",
+      "gu": "ચાડદ્રા",
+      "key": "morbi-halvad-017"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Chitrodi",
+      "gu": "ચિત્રોડી",
+      "key": "morbi-halvad-051"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Juna Amrapar",
+      "gu": "જુના અમરાપર",
+      "key": "morbi-halvad-018"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Juna Devaliya",
+      "gu": "જુના દેવળીયા",
+      "key": "morbi-halvad-041"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Jogad",
+      "gu": "જોગડ",
+      "key": "morbi-halvad-006"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Tikar",
+      "gu": "ટીકર",
+      "key": "morbi-halvad-002"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Dungarpur",
+      "gu": "ડુંગરપુર",
+      "key": "morbi-halvad-059"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Dhavana",
+      "gu": "ઢવાણા",
+      "key": "morbi-halvad-034"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Devipur",
+      "gu": "દેવીપુર",
+      "key": "morbi-halvad-044"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Dighdiya",
+      "gu": "દીઘડીયા",
+      "key": "morbi-halvad-052"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Ghanala",
+      "gu": "ધનાળા",
+      "key": "morbi-halvad-030"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Dhulkot",
+      "gu": "ધુળકોટ",
+      "key": "morbi-halvad-027"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Nava Amrapar",
+      "gu": "નવા અમરાપર",
+      "key": "morbi-halvad-014"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Nava Ghanshyamgadh",
+      "gu": "નવા ઘનશ્યામગઢ",
+      "key": "morbi-halvad-019"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Nava Ghatila",
+      "gu": "નવા ઘાટીલા",
+      "key": "morbi-halvad-001"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Nava Devaliya",
+      "gu": "નવા દેવળીયા",
+      "key": "morbi-halvad-042"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Pratapgadh",
+      "gu": "પ્રતાપગઢ",
+      "key": "morbi-halvad-029"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Palasan",
+      "gu": "પલાસણ",
+      "key": "morbi-halvad-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Pandatirath",
+      "gu": "પાંડાતીરથ",
+      "key": "morbi-halvad-054"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Butvada",
+      "gu": "બુટવડા",
+      "key": "morbi-halvad-022"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Bhalgamda",
+      "gu": "ભલગામડા",
+      "key": "morbi-halvad-049"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Mangalpur",
+      "gu": "મંગળપુર",
+      "key": "morbi-halvad-021"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Mathurnagar",
+      "gu": "મથુરાનગર",
+      "key": "morbi-halvad-026"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Mathapur",
+      "gu": "મથાપુર",
+      "key": "morbi-halvad-015"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Merupar",
+      "gu": "મેરૂપર",
+      "key": "morbi-halvad-047"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Manekwada",
+      "gu": "માણેકવાડા",
+      "key": "morbi-halvad-066"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Mathak",
+      "gu": "માથક",
+      "key": "morbi-halvad-061"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Mangadh",
+      "gu": "માનગઢ",
+      "key": "morbi-halvad-003"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Mansar",
+      "gu": "માનસર",
+      "key": "morbi-halvad-038"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Malaniyad",
+      "gu": "માલણીયાદ",
+      "key": "morbi-halvad-010"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Mithani",
+      "gu": "મીથાણી",
+      "key": "morbi-halvad-016"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Ranchhodgadh",
+      "gu": "રણછોડગઢ",
+      "key": "morbi-halvad-063"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Ranjitgadh",
+      "gu": "રણજીતગઢ",
+      "key": "morbi-halvad-032"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Ranmalpur",
+      "gu": "રણમલપુર",
+      "key": "morbi-halvad-008"
+    }
+  ],
+  "partial": true
+}

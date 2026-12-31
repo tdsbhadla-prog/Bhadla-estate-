@@ -1,0 +1,967 @@
+{
+  "id": "lunawada",
+  "district": {
+    "en": "Mahisagar",
+    "gu": "મહિસાગર"
+  },
+  "taluka": {
+    "id": "lunawada",
+    "en": "Lunawada",
+    "gu": "લુણાવાડા"
+  },
+  "count": 136,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Agarwada",
+      "gu": "આગરવાડા",
+      "key": "mahisagar-lunawada-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Amblimuwada",
+      "gu": "આંબલીમુવાડા",
+      "key": "mahisagar-lunawada-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Ankalwa",
+      "gu": "આંકલવા",
+      "key": "mahisagar-lunawada-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Aritha",
+      "gu": "અરીઠા",
+      "key": "mahisagar-lunawada-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Arithi",
+      "gu": "અરીઠી",
+      "key": "mahisagar-lunawada-005"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Barotna Muwada",
+      "gu": "બારોટના મુવાડા",
+      "key": "mahisagar-lunawada-007"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Bhlada",
+      "gu": "ભલાડા",
+      "key": "mahisagar-lunawada-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Bhamra",
+      "gu": "ભમરા",
+      "key": "mahisagar-lunawada-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Bhanpur",
+      "gu": "ભાણપુર",
+      "key": "mahisagar-lunawada-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Bharthajini Muwadi",
+      "gu": "ભારથાજીની મુવાડી",
+      "key": "mahisagar-lunawada-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Bhatpura",
+      "gu": "ભાટપુરા",
+      "key": "mahisagar-lunawada-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Bhayasar",
+      "gu": "ભાયાસર",
+      "key": "mahisagar-lunawada-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Bhimpura",
+      "gu": "ભીમપુર",
+      "key": "mahisagar-lunawada-016"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Bhulakhantni Muwadi",
+      "gu": "ભુલાખાંટની મુવાડી",
+      "key": "mahisagar-lunawada-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Bhuwal",
+      "gu": "ભુવાલ",
+      "key": "mahisagar-lunawada-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Budhabhaina Chhapora",
+      "gu": "બુધાભાઈના છાપોરા",
+      "key": "mahisagar-lunawada-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Champeli",
+      "gu": "ચાંપેલી",
+      "key": "mahisagar-lunawada-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Chandpur",
+      "gu": "ચંદપુર",
+      "key": "mahisagar-lunawada-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Chansar",
+      "gu": "ચનસર",
+      "key": "mahisagar-lunawada-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Chapatiya",
+      "gu": "ચપટીયા",
+      "key": "mahisagar-lunawada-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Charanna Bhesawada",
+      "gu": "ચારણના ભેસાવાડા",
+      "key": "mahisagar-lunawada-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Charangam (Na)",
+      "gu": "ચારણગામ (ન)",
+      "key": "mahisagar-lunawada-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Charangam (Sa)",
+      "gu": "ચારણગામ (સા)",
+      "key": "mahisagar-lunawada-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Chatkabeli",
+      "gu": "ચાટકાબેલી",
+      "key": "mahisagar-lunawada-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Chauhana Muwada",
+      "gu": "ચૌહાણના મુવાડા",
+      "key": "mahisagar-lunawada-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Chawdiya",
+      "gu": "ચાવડીયા",
+      "key": "mahisagar-lunawada-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Chawdana Muwada",
+      "gu": "ચાવડાના મુવાડા",
+      "key": "mahisagar-lunawada-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Chawdibaina Muwada",
+      "gu": "ચાવડીબાઈના મુવાડા",
+      "key": "mahisagar-lunawada-032"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Chhapri (Wardhari)",
+      "gu": "છાપરી (વરધરી)",
+      "key": "mahisagar-lunawada-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Chhapri Muwada",
+      "gu": "છાપરી મુવાડા",
+      "key": "mahisagar-lunawada-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Chopda",
+      "gu": "ચોપડા",
+      "key": "mahisagar-lunawada-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Chori",
+      "gu": "ચોરી",
+      "key": "mahisagar-lunawada-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Chuwanana Muwada",
+      "gu": "ચુવાણના મુવાડા",
+      "key": "mahisagar-lunawada-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Daljina Chakliya",
+      "gu": "દલજીના ચાકલીયા",
+      "key": "mahisagar-lunawada-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Dalkhadiya",
+      "gu": "દલુખડીયા",
+      "key": "mahisagar-lunawada-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Dalwaisawli",
+      "gu": "દલવાઈસાવલી",
+      "key": "mahisagar-lunawada-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Daniaya",
+      "gu": "દાણીયા",
+      "key": "mahisagar-lunawada-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Denta",
+      "gu": "ડેંટા",
+      "key": "mahisagar-lunawada-043"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Dhamod",
+      "gu": "ધામોદ",
+      "key": "mahisagar-lunawada-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Dhesiya",
+      "gu": "ઢેસીયા",
+      "key": "mahisagar-lunawada-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Dholi",
+      "gu": "ધોળી",
+      "key": "mahisagar-lunawada-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Dokelaw",
+      "gu": "ડોકેલાવ",
+      "key": "mahisagar-lunawada-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Dokeliyani Muwadi",
+      "gu": "ડોકેલીયાની મુવાડી",
+      "key": "mahisagar-lunawada-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Dolatpura",
+      "gu": "દોલતપુરા",
+      "key": "mahisagar-lunawada-050"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Fatajina Gorada",
+      "gu": "ફતાજીના ગોરાડા",
+      "key": "mahisagar-lunawada-052"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Gadhanpur",
+      "gu": "ગધનપુર",
+      "key": "mahisagar-lunawada-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Gadhvina Gorada",
+      "gu": "ગઢવીના ગોરાડા",
+      "key": "mahisagar-lunawada-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Gariya",
+      "gu": "ગરીયા",
+      "key": "mahisagar-lunawada-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Gengdiya",
+      "gu": "ગેંગડીયા",
+      "key": "mahisagar-lunawada-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Ghantaw",
+      "gu": "ઘંટાવ",
+      "key": "mahisagar-lunawada-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Ghantiyada",
+      "gu": "ઘંટીયાડા",
+      "key": "mahisagar-lunawada-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Ghodariya",
+      "gu": "ઘોડારીયા",
+      "key": "mahisagar-lunawada-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Godna Muwada",
+      "gu": "ગોડના મુવાડા",
+      "key": "mahisagar-lunawada-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Gohilna Muwada",
+      "gu": "ગોહિલના મુવાડા",
+      "key": "mahisagar-lunawada-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Gokalpura (Ma)",
+      "gu": "ગોકળપુરા (મ)",
+      "key": "mahisagar-lunawada-064"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Golana Palla",
+      "gu": "ગોલાના પાલ્લા",
+      "key": "mahisagar-lunawada-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Govindpura",
+      "gu": "ગોવિંદપુરા",
+      "key": "mahisagar-lunawada-067"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Jagapagina Muwada",
+      "gu": "જગાપગીના મુવાડા",
+      "key": "mahisagar-lunawada-081"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Jesingpur",
+      "gu": "જેસીંગપુર",
+      "key": "mahisagar-lunawada-084"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Jitpur",
+      "gu": "જીતપુર",
+      "key": "mahisagar-lunawada-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Jiwanjina Chhapora",
+      "gu": "જીવણજીના છાપોરા",
+      "key": "mahisagar-lunawada-087"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Jufrali",
+      "gu": "જુફરાલી",
+      "key": "mahisagar-lunawada-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Juna Gorada",
+      "gu": "જુના ગોરાડા",
+      "key": "mahisagar-lunawada-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Juna Kalwa",
+      "gu": "જુના કાળવા",
+      "key": "mahisagar-lunawada-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Juna Muwada",
+      "gu": "જુના મુવાડા",
+      "key": "mahisagar-lunawada-093"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Kachhotiyana Muwada",
+      "gu": "કછોટીયાના મુવાડા",
+      "key": "mahisagar-lunawada-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Kadachhla",
+      "gu": "કડાછલા",
+      "key": "mahisagar-lunawada-096"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Kakchiya",
+      "gu": "કાકચીયા",
+      "key": "mahisagar-lunawada-097"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Kakana Bhesawada",
+      "gu": "કાકાના ભેસાવાડા",
+      "key": "mahisagar-lunawada-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Kakana Chamariya",
+      "gu": "કાકાના ચમારીયા",
+      "key": "mahisagar-lunawada-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Kalyanpura",
+      "gu": "કલ્યાણપુરા",
+      "key": "mahisagar-lunawada-100"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Kanela",
+      "gu": "કાનેલા",
+      "key": "mahisagar-lunawada-102"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Kanajaw",
+      "gu": "કણજાવ",
+      "key": "mahisagar-lunawada-103"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Kantha",
+      "gu": "કાંઠા",
+      "key": "mahisagar-lunawada-106"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Karanbariyana Muwada",
+      "gu": "કરણબારીયાના મુવાડા",
+      "key": "mahisagar-lunawada-107"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Kaslal",
+      "gu": "કસલાલ",
+      "key": "mahisagar-lunawada-108"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Khantna Bhesawada",
+      "gu": "ખાંટના ભેસાવાડા",
+      "key": "mahisagar-lunawada-112"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Khempur",
+      "gu": "ખેમપુર",
+      "key": "mahisagar-lunawada-115"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Khoda Amba",
+      "gu": "ખોડાઆંબા",
+      "key": "mahisagar-lunawada-116"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Khoda Amba Jungle",
+      "gu": "ખોડાઆંબા જંગલ",
+      "key": "mahisagar-lunawada-117"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Khundhi",
+      "gu": "ખુંધી",
+      "key": "mahisagar-lunawada-118"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Kidiya",
+      "gu": "કીડીયા",
+      "key": "mahisagar-lunawada-119"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Koliyani Muwadi",
+      "gu": "કોલીયાની મુવાડી",
+      "key": "mahisagar-lunawada-120"
+    },
+    {
+      "sr": "121",
+      "code": "121",
+      "en": "Kolwan",
+      "gu": "કોલવણ",
+      "key": "mahisagar-lunawada-121"
+    },
+    {
+      "sr": "129",
+      "code": "129",
+      "en": "Maghwas",
+      "gu": "મઘવાસ",
+      "key": "mahisagar-lunawada-129"
+    },
+    {
+      "sr": "130",
+      "code": "130",
+      "en": "Mahudiya",
+      "gu": "મહુડીયા",
+      "key": "mahisagar-lunawada-130"
+    },
+    {
+      "sr": "132",
+      "code": "132",
+      "en": "Malekpur",
+      "gu": "મલેકપુર",
+      "key": "mahisagar-lunawada-132"
+    },
+    {
+      "sr": "133",
+      "code": "133",
+      "en": "Maliya",
+      "gu": "માળીયા",
+      "key": "mahisagar-lunawada-133"
+    },
+    {
+      "sr": "135",
+      "code": "135",
+      "en": "Manajina Muwada",
+      "gu": "માનાજીના મુવાડા",
+      "key": "mahisagar-lunawada-135"
+    },
+    {
+      "sr": "136",
+      "code": "136",
+      "en": "Medjina Muwada",
+      "gu": "મેડજીના મુવાડા",
+      "key": "mahisagar-lunawada-136"
+    },
+    {
+      "sr": "137",
+      "code": "137",
+      "en": "Metana Chakliya",
+      "gu": "મેતાના ચાકલીયા",
+      "key": "mahisagar-lunawada-137"
+    },
+    {
+      "sr": "138",
+      "code": "138",
+      "en": "Mochiwadiya",
+      "gu": "મોચીવાડીયા",
+      "key": "mahisagar-lunawada-138"
+    },
+    {
+      "sr": "141",
+      "code": "141",
+      "en": "Mota Dokwa",
+      "gu": "મોટા ડોકવા",
+      "key": "mahisagar-lunawada-141"
+    },
+    {
+      "sr": "142",
+      "code": "142",
+      "en": "Mota Sonela",
+      "gu": "મોટા સોનેલા",
+      "key": "mahisagar-lunawada-142"
+    },
+    {
+      "sr": "143",
+      "code": "143",
+      "en": "Mota Wadla",
+      "gu": "મોટા વડદલા",
+      "key": "mahisagar-lunawada-143"
+    },
+    {
+      "sr": "144",
+      "code": "144",
+      "en": "Mota Wador",
+      "gu": "મોટા વાડોદર",
+      "key": "mahisagar-lunawada-144"
+    },
+    {
+      "sr": "147",
+      "code": "147",
+      "en": "Moti Zanzri",
+      "gu": "મોટી ઝાંઝરી",
+      "key": "mahisagar-lunawada-147"
+    },
+    {
+      "sr": "148",
+      "code": "148",
+      "en": "Moti Charel",
+      "gu": "મોટી ચરેલ",
+      "key": "mahisagar-lunawada-148"
+    },
+    {
+      "sr": "151",
+      "code": "151",
+      "en": "Nalna Muwada",
+      "gu": "નાળના મુવાડા",
+      "key": "mahisagar-lunawada-151"
+    },
+    {
+      "sr": "152",
+      "code": "152",
+      "en": "Namnar",
+      "gu": "નમનાર",
+      "key": "mahisagar-lunawada-152"
+    },
+    {
+      "sr": "153",
+      "code": "153",
+      "en": "Nanadwena Muwada",
+      "gu": "નાનાદવેના મુવાડા",
+      "key": "mahisagar-lunawada-153"
+    },
+    {
+      "sr": "154",
+      "code": "154",
+      "en": "Nana Dokwa",
+      "gu": "નાના ડોકવા",
+      "key": "mahisagar-lunawada-154"
+    },
+    {
+      "sr": "155",
+      "code": "155",
+      "en": "Nana Sonela",
+      "gu": "નાના સોનેલા",
+      "key": "mahisagar-lunawada-155"
+    },
+    {
+      "sr": "156",
+      "code": "156",
+      "en": "Nana Wadla",
+      "gu": "નાના વડદલા",
+      "key": "mahisagar-lunawada-156"
+    },
+    {
+      "sr": "157",
+      "code": "157",
+      "en": "Nana Wador",
+      "gu": "નાના વાડોદર",
+      "key": "mahisagar-lunawada-157"
+    },
+    {
+      "sr": "158",
+      "code": "158",
+      "en": "Nani Charel",
+      "gu": "નાની ચરેલ",
+      "key": "mahisagar-lunawada-158"
+    },
+    {
+      "sr": "159",
+      "code": "159",
+      "en": "Nani Denawad",
+      "gu": "નાની દેનાવાડ",
+      "key": "mahisagar-lunawada-159"
+    },
+    {
+      "sr": "160",
+      "code": "160",
+      "en": "Nani Palli",
+      "gu": "નાની પાલ્લી",
+      "key": "mahisagar-lunawada-160"
+    },
+    {
+      "sr": "161",
+      "code": "161",
+      "en": "Nani Zanzri",
+      "gu": "નાની ઝાંઝરી",
+      "key": "mahisagar-lunawada-161"
+    },
+    {
+      "sr": "162",
+      "code": "162",
+      "en": "Napaniya",
+      "gu": "નપાણીયા",
+      "key": "mahisagar-lunawada-162"
+    },
+    {
+      "sr": "163",
+      "code": "163",
+      "en": "Nawamuwada",
+      "gu": "નવામુવાડા",
+      "key": "mahisagar-lunawada-163"
+    },
+    {
+      "sr": "164",
+      "code": "164",
+      "en": "Nawagam (Ma)",
+      "gu": "નવાગામ (મ)",
+      "key": "mahisagar-lunawada-164"
+    },
+    {
+      "sr": "166",
+      "code": "166",
+      "en": "Padedi (Malekpur)",
+      "gu": "પાદેડી (મલેકપુર)",
+      "key": "mahisagar-lunawada-166"
+    },
+    {
+      "sr": "167",
+      "code": "167",
+      "en": "Padedi (Rampur)",
+      "gu": "પાદેડી (રામપુર)",
+      "key": "mahisagar-lunawada-167"
+    },
+    {
+      "sr": "168",
+      "code": "168",
+      "en": "Pagiyawad",
+      "gu": "પગીયાવાડ",
+      "key": "mahisagar-lunawada-168"
+    },
+    {
+      "sr": "169",
+      "code": "169",
+      "en": "Panampalla",
+      "gu": "પાનમપાલ્લા",
+      "key": "mahisagar-lunawada-169"
+    },
+    {
+      "sr": "170",
+      "code": "170",
+      "en": "Panchmahudi",
+      "gu": "પાંચમહુડી",
+      "key": "mahisagar-lunawada-170"
+    },
+    {
+      "sr": "171",
+      "code": "171",
+      "en": "Pankhi",
+      "gu": "પાંખી",
+      "key": "mahisagar-lunawada-171"
+    },
+    {
+      "sr": "172",
+      "code": "172",
+      "en": "Parampur",
+      "gu": "પરમપુર",
+      "key": "mahisagar-lunawada-172"
+    },
+    {
+      "sr": "173",
+      "code": "173",
+      "en": "Patapur (Ma)",
+      "gu": "પાતાપુર (મ)",
+      "key": "mahisagar-lunawada-173"
+    },
+    {
+      "sr": "174",
+      "code": "174",
+      "en": "Patrun",
+      "gu": "પટ્રુણ",
+      "key": "mahisagar-lunawada-174"
+    },
+    {
+      "sr": "175",
+      "code": "175",
+      "en": "Pawapur",
+      "gu": "પાવાપુર",
+      "key": "mahisagar-lunawada-175"
+    },
+    {
+      "sr": "208",
+      "code": "208",
+      "en": "Taktajina Palla",
+      "gu": "તકતાજીના પાલ્લા",
+      "key": "mahisagar-lunawada-208"
+    },
+    {
+      "sr": "209",
+      "code": "209",
+      "en": "Tanachhiya",
+      "gu": "તણછીયા",
+      "key": "mahisagar-lunawada-209"
+    },
+    {
+      "sr": "210",
+      "code": "210",
+      "en": "Tankna Muwada",
+      "gu": "ટાંકના મુવાડા",
+      "key": "mahisagar-lunawada-210"
+    },
+    {
+      "sr": "211",
+      "code": "211",
+      "en": "Tarlana Muwada",
+      "gu": "તરાલાના મુવાડા",
+      "key": "mahisagar-lunawada-211"
+    },
+    {
+      "sr": "212",
+      "code": "212",
+      "en": "Tarnotha",
+      "gu": "તરણોથા",
+      "key": "mahisagar-lunawada-212"
+    },
+    {
+      "sr": "216",
+      "code": "216",
+      "en": "Toyna Gorada",
+      "gu": "ટોયના ગોરાડા",
+      "key": "mahisagar-lunawada-216"
+    },
+    {
+      "sr": "217",
+      "code": "217",
+      "en": "Ucharpi",
+      "gu": "ઉચરપી",
+      "key": "mahisagar-lunawada-217"
+    },
+    {
+      "sr": "218",
+      "code": "218",
+      "en": "Ukardi",
+      "gu": "ઉકરડી",
+      "key": "mahisagar-lunawada-218"
+    },
+    {
+      "sr": "219",
+      "code": "219",
+      "en": "Udara",
+      "gu": "ઉડારા",
+      "key": "mahisagar-lunawada-219"
+    },
+    {
+      "sr": "220",
+      "code": "220",
+      "en": "Utdi",
+      "gu": "ઉટડી",
+      "key": "mahisagar-lunawada-220"
+    },
+    {
+      "sr": "237",
+      "code": "237",
+      "en": "Zara",
+      "gu": "ઝારા",
+      "key": "mahisagar-lunawada-237"
+    },
+    {
+      "sr": "238",
+      "code": "238",
+      "en": "Zarkhwada",
+      "gu": "ઝરખવાડા",
+      "key": "mahisagar-lunawada-238"
+    },
+    {
+      "sr": "241",
+      "code": "241",
+      "en": "Dezar",
+      "gu": "ડેઝર",
+      "key": "mahisagar-lunawada-241"
+    },
+    {
+      "sr": "244",
+      "code": "244",
+      "en": "Udra",
+      "gu": "ઉદરા",
+      "key": "mahisagar-lunawada-244"
+    }
+  ]
+}

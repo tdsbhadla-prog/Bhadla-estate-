@@ -1,0 +1,498 @@
+{
+  "id": "jamjodhpur",
+  "district": {
+    "en": "Jamnagar",
+    "gu": "જામનગર"
+  },
+  "taluka": {
+    "id": "jamjodhpur",
+    "en": "Jamjodhpur",
+    "gu": "જામજોધપુર"
+  },
+  "count": 69,
+  "villages": [
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Amrapar",
+      "gu": "અમરાપર",
+      "key": "jamnagar-jamjodhpur-069"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Ambardi Jam",
+      "gu": "આંબરડી જામ",
+      "key": "jamnagar-jamjodhpur-012"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Ambardi Deri",
+      "gu": "આંબરડી ડેરી",
+      "key": "jamnagar-jamjodhpur-031"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Ambardi Bhupat",
+      "gu": "આંબરડી ભુપત",
+      "key": "jamnagar-jamjodhpur-025"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Ambardi Meghpar",
+      "gu": "આંબરડી મેઘપર",
+      "key": "jamnagar-jamjodhpur-037"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Ambardi Mevasa",
+      "gu": "આંબરડી મેવાસા",
+      "key": "jamnagar-jamjodhpur-048"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Ishvariya",
+      "gu": "ઈશ્વરીયા",
+      "key": "jamnagar-jamjodhpur-022"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Udepur",
+      "gu": "ઉદેપુર",
+      "key": "jamnagar-jamjodhpur-064"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Kadbal",
+      "gu": "કડબાલ",
+      "key": "jamnagar-jamjodhpur-036"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Karshanpar",
+      "gu": "કરશનપર",
+      "key": "jamnagar-jamjodhpur-017"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Kalyanpur",
+      "gu": "કલ્યાણપૂર",
+      "key": "jamnagar-jamjodhpur-030"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Kotda Bavisi",
+      "gu": "કોટડા બાવીસી",
+      "key": "jamnagar-jamjodhpur-049"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Kotha Virdi",
+      "gu": "કોઠા વીરડી",
+      "key": "jamnagar-jamjodhpur-002"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Gadhakda",
+      "gu": "ગઢકડા",
+      "key": "jamnagar-jamjodhpur-024"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Gingni",
+      "gu": "ગીંગણી",
+      "key": "jamnagar-jamjodhpur-053"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Gorkhadi",
+      "gu": "ગોરખડી",
+      "key": "jamnagar-jamjodhpur-046"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Ghunda",
+      "gu": "ઘુનડા",
+      "key": "jamnagar-jamjodhpur-001"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Ghrafra",
+      "gu": "ઘ્રાફ્રા",
+      "key": "jamnagar-jamjodhpur-047"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Ghelda",
+      "gu": "ઘેલડા",
+      "key": "jamnagar-jamjodhpur-015"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Chur",
+      "gu": "ચુર",
+      "key": "jamnagar-jamjodhpur-059"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Chiroda Mulji",
+      "gu": "ચીરોડા મુળજી",
+      "key": "jamnagar-jamjodhpur-042"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Chiroda Sang",
+      "gu": "ચીરોડા સંગ",
+      "key": "jamnagar-jamjodhpur-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Jasapar",
+      "gu": "જસાપર",
+      "key": "jamnagar-jamjodhpur-039"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Jam Sakhpur",
+      "gu": "જામ સખપુર",
+      "key": "jamnagar-jamjodhpur-063"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Jamjodhpur",
+      "gu": "જામજોધપુર",
+      "key": "jamnagar-jamjodhpur-070"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Jamvadi",
+      "gu": "જામવાડી",
+      "key": "jamnagar-jamjodhpur-051"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Zinavari",
+      "gu": "ઝીનાવારી",
+      "key": "jamnagar-jamjodhpur-016"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Tarsai",
+      "gu": "તરસાઈ",
+      "key": "jamnagar-jamjodhpur-062"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Dal Devliya",
+      "gu": "દલ દેવળીયા",
+      "key": "jamnagar-jamjodhpur-009"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Nandana",
+      "gu": "નંદાણા",
+      "key": "jamnagar-jamjodhpur-032"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Narmana",
+      "gu": "નરમાણા",
+      "key": "jamnagar-jamjodhpur-010"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Noliyero",
+      "gu": "નોલીયેરો",
+      "key": "jamnagar-jamjodhpur-056"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Paradva",
+      "gu": "પરડવા",
+      "key": "jamnagar-jamjodhpur-068"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Patan",
+      "gu": "પાટણ",
+      "key": "jamnagar-jamjodhpur-066"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Bagdhra",
+      "gu": "બગધરા",
+      "key": "jamnagar-jamjodhpur-043"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Butavdar",
+      "gu": "બુટાવદર",
+      "key": "jamnagar-jamjodhpur-045"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Bamthiya",
+      "gu": "બમથીયા",
+      "key": "jamnagar-jamjodhpur-013"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Balva",
+      "gu": "બાલવા",
+      "key": "jamnagar-jamjodhpur-052"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Bavdided",
+      "gu": "બાવડીદડ",
+      "key": "jamnagar-jamjodhpur-008"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Bharad Moti",
+      "gu": "ભરડ મોટી",
+      "key": "jamnagar-jamjodhpur-040"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Bharadki",
+      "gu": "ભરડકી",
+      "key": "jamnagar-jamjodhpur-029"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Bhojabedi",
+      "gu": "ભોજાબેડી",
+      "key": "jamnagar-jamjodhpur-003"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Meghpar",
+      "gu": "મેઘપર",
+      "key": "jamnagar-jamjodhpur-019"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Methan",
+      "gu": "મેથાણ",
+      "key": "jamnagar-jamjodhpur-041"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Melan",
+      "gu": "મેલાણ",
+      "key": "jamnagar-jamjodhpur-035"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Mahiki",
+      "gu": "મહીકી",
+      "key": "jamnagar-jamjodhpur-057"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Mandasn",
+      "gu": "માંડાસણ",
+      "key": "jamnagar-jamjodhpur-044"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Malvada",
+      "gu": "માલવડા",
+      "key": "jamnagar-jamjodhpur-067"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Mota Vadiya",
+      "gu": "મોટા વડીયા",
+      "key": "jamnagar-jamjodhpur-033"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Moti Gop",
+      "gu": "મોટી ગોપ",
+      "key": "jamnagar-jamjodhpur-018"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Rabarika",
+      "gu": "રબારીકા",
+      "key": "jamnagar-jamjodhpur-021"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Laloi",
+      "gu": "લલોઈ",
+      "key": "jamnagar-jamjodhpur-004"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Luvarsar",
+      "gu": "લુવારસર",
+      "key": "jamnagar-jamjodhpur-006"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Vadvla",
+      "gu": "વડવાળા",
+      "key": "jamnagar-jamjodhpur-058"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Vanana",
+      "gu": "વનાણા",
+      "key": "jamnagar-jamjodhpur-023"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Veraval",
+      "gu": "વેરાવળ",
+      "key": "jamnagar-jamjodhpur-014"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Vasantpur",
+      "gu": "વસંતપૂર",
+      "key": "jamnagar-jamjodhpur-050"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Valasan",
+      "gu": "વાલાસણ",
+      "key": "jamnagar-jamjodhpur-054"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Vansjaliya",
+      "gu": "વાંસજાલીયા",
+      "key": "jamnagar-jamjodhpur-061"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Virpur",
+      "gu": "વીરપુર",
+      "key": "jamnagar-jamjodhpur-005"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Sheth Vadala",
+      "gu": "શેઠ વડાળા",
+      "key": "jamnagar-jamjodhpur-026"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Sakhpur Ghrafra",
+      "gu": "સખપુર ઘ્રાફ્રા",
+      "key": "jamnagar-jamjodhpur-011"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Sadodar",
+      "gu": "સડોદર",
+      "key": "jamnagar-jamjodhpur-028"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Satapar",
+      "gu": "સતાપર",
+      "key": "jamnagar-jamjodhpur-060"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Samana",
+      "gu": "સમાણા",
+      "key": "jamnagar-jamjodhpur-007"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Sidsar",
+      "gu": "સીદસર",
+      "key": "jamnagar-jamjodhpur-055"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Sogthi",
+      "gu": "સોગઠી",
+      "key": "jamnagar-jamjodhpur-027"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Son Vadiya",
+      "gu": "સોન વડીયા",
+      "key": "jamnagar-jamjodhpur-020"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Hothiji Khadba",
+      "gu": "હોથીજી ખડબા",
+      "key": "jamnagar-jamjodhpur-034"
+    }
+  ]
+}

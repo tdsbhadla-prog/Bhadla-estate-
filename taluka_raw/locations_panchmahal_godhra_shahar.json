@@ -1,0 +1,64 @@
+{
+  "id": "godhra_shahar",
+  "district": {
+    "en": "Panchmahal",
+    "gu": "પંચમહાલ"
+  },
+  "taluka": {
+    "id": "godhra_shahar",
+    "en": "Godhra Shahar",
+    "gu": "ગોધરા શહેર"
+  },
+  "count": 7,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Godhra",
+      "gu": "ગોધરા",
+      "key": "panchmahal-godhra-shahar-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Bhamaiya",
+      "gu": "ભામૈયા",
+      "key": "panchmahal-godhra-shahar-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Chikhodra",
+      "gu": "ચિખોદ્રા",
+      "key": "panchmahal-godhra-shahar-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Dayal",
+      "gu": "દયાલ",
+      "key": "panchmahal-godhra-shahar-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Govindi",
+      "gu": "ગોવિંદી",
+      "key": "panchmahal-godhra-shahar-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Jafarabad",
+      "gu": "જાફરાબાદ",
+      "key": "panchmahal-godhra-shahar-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Wawdi (Buzarg)",
+      "gu": "વાવડી (બુઝર્ગ)",
+      "key": "panchmahal-godhra-shahar-007"
+    }
+  ]
+}

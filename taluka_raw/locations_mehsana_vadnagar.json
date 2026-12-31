@@ -1,0 +1,344 @@
+{
+  "id": "vadnagar",
+  "district": {
+    "en": "Mehsana",
+    "gu": "મહેસાણા"
+  },
+  "taluka": {
+    "id": "vadnagar",
+    "en": "Vadnagar",
+    "gu": "વડનગર"
+  },
+  "count": 47,
+  "villages": [
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Jaska",
+      "gu": "જાસ્કા",
+      "key": "mehsana-vadnagar-032"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Hajipur",
+      "gu": "હાજીપુર",
+      "key": "mehsana-vadnagar-081"
+    },
+    {
+      "sr": "105",
+      "code": "105",
+      "en": "Vaktapur",
+      "gu": "વકતાપુર",
+      "key": "mehsana-vadnagar-105"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Ganeshpura",
+      "gu": "ગણેશપુરા",
+      "key": "mehsana-vadnagar-106"
+    },
+    {
+      "sr": "121",
+      "code": "121",
+      "en": "Khatasana",
+      "gu": "ખટાસણા",
+      "key": "mehsana-vadnagar-121"
+    },
+    {
+      "sr": "122",
+      "code": "122",
+      "en": "Dabhu",
+      "gu": "ડાભુ",
+      "key": "mehsana-vadnagar-122"
+    },
+    {
+      "sr": "123",
+      "code": "123",
+      "en": "Aspa",
+      "gu": "આસ્પા",
+      "key": "mehsana-vadnagar-123"
+    },
+    {
+      "sr": "124",
+      "code": "124",
+      "en": "Undani",
+      "gu": "ઉંડણી",
+      "key": "mehsana-vadnagar-124"
+    },
+    {
+      "sr": "127",
+      "code": "127",
+      "en": "Karsanpura",
+      "gu": "કરસનપુરા",
+      "key": "mehsana-vadnagar-127"
+    },
+    {
+      "sr": "128",
+      "code": "128",
+      "en": "Sipor",
+      "gu": "સીપોર",
+      "key": "mehsana-vadnagar-128"
+    },
+    {
+      "sr": "132",
+      "code": "132",
+      "en": "Shekhpur (Kh)",
+      "gu": "શેખપુર(ખે)",
+      "key": "mehsana-vadnagar-132"
+    },
+    {
+      "sr": "134",
+      "code": "134",
+      "en": "Sundhiya",
+      "gu": "સુંઢીયા",
+      "key": "mehsana-vadnagar-134"
+    },
+    {
+      "sr": "137",
+      "code": "137",
+      "en": "Babipura",
+      "gu": "બાબીપુરા",
+      "key": "mehsana-vadnagar-137"
+    },
+    {
+      "sr": "139",
+      "code": "139",
+      "en": "Jagapur",
+      "gu": "જગાપુર",
+      "key": "mehsana-vadnagar-139"
+    },
+    {
+      "sr": "140",
+      "code": "140",
+      "en": "Kesimpa",
+      "gu": "કેસીમ્પા",
+      "key": "mehsana-vadnagar-140"
+    },
+    {
+      "sr": "141",
+      "code": "141",
+      "en": "Sulipur",
+      "gu": "સુલીપુર",
+      "key": "mehsana-vadnagar-141"
+    },
+    {
+      "sr": "142",
+      "code": "142",
+      "en": "Molipura",
+      "gu": "મોલીપુર",
+      "key": "mehsana-vadnagar-142"
+    },
+    {
+      "sr": "143",
+      "code": "143",
+      "en": "Badarpur",
+      "gu": "બાદરપુર",
+      "key": "mehsana-vadnagar-143"
+    },
+    {
+      "sr": "144",
+      "code": "144",
+      "en": "Sarna",
+      "gu": "સરણા",
+      "key": "mehsana-vadnagar-144"
+    },
+    {
+      "sr": "145",
+      "code": "145",
+      "en": "Khanpur",
+      "gu": "ખાનપુર",
+      "key": "mehsana-vadnagar-145"
+    },
+    {
+      "sr": "146",
+      "code": "146",
+      "en": "Udhai",
+      "gu": "ઉઢાઈ",
+      "key": "mehsana-vadnagar-146"
+    },
+    {
+      "sr": "147",
+      "code": "147",
+      "en": "Vlasana",
+      "gu": "વલાસણા",
+      "key": "mehsana-vadnagar-147"
+    },
+    {
+      "sr": "148",
+      "code": "148",
+      "en": "Juni Vagdi",
+      "gu": "જુની વાગડી",
+      "key": "mehsana-vadnagar-148"
+    },
+    {
+      "sr": "149",
+      "code": "149",
+      "en": "Shobhasan",
+      "gu": "શોભાસણ",
+      "key": "mehsana-vadnagar-149"
+    },
+    {
+      "sr": "150",
+      "code": "150",
+      "en": "Shahpur (Vd)",
+      "gu": "શાહપુર(વડ)",
+      "key": "mehsana-vadnagar-150"
+    },
+    {
+      "sr": "151",
+      "code": "151",
+      "en": "Rajpur (Vd)",
+      "gu": "રાજપુર(વડ)",
+      "key": "mehsana-vadnagar-151"
+    },
+    {
+      "sr": "152",
+      "code": "152",
+      "en": "Sultanpur (Vd)",
+      "gu": "સુલતાનપુર(વડ)",
+      "key": "mehsana-vadnagar-152"
+    },
+    {
+      "sr": "153",
+      "code": "153",
+      "en": "Nawapura",
+      "gu": "નવાપુરા",
+      "key": "mehsana-vadnagar-153"
+    },
+    {
+      "sr": "154",
+      "code": "154",
+      "en": "Champa",
+      "gu": "ચાંપા",
+      "key": "mehsana-vadnagar-154"
+    },
+    {
+      "sr": "155",
+      "code": "155",
+      "en": "Khatoda",
+      "gu": "ખતોડા",
+      "key": "mehsana-vadnagar-155"
+    },
+    {
+      "sr": "156",
+      "code": "156",
+      "en": "Kamalpur (Vd)",
+      "gu": "કમાલપુર (વડ)",
+      "key": "mehsana-vadnagar-156"
+    },
+    {
+      "sr": "157",
+      "code": "157",
+      "en": "Malekpur (Vd)",
+      "gu": "મલેકપુર(વડ)",
+      "key": "mehsana-vadnagar-157"
+    },
+    {
+      "sr": "158",
+      "code": "158",
+      "en": "Chandpur",
+      "gu": "ચાંદપુર",
+      "key": "mehsana-vadnagar-158"
+    },
+    {
+      "sr": "159",
+      "code": "159",
+      "en": "Shekhpur (Vd)",
+      "gu": "શેખપુર(વડ)",
+      "key": "mehsana-vadnagar-159"
+    },
+    {
+      "sr": "160",
+      "code": "160",
+      "en": "Transwad",
+      "gu": "ત્રાંસવાડ",
+      "key": "mehsana-vadnagar-160"
+    },
+    {
+      "sr": "161",
+      "code": "161",
+      "en": "Chhabliya",
+      "gu": "છાબલીયા",
+      "key": "mehsana-vadnagar-161"
+    },
+    {
+      "sr": "162",
+      "code": "162",
+      "en": "Kahipur",
+      "gu": "કહીપુર",
+      "key": "mehsana-vadnagar-162"
+    },
+    {
+      "sr": "163",
+      "code": "163",
+      "en": "Sabalpur",
+      "gu": "સબલપુર",
+      "key": "mehsana-vadnagar-163"
+    },
+    {
+      "sr": "164",
+      "code": "164",
+      "en": "Mirzapur",
+      "gu": "મીરજાપુર",
+      "key": "mehsana-vadnagar-164"
+    },
+    {
+      "sr": "165",
+      "code": "165",
+      "en": "Karbatiya",
+      "gu": "કરબટીયા",
+      "key": "mehsana-vadnagar-165"
+    },
+    {
+      "sr": "166",
+      "code": "166",
+      "en": "Pipaldar",
+      "gu": "પીંપળદર",
+      "key": "mehsana-vadnagar-166"
+    },
+    {
+      "sr": "167",
+      "code": "167",
+      "en": "Navi Vagdi",
+      "gu": "નવી વાગડી",
+      "key": "mehsana-vadnagar-167"
+    },
+    {
+      "sr": "168",
+      "code": "168",
+      "en": "Bajpura",
+      "gu": "બાજપુરા",
+      "key": "mehsana-vadnagar-168"
+    },
+    {
+      "sr": "169",
+      "code": "169",
+      "en": "Vadnagar",
+      "gu": "વડનગર",
+      "key": "mehsana-vadnagar-169"
+    },
+    {
+      "sr": "170",
+      "code": "170",
+      "en": "Anandpura",
+      "gu": "આનંદપુરા",
+      "key": "mehsana-vadnagar-170"
+    },
+    {
+      "sr": "171",
+      "code": "171",
+      "en": "Madhasana",
+      "gu": "મઢાસણા",
+      "key": "mehsana-vadnagar-171"
+    },
+    {
+      "sr": "172",
+      "code": "172",
+      "en": "Unad",
+      "gu": "ઉણાદ",
+      "key": "mehsana-vadnagar-172"
+    }
+  ]
+}

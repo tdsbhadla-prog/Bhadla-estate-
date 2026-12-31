@@ -1,0 +1,421 @@
+{
+  "id": "manavadar",
+  "district": {
+    "en": "Junagadh",
+    "gu": "જુનાગઢ"
+  },
+  "taluka": {
+    "id": "manavadar",
+    "en": "Manavadar",
+    "gu": "માણાવદર"
+  },
+  "count": 58,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Vekri",
+      "gu": "વેકરી",
+      "key": "junagadh-manavadar-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Vada",
+      "gu": "વડા",
+      "key": "junagadh-manavadar-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Gana",
+      "gu": "ગણા",
+      "key": "junagadh-manavadar-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Vadasda",
+      "gu": "વાડાસડા",
+      "key": "junagadh-manavadar-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Bhindora",
+      "gu": "ભીંડોરા",
+      "key": "junagadh-manavadar-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Zinzari",
+      "gu": "ઝીંઝરી",
+      "key": "junagadh-manavadar-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Thaniyana",
+      "gu": "થાનીયાણા",
+      "key": "junagadh-manavadar-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Khadiya",
+      "gu": "ખડીયા",
+      "key": "junagadh-manavadar-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Chudva",
+      "gu": "ચુડવા",
+      "key": "junagadh-manavadar-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Sardargadh",
+      "gu": "સરદારગઢ",
+      "key": "junagadh-manavadar-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Untdi",
+      "gu": "ઉટડી",
+      "key": "junagadh-manavadar-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Sherdi",
+      "gu": "શેરડી",
+      "key": "junagadh-manavadar-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Indra",
+      "gu": "ઈન્દ્રા",
+      "key": "junagadh-manavadar-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Limbuda",
+      "gu": "લીંબુડા",
+      "key": "junagadh-manavadar-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Saradiya",
+      "gu": "સરાડીયા",
+      "key": "junagadh-manavadar-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Marmath",
+      "gu": "મરમઠ",
+      "key": "junagadh-manavadar-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Chiklodra",
+      "gu": "ચીખલોદ્રા",
+      "key": "junagadh-manavadar-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Deshinga",
+      "gu": "દેશીંગા",
+      "key": "junagadh-manavadar-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Pajod",
+      "gu": "પાજોદ",
+      "key": "junagadh-manavadar-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Buri",
+      "gu": "બુરી",
+      "key": "junagadh-manavadar-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Julana",
+      "gu": "જીલાણા",
+      "key": "junagadh-manavadar-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Velva",
+      "gu": "વેળવા",
+      "key": "junagadh-manavadar-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Sanosra",
+      "gu": "સણોસરા",
+      "key": "junagadh-manavadar-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Ronanki",
+      "gu": "રોણકી",
+      "key": "junagadh-manavadar-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Jambuda",
+      "gu": "જાંબુડા",
+      "key": "junagadh-manavadar-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Dadva",
+      "gu": "દડવા",
+      "key": "junagadh-manavadar-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Rafala",
+      "gu": "રફાળા",
+      "key": "junagadh-manavadar-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Bhalgam",
+      "gu": "ભલગામ",
+      "key": "junagadh-manavadar-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Samega",
+      "gu": "સમેગા",
+      "key": "junagadh-manavadar-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Thapla",
+      "gu": "થાપલા",
+      "key": "junagadh-manavadar-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Kodvav",
+      "gu": "કોડવાવ",
+      "key": "junagadh-manavadar-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Eklera",
+      "gu": "એકલેરા",
+      "key": "junagadh-manavadar-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Sultanabad",
+      "gu": "સુલતાનાબાદ",
+      "key": "junagadh-manavadar-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Bhalechda",
+      "gu": "ભાલેચડા",
+      "key": "junagadh-manavadar-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Dagad",
+      "gu": "દગડ",
+      "key": "junagadh-manavadar-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Galvav",
+      "gu": "ગળવાવ",
+      "key": "junagadh-manavadar-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Bodka",
+      "gu": "બોડકા",
+      "key": "junagadh-manavadar-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Katakpara",
+      "gu": "કતકપરા",
+      "key": "junagadh-manavadar-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Kothariya",
+      "gu": "કોઠારીયા",
+      "key": "junagadh-manavadar-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Mitdi",
+      "gu": "મીતડી",
+      "key": "junagadh-manavadar-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Khakhavi",
+      "gu": "ખખાવી",
+      "key": "junagadh-manavadar-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Nakra",
+      "gu": "નાકરા",
+      "key": "junagadh-manavadar-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Nandiya",
+      "gu": "નાનડીયા",
+      "key": "junagadh-manavadar-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Sitana",
+      "gu": "સીતાણા",
+      "key": "junagadh-manavadar-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Bhitana",
+      "gu": "ભીતાણા",
+      "key": "junagadh-manavadar-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Vadala",
+      "gu": "વડાળા",
+      "key": "junagadh-manavadar-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Padardi",
+      "gu": "પાદરડી",
+      "key": "junagadh-manavadar-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Ambaliya",
+      "gu": "આંબલીયા",
+      "key": "junagadh-manavadar-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Matiyana",
+      "gu": "મટીયાણા",
+      "key": "junagadh-manavadar-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Mandodra",
+      "gu": "માંદોદરા",
+      "key": "junagadh-manavadar-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Kothlana",
+      "gu": "કોયલાણા",
+      "key": "junagadh-manavadar-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Kothdi",
+      "gu": "કોઠડી",
+      "key": "junagadh-manavadar-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Nandarkha",
+      "gu": "નાંદરખા",
+      "key": "junagadh-manavadar-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Sarang Pipli",
+      "gu": "સાંરગ પીપળી",
+      "key": "junagadh-manavadar-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Piplana",
+      "gu": "પીપલાણા",
+      "key": "junagadh-manavadar-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Manavadar",
+      "gu": "માણાવદર",
+      "key": "junagadh-manavadar-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Bantva",
+      "gu": "બાંટવા",
+      "key": "junagadh-manavadar-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Bhadula",
+      "gu": "ભડુલા",
+      "key": "junagadh-manavadar-058"
+    }
+  ]
+}

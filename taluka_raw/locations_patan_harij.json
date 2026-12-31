@@ -1,0 +1,337 @@
+{
+  "id": "harij",
+  "district": {
+    "en": "Patan",
+    "gu": "પાટણ"
+  },
+  "taluka": {
+    "id": "harij",
+    "en": "Harij",
+    "gu": "હારીજ"
+  },
+  "count": 46,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Khakhal",
+      "gu": "ખાખલ",
+      "key": "patan-harij-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Jaswantpura",
+      "gu": "જસવંતપુરા",
+      "key": "patan-harij-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Rugnathpura",
+      "gu": "રૂગનાથપુરા",
+      "key": "patan-harij-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Roda",
+      "gu": "રોડા",
+      "key": "patan-harij-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Mansa",
+      "gu": "માંસા",
+      "key": "patan-harij-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Dunawada",
+      "gu": "દુનાવાડા",
+      "key": "patan-harij-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Vansa",
+      "gu": "વાંસા",
+      "key": "patan-harij-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Vejawada",
+      "gu": "વેજાવાડા",
+      "key": "patan-harij-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Fatra",
+      "gu": "ફાતરા",
+      "key": "patan-harij-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Kumbhana",
+      "gu": "કુંભાણા",
+      "key": "patan-harij-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Kathi",
+      "gu": "કાઠી",
+      "key": "patan-harij-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Nana",
+      "gu": "નાણા",
+      "key": "patan-harij-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Sarel",
+      "gu": "સરેલ",
+      "key": "patan-harij-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Bhlana",
+      "gu": "ભલાણા",
+      "key": "patan-harij-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Sankra",
+      "gu": "સાંકરા",
+      "key": "patan-harij-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Malsund",
+      "gu": "માલસુંદ",
+      "key": "patan-harij-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Piplana",
+      "gu": "પીપલાણા",
+      "key": "patan-harij-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Manka (Juna-Nava)",
+      "gu": "માંકા (જુના-નવા)",
+      "key": "patan-harij-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Ekalva",
+      "gu": "એકલવા",
+      "key": "patan-harij-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Chabkha",
+      "gu": "ચાબખા",
+      "key": "patan-harij-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Tharod",
+      "gu": "થરોડ",
+      "key": "patan-harij-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Khakhdi",
+      "gu": "ખાખડી",
+      "key": "patan-harij-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Ravindra",
+      "gu": "રાવિન્દ્ર",
+      "key": "patan-harij-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Kureja",
+      "gu": "કુરેજા",
+      "key": "patan-harij-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Tornipur",
+      "gu": "તોરણીપુર",
+      "key": "patan-harij-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Adiya",
+      "gu": "અડીયા",
+      "key": "patan-harij-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Piluwada",
+      "gu": "પીલુવાડા",
+      "key": "patan-harij-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Kalana",
+      "gu": "કલાણા",
+      "key": "patan-harij-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Bortwada",
+      "gu": "બોરતવાડા",
+      "key": "patan-harij-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Sarwal",
+      "gu": "સરવાલ",
+      "key": "patan-harij-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Sawasda",
+      "gu": "સવાસડા",
+      "key": "patan-harij-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Jaska",
+      "gu": "જાસ્કા",
+      "key": "patan-harij-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Dantarwada",
+      "gu": "દાંતરવાડા",
+      "key": "patan-harij-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Jamnanpur",
+      "gu": "જમણપુર",
+      "key": "patan-harij-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Govna",
+      "gu": "ગોવના",
+      "key": "patan-harij-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Tamboliya",
+      "gu": "તમ્બોલીયા",
+      "key": "patan-harij-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Sodhav",
+      "gu": "સોઢવ",
+      "key": "patan-harij-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Jasomav",
+      "gu": "જસોમાવ",
+      "key": "patan-harij-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Paloli",
+      "gu": "પાલોલી",
+      "key": "patan-harij-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Harij",
+      "gu": "હારીજ",
+      "key": "patan-harij-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Kukrana",
+      "gu": "કુકરાણા",
+      "key": "patan-harij-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Vaghel",
+      "gu": "વાઘેલ",
+      "key": "patan-harij-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Aritha",
+      "gu": "અરીઠા",
+      "key": "patan-harij-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Buda",
+      "gu": "બુડા",
+      "key": "patan-harij-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Rasulpura",
+      "gu": "રસુલપુરા",
+      "key": "patan-harij-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Vagosan",
+      "gu": "વાગોસણ",
+      "key": "patan-harij-046"
+    }
+  ]
+}

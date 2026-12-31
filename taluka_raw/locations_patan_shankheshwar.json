@@ -1,0 +1,267 @@
+{
+  "id": "shankheshwar",
+  "district": {
+    "en": "Patan",
+    "gu": "પાટણ"
+  },
+  "taluka": {
+    "id": "shankheshwar",
+    "en": "Shankheshwar",
+    "gu": "શંખેશ્વર"
+  },
+  "count": 36,
+  "villages": [
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Moti Chandur",
+      "gu": "મોટી ચંદુર",
+      "key": "patan-shankheshwar-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Memna",
+      "gu": "મેમણા",
+      "key": "patan-shankheshwar-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Kunwar",
+      "gu": "કુંવર",
+      "key": "patan-shankheshwar-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Subapura",
+      "gu": "સુબાપુરા",
+      "key": "patan-shankheshwar-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Taranagar",
+      "gu": "તારાનગર",
+      "key": "patan-shankheshwar-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Rajpura",
+      "gu": "રાજપુરા",
+      "key": "patan-shankheshwar-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Sipur",
+      "gu": "સીપુર",
+      "key": "patan-shankheshwar-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Lolada",
+      "gu": "લોલાડા",
+      "key": "patan-shankheshwar-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Khijdiyari",
+      "gu": "ખીજડીયારી",
+      "key": "patan-shankheshwar-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Jesda",
+      "gu": "જેસડા",
+      "key": "patan-shankheshwar-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Islampura",
+      "gu": "ઈસ્લામપુરા",
+      "key": "patan-shankheshwar-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Loteshwar",
+      "gu": "લોટેશ્વર",
+      "key": "patan-shankheshwar-067"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Orumana",
+      "gu": "ઓરુમાણા",
+      "key": "patan-shankheshwar-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Manwarpura",
+      "gu": "મનવરપુરા",
+      "key": "patan-shankheshwar-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Mujpur",
+      "gu": "મુજપુર",
+      "key": "patan-shankheshwar-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Ranod",
+      "gu": "રણોદ",
+      "key": "patan-shankheshwar-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Runi",
+      "gu": "રૂની",
+      "key": "patan-shankheshwar-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Khandiya",
+      "gu": "ખંડીયા",
+      "key": "patan-shankheshwar-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Kanchanpura",
+      "gu": "કંચનપુરા",
+      "key": "patan-shankheshwar-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Fatehganj",
+      "gu": "ફતેગંજ",
+      "key": "patan-shankheshwar-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Pirojpura",
+      "gu": "પીરોજપુરા",
+      "key": "patan-shankheshwar-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Murdanganj",
+      "gu": "મર્દાનગંજ",
+      "key": "patan-shankheshwar-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Bolesra",
+      "gu": "બોલેરા",
+      "key": "patan-shankheshwar-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Shankheshwar",
+      "gu": "શંખેશ્વર",
+      "key": "patan-shankheshwar-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Biliya",
+      "gu": "બીલીયા",
+      "key": "patan-shankheshwar-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Tuwad",
+      "gu": "ટુવડ",
+      "key": "patan-shankheshwar-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Kuwarad",
+      "gu": "કુવારદ",
+      "key": "patan-shankheshwar-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Padla",
+      "gu": "પાડલા",
+      "key": "patan-shankheshwar-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Ratanpura",
+      "gu": "રતનપુરા",
+      "key": "patan-shankheshwar-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Jahurpura",
+      "gu": "જાહુરપુરા",
+      "key": "patan-shankheshwar-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Panchasar",
+      "gu": "પંચાસર",
+      "key": "patan-shankheshwar-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Murtujanagar",
+      "gu": "મુરતુજાનગર",
+      "key": "patan-shankheshwar-094"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Mankodiya",
+      "gu": "મંકોડીયા",
+      "key": "patan-shankheshwar-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Dantisana",
+      "gu": "દાંતીસણા",
+      "key": "patan-shankheshwar-096"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Dhanora",
+      "gu": "ધનોરા",
+      "key": "patan-shankheshwar-097"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Fatehpura",
+      "gu": "ફતેપુરા",
+      "key": "patan-shankheshwar-098"
+    }
+  ]
+}

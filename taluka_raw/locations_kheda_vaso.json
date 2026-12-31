@@ -1,0 +1,169 @@
+{
+  "id": "vaso",
+  "district": {
+    "en": "Kheda",
+    "gu": "ખેડા"
+  },
+  "taluka": {
+    "id": "vaso",
+    "en": "Vaso",
+    "gu": "વસો"
+  },
+  "count": 22,
+  "villages": [
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Run",
+      "gu": "રૂણ",
+      "key": "kheda-vaso-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Petli",
+      "gu": "પેટલી",
+      "key": "kheda-vaso-005"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Deva Wanta",
+      "gu": "દેવા વાંટા",
+      "key": "kheda-vaso-025"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Ramol",
+      "gu": "રામોલ",
+      "key": "kheda-vaso-036"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Navagam (Petli)",
+      "gu": "નવાગામ (પેટલી)",
+      "key": "kheda-vaso-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Alindra",
+      "gu": "અલિન્દ્રા",
+      "key": "kheda-vaso-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Sidoldi",
+      "gu": "સીડોલડી",
+      "key": "kheda-vaso-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Malithaj",
+      "gu": "મલીથાતજ",
+      "key": "kheda-vaso-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Heranj",
+      "gu": "હેરંજ",
+      "key": "kheda-vaso-047"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Khandhli",
+      "gu": "ખાંધલી",
+      "key": "kheda-vaso-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Lawal",
+      "gu": "લવાલ",
+      "key": "kheda-vaso-060"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Zarol",
+      "gu": "ઝારોલ",
+      "key": "kheda-vaso-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Dantali",
+      "gu": "દંતાલી",
+      "key": "kheda-vaso-068"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Pij",
+      "gu": "પીજ",
+      "key": "kheda-vaso-082"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Bamroli",
+      "gu": "બામરોલી",
+      "key": "kheda-vaso-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Palana",
+      "gu": "પલાણા",
+      "key": "kheda-vaso-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Gangapur",
+      "gu": "ગંગાપુર",
+      "key": "kheda-vaso-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Rampura",
+      "gu": "રામપુરા",
+      "key": "kheda-vaso-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Mitral",
+      "gu": "મિત્રાલ",
+      "key": "kheda-vaso-088"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Kaloli",
+      "gu": "કલોલી",
+      "key": "kheda-vaso-101"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Thaladi",
+      "gu": "થલાડી",
+      "key": "kheda-vaso-102"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Vaso",
+      "gu": "વસો",
+      "key": "kheda-vaso-103"
+    }
+  ]
+}

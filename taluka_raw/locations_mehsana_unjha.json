@@ -1,0 +1,239 @@
+{
+  "id": "unjha",
+  "district": {
+    "en": "Mehsana",
+    "gu": "મહેસાણા"
+  },
+  "taluka": {
+    "id": "unjha",
+    "en": "Unjha",
+    "gu": "ઊંઝા"
+  },
+  "count": 32,
+  "villages": [
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Lindi",
+      "gu": "લીંડી",
+      "key": "mehsana-unjha-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Vishol",
+      "gu": "વીશોલ",
+      "key": "mehsana-unjha-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Varwada",
+      "gu": "વરવાડા",
+      "key": "mehsana-unjha-056"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Jagannathpura",
+      "gu": "જગન્નાથપુરા",
+      "key": "mehsana-unjha-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Kahoda",
+      "gu": "કહોડા",
+      "key": "mehsana-unjha-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Khatasana",
+      "gu": "ખટાસણા",
+      "key": "mehsana-unjha-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Meherwada",
+      "gu": "મહેરવાડા",
+      "key": "mehsana-unjha-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Bhunav",
+      "gu": "ભુણાવ",
+      "key": "mehsana-unjha-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Kamli",
+      "gu": "કામલી",
+      "key": "mehsana-unjha-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Brahmanwada",
+      "gu": "બ્રાહ્મણવાડા",
+      "key": "mehsana-unjha-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Amudh",
+      "gu": "અમુઢ",
+      "key": "mehsana-unjha-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Tundav",
+      "gu": "ટુંડાવ",
+      "key": "mehsana-unjha-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Maktupur",
+      "gu": "મક્તુપુર",
+      "key": "mehsana-unjha-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Dasaj",
+      "gu": "દાસજ",
+      "key": "mehsana-unjha-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Lihoda",
+      "gu": "લીહોડા",
+      "key": "mehsana-unjha-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Upera",
+      "gu": "ઉપેરા",
+      "key": "mehsana-unjha-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Karanpur",
+      "gu": "કરણપુર",
+      "key": "mehsana-unjha-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Ranchhodpura",
+      "gu": "રણછોડપુરા",
+      "key": "mehsana-unjha-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Bhankhar",
+      "gu": "ભાંખર",
+      "key": "mehsana-unjha-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Shihi",
+      "gu": "શીહી",
+      "key": "mehsana-unjha-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Sunak",
+      "gu": "સુણક",
+      "key": "mehsana-unjha-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Dalbhi",
+      "gu": "ડાભી",
+      "key": "mehsana-unjha-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Surpura",
+      "gu": "સુરપુરા",
+      "key": "mehsana-unjha-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Unawa",
+      "gu": "ઉનાવા",
+      "key": "mehsana-unjha-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Aihor",
+      "gu": "ઐઠોર",
+      "key": "mehsana-unjha-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Vanagla",
+      "gu": "વણાગલા",
+      "key": "mehsana-unjha-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Hajipur",
+      "gu": "હાજીપુર",
+      "key": "mehsana-unjha-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Karli",
+      "gu": "કરલી",
+      "key": "mehsana-unjha-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Pali",
+      "gu": "પળી",
+      "key": "mehsana-unjha-083"
+    },
+    {
+      "sr": "137",
+      "code": "137",
+      "en": "Kantharavi",
+      "gu": "કંથરાવી",
+      "key": "mehsana-unjha-137"
+    },
+    {
+      "sr": "138",
+      "code": "138",
+      "en": "Nawapura",
+      "gu": "નવાપુરા",
+      "key": "mehsana-unjha-138"
+    },
+    {
+      "sr": "139",
+      "code": "139",
+      "en": "Unjha",
+      "gu": "ઊંઝા",
+      "key": "mehsana-unjha-139"
+    }
+  ]
+}

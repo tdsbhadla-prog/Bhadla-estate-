@@ -1,0 +1,351 @@
+{
+  "id": "kutiyana",
+  "district": {
+    "en": "Porbandar",
+    "gu": "પોરબંદર"
+  },
+  "taluka": {
+    "id": "kutiyana",
+    "en": "Kutiyana",
+    "gu": "કુતિયાણા"
+  },
+  "count": 48,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Devda",
+      "gu": "દેવડા",
+      "key": "porbandar-kutiyana-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Ramnagar",
+      "gu": "રામનગર",
+      "key": "porbandar-kutiyana-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Khageshri",
+      "gu": "ખાગેશ્રી",
+      "key": "porbandar-kutiyana-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Dhruvala",
+      "gu": "ધ્રૂવાળા",
+      "key": "porbandar-kutiyana-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Ishvariya",
+      "gu": "ઈશ્વરીયા",
+      "key": "porbandar-kutiyana-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Amar",
+      "gu": "અમર",
+      "key": "porbandar-kutiyana-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Bavlavadar",
+      "gu": "બાવળાવદર",
+      "key": "porbandar-kutiyana-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Choliyana",
+      "gu": "ચોલીયાણા",
+      "key": "porbandar-kutiyana-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Mohbatpara",
+      "gu": "મોહબતપરા",
+      "key": "porbandar-kutiyana-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Hamadpara",
+      "gu": "હામદપરા",
+      "key": "porbandar-kutiyana-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Helabeli",
+      "gu": "હેલાબેલી",
+      "key": "porbandar-kutiyana-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Khunpur",
+      "gu": "ખુનપુર",
+      "key": "porbandar-kutiyana-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Sindhpur",
+      "gu": "સીંધપુર",
+      "key": "porbandar-kutiyana-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Malanka",
+      "gu": "માલણકા",
+      "key": "porbandar-kutiyana-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Dafuka",
+      "gu": "ડાફુકા",
+      "key": "porbandar-kutiyana-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Vadala",
+      "gu": "વડાળા",
+      "key": "porbandar-kutiyana-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Bildi",
+      "gu": "બીલડી",
+      "key": "porbandar-kutiyana-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Roghda",
+      "gu": "રોઘડા",
+      "key": "porbandar-kutiyana-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Gokaran",
+      "gu": "ગોકરણ",
+      "key": "porbandar-kutiyana-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Teri",
+      "gu": "ટેરી",
+      "key": "porbandar-kutiyana-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Chauta",
+      "gu": "ચૌટા",
+      "key": "porbandar-kutiyana-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Thepda",
+      "gu": "થેપડા",
+      "key": "porbandar-kutiyana-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Mal",
+      "gu": "માલ",
+      "key": "porbandar-kutiyana-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Baloch",
+      "gu": "બાલોચ",
+      "key": "porbandar-kutiyana-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Kotda",
+      "gu": "કોટડા",
+      "key": "porbandar-kutiyana-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Mandva",
+      "gu": "માંડવા",
+      "key": "porbandar-kutiyana-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Kantol",
+      "gu": "કંટોલ",
+      "key": "porbandar-kutiyana-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Katvana",
+      "gu": "કટવાણા",
+      "key": "porbandar-kutiyana-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Pasvari",
+      "gu": "પસવારી",
+      "key": "porbandar-kutiyana-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Segars",
+      "gu": "સેગર્ર્સ",
+      "key": "porbandar-kutiyana-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Moddar",
+      "gu": "મોડદર",
+      "key": "porbandar-kutiyana-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Kavalka",
+      "gu": "કવલકા",
+      "key": "porbandar-kutiyana-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Bhogsar",
+      "gu": "ભોગસર",
+      "key": "porbandar-kutiyana-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Chhatrava",
+      "gu": "છત્રાવા",
+      "key": "porbandar-kutiyana-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Jamra",
+      "gu": "જમરા",
+      "key": "porbandar-kutiyana-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Kansabad",
+      "gu": "કાંસાબડ",
+      "key": "porbandar-kutiyana-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Gadhvana",
+      "gu": "ગઢવાણા",
+      "key": "porbandar-kutiyana-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Dharsan",
+      "gu": "ધરસન",
+      "key": "porbandar-kutiyana-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Revadra",
+      "gu": "રેવદ્રા",
+      "key": "porbandar-kutiyana-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Tarkhai",
+      "gu": "તરખાઈ",
+      "key": "porbandar-kutiyana-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Mahiyari",
+      "gu": "મહીયારી",
+      "key": "porbandar-kutiyana-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Amipur",
+      "gu": "અમીપુર",
+      "key": "porbandar-kutiyana-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Mota Ghed",
+      "gu": "મોટા ઘેડ",
+      "key": "porbandar-kutiyana-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Kadegi",
+      "gu": "કડેગી",
+      "key": "porbandar-kutiyana-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Farer",
+      "gu": "ફરેર",
+      "key": "porbandar-kutiyana-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Junej",
+      "gu": "જુણેજ",
+      "key": "porbandar-kutiyana-046"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Ujad Thepda",
+      "gu": "ઉજડ થેપડા",
+      "key": "porbandar-kutiyana-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Kutiyana",
+      "gu": "કુતિયાણા",
+      "key": "porbandar-kutiyana-049"
+    }
+  ]
+}
