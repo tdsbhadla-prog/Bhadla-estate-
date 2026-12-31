@@ -1,0 +1,1572 @@
+{
+  "version": "2026-12-31",
+  "basePath": "./taluka_raw/",
+  "totalDistricts": 33,
+  "totalTalukas": 299,
+  "totalVillages": 17937,
+  "districts": {
+    "અમદાવાદ": [
+      {
+        "id": "asarwa",
+        "label": "અસારવા"
+      },
+      {
+        "id": "ghatlodiya",
+        "label": "ઘાટલોડીયા"
+      },
+      {
+        "id": "daskroi",
+        "label": "દશક્રોઈ"
+      },
+      {
+        "id": "detroj_rampura",
+        "label": "દેત્રોજ-રામપુરા"
+      },
+      {
+        "id": "dhandhuka",
+        "label": "ધંધુકા"
+      },
+      {
+        "id": "dholera",
+        "label": "ધોલેરા"
+      },
+      {
+        "id": "dholka",
+        "label": "ધોળકા"
+      },
+      {
+        "id": "bavla",
+        "label": "બાવળા"
+      },
+      {
+        "id": "maninagar",
+        "label": "મણિનગર"
+      },
+      {
+        "id": "mandal",
+        "label": "માંડલ"
+      },
+      {
+        "id": "vatva",
+        "label": "વટવા"
+      },
+      {
+        "id": "viramgam",
+        "label": "વિરમગામ"
+      },
+      {
+        "id": "vejalpur",
+        "label": "વેજલપુર"
+      },
+      {
+        "id": "sanand",
+        "label": "સાણંદ"
+      },
+      {
+        "id": "sabarmati",
+        "label": "સાબરમતી"
+      }
+    ],
+    "અમરેલી": [
+      {
+        "id": "amreli",
+        "label": "અમરેલી"
+      },
+      {
+        "id": "amreli-shahr",
+        "label": "અમરેલી શહેર"
+      },
+      {
+        "id": "kunkavav_vadiya",
+        "label": "કુંકાવાવ વડિયા"
+      },
+      {
+        "id": "khambha",
+        "label": "ખાંભા"
+      },
+      {
+        "id": "jafrabad",
+        "label": "જાફરાબાદ"
+      },
+      {
+        "id": "dhari",
+        "label": "ધારી"
+      },
+      {
+        "id": "bagasra",
+        "label": "બગસરા"
+      },
+      {
+        "id": "babra",
+        "label": "બાબરા"
+      },
+      {
+        "id": "rajula",
+        "label": "રાજુલા"
+      },
+      {
+        "id": "lathi",
+        "label": "લાઠી"
+      },
+      {
+        "id": "liliya",
+        "label": "લીલીયા"
+      },
+      {
+        "id": "savarkundla",
+        "label": "સાવરકુંડલા"
+      }
+    ],
+    "અરવલ્લી": [
+      {
+        "id": "dhansura",
+        "label": "ધનસુરા"
+      },
+      {
+        "id": "bayad",
+        "label": "બાયડ"
+      },
+      {
+        "id": "bhiloda",
+        "label": "ભીલોડા"
+      },
+      {
+        "id": "malpur",
+        "label": "માલપુર"
+      },
+      {
+        "id": "meghraj",
+        "label": "મેઘરજ"
+      },
+      {
+        "id": "modasa",
+        "label": "મોડાસા"
+      },
+      {
+        "id": "shamlaji",
+        "label": "શામળાજી"
+      },
+      {
+        "id": "sathamba",
+        "label": "સાંઠબા"
+      }
+    ],
+    "કચ્છ": [
+      {
+        "id": "anjar",
+        "label": "અંજાર"
+      },
+      {
+        "id": "abdasa",
+        "label": "અબડાસા"
+      },
+      {
+        "id": "gandhidham",
+        "label": "ગાંધીધામ"
+      },
+      {
+        "id": "nakhatrana",
+        "label": "નખત્રાણા"
+      },
+      {
+        "id": "bhachau",
+        "label": "ભચાઉ"
+      },
+      {
+        "id": "bhuj",
+        "label": "ભુજ"
+      },
+      {
+        "id": "bhuj-shaher",
+        "label": "ભુજ શહેર"
+      },
+      {
+        "id": "mandvi",
+        "label": "માંડવી"
+      },
+      {
+        "id": "mundra",
+        "label": "મુંદરા"
+      },
+      {
+        "id": "rapar",
+        "label": "રાપર"
+      },
+      {
+        "id": "lakhpat",
+        "label": "લખપત"
+      }
+    ],
+    "ખેડા": [
+      {
+        "id": "kathlal",
+        "label": "કઠલાલ"
+      },
+      {
+        "id": "kapadvanj",
+        "label": "કપડવંજ"
+      },
+      {
+        "id": "kheda",
+        "label": "ખેડા"
+      },
+      {
+        "id": "galteshwar",
+        "label": "ગળતેશ્વર"
+      },
+      {
+        "id": "thasra",
+        "label": "ઠાસરા"
+      },
+      {
+        "id": "nadiad_shaher",
+        "label": "નડિયાદ શહેર"
+      },
+      {
+        "id": "nadiad_gramya",
+        "label": "નડીઆદ ગ્રામ્ય"
+      },
+      {
+        "id": "fagvel",
+        "label": "ફાગવેલ"
+      },
+      {
+        "id": "mahudha",
+        "label": "મહુધા"
+      },
+      {
+        "id": "mahemdavad",
+        "label": "મહેમદાવાદ"
+      },
+      {
+        "id": "matar",
+        "label": "માતર"
+      },
+      {
+        "id": "vaso",
+        "label": "વસો"
+      }
+    ],
+    "ગાંધીનગર": [
+      {
+        "id": "kalol",
+        "label": "કલોલ"
+      },
+      {
+        "id": "kalol_shahar",
+        "label": "કલોલ શહેર"
+      },
+      {
+        "id": "gandhinagar",
+        "label": "ગાંધીનગર"
+      },
+      {
+        "id": "dahegam",
+        "label": "દહેગામ"
+      },
+      {
+        "id": "mansa",
+        "label": "માણસા"
+      }
+    ],
+    "ગીર સોમનાથ": [
+      {
+        "id": "una",
+        "label": "ઉના"
+      },
+      {
+        "id": "kodinar",
+        "label": "કોડીનાર"
+      },
+      {
+        "id": "gir-gadhda",
+        "label": "ગીર ગઢડા"
+      },
+      {
+        "id": "talala",
+        "label": "તાલાલા"
+      },
+      {
+        "id": "patan-veraval",
+        "label": "પાટણ વેરાવળ"
+      },
+      {
+        "id": "veraval-shaher",
+        "label": "વેરાવળ શહેર"
+      },
+      {
+        "id": "sutrapada",
+        "label": "સુત્રાપાડા"
+      }
+    ],
+    "છોટાઉદેપુર": [
+      {
+        "id": "kadwal",
+        "label": "કદવાલ"
+      },
+      {
+        "id": "kawant",
+        "label": "ક્વાંટ"
+      },
+      {
+        "id": "chhotaudepur",
+        "label": "છોટાઉદેપુર"
+      },
+      {
+        "id": "jetpur_pavi",
+        "label": "જેતપુર પાવી"
+      },
+      {
+        "id": "naswadi",
+        "label": "નસવાડી"
+      },
+      {
+        "id": "bodeli",
+        "label": "બોડેલી"
+      },
+      {
+        "id": "sankheda",
+        "label": "સંખેડા"
+      }
+    ],
+    "જામનગર": [
+      {
+        "id": "kalavad",
+        "label": "કાલાવડ"
+      },
+      {
+        "id": "jamjodhpur",
+        "label": "જામજોધપુર"
+      },
+      {
+        "id": "jamnagar-gramya",
+        "label": "જામનગર ગ્રામ્ય"
+      },
+      {
+        "id": "jamnagar_shahar",
+        "label": "જામનગર શહેર"
+      },
+      {
+        "id": "jodiya",
+        "label": "જોડીયા"
+      },
+      {
+        "id": "dhrol",
+        "label": "ધ્રોલ"
+      },
+      {
+        "id": "lalpur",
+        "label": "લાલપુર"
+      }
+    ],
+    "જુનાગઢ": [
+      {
+        "id": "keshod",
+        "label": "કેશોદ"
+      },
+      {
+        "id": "junagadh",
+        "label": "જુનાગઢ"
+      },
+      {
+        "id": "junagadh_city",
+        "label": "જુનાગઢ સીટી"
+      },
+      {
+        "id": "bhesan",
+        "label": "ભેસાણ"
+      },
+      {
+        "id": "mangrol",
+        "label": "માંગરોળ"
+      },
+      {
+        "id": "manavadar",
+        "label": "માણાવદર"
+      },
+      {
+        "id": "maliya-hatina",
+        "label": "માળીયા હાટીના"
+      },
+      {
+        "id": "mendarda",
+        "label": "મેંદરડા"
+      },
+      {
+        "id": "vanthali",
+        "label": "વંથલી"
+      },
+      {
+        "id": "visavadar",
+        "label": "વિસાવદર"
+      }
+    ],
+    "ડાંગ": [
+      {
+        "id": "dang_ahwa",
+        "label": "ડાંગ-આહવા"
+      },
+      {
+        "id": "waghai",
+        "label": "વઘઈ"
+      },
+      {
+        "id": "subir",
+        "label": "સુબીર"
+      }
+    ],
+    "તાપી": [
+      {
+        "id": "ukai",
+        "label": "ઉકાઈ"
+      },
+      {
+        "id": "uchhal",
+        "label": "ઉચ્છલ"
+      },
+      {
+        "id": "kukarmunda",
+        "label": "કુકરમુંડા"
+      },
+      {
+        "id": "dolvan",
+        "label": "ડોલવણ"
+      },
+      {
+        "id": "nizar",
+        "label": "નિઝર"
+      },
+      {
+        "id": "valod",
+        "label": "વાલોડ"
+      },
+      {
+        "id": "vyara",
+        "label": "વ્યારા"
+      },
+      {
+        "id": "songadh",
+        "label": "સોનગઢ"
+      }
+    ],
+    "દાહોદ": [
+      {
+        "id": "garbada",
+        "label": "ગરબાડા"
+      },
+      {
+        "id": "govind_guru_limdi",
+        "label": "ગોવિંદ ગુરુ લીમડી"
+      },
+      {
+        "id": "jhalod",
+        "label": "ઝાલોદ"
+      },
+      {
+        "id": "dahod",
+        "label": "દાહોદ"
+      },
+      {
+        "id": "devgadh_baria",
+        "label": "દેવગઢબારીયા"
+      },
+      {
+        "id": "dhanpur",
+        "label": "ધાનપુર"
+      },
+      {
+        "id": "fatehpura",
+        "label": "ફતેપુરા"
+      },
+      {
+        "id": "limkheda",
+        "label": "લીમખેડા"
+      },
+      {
+        "id": "sanjeli",
+        "label": "સંજેલી"
+      },
+      {
+        "id": "singwad",
+        "label": "સીંગવડ"
+      },
+      {
+        "id": "sukhsar",
+        "label": "સુખસર"
+      }
+    ],
+    "દેવભુમિ દ્વારકા": [
+      {
+        "id": "kalyanpur",
+        "label": "કલ્યાણપુર"
+      },
+      {
+        "id": "khambhalia",
+        "label": "ખંભાળિયા"
+      },
+      {
+        "id": "dwarka",
+        "label": "દ્વારકા"
+      },
+      {
+        "id": "bhanvad",
+        "label": "ભાણવડ"
+      }
+    ],
+    "નર્મદા": [
+      {
+        "id": "garudeshwar",
+        "label": "ગરૂડેશ્વર"
+      },
+      {
+        "id": "chikda",
+        "label": "ચીકદા"
+      },
+      {
+        "id": "dediapada",
+        "label": "ડેડીયાપાડા"
+      },
+      {
+        "id": "tilakwada",
+        "label": "તિલકવાડા"
+      },
+      {
+        "id": "nandod",
+        "label": "નાંદોદ"
+      },
+      {
+        "id": "sagbara",
+        "label": "સાગબારા"
+      }
+    ],
+    "નવસારી": [
+      {
+        "id": "khergam",
+        "label": "ખેરગામ"
+      },
+      {
+        "id": "gandevi",
+        "label": "ગણદેવી"
+      },
+      {
+        "id": "chikhli",
+        "label": "ચીખલી"
+      },
+      {
+        "id": "jalalpore",
+        "label": "જલાલપોર"
+      },
+      {
+        "id": "navsari",
+        "label": "નવસારી"
+      },
+      {
+        "id": "navsari-city",
+        "label": "નવસારી શહેર"
+      },
+      {
+        "id": "vansda",
+        "label": "વાંસદા"
+      }
+    ],
+    "પંચમહાલ": [
+      {
+        "id": "kalol",
+        "label": "કાલોલ"
+      },
+      {
+        "id": "godhra",
+        "label": "ગોધરા"
+      },
+      {
+        "id": "godhra_shahar",
+        "label": "ગોધરા શહેર"
+      },
+      {
+        "id": "ghoghamba",
+        "label": "ઘોઘંબા"
+      },
+      {
+        "id": "jambughoda",
+        "label": "જાંબુઘોડા"
+      },
+      {
+        "id": "morwa_hadaf",
+        "label": "મોરવા (હડફ)"
+      },
+      {
+        "id": "shahera",
+        "label": "શહેરા"
+      },
+      {
+        "id": "halol",
+        "label": "હાલોલ"
+      }
+    ],
+    "પાટણ": [
+      {
+        "id": "chanasma",
+        "label": "ચાણસ્મા"
+      },
+      {
+        "id": "patan",
+        "label": "પાટણ"
+      },
+      {
+        "id": "patan-shahar",
+        "label": "પાટણ શહેર"
+      },
+      {
+        "id": "radhanpur",
+        "label": "રાધનપુર"
+      },
+      {
+        "id": "shankheshwar",
+        "label": "શંખેશ્વર"
+      },
+      {
+        "id": "sami",
+        "label": "સમી"
+      },
+      {
+        "id": "saraswati",
+        "label": "સરસ્વતી"
+      },
+      {
+        "id": "santalpur",
+        "label": "સાંતલપુર"
+      },
+      {
+        "id": "sidhpur",
+        "label": "સિદ્ધપુર"
+      },
+      {
+        "id": "harij",
+        "label": "હારીજ"
+      }
+    ],
+    "પોરબંદર": [
+      {
+        "id": "kutiyana",
+        "label": "કુતિયાણા"
+      },
+      {
+        "id": "porbandar",
+        "label": "પોરબંદર"
+      },
+      {
+        "id": "porbandar_shaher",
+        "label": "પોરબંદર શહેર"
+      },
+      {
+        "id": "ranavav",
+        "label": "રાણાવાવ"
+      }
+    ],
+    "બનાસકાંઠા": [
+      {
+        "id": "amirgadh",
+        "label": "અમીરગઢ"
+      },
+      {
+        "id": "ogad",
+        "label": "ઓગડ"
+      },
+      {
+        "id": "kankrej",
+        "label": "કાંકરેજ"
+      },
+      {
+        "id": "deesa",
+        "label": "ડીસા"
+      },
+      {
+        "id": "deesa-shaher",
+        "label": "ડીસા શહેર"
+      },
+      {
+        "id": "danta",
+        "label": "દાંતા"
+      },
+      {
+        "id": "dantiwada",
+        "label": "દાંતીવાડા"
+      },
+      {
+        "id": "dhanera",
+        "label": "ધાનેરા"
+      },
+      {
+        "id": "palanpur",
+        "label": "પાલનપુર"
+      },
+      {
+        "id": "palanpur-shaher",
+        "label": "પાલનપુર શહેર"
+      },
+      {
+        "id": "vadgam",
+        "label": "વડગામ"
+      },
+      {
+        "id": "hadad",
+        "label": "હડાદ"
+      }
+    ],
+    "બોટાદ": [
+      {
+        "id": "gadhada",
+        "label": "ગઢડા"
+      },
+      {
+        "id": "barwala",
+        "label": "બરવાળા"
+      },
+      {
+        "id": "botad",
+        "label": "બોટાદ"
+      },
+      {
+        "id": "botad-shahar",
+        "label": "બોટાદ શહેર"
+      },
+      {
+        "id": "ranpur",
+        "label": "રાણપુર"
+      }
+    ],
+    "ભરૂચ": [
+      {
+        "id": "ankleshwar",
+        "label": "અંકલેશ્વર"
+      },
+      {
+        "id": "amod",
+        "label": "આમોદ"
+      },
+      {
+        "id": "jambusar",
+        "label": "જંબુસર"
+      },
+      {
+        "id": "jhagadia",
+        "label": "ઝગડિયા"
+      },
+      {
+        "id": "netrang",
+        "label": "નેત્રંગ"
+      },
+      {
+        "id": "bharuch",
+        "label": "ભરૂચ"
+      },
+      {
+        "id": "bharuch_city",
+        "label": "ભરૂચ શહેર"
+      },
+      {
+        "id": "vagra",
+        "label": "વાગરા"
+      },
+      {
+        "id": "waliya",
+        "label": "વાલીયા"
+      },
+      {
+        "id": "hansot",
+        "label": "હાંસોટ"
+      }
+    ],
+    "ભાવનગર": [
+      {
+        "id": "umrala",
+        "label": "ઉમરાળા"
+      },
+      {
+        "id": "gariyadhar",
+        "label": "ગારીયાધાર"
+      },
+      {
+        "id": "ghogha",
+        "label": "ઘોઘા"
+      },
+      {
+        "id": "jesar",
+        "label": "જેસર"
+      },
+      {
+        "id": "talaja",
+        "label": "તળાજા"
+      },
+      {
+        "id": "palitana",
+        "label": "પાલીતાણા"
+      },
+      {
+        "id": "bhavnagar",
+        "label": "ભાવનગર"
+      },
+      {
+        "id": "bhavnagar_city_west",
+        "label": "ભાવનગર શહેર (પશ્ચિમ)"
+      },
+      {
+        "id": "bhavnagar_city_east",
+        "label": "ભાવનગર શહેર (પુર્વ)"
+      },
+      {
+        "id": "mahuva",
+        "label": "મહુવા"
+      },
+      {
+        "id": "vallabhipur",
+        "label": "વલ્લભીપુર"
+      },
+      {
+        "id": "sihor",
+        "label": "શીહોર"
+      }
+    ],
+    "મહિસાગર": [
+      {
+        "id": "kadana",
+        "label": "કડાણા"
+      },
+      {
+        "id": "kothamba",
+        "label": "કોઠંબા"
+      },
+      {
+        "id": "khanpur",
+        "label": "ખાનપુર"
+      },
+      {
+        "id": "godhra",
+        "label": "ગોધર"
+      },
+      {
+        "id": "balasinor",
+        "label": "બાલાસિનોર"
+      },
+      {
+        "id": "lunawada",
+        "label": "લુણાવાડા"
+      },
+      {
+        "id": "virpur",
+        "label": "વિરપુર"
+      },
+      {
+        "id": "santrampur",
+        "label": "સંતરામપુર"
+      }
+    ],
+    "મહેસાણા": [
+      {
+        "id": "unjha",
+        "label": "ઊંઝા"
+      },
+      {
+        "id": "kadi",
+        "label": "કડી"
+      },
+      {
+        "id": "kheralu",
+        "label": "ખેરાલુ"
+      },
+      {
+        "id": "jotana",
+        "label": "જોટાણા"
+      },
+      {
+        "id": "becharaji",
+        "label": "બેચરાજી"
+      },
+      {
+        "id": "mehsana",
+        "label": "મહેસાણા"
+      },
+      {
+        "id": "vadnagar",
+        "label": "વડનગર"
+      },
+      {
+        "id": "vijapur",
+        "label": "વિજાપુર"
+      },
+      {
+        "id": "visnagar",
+        "label": "વિસનગર"
+      },
+      {
+        "id": "satlasana",
+        "label": "સતલાસણા"
+      }
+    ],
+    "મોરબી": [
+      {
+        "id": "tankara",
+        "label": "ટંકારા"
+      },
+      {
+        "id": "maliya",
+        "label": "માળીયા"
+      },
+      {
+        "id": "morbi",
+        "label": "મોરબી"
+      },
+      {
+        "id": "morbi-city",
+        "label": "મોરબી શહેર"
+      },
+      {
+        "id": "wankaner",
+        "label": "વાંકાનેર"
+      },
+      {
+        "id": "halvad",
+        "label": "હળવદ"
+      }
+    ],
+    "રાજકોટ": [
+      {
+        "id": "upleta",
+        "label": "ઉપલેટા"
+      },
+      {
+        "id": "kotda-sangani",
+        "label": "કોટડા સાંગાણી"
+      },
+      {
+        "id": "gondal",
+        "label": "ગોંડલ"
+      },
+      {
+        "id": "gondal-city",
+        "label": "ગોંડલ શહેર"
+      },
+      {
+        "id": "jasdan",
+        "label": "જસદણ"
+      },
+      {
+        "id": "jamkandorna",
+        "label": "જામકંડોરણા"
+      },
+      {
+        "id": "jetpur",
+        "label": "જેતપુર"
+      },
+      {
+        "id": "jetpur-city",
+        "label": "જેતપુર શહેર"
+      },
+      {
+        "id": "dhoraji",
+        "label": "ધોરાજી"
+      },
+      {
+        "id": "padadhari",
+        "label": "પડધરી"
+      },
+      {
+        "id": "rajkot",
+        "label": "રાજકોટ"
+      },
+      {
+        "id": "rajkot-city-south",
+        "label": "રાજકોટ શહેર (દક્ષિણ)"
+      },
+      {
+        "id": "rajkot-city-west",
+        "label": "રાજકોટ શહેર (પશ્ચિમ)"
+      },
+      {
+        "id": "rajkot-city-east",
+        "label": "રાજકોટ શહેર (પુર્વ)"
+      },
+      {
+        "id": "lodhika",
+        "label": "લોધીકા"
+      },
+      {
+        "id": "vinchhiya",
+        "label": "વિંછીયા"
+      }
+    ],
+    "વડોદરા": [
+      {
+        "id": "karjan",
+        "label": "કરજણ"
+      },
+      {
+        "id": "dabhoi",
+        "label": "ડભોઈ"
+      },
+      {
+        "id": "desar",
+        "label": "ડેસર"
+      },
+      {
+        "id": "padra",
+        "label": "પાદરા"
+      },
+      {
+        "id": "vadodara",
+        "label": "વડોદરા"
+      },
+      {
+        "id": "vadodara_shahar_uttar",
+        "label": "વડોદરા શહેર (ઉત્તર)"
+      },
+      {
+        "id": "vadodara_shahar_dakshin",
+        "label": "વડોદરા શહેર (દક્ષિણ)"
+      },
+      {
+        "id": "vadodara_shahar_pashchim",
+        "label": "વડોદરા શહેર (પશ્ચિમ)"
+      },
+      {
+        "id": "vadodara_shahar_purva",
+        "label": "વડોદરા શહેર (પૂર્વ)"
+      },
+      {
+        "id": "waghodia",
+        "label": "વાઘોડીયા"
+      },
+      {
+        "id": "savli",
+        "label": "સાવલી"
+      },
+      {
+        "id": "sinor",
+        "label": "સિનોર"
+      }
+    ],
+    "વલસાડ": [
+      {
+        "id": "umargam",
+        "label": "ઉમરગામ"
+      },
+      {
+        "id": "kaprada",
+        "label": "કપરાડા"
+      },
+      {
+        "id": "dharampur",
+        "label": "ધરમપુર"
+      },
+      {
+        "id": "nana_pondha",
+        "label": "નાનાપોંઢા"
+      },
+      {
+        "id": "pardi",
+        "label": "પારડી"
+      },
+      {
+        "id": "valsad",
+        "label": "વલસાડ"
+      },
+      {
+        "id": "valsad_city",
+        "label": "વલસાડ શહેર"
+      },
+      {
+        "id": "vapi",
+        "label": "વાપી"
+      },
+      {
+        "id": "vapi_city",
+        "label": "વાપી શહેર"
+      }
+    ],
+    "વાવ-થરાદ": [
+      {
+        "id": "tharad",
+        "label": "થરાદ"
+      },
+      {
+        "id": "diyodar",
+        "label": "દીયોદર"
+      },
+      {
+        "id": "dharnidhar",
+        "label": "ધરણીધર"
+      },
+      {
+        "id": "bhabhar",
+        "label": "ભાભર"
+      },
+      {
+        "id": "rah",
+        "label": "રાહ"
+      },
+      {
+        "id": "lakhani",
+        "label": "લાખણી"
+      },
+      {
+        "id": "vav",
+        "label": "વાવ"
+      },
+      {
+        "id": "suigam",
+        "label": "સુઈગામ"
+      }
+    ],
+    "સાબરકાંઠા": [
+      {
+        "id": "idar",
+        "label": "ઈડર"
+      },
+      {
+        "id": "khedbrahma",
+        "label": "ખેડબ્રહ્મા"
+      },
+      {
+        "id": "talod",
+        "label": "તલોદ"
+      },
+      {
+        "id": "poshina",
+        "label": "પોશિના"
+      },
+      {
+        "id": "prantij",
+        "label": "પ્રાંતિજ"
+      },
+      {
+        "id": "vadali",
+        "label": "વડાલી"
+      },
+      {
+        "id": "vijaynagar",
+        "label": "વિજયનગર"
+      },
+      {
+        "id": "himatnagar",
+        "label": "હિંમતનગર"
+      }
+    ],
+    "સુરત": [
+      {
+        "id": "ambika",
+        "label": "અંબિકા"
+      },
+      {
+        "id": "adajan",
+        "label": "અડાજણ"
+      },
+      {
+        "id": "abrama",
+        "label": "અબ્રામા"
+      },
+      {
+        "id": "areth",
+        "label": "અરેઠ"
+      },
+      {
+        "id": "udhna",
+        "label": "ઉધના"
+      },
+      {
+        "id": "umarpada",
+        "label": "ઉમરપાડા"
+      },
+      {
+        "id": "olpad",
+        "label": "ઓલપાડ"
+      },
+      {
+        "id": "katargam",
+        "label": "કતારગામ"
+      },
+      {
+        "id": "kamrej",
+        "label": "કામરેજ"
+      },
+      {
+        "id": "choryasi",
+        "label": "ચોરાસી"
+      },
+      {
+        "id": "palsana",
+        "label": "પલસાણા"
+      },
+      {
+        "id": "puna",
+        "label": "પુણા"
+      },
+      {
+        "id": "bardoli",
+        "label": "બારડોલી"
+      },
+      {
+        "id": "majura",
+        "label": "મજુરા"
+      },
+      {
+        "id": "mahuva",
+        "label": "મહુવા"
+      },
+      {
+        "id": "mangrol",
+        "label": "માંગરોળ"
+      },
+      {
+        "id": "mandvi",
+        "label": "માંડવી"
+      }
+    ],
+    "સુરેન્દ્રનગર": [
+      {
+        "id": "chuda",
+        "label": "ચુડા"
+      },
+      {
+        "id": "chotila",
+        "label": "ચોટીલા"
+      },
+      {
+        "id": "thangadh",
+        "label": "થાનગઢ"
+      },
+      {
+        "id": "dasada",
+        "label": "દસાડા"
+      },
+      {
+        "id": "dhrangadhra",
+        "label": "ધ્રાંગધ્રા"
+      },
+      {
+        "id": "muli",
+        "label": "મુળી"
+      },
+      {
+        "id": "lakhtar",
+        "label": "લખતર"
+      },
+      {
+        "id": "limbdi",
+        "label": "લીંબડી"
+      },
+      {
+        "id": "wadhwan",
+        "label": "વઢવાણ"
+      },
+      {
+        "id": "sayla",
+        "label": "સાયલા"
+      },
+      {
+        "id": "surendranagar-shahar",
+        "label": "સુરેન્દ્રનગર શહેર"
+      }
+    ]
+  },
+  "files": {
+    "અમદાવાદ__asarwa": "locations_ahmedabad_asarwa.json",
+    "અમદાવાદ__bavla": "locations_ahmedabad_bavla.json",
+    "અમદાવાદ__daskroi": "locations_ahmedabad_daskroi.json",
+    "અમદાવાદ__detroj_rampura": "locations_ahmedabad_detroj_rampura.json",
+    "અમદાવાદ__dhandhuka": "locations_ahmedabad_dhandhuka.json",
+    "અમદાવાદ__dholera": "locations_ahmedabad_dholera.json",
+    "અમદાવાદ__dholka": "locations_ahmedabad_dholka.json",
+    "અમદાવાદ__ghatlodiya": "locations_ahmedabad_ghatlodiya.json",
+    "અમદાવાદ__mandal": "locations_ahmedabad_mandal.json",
+    "અમદાવાદ__maninagar": "locations_ahmedabad_maninagar.json",
+    "અમદાવાદ__sabarmati": "locations_ahmedabad_sabarmati.json",
+    "અમદાવાદ__sanand": "locations_ahmedabad_sanand.json",
+    "અમદાવાદ__vatva": "locations_ahmedabad_vatva.json",
+    "અમદાવાદ__vejalpur": "locations_ahmedabad_vejalpur.json",
+    "અમદાવાદ__viramgam": "locations_ahmedabad_viramgam.json",
+    "અમરેલી__amreli": "locations_amreli_amreli.json",
+    "અમરેલી__amreli-shahr": "locations_amreli_amreli_shahr.json",
+    "અમરેલી__babra": "locations_amreli_babra.json",
+    "અમરેલી__bagasra": "locations_amreli_bagasra.json",
+    "અમરેલી__dhari": "locations_amreli_dhari.json",
+    "અમરેલી__jafrabad": "locations_amreli_jafrabad.json",
+    "અમરેલી__khambha": "locations_amreli_khambha.json",
+    "અમરેલી__kunkavav_vadiya": "locations_amreli_kunkavav_vadiya.json",
+    "અમરેલી__lathi": "locations_amreli_lathi.json",
+    "અમરેલી__liliya": "locations_amreli_liliya.json",
+    "અમરેલી__rajula": "locations_amreli_rajula.json",
+    "અમરેલી__savarkundla": "locations_amreli_savarkundla.json",
+    "અરવલ્લી__bayad": "locations_aravalli_bayad.json",
+    "અરવલ્લી__bhiloda": "locations_aravalli_bhiloda.json",
+    "અરવલ્લી__dhansura": "locations_aravalli_dhansura.json",
+    "અરવલ્લી__malpur": "locations_aravalli_malpur.json",
+    "અરવલ્લી__meghraj": "locations_aravalli_meghraj.json",
+    "અરવલ્લી__modasa": "locations_aravalli_modasa.json",
+    "અરવલ્લી__sathamba": "locations_aravalli_sathamba.json",
+    "અરવલ્લી__shamlaji": "locations_aravalli_shamlaji.json",
+    "બનાસકાંઠા__amirgadh": "locations_banaskantha_amirgadh.json",
+    "બનાસકાંઠા__danta": "locations_banaskantha_danta.json",
+    "બનાસકાંઠા__dantiwada": "locations_banaskantha_dantiwada.json",
+    "બનાસકાંઠા__deesa": "locations_banaskantha_deesa.json",
+    "બનાસકાંઠા__deesa-shaher": "locations_banaskantha_deesa_shaher.json",
+    "બનાસકાંઠા__dhanera": "locations_banaskantha_dhanera.json",
+    "બનાસકાંઠા__hadad": "locations_banaskantha_hadad.json",
+    "બનાસકાંઠા__kankrej": "locations_banaskantha_kankrej.json",
+    "બનાસકાંઠા__ogad": "locations_banaskantha_ogad.json",
+    "બનાસકાંઠા__palanpur": "locations_banaskantha_palanpur.json",
+    "બનાસકાંઠા__palanpur-shaher": "locations_banaskantha_palanpur_shaher.json",
+    "બનાસકાંઠા__vadgam": "locations_banaskantha_vadgam.json",
+    "ભરૂચ__amod": "locations_bharuch_amod.json",
+    "ભરૂચ__ankleshwar": "locations_bharuch_ankleshwar.json",
+    "ભરૂચ__bharuch": "locations_bharuch_bharuch.json",
+    "ભરૂચ__bharuch_city": "locations_bharuch_bharuch_city.json",
+    "ભરૂચ__hansot": "locations_bharuch_hansot.json",
+    "ભરૂચ__jambusar": "locations_bharuch_jambusar.json",
+    "ભરૂચ__jhagadia": "locations_bharuch_jhagadia.json",
+    "ભરૂચ__netrang": "locations_bharuch_netrang.json",
+    "ભરૂચ__vagra": "locations_bharuch_vagra.json",
+    "ભરૂચ__waliya": "locations_bharuch_waliya.json",
+    "ભાવનગર__bhavnagar": "locations_bhavnagar_bhavnagar.json",
+    "ભાવનગર__bhavnagar_city_east": "locations_bhavnagar_city_east.json",
+    "ભાવનગર__bhavnagar_city_west": "locations_bhavnagar_city_west.json",
+    "ભાવનગર__gariyadhar": "locations_bhavnagar_gariyadhar.json",
+    "ભાવનગર__ghogha": "locations_bhavnagar_ghogha.json",
+    "ભાવનગર__jesar": "locations_bhavnagar_jesar.json",
+    "ભાવનગર__mahuva": "locations_bhavnagar_mahuva.json",
+    "ભાવનગર__palitana": "locations_bhavnagar_palitana.json",
+    "ભાવનગર__sihor": "locations_bhavnagar_sihor.json",
+    "ભાવનગર__talaja": "locations_bhavnagar_talaja.json",
+    "ભાવનગર__umrala": "locations_bhavnagar_umrala.json",
+    "ભાવનગર__vallabhipur": "locations_bhavnagar_vallabhipur.json",
+    "બોટાદ__barwala": "locations_botad_barwala.json",
+    "બોટાદ__botad": "locations_botad_botad.json",
+    "બોટાદ__botad-shahar": "locations_botad_botad_shahar.json",
+    "બોટાદ__gadhada": "locations_botad_gadhada.json",
+    "બોટાદ__ranpur": "locations_botad_ranpur.json",
+    "છોટાઉદેપુર__bodeli": "locations_chhotaudepur_bodeli.json",
+    "છોટાઉદેપુર__chhotaudepur": "locations_chhotaudepur_chhotaudepur.json",
+    "છોટાઉદેપુર__jetpur_pavi": "locations_chhotaudepur_jetpur_pavi.json",
+    "છોટાઉદેપુર__kadwal": "locations_chhotaudepur_kadwal.json",
+    "છોટાઉદેપુર__kawant": "locations_chhotaudepur_kawant.json",
+    "છોટાઉદેપુર__naswadi": "locations_chhotaudepur_naswadi.json",
+    "છોટાઉદેપુર__sankheda": "locations_chhotaudepur_sankheda.json",
+    "દાહોદ__dahod": "locations_dahod_dahod.json",
+    "દાહોદ__devgadh_baria": "locations_dahod_devgadh_baria.json",
+    "દાહોદ__dhanpur": "locations_dahod_dhanpur.json",
+    "દાહોદ__fatehpura": "locations_dahod_fatehpura.json",
+    "દાહોદ__garbada": "locations_dahod_garbada.json",
+    "દાહોદ__govind_guru_limdi": "locations_dahod_govind_guru_limdi.json",
+    "દાહોદ__jhalod": "locations_dahod_jhalod.json",
+    "દાહોદ__limkheda": "locations_dahod_limkheda.json",
+    "દાહોદ__sanjeli": "locations_dahod_sanjeli.json",
+    "દાહોદ__singwad": "locations_dahod_singwad.json",
+    "દાહોદ__sukhsar": "locations_dahod_sukhsar.json",
+    "ડાંગ__dang_ahwa": "locations_dang_dang_ahwa.json",
+    "ડાંગ__subir": "locations_dang_subir.json",
+    "ડાંગ__waghai": "locations_dang_waghai.json",
+    "દેવભુમિ દ્વારકા__bhanvad": "locations_devbhumi_dwarka_bhanvad.json",
+    "દેવભુમિ દ્વારકા__dwarka": "locations_devbhumi_dwarka_dwarka.json",
+    "દેવભુમિ દ્વારકા__kalyanpur": "locations_devbhumi_dwarka_kalyanpur.json",
+    "દેવભુમિ દ્વારકા__khambhalia": "locations_devbhumi_dwarka_khambhalia.json",
+    "ગાંધીનગર__dahegam": "locations_gandhinagar_dahegam.json",
+    "ગાંધીનગર__gandhinagar": "locations_gandhinagar_gandhinagar.json",
+    "ગાંધીનગર__kalol": "locations_gandhinagar_kalol.json",
+    "ગાંધીનગર__kalol_shahar": "locations_gandhinagar_kalol_shahar.json",
+    "ગાંધીનગર__mansa": "locations_gandhinagar_mansa.json",
+    "ગીર સોમનાથ__gir-gadhda": "locations_gir_somnath_gir_gadhda.json",
+    "ગીર સોમનાથ__kodinar": "locations_gir_somnath_kodinar.json",
+    "ગીર સોમનાથ__patan-veraval": "locations_gir_somnath_patan_veraval.json",
+    "ગીર સોમનાથ__sutrapada": "locations_gir_somnath_sutrapada.json",
+    "ગીર સોમનાથ__talala": "locations_gir_somnath_talala.json",
+    "ગીર સોમનાથ__una": "locations_gir_somnath_una.json",
+    "ગીર સોમનાથ__veraval-shaher": "locations_gir_somnath_veraval_shaher.json",
+    "જામનગર__dhrol": "locations_jamnagar_dhrol.json",
+    "જામનગર__jamjodhpur": "locations_jamnagar_jamjodhpur-v2.json",
+    "જામનગર__jamnagar-gramya": "locations_jamnagar_jamnagar_gramya.json",
+    "જામનગર__jamnagar_shahar": "locations_jamnagar_jamnagar_shahar.json",
+    "જામનગર__jodiya": "locations_jamnagar_jodiya.json",
+    "જામનગર__kalavad": "locations_jamnagar_kalavad.json",
+    "જામનગર__lalpur": "locations_jamnagar_lalpur.json",
+    "જુનાગઢ__bhesan": "locations_junagadh_bhesan.json",
+    "જુનાગઢ__junagadh_city": "locations_junagadh_city.json",
+    "જુનાગઢ__junagadh": "locations_junagadh_junagadh.json",
+    "જુનાગઢ__keshod": "locations_junagadh_keshod.json",
+    "જુનાગઢ__maliya-hatina": "locations_junagadh_maliya_hatina.json",
+    "જુનાગઢ__manavadar": "locations_junagadh_manavadar.json",
+    "જુનાગઢ__mangrol": "locations_junagadh_mangrol.json",
+    "જુનાગઢ__mendarda": "locations_junagadh_mendarda.json",
+    "જુનાગઢ__vanthali": "locations_junagadh_vanthali.json",
+    "જુનાગઢ__visavadar": "locations_junagadh_visavadar.json",
+    "કચ્છ__abdasa": "locations_kachchh_abdasa.json",
+    "કચ્છ__anjar": "locations_kachchh_anjar.json",
+    "કચ્છ__bhachau": "locations_kachchh_bhachau.json",
+    "કચ્છ__bhuj": "locations_kachchh_bhuj.json",
+    "કચ્છ__bhuj-shaher": "locations_kachchh_bhuj_shaher.json",
+    "કચ્છ__gandhidham": "locations_kachchh_gandhidham.json",
+    "કચ્છ__lakhpat": "locations_kachchh_lakhpat.json",
+    "કચ્છ__mandvi": "locations_kachchh_mandvi.json",
+    "કચ્છ__mundra": "locations_kachchh_mundra.json",
+    "કચ્છ__nakhatrana": "locations_kachchh_nakhatrana.json",
+    "કચ્છ__rapar": "locations_kachchh_rapar.json",
+    "ખેડા__fagvel": "locations_kheda_fagvel.json",
+    "ખેડા__galteshwar": "locations_kheda_galteshwar.json",
+    "ખેડા__kapadvanj": "locations_kheda_kapadvanj.json",
+    "ખેડા__kathlal": "locations_kheda_kathlal.json",
+    "ખેડા__kheda": "locations_kheda_kheda.json",
+    "ખેડા__mahemdavad": "locations_kheda_mahemdavad.json",
+    "ખેડા__mahudha": "locations_kheda_mahudha.json",
+    "ખેડા__matar": "locations_kheda_matar.json",
+    "ખેડા__nadiad_gramya": "locations_kheda_nadiad_gramya.json",
+    "ખેડા__nadiad_shaher": "locations_kheda_nadiad_shaher.json",
+    "ખેડા__thasra": "locations_kheda_thasra.json",
+    "ખેડા__vaso": "locations_kheda_vaso.json",
+    "મહિસાગર__balasinor": "locations_mahisagar_balasinor.json",
+    "મહિસાગર__godhra": "locations_mahisagar_godhra.json",
+    "મહિસાગર__kadana": "locations_mahisagar_kadana.json",
+    "મહિસાગર__khanpur": "locations_mahisagar_khanpur.json",
+    "મહિસાગર__kothamba": "locations_mahisagar_kothamba.json",
+    "મહિસાગર__lunawada": "locations_mahisagar_lunawada.json",
+    "મહિસાગર__santrampur": "locations_mahisagar_santrampur.json",
+    "મહિસાગર__virpur": "locations_mahisagar_virpur.json",
+    "મહેસાણા__becharaji": "locations_mehsana_becharaji.json",
+    "મહેસાણા__jotana": "locations_mehsana_jotana.json",
+    "મહેસાણા__kadi": "locations_mehsana_kadi.json",
+    "મહેસાણા__kheralu": "locations_mehsana_kheralu.json",
+    "મહેસાણા__mehsana": "locations_mehsana_mehsana.json",
+    "મહેસાણા__satlasana": "locations_mehsana_satlasana.json",
+    "મહેસાણા__unjha": "locations_mehsana_unjha.json",
+    "મહેસાણા__vadnagar": "locations_mehsana_vadnagar.json",
+    "મહેસાણા__vijapur": "locations_mehsana_vijapur.json",
+    "મહેસાણા__visnagar": "locations_mehsana_visnagar.json",
+    "મોરબી__halvad": "locations_morbi_halvad.json",
+    "મોરબી__maliya": "locations_morbi_maliya.json",
+    "મોરબી__morbi": "locations_morbi_morbi.json",
+    "મોરબી__morbi-city": "locations_morbi_morbi_city.json",
+    "મોરબી__tankara": "locations_morbi_tankara.json",
+    "મોરબી__wankaner": "locations_morbi_wankaner.json",
+    "નર્મદા__chikda": "locations_narmada_chikda.json",
+    "નર્મદા__dediapada": "locations_narmada_dediapada.json",
+    "નર્મદા__garudeshwar": "locations_narmada_garudeshwar.json",
+    "નર્મદા__nandod": "locations_narmada_nandod.json",
+    "નર્મદા__sagbara": "locations_narmada_sagbara.json",
+    "નર્મદા__tilakwada": "locations_narmada_tilakwada.json",
+    "નવસારી__chikhli": "locations_navsari_chikhli.json",
+    "નવસારી__gandevi": "locations_navsari_gandevi.json",
+    "નવસારી__jalalpore": "locations_navsari_jalalpore.json",
+    "નવસારી__khergam": "locations_navsari_khergam.json",
+    "નવસારી__navsari": "locations_navsari_navsari.json",
+    "નવસારી__navsari-city": "locations_navsari_navsari_city.json",
+    "નવસારી__vansda": "locations_navsari_vansda.json",
+    "પંચમહાલ__ghoghamba": "locations_panchmahal_ghoghamba.json",
+    "પંચમહાલ__godhra": "locations_panchmahal_godhra.json",
+    "પંચમહાલ__godhra_shahar": "locations_panchmahal_godhra_shahar.json",
+    "પંચમહાલ__halol": "locations_panchmahal_halol.json",
+    "પંચમહાલ__jambughoda": "locations_panchmahal_jambughoda.json",
+    "પંચમહાલ__kalol": "locations_panchmahal_kalol.json",
+    "પંચમહાલ__morwa_hadaf": "locations_panchmahal_morwa_hadaf.json",
+    "પંચમહાલ__shahera": "locations_panchmahal_shahera.json",
+    "પાટણ__chanasma": "locations_patan_chanasma.json",
+    "પાટણ__harij": "locations_patan_harij.json",
+    "પાટણ__patan": "locations_patan_patan.json",
+    "પાટણ__patan-shahar": "locations_patan_patan_shahar.json",
+    "પાટણ__radhanpur": "locations_patan_radhanpur.json",
+    "પાટણ__sami": "locations_patan_sami.json",
+    "પાટણ__santalpur": "locations_patan_santalpur.json",
+    "પાટણ__saraswati": "locations_patan_saraswati.json",
+    "પાટણ__shankheshwar": "locations_patan_shankheshwar.json",
+    "પાટણ__sidhpur": "locations_patan_sidhpur.json",
+    "પોરબંદર__kutiyana": "locations_porbandar_kutiyana.json",
+    "પોરબંદર__porbandar": "locations_porbandar_porbandar.json",
+    "પોરબંદર__ranavav": "locations_porbandar_ranavav.json",
+    "પોરબંદર__porbandar_shaher": "locations_porbandar_shaher.json",
+    "રાજકોટ__dhoraji": "locations_rajkot_dhoraji.json",
+    "રાજકોટ__gondal": "locations_rajkot_gondal.json",
+    "રાજકોટ__gondal-city": "locations_rajkot_gondal_city.json",
+    "રાજકોટ__jamkandorna": "locations_rajkot_jamkandorna.json",
+    "રાજકોટ__jasdan": "locations_rajkot_jasdan.json",
+    "રાજકોટ__jetpur": "locations_rajkot_jetpur.json",
+    "રાજકોટ__jetpur-city": "locations_rajkot_jetpur_city.json",
+    "રાજકોટ__kotda-sangani": "locations_rajkot_kotda_sangani.json",
+    "રાજકોટ__lodhika": "locations_rajkot_lodhika.json",
+    "રાજકોટ__padadhari": "locations_rajkot_padadhari.json",
+    "રાજકોટ__rajkot": "locations_rajkot_rajkot.json",
+    "રાજકોટ__rajkot-city-east": "locations_rajkot_rajkot_city_east.json",
+    "રાજકોટ__rajkot-city-south": "locations_rajkot_rajkot_city_south.json",
+    "રાજકોટ__rajkot-city-west": "locations_rajkot_rajkot_city_west.json",
+    "રાજકોટ__upleta": "locations_rajkot_upleta.json",
+    "રાજકોટ__vinchhiya": "locations_rajkot_vinchhiya.json",
+    "સાબરકાંઠા__himatnagar": "locations_sabarkantha_himatnagar.json",
+    "સાબરકાંઠા__idar": "locations_sabarkantha_idar.json",
+    "સાબરકાંઠા__khedbrahma": "locations_sabarkantha_khedbrahma.json",
+    "સાબરકાંઠા__poshina": "locations_sabarkantha_poshina.json",
+    "સાબરકાંઠા__prantij": "locations_sabarkantha_prantij.json",
+    "સાબરકાંઠા__talod": "locations_sabarkantha_talod.json",
+    "સાબરકાંઠા__vadali": "locations_sabarkantha_vadali.json",
+    "સાબરકાંઠા__vijaynagar": "locations_sabarkantha_vijaynagar.json",
+    "સુરત__abrama": "locations_surat_abrama.json",
+    "સુરત__adajan": "locations_surat_adajan.json",
+    "સુરત__ambika": "locations_surat_ambika.json",
+    "સુરત__areth": "locations_surat_areth.json",
+    "સુરત__bardoli": "locations_surat_bardoli.json",
+    "સુરત__choryasi": "locations_surat_choryasi.json",
+    "સુરત__kamrej": "locations_surat_kamrej.json",
+    "સુરત__katargam": "locations_surat_katargam.json",
+    "સુરત__mahuva": "locations_surat_mahuva.json",
+    "સુરત__majura": "locations_surat_majura.json",
+    "સુરત__mandvi": "locations_surat_mandvi.json",
+    "સુરત__mangrol": "locations_surat_mangrol.json",
+    "સુરત__olpad": "locations_surat_olpad.json",
+    "સુરત__palsana": "locations_surat_palsana.json",
+    "સુરત__puna": "locations_surat_puna.json",
+    "સુરત__udhna": "locations_surat_udhna.json",
+    "સુરત__umarpada": "locations_surat_umarpada.json",
+    "સુરેન્દ્રનગર__chotila": "locations_surendranagar_chotila.json",
+    "સુરેન્દ્રનગર__chuda": "locations_surendranagar_chuda.json",
+    "સુરેન્દ્રનગર__dasada": "locations_surendranagar_dasada.json",
+    "સુરેન્દ્રનગર__dhrangadhra": "locations_surendranagar_dhrangadhra.json",
+    "સુરેન્દ્રનગર__lakhtar": "locations_surendranagar_lakhtar.json",
+    "સુરેન્દ્રનગર__limbdi": "locations_surendranagar_limbdi.json",
+    "સુરેન્દ્રનગર__muli": "locations_surendranagar_muli.json",
+    "સુરેન્દ્રનગર__sayla": "locations_surendranagar_sayla.json",
+    "સુરેન્દ્રનગર__surendranagar-shahar": "locations_surendranagar_surendranagar_shahar.json",
+    "સુરેન્દ્રનગર__thangadh": "locations_surendranagar_thangadh.json",
+    "સુરેન્દ્રનગર__wadhwan": "locations_surendranagar_wadhwan.json",
+    "તાપી__dolvan": "locations_tapi_dolvan.json",
+    "તાપી__kukarmunda": "locations_tapi_kukarmunda.json",
+    "તાપી__nizar": "locations_tapi_nizar.json",
+    "તાપી__songadh": "locations_tapi_songadh.json",
+    "તાપી__uchhal": "locations_tapi_uchhal.json",
+    "તાપી__ukai": "locations_tapi_ukai.json",
+    "તાપી__valod": "locations_tapi_valod.json",
+    "તાપી__vyara": "locations_tapi_vyara.json",
+    "વડોદરા__dabhoi": "locations_vadodara_dabhoi.json",
+    "વડોદરા__desar": "locations_vadodara_desar.json",
+    "વડોદરા__karjan": "locations_vadodara_karjan.json",
+    "વડોદરા__padra": "locations_vadodara_padra.json",
+    "વડોદરા__savli": "locations_vadodara_savli.json",
+    "વડોદરા__sinor": "locations_vadodara_sinor.json",
+    "વડોદરા__vadodara": "locations_vadodara_vadodara.json",
+    "વડોદરા__vadodara_shahar_dakshin": "locations_vadodara_vadodara_shahar_dakshin.json",
+    "વડોદરા__vadodara_shahar_pashchim": "locations_vadodara_vadodara_shahar_pashchim.json",
+    "વડોદરા__vadodara_shahar_purva": "locations_vadodara_vadodara_shahar_purva.json",
+    "વડોદરા__vadodara_shahar_uttar": "locations_vadodara_vadodara_shahar_uttar.json",
+    "વડોદરા__waghodia": "locations_vadodara_waghodia.json",
+    "વલસાડ__dharampur": "locations_valsad_dharampur.json",
+    "વલસાડ__kaprada": "locations_valsad_kaprada.json",
+    "વલસાડ__nana_pondha": "locations_valsad_nana_pondha.json",
+    "વલસાડ__pardi": "locations_valsad_pardi.json",
+    "વલસાડ__umargam": "locations_valsad_umargam.json",
+    "વલસાડ__valsad": "locations_valsad_valsad.json",
+    "વલસાડ__valsad_city": "locations_valsad_valsad_city.json",
+    "વલસાડ__vapi": "locations_valsad_vapi.json",
+    "વલસાડ__vapi_city": "locations_valsad_vapi_city.json",
+    "વાવ-થરાદ__bhabhar": "locations_vav_tharad_bhabhar.json",
+    "વાવ-થરાદ__dharnidhar": "locations_vav_tharad_dharnidhar.json",
+    "વાવ-થરાદ__diyodar": "locations_vav_tharad_diyodar.json",
+    "વાવ-થરાદ__lakhani": "locations_vav_tharad_lakhani.json",
+    "વાવ-થરાદ__rah": "locations_vav_tharad_rah.json",
+    "વાવ-થરાદ__suigam": "locations_vav_tharad_suigam.json",
+    "વાવ-થરાદ__tharad": "locations_vav_tharad_tharad.json",
+    "વાવ-થરાદ__vav": "locations_vav_tharad_vav.json"
+  }
+}
