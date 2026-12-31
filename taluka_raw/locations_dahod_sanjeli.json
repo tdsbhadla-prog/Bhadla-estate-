@@ -1,0 +1,407 @@
+{
+  "id": "sanjeli",
+  "district": {
+    "en": "Dahod",
+    "gu": "દાહોદ"
+  },
+  "taluka": {
+    "id": "sanjeli",
+    "en": "Sanjeli",
+    "gu": "સંજેલી"
+  },
+  "count": 56,
+  "villages": [
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Hirola",
+      "gu": "હિરોલા",
+      "key": "dahod-sanjeli-068"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Sanjeli",
+      "gu": "સંજેલી",
+      "key": "dahod-sanjeli-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Kota",
+      "gu": "કોટા",
+      "key": "dahod-sanjeli-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Pratappura",
+      "gu": "પ્રતાપપુરા",
+      "key": "dahod-sanjeli-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Govindatalai",
+      "gu": "ગોવિંદાતળાઈ",
+      "key": "dahod-sanjeli-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Tisana Muvada",
+      "gu": "ટીસાનામુવાડા",
+      "key": "dahod-sanjeli-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Chamariya",
+      "gu": "ચમારીયા",
+      "key": "dahod-sanjeli-076"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Karamba",
+      "gu": "કરંબા",
+      "key": "dahod-sanjeli-084"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Bodadungar",
+      "gu": "બોડાડુંગર",
+      "key": "dahod-sanjeli-086"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Dungra",
+      "gu": "ડુંગરા",
+      "key": "dahod-sanjeli-103"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Anika",
+      "gu": "અણીકા",
+      "key": "dahod-sanjeli-104"
+    },
+    {
+      "sr": "105",
+      "code": "105",
+      "en": "Lawara",
+      "gu": "લવારા",
+      "key": "dahod-sanjeli-105"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Kakreli",
+      "gu": "કકરેલી",
+      "key": "dahod-sanjeli-106"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Sarori",
+      "gu": "સરોરી",
+      "key": "dahod-sanjeli-107"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Thala Sanjeli",
+      "gu": "થાળા સંજેલી",
+      "key": "dahod-sanjeli-108"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Wansiya",
+      "gu": "વાંસીયા",
+      "key": "dahod-sanjeli-109"
+    },
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Bhaman",
+      "gu": "ભામણ",
+      "key": "dahod-sanjeli-110"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Bodiya Bhint",
+      "gu": "બોડીયાભીંત",
+      "key": "dahod-sanjeli-111"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Dhamena",
+      "gu": "ધમેણા",
+      "key": "dahod-sanjeli-112"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Kunda",
+      "gu": "કુંડા",
+      "key": "dahod-sanjeli-113"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Dhavdi Faliya",
+      "gu": "ધાવડીફળીયા",
+      "key": "dahod-sanjeli-114"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Dhalsimal",
+      "gu": "ઢાળસીમલ",
+      "key": "dahod-sanjeli-115"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Chakisana",
+      "gu": "ચાકીસણા",
+      "key": "dahod-sanjeli-116"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Jaror",
+      "gu": "જરોર",
+      "key": "dahod-sanjeli-117"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Moli",
+      "gu": "મોલી",
+      "key": "dahod-sanjeli-118"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Bhamela",
+      "gu": "ભમેલા",
+      "key": "dahod-sanjeli-119"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Garadiya",
+      "gu": "ગરાડીયા",
+      "key": "dahod-sanjeli-120"
+    },
+    {
+      "sr": "121",
+      "code": "121",
+      "en": "Mota Kaliya",
+      "gu": "મોટા કાળીયા",
+      "key": "dahod-sanjeli-121"
+    },
+    {
+      "sr": "122",
+      "code": "122",
+      "en": "Nana Kaliya",
+      "gu": "નાના કાળીયા",
+      "key": "dahod-sanjeli-122"
+    },
+    {
+      "sr": "123",
+      "code": "123",
+      "en": "Bhanpur",
+      "gu": "ભાણપુર",
+      "key": "dahod-sanjeli-123"
+    },
+    {
+      "sr": "124",
+      "code": "124",
+      "en": "Dokki",
+      "gu": "ડોકી",
+      "key": "dahod-sanjeli-124"
+    },
+    {
+      "sr": "125",
+      "code": "125",
+      "en": "Patela",
+      "gu": "પતેલા",
+      "key": "dahod-sanjeli-125"
+    },
+    {
+      "sr": "126",
+      "code": "126",
+      "en": "Intadi",
+      "gu": "ઈંટાડી",
+      "key": "dahod-sanjeli-126"
+    },
+    {
+      "sr": "127",
+      "code": "127",
+      "en": "Gasli",
+      "gu": "ગસલી",
+      "key": "dahod-sanjeli-127"
+    },
+    {
+      "sr": "128",
+      "code": "128",
+      "en": "Mandli",
+      "gu": "માંડલી",
+      "key": "dahod-sanjeli-128"
+    },
+    {
+      "sr": "129",
+      "code": "129",
+      "en": "Jhunsa",
+      "gu": "ઝુંસા",
+      "key": "dahod-sanjeli-129"
+    },
+    {
+      "sr": "130",
+      "code": "130",
+      "en": "Pichhoda",
+      "gu": "પીછોડા",
+      "key": "dahod-sanjeli-130"
+    },
+    {
+      "sr": "131",
+      "code": "131",
+      "en": "Kalyanpura",
+      "gu": "કલ્યાણપુરા",
+      "key": "dahod-sanjeli-131"
+    },
+    {
+      "sr": "132",
+      "code": "132",
+      "en": "Kawdana Muvada",
+      "gu": "કાવડાના મુવાડા",
+      "key": "dahod-sanjeli-132"
+    },
+    {
+      "sr": "133",
+      "code": "133",
+      "en": "Nariyani Muvadi",
+      "gu": "નારીયાની મુવાડી",
+      "key": "dahod-sanjeli-133"
+    },
+    {
+      "sr": "134",
+      "code": "134",
+      "en": "Bachkariya",
+      "gu": "બચકરીયા",
+      "key": "dahod-sanjeli-134"
+    },
+    {
+      "sr": "135",
+      "code": "135",
+      "en": "Chandana Muvada",
+      "gu": "ચંદાણાના મુવાડા",
+      "key": "dahod-sanjeli-135"
+    },
+    {
+      "sr": "136",
+      "code": "136",
+      "en": "Lunjana Muvada",
+      "gu": "લુંજાના મુવાડા",
+      "key": "dahod-sanjeli-136"
+    },
+    {
+      "sr": "137",
+      "code": "137",
+      "en": "Nenki",
+      "gu": "નેનકી",
+      "key": "dahod-sanjeli-137"
+    },
+    {
+      "sr": "138",
+      "code": "138",
+      "en": "Trakdamhudina Muvada",
+      "gu": "ત્રકડામહુડીના મુવાડા",
+      "key": "dahod-sanjeli-138"
+    },
+    {
+      "sr": "139",
+      "code": "139",
+      "en": "Trakdamhudi",
+      "gu": "ત્રકડામહુડી",
+      "key": "dahod-sanjeli-139"
+    },
+    {
+      "sr": "140",
+      "code": "140",
+      "en": "Jasuni",
+      "gu": "જસુણી",
+      "key": "dahod-sanjeli-140"
+    },
+    {
+      "sr": "141",
+      "code": "141",
+      "en": "Galana Pad",
+      "gu": "ગલાના પડ",
+      "key": "dahod-sanjeli-141"
+    },
+    {
+      "sr": "142",
+      "code": "142",
+      "en": "Dhediya",
+      "gu": "ઢેડીયા",
+      "key": "dahod-sanjeli-142"
+    },
+    {
+      "sr": "143",
+      "code": "143",
+      "en": "Dhediyano Nalo",
+      "gu": "ઢેડીયાનો નળો",
+      "key": "dahod-sanjeli-143"
+    },
+    {
+      "sr": "144",
+      "code": "144",
+      "en": "Jitpura",
+      "gu": "જીતપુરા",
+      "key": "dahod-sanjeli-144"
+    },
+    {
+      "sr": "145",
+      "code": "145",
+      "en": "Dokatlavdi",
+      "gu": "ડોકાતલાવડી",
+      "key": "dahod-sanjeli-145"
+    },
+    {
+      "sr": "146",
+      "code": "146",
+      "en": "Walunda",
+      "gu": "વલુંન્ડા",
+      "key": "dahod-sanjeli-146"
+    },
+    {
+      "sr": "147",
+      "code": "147",
+      "en": "Waniyaghanti",
+      "gu": "વાણીયાઘાંટી",
+      "key": "dahod-sanjeli-147"
+    },
+    {
+      "sr": "148",
+      "code": "148",
+      "en": "Kanjikhedi",
+      "gu": "કાનજીખેડી",
+      "key": "dahod-sanjeli-148"
+    },
+    {
+      "sr": "151",
+      "code": "151",
+      "en": "Kadwana Pad",
+      "gu": "કડવાના પડ",
+      "key": "dahod-sanjeli-151"
+    }
+  ]
+}

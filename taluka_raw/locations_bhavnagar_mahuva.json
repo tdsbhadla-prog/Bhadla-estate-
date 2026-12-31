@@ -1,0 +1,848 @@
+{
+  "id": "mahuva",
+  "district": {
+    "en": "Bhavnagar",
+    "gu": "ભાવનગર"
+  },
+  "taluka": {
+    "id": "mahuva",
+    "en": "Mahuva",
+    "gu": "મહુવા"
+  },
+  "count": 119,
+  "villages": [
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Karmadiya",
+      "gu": "કરમદીયા",
+      "key": "bhavnagar-mahuva-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Ratanpar",
+      "gu": "રતનપર",
+      "key": "bhavnagar-mahuva-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Vavdi",
+      "gu": "વાવડી",
+      "key": "bhavnagar-mahuva-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Kotiya",
+      "gu": "કોટીયા",
+      "key": "bhavnagar-mahuva-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Kalmodar",
+      "gu": "કળમોદર",
+      "key": "bhavnagar-mahuva-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Bagdana",
+      "gu": "બગદાણા",
+      "key": "bhavnagar-mahuva-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Dudana",
+      "gu": "દુદાણા",
+      "key": "bhavnagar-mahuva-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Dharai",
+      "gu": "ધરાઈ",
+      "key": "bhavnagar-mahuva-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Titodiya",
+      "gu": "ટીટોડીયા",
+      "key": "bhavnagar-mahuva-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Monpar",
+      "gu": "મોણપર",
+      "key": "bhavnagar-mahuva-018"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Moda",
+      "gu": "મોદા",
+      "key": "bhavnagar-mahuva-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Modaliya",
+      "gu": "મોદાળીયા",
+      "key": "bhavnagar-mahuva-025"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Sedarda",
+      "gu": "સેદરડા",
+      "key": "bhavnagar-mahuva-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Shetrana",
+      "gu": "શેત્રાણા",
+      "key": "bhavnagar-mahuva-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Vaghvadarada",
+      "gu": "વાઘવદરડા",
+      "key": "bhavnagar-mahuva-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Khari",
+      "gu": "ખારી",
+      "key": "bhavnagar-mahuva-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Degavda",
+      "gu": "દેગવડા",
+      "key": "bhavnagar-mahuva-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Borla",
+      "gu": "બોરલા",
+      "key": "bhavnagar-mahuva-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Samadhiyala No. 3",
+      "gu": "સમઢીયાળા નં.૩",
+      "key": "bhavnagar-mahuva-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Kumbhariya",
+      "gu": "કુંભારીયા",
+      "key": "bhavnagar-mahuva-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Saloli",
+      "gu": "સાલોલી",
+      "key": "bhavnagar-mahuva-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Jambuda",
+      "gu": "જાંબુડા",
+      "key": "bhavnagar-mahuva-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Galthar",
+      "gu": "ગળથર",
+      "key": "bhavnagar-mahuva-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Belampar",
+      "gu": "બેલમપર",
+      "key": "bhavnagar-mahuva-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Rajavadar",
+      "gu": "રાજાવદર",
+      "key": "bhavnagar-mahuva-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Bordi",
+      "gu": "બોરડી",
+      "key": "bhavnagar-mahuva-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Thorala",
+      "gu": "થોરાળા",
+      "key": "bhavnagar-mahuva-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Mota Khutvada",
+      "gu": "મોટા ખુટવડા",
+      "key": "bhavnagar-mahuva-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Nana Asrana",
+      "gu": "નાના આસરાણા",
+      "key": "bhavnagar-mahuva-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Moti Vadal",
+      "gu": "મોટી વડાળ",
+      "key": "bhavnagar-mahuva-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Akhegadh",
+      "gu": "અખેગઢ",
+      "key": "bhavnagar-mahuva-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Mota Asrana",
+      "gu": "મોટા આસરાણા",
+      "key": "bhavnagar-mahuva-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Kinkariya",
+      "gu": "કીંકરીયા",
+      "key": "bhavnagar-mahuva-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Goras",
+      "gu": "ગોરસ",
+      "key": "bhavnagar-mahuva-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Kalela",
+      "gu": "કાળેલા",
+      "key": "bhavnagar-mahuva-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Kakidi",
+      "gu": "કાકીડી",
+      "key": "bhavnagar-mahuva-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Chuna",
+      "gu": "ચુણા",
+      "key": "bhavnagar-mahuva-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Chhapri",
+      "gu": "છાપરી",
+      "key": "bhavnagar-mahuva-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Khadsaliya",
+      "gu": "ખડસલીયા",
+      "key": "bhavnagar-mahuva-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Nana Khutvada",
+      "gu": "નાના ખુટવડા",
+      "key": "bhavnagar-mahuva-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Mota Malpara",
+      "gu": "મોટા માલપરા",
+      "key": "bhavnagar-mahuva-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Gundrana",
+      "gu": "ગુંદરણા",
+      "key": "bhavnagar-mahuva-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Kasan",
+      "gu": "કસાણ",
+      "key": "bhavnagar-mahuva-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Bhaguda",
+      "gu": "ભગુડા",
+      "key": "bhavnagar-mahuva-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Moti Jagdhar",
+      "gu": "મોટી જાગધાર",
+      "key": "bhavnagar-mahuva-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Nani Jagdhar",
+      "gu": "નાની જાગધાર",
+      "key": "bhavnagar-mahuva-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Lilvan",
+      "gu": "લીલવણ",
+      "key": "bhavnagar-mahuva-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Longdi",
+      "gu": "લૉંગડી",
+      "key": "bhavnagar-mahuva-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Lothanga",
+      "gu": "લોથંગા",
+      "key": "bhavnagar-mahuva-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Anganka",
+      "gu": "આંગણકા",
+      "key": "bhavnagar-mahuva-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Chokva",
+      "gu": "ચોકવા",
+      "key": "bhavnagar-mahuva-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Kantasar",
+      "gu": "કંટાસર",
+      "key": "bhavnagar-mahuva-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Tared",
+      "gu": "તરેડ",
+      "key": "bhavnagar-mahuva-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Konjali",
+      "gu": "કોંજળી",
+      "key": "bhavnagar-mahuva-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Kumbhan",
+      "gu": "કુંભણ",
+      "key": "bhavnagar-mahuva-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Sanganiya",
+      "gu": "સાંગણીયા",
+      "key": "bhavnagar-mahuva-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Dudhala No. 2",
+      "gu": "દુધાળા નં.૨",
+      "key": "bhavnagar-mahuva-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Chardika",
+      "gu": "ચારદીકા",
+      "key": "bhavnagar-mahuva-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Bambhaniya",
+      "gu": "બાંભણીયા",
+      "key": "bhavnagar-mahuva-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Bhadra",
+      "gu": "ભાદરા",
+      "key": "bhavnagar-mahuva-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Lakhupara",
+      "gu": "લખુપરા",
+      "key": "bhavnagar-mahuva-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Rupavati",
+      "gu": "રૂપાવટી",
+      "key": "bhavnagar-mahuva-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Ratol",
+      "gu": "રાતોલ",
+      "key": "bhavnagar-mahuva-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Khatsura",
+      "gu": "ખાટસુરા",
+      "key": "bhavnagar-mahuva-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Nani Sodvadri",
+      "gu": "નાની સોડવદરી",
+      "key": "bhavnagar-mahuva-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Moti Sodvadri",
+      "gu": "મોટી સોડવદરી",
+      "key": "bhavnagar-mahuva-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Otha",
+      "gu": "ઓથા",
+      "key": "bhavnagar-mahuva-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Rodisha",
+      "gu": "રોહીશા",
+      "key": "bhavnagar-mahuva-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Boda",
+      "gu": "બોડા",
+      "key": "bhavnagar-mahuva-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Ranparda",
+      "gu": "રાણપરડા",
+      "key": "bhavnagar-mahuva-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Raniwada",
+      "gu": "રાણીવાડા",
+      "key": "bhavnagar-mahuva-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Bhatakda",
+      "gu": "ભાટકડા",
+      "key": "bhavnagar-mahuva-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Katakda",
+      "gu": "કાટકડા",
+      "key": "bhavnagar-mahuva-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Malvav",
+      "gu": "માળવાવ",
+      "key": "bhavnagar-mahuva-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Valavav",
+      "gu": "વાલાવાવ",
+      "key": "bhavnagar-mahuva-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Taredi",
+      "gu": "તરેડી",
+      "key": "bhavnagar-mahuva-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Bhadrod",
+      "gu": "ભાડ્રોડ",
+      "key": "bhavnagar-mahuva-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Talgajarda",
+      "gu": "તલગાજરડા",
+      "key": "bhavnagar-mahuva-094"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Bhanavav",
+      "gu": "ભાણાવાવ",
+      "key": "bhavnagar-mahuva-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Nana Jadra",
+      "gu": "નાના જાદરા",
+      "key": "bhavnagar-mahuva-096"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Gundrani",
+      "gu": "ગુંદરણી",
+      "key": "bhavnagar-mahuva-097"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Lusdi",
+      "gu": "લુસડી",
+      "key": "bhavnagar-mahuva-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Visavadar",
+      "gu": "વીસાવદર",
+      "key": "bhavnagar-mahuva-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Daripara",
+      "gu": "ડરીપરા",
+      "key": "bhavnagar-mahuva-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Nesvad",
+      "gu": "નેસવડ",
+      "key": "bhavnagar-mahuva-101"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Taveda",
+      "gu": "તાવેડા",
+      "key": "bhavnagar-mahuva-102"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Umaniyavadar",
+      "gu": "ઉમણીયાવદર",
+      "key": "bhavnagar-mahuva-103"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Vadli",
+      "gu": "વડલી",
+      "key": "bhavnagar-mahuva-104"
+    },
+    {
+      "sr": "105",
+      "code": "105",
+      "en": "Vaghnagar",
+      "gu": "વાઘનગર",
+      "key": "bhavnagar-mahuva-105"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Sathra",
+      "gu": "સથરા",
+      "key": "bhavnagar-mahuva-106"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Kalsar",
+      "gu": "કળસાર",
+      "key": "bhavnagar-mahuva-107"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Dayal",
+      "gu": "દયાળ",
+      "key": "bhavnagar-mahuva-108"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Ucha Kotda",
+      "gu": "ઉચા કોટડા",
+      "key": "bhavnagar-mahuva-109"
+    },
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Naip",
+      "gu": "નૈઈપ",
+      "key": "bhavnagar-mahuva-110"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Nikol",
+      "gu": "નીકોલ",
+      "key": "bhavnagar-mahuva-111"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Maliya",
+      "gu": "માળીયા",
+      "key": "bhavnagar-mahuva-112"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Mota Jadra",
+      "gu": "મોટા જાદરા",
+      "key": "bhavnagar-mahuva-113"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Bhanvad",
+      "gu": "ભાણવડ",
+      "key": "bhavnagar-mahuva-114"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Amrutvel",
+      "gu": "અમૃતવેલ",
+      "key": "bhavnagar-mahuva-115"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Dundash",
+      "gu": "ડુંડાશ",
+      "key": "bhavnagar-mahuva-116"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Mota Pipalva",
+      "gu": "મોટા પીપળવા",
+      "key": "bhavnagar-mahuva-117"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Kankot",
+      "gu": "કણકોટ",
+      "key": "bhavnagar-mahuva-118"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Nana Pipalva",
+      "gu": "નાના પીપળવા",
+      "key": "bhavnagar-mahuva-119"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Bildi",
+      "gu": "બિલડી",
+      "key": "bhavnagar-mahuva-120"
+    },
+    {
+      "sr": "121",
+      "code": "121",
+      "en": "Vangar",
+      "gu": "વાંગર",
+      "key": "bhavnagar-mahuva-121"
+    },
+    {
+      "sr": "122",
+      "code": "122",
+      "en": "Madhiya",
+      "gu": "માઢીયા",
+      "key": "bhavnagar-mahuva-122"
+    },
+    {
+      "sr": "123",
+      "code": "123",
+      "en": "Padhiyarka",
+      "gu": "પઢીયારકા",
+      "key": "bhavnagar-mahuva-123"
+    },
+    {
+      "sr": "124",
+      "code": "124",
+      "en": "Doliya",
+      "gu": "ડોળીયા",
+      "key": "bhavnagar-mahuva-124"
+    },
+    {
+      "sr": "125",
+      "code": "125",
+      "en": "Dudheri",
+      "gu": "દુધેરી",
+      "key": "bhavnagar-mahuva-125"
+    },
+    {
+      "sr": "126",
+      "code": "126",
+      "en": "Dudhala No. 1",
+      "gu": "દુધાળા નં.૧",
+      "key": "bhavnagar-mahuva-126"
+    },
+    {
+      "sr": "127",
+      "code": "127",
+      "en": "Gujarda",
+      "gu": "ગુજરડા",
+      "key": "bhavnagar-mahuva-127"
+    },
+    {
+      "sr": "128",
+      "code": "128",
+      "en": "Devaliya",
+      "gu": "દેવળીયા",
+      "key": "bhavnagar-mahuva-128"
+    },
+    {
+      "sr": "129",
+      "code": "129",
+      "en": "Khared",
+      "gu": "ખરેડ",
+      "key": "bhavnagar-mahuva-129"
+    },
+    {
+      "sr": "130",
+      "code": "130",
+      "en": "Gadhda",
+      "gu": "ગઢડા",
+      "key": "bhavnagar-mahuva-130"
+    },
+    {
+      "sr": "131",
+      "code": "131",
+      "en": "Katpar",
+      "gu": "કતપર",
+      "key": "bhavnagar-mahuva-131"
+    },
+    {
+      "sr": "132",
+      "code": "132",
+      "en": "Nana Malpara",
+      "gu": "નાના માલપરા",
+      "key": "bhavnagar-mahuva-132"
+    },
+    {
+      "sr": "133",
+      "code": "133",
+      "en": "Nicha Kotda",
+      "gu": "નીચા કોટડા",
+      "key": "bhavnagar-mahuva-133"
+    },
+    {
+      "sr": "134",
+      "code": "134",
+      "en": "Mahuva",
+      "gu": "મહુવા",
+      "key": "bhavnagar-mahuva-134"
+    },
+    {
+      "sr": "136",
+      "code": "136",
+      "en": "Samadhiyala Patti",
+      "gu": "સમઢીયાળા પટ્ટી",
+      "key": "bhavnagar-mahuva-136"
+    }
+  ]
+}

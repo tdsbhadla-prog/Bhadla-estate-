@@ -1,0 +1,841 @@
+{
+  "id": "palanpur",
+  "district": {
+    "en": "Banaskantha",
+    "gu": "બનાસકાંઠા"
+  },
+  "taluka": {
+    "id": "palanpur",
+    "en": "Palanpur",
+    "gu": "પાલનપુર"
+  },
+  "count": 118,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Atroli",
+      "gu": "આત્રોલી",
+      "key": "banaskantha-palanpur-001"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Kotda (Bhakhar)",
+      "gu": "કોટડા (ભાખર)",
+      "key": "banaskantha-palanpur-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Kanodar",
+      "gu": "કાણોદર",
+      "key": "banaskantha-palanpur-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Vaghnana",
+      "gu": "વાઘણા",
+      "key": "banaskantha-palanpur-008"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Chekhla",
+      "gu": "ચેખલા",
+      "key": "banaskantha-palanpur-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Juol",
+      "gu": "જુઓલ",
+      "key": "banaskantha-palanpur-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Ranawas",
+      "gu": "રણાવાસ",
+      "key": "banaskantha-palanpur-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Bhatamal Nani",
+      "gu": "ભટામલ નાની",
+      "key": "banaskantha-palanpur-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Rampura (Karza)",
+      "gu": "રાંમપુરા (કરઝા)",
+      "key": "banaskantha-palanpur-035"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Kotda (Cha)",
+      "gu": "કોટડા (ચા)",
+      "key": "banaskantha-palanpur-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Pirojpura (Ta)",
+      "gu": "પીરોજપુરા (ટા)",
+      "key": "banaskantha-palanpur-061"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Bhatamal Moti",
+      "gu": "ભટામલ મોટી",
+      "key": "banaskantha-palanpur-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Akedi",
+      "gu": "આકેડી",
+      "key": "banaskantha-palanpur-064"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Jorapura (Bha)",
+      "gu": "જોરાપુરા (ભા)",
+      "key": "banaskantha-palanpur-068"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Madana (Dangiya)",
+      "gu": "મડાણા (ડાંગીયા)",
+      "key": "banaskantha-palanpur-071"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Delwada",
+      "gu": "દેલવાડા",
+      "key": "banaskantha-palanpur-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Bhutedi",
+      "gu": "ભૂતેડી",
+      "key": "banaskantha-palanpur-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Badarpura (Bhutedi)",
+      "gu": "બાદરપુરા (ભૂતેડી)",
+      "key": "banaskantha-palanpur-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Rajpur (Pakhanva)",
+      "gu": "રાજપુર(પખાણવા)",
+      "key": "banaskantha-palanpur-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Sangla",
+      "gu": "સાંગલા",
+      "key": "banaskantha-palanpur-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Malana",
+      "gu": "મલાણા",
+      "key": "banaskantha-palanpur-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Hebatpur",
+      "gu": "હેબતપુર",
+      "key": "banaskantha-palanpur-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Jaspuriya",
+      "gu": "જસપુરીયા",
+      "key": "banaskantha-palanpur-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Chitrasani",
+      "gu": "ચીત્રાસણી",
+      "key": "banaskantha-palanpur-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Malpuriya",
+      "gu": "માલપુરીયા",
+      "key": "banaskantha-palanpur-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Ranpuriya",
+      "gu": "રાણપુરીયા",
+      "key": "banaskantha-palanpur-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Ukarda",
+      "gu": "ઉકરડા",
+      "key": "banaskantha-palanpur-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Hasanpur",
+      "gu": "હસનપુર",
+      "key": "banaskantha-palanpur-086"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Merwada (Mahajan)",
+      "gu": "મેરવાડા (મહાજન)",
+      "key": "banaskantha-palanpur-088"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Pedagda",
+      "gu": "પેડાગડા",
+      "key": "banaskantha-palanpur-104"
+    },
+    {
+      "sr": "105",
+      "code": "105",
+      "en": "Jadiyal",
+      "gu": "જડીયાલ",
+      "key": "banaskantha-palanpur-105"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Malana",
+      "gu": "માલણ",
+      "key": "banaskantha-palanpur-106"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Vasda (Fatepur)",
+      "gu": "વાસડા (ફતેપુર)",
+      "key": "banaskantha-palanpur-107"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Vasda (Mujpur)",
+      "gu": "વાસડા (મુજપુર)",
+      "key": "banaskantha-palanpur-108"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Manpur (Karjoda)",
+      "gu": "માનપુર (કર઼જોડા)",
+      "key": "banaskantha-palanpur-109"
+    },
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Sangra",
+      "gu": "સાંગ્રા",
+      "key": "banaskantha-palanpur-110"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Asmapur (Karjoda)",
+      "gu": "અસ્માપુર(કરજોડા)",
+      "key": "banaskantha-palanpur-111"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Karjoda",
+      "gu": "કરજોડા",
+      "key": "banaskantha-palanpur-112"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Songadh",
+      "gu": "સોનગઢ",
+      "key": "banaskantha-palanpur-113"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Khemana",
+      "gu": "ખેમાણા",
+      "key": "banaskantha-palanpur-114"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Varwadiya",
+      "gu": "વરવાડીયા",
+      "key": "banaskantha-palanpur-115"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Lunwa",
+      "gu": "લુણવા",
+      "key": "banaskantha-palanpur-116"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Pakhanva",
+      "gu": "પખાણવા",
+      "key": "banaskantha-palanpur-117"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Moriya",
+      "gu": "મોરીયા",
+      "key": "banaskantha-palanpur-118"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Parpada",
+      "gu": "પારપડા",
+      "key": "banaskantha-palanpur-119"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Egola",
+      "gu": "એગોલા",
+      "key": "banaskantha-palanpur-120"
+    },
+    {
+      "sr": "121",
+      "code": "121",
+      "en": "Kurkal",
+      "gu": "કુરકલ",
+      "key": "banaskantha-palanpur-121"
+    },
+    {
+      "sr": "122",
+      "code": "122",
+      "en": "Chandisar",
+      "gu": "ચંડીસર",
+      "key": "banaskantha-palanpur-122"
+    },
+    {
+      "sr": "123",
+      "code": "123",
+      "en": "Mota",
+      "gu": "મોટા",
+      "key": "banaskantha-palanpur-123"
+    },
+    {
+      "sr": "124",
+      "code": "124",
+      "en": "Sambadhi (Ranajivas)",
+      "gu": "સાંમઢી(રાણાજીવાસ)",
+      "key": "banaskantha-palanpur-124"
+    },
+    {
+      "sr": "125",
+      "code": "125",
+      "en": "Sundha",
+      "gu": "સૂંઢા",
+      "key": "banaskantha-palanpur-125"
+    },
+    {
+      "sr": "126",
+      "code": "126",
+      "en": "Kumbhalmer",
+      "gu": "કુંભલમેર",
+      "key": "banaskantha-palanpur-126"
+    },
+    {
+      "sr": "127",
+      "code": "127",
+      "en": "Khodla",
+      "gu": "ખોડલા",
+      "key": "banaskantha-palanpur-127"
+    },
+    {
+      "sr": "128",
+      "code": "128",
+      "en": "Badarpura (Khodla)",
+      "gu": "બાદરપુરા(ખોડલા)",
+      "key": "banaskantha-palanpur-128"
+    },
+    {
+      "sr": "130",
+      "code": "130",
+      "en": "Chadotar",
+      "gu": "ચડોતર",
+      "key": "banaskantha-palanpur-130"
+    },
+    {
+      "sr": "131",
+      "code": "131",
+      "en": "Sadarpur",
+      "gu": "સદરપુર",
+      "key": "banaskantha-palanpur-131"
+    },
+    {
+      "sr": "132",
+      "code": "132",
+      "en": "Aligadh",
+      "gu": "અલીગઢ",
+      "key": "banaskantha-palanpur-132"
+    },
+    {
+      "sr": "133",
+      "code": "133",
+      "en": "Dhaniyana",
+      "gu": "ધનીયાણા",
+      "key": "banaskantha-palanpur-133"
+    },
+    {
+      "sr": "134",
+      "code": "134",
+      "en": "Nalasr",
+      "gu": "નળાસર",
+      "key": "banaskantha-palanpur-134"
+    },
+    {
+      "sr": "135",
+      "code": "135",
+      "en": "Ambliyal",
+      "gu": "આંબલીયાળ",
+      "key": "banaskantha-palanpur-135"
+    },
+    {
+      "sr": "136",
+      "code": "136",
+      "en": "Bhatwadi",
+      "gu": "ભાટવાડી",
+      "key": "banaskantha-palanpur-136"
+    },
+    {
+      "sr": "137",
+      "code": "137",
+      "en": "Kumpar",
+      "gu": "કુંપર",
+      "key": "banaskantha-palanpur-137"
+    },
+    {
+      "sr": "138",
+      "code": "138",
+      "en": "Godh",
+      "gu": "ગોઢ",
+      "key": "banaskantha-palanpur-138"
+    },
+    {
+      "sr": "139",
+      "code": "139",
+      "en": "Dhanadha",
+      "gu": "ધાણધા",
+      "key": "banaskantha-palanpur-139"
+    },
+    {
+      "sr": "140",
+      "code": "140",
+      "en": "Vasana (Dhanadha)",
+      "gu": "વાસણ(ધાણધા)",
+      "key": "banaskantha-palanpur-140"
+    },
+    {
+      "sr": "141",
+      "code": "141",
+      "en": "Bhagal (Pipli)",
+      "gu": "ભાગળ(પીંપળી)",
+      "key": "banaskantha-palanpur-141"
+    },
+    {
+      "sr": "142",
+      "code": "142",
+      "en": "Sambarda",
+      "gu": "સાંબરડા",
+      "key": "banaskantha-palanpur-142"
+    },
+    {
+      "sr": "143",
+      "code": "143",
+      "en": "Ambetha",
+      "gu": "આંબેથા",
+      "key": "banaskantha-palanpur-143"
+    },
+    {
+      "sr": "144",
+      "code": "144",
+      "en": "Virpur",
+      "gu": "વીરપુર",
+      "key": "banaskantha-palanpur-144"
+    },
+    {
+      "sr": "145",
+      "code": "145",
+      "en": "Akesana",
+      "gu": "આકેસણ",
+      "key": "banaskantha-palanpur-145"
+    },
+    {
+      "sr": "146",
+      "code": "146",
+      "en": "Vedancha",
+      "gu": "વેડંચા",
+      "key": "banaskantha-palanpur-146"
+    },
+    {
+      "sr": "147",
+      "code": "147",
+      "en": "Kumbhasan",
+      "gu": "કુંભાસણ",
+      "key": "banaskantha-palanpur-147"
+    },
+    {
+      "sr": "148",
+      "code": "148",
+      "en": "Sambadhi (Motavas)",
+      "gu": "સાંમઢી(મોટાવાસ)",
+      "key": "banaskantha-palanpur-148"
+    },
+    {
+      "sr": "149",
+      "code": "149",
+      "en": "Sambadhi (Nandhanivas)",
+      "gu": "સાંમઢી(નાંઢાણીવાસ)",
+      "key": "banaskantha-palanpur-149"
+    },
+    {
+      "sr": "150",
+      "code": "150",
+      "en": "Vasani",
+      "gu": "વાસણી",
+      "key": "banaskantha-palanpur-150"
+    },
+    {
+      "sr": "151",
+      "code": "151",
+      "en": "Gadh",
+      "gu": "ગઢ",
+      "key": "banaskantha-palanpur-151"
+    },
+    {
+      "sr": "152",
+      "code": "152",
+      "en": "Salempura",
+      "gu": "સલેમપુરા",
+      "key": "banaskantha-palanpur-152"
+    },
+    {
+      "sr": "153",
+      "code": "153",
+      "en": "Hoda",
+      "gu": "હોડા",
+      "key": "banaskantha-palanpur-153"
+    },
+    {
+      "sr": "154",
+      "code": "154",
+      "en": "Bhavisana",
+      "gu": "ભાવીસણા",
+      "key": "banaskantha-palanpur-154"
+    },
+    {
+      "sr": "155",
+      "code": "155",
+      "en": "Gathaman",
+      "gu": "ગઠામણ",
+      "key": "banaskantha-palanpur-155"
+    },
+    {
+      "sr": "156",
+      "code": "156",
+      "en": "Esbipura",
+      "gu": "એસ્બીપુરા",
+      "key": "banaskantha-palanpur-156"
+    },
+    {
+      "sr": "157",
+      "code": "157",
+      "en": "Lalawada",
+      "gu": "લાલાવાડા",
+      "key": "banaskantha-palanpur-157"
+    },
+    {
+      "sr": "158",
+      "code": "158",
+      "en": "Ratanpur",
+      "gu": "રતનપુર",
+      "key": "banaskantha-palanpur-158"
+    },
+    {
+      "sr": "159",
+      "code": "159",
+      "en": "Merwada (Ratanpur)",
+      "gu": "મેરવાડા(રતનપુર)",
+      "key": "banaskantha-palanpur-159"
+    },
+    {
+      "sr": "160",
+      "code": "160",
+      "en": "Pipli",
+      "gu": "પીંપળી",
+      "key": "banaskantha-palanpur-160"
+    },
+    {
+      "sr": "161",
+      "code": "161",
+      "en": "Gola",
+      "gu": "ગોળા",
+      "key": "banaskantha-palanpur-161"
+    },
+    {
+      "sr": "162",
+      "code": "162",
+      "en": "Gopalpura",
+      "gu": "ગોપાલપુરા",
+      "key": "banaskantha-palanpur-162"
+    },
+    {
+      "sr": "163",
+      "code": "163",
+      "en": "Manka",
+      "gu": "માણકા",
+      "key": "banaskantha-palanpur-163"
+    },
+    {
+      "sr": "164",
+      "code": "164",
+      "en": "Rupura",
+      "gu": "રૂપપુરા",
+      "key": "banaskantha-palanpur-164"
+    },
+    {
+      "sr": "165",
+      "code": "165",
+      "en": "Dhelana",
+      "gu": "ઢેલાણા",
+      "key": "banaskantha-palanpur-165"
+    },
+    {
+      "sr": "166",
+      "code": "166",
+      "en": "Asmapura (Gola)",
+      "gu": "અસ્માપુરા(ગોળા)",
+      "key": "banaskantha-palanpur-166"
+    },
+    {
+      "sr": "167",
+      "code": "167",
+      "en": "Semodra",
+      "gu": "સેમોદ્રા",
+      "key": "banaskantha-palanpur-167"
+    },
+    {
+      "sr": "168",
+      "code": "168",
+      "en": "Vagda",
+      "gu": "વગ઼દા",
+      "key": "banaskantha-palanpur-168"
+    },
+    {
+      "sr": "169",
+      "code": "169",
+      "en": "Jagana",
+      "gu": "જગાણા",
+      "key": "banaskantha-palanpur-169"
+    },
+    {
+      "sr": "170",
+      "code": "170",
+      "en": "Bhagal (Jagana)",
+      "gu": "ભાગળ(જગાણા)",
+      "key": "banaskantha-palanpur-170"
+    },
+    {
+      "sr": "171",
+      "code": "171",
+      "en": "Sangrosana",
+      "gu": "સાંગ્રોસણા",
+      "key": "banaskantha-palanpur-171"
+    },
+    {
+      "sr": "172",
+      "code": "172",
+      "en": "Gadalwada",
+      "gu": "ગાદલવાડા",
+      "key": "banaskantha-palanpur-172"
+    },
+    {
+      "sr": "173",
+      "code": "173",
+      "en": "Saripada",
+      "gu": "સરીપડા",
+      "key": "banaskantha-palanpur-173"
+    },
+    {
+      "sr": "174",
+      "code": "174",
+      "en": "Khasa",
+      "gu": "ખસા",
+      "key": "banaskantha-palanpur-174"
+    },
+    {
+      "sr": "175",
+      "code": "175",
+      "en": "Madana (Gadh)",
+      "gu": "મડાણા (ગઢ)",
+      "key": "banaskantha-palanpur-175"
+    },
+    {
+      "sr": "176",
+      "code": "176",
+      "en": "Talepura (Madana)",
+      "gu": "તાલેપુરા (મડાણા)",
+      "key": "banaskantha-palanpur-176"
+    },
+    {
+      "sr": "177",
+      "code": "177",
+      "en": "Dalwada",
+      "gu": "દલવાડા",
+      "key": "banaskantha-palanpur-177"
+    },
+    {
+      "sr": "178",
+      "code": "178",
+      "en": "Salla",
+      "gu": "સલ્લા",
+      "key": "banaskantha-palanpur-178"
+    },
+    {
+      "sr": "179",
+      "code": "179",
+      "en": "Sasam",
+      "gu": "સાસમ",
+      "key": "banaskantha-palanpur-179"
+    },
+    {
+      "sr": "180",
+      "code": "180",
+      "en": "Patosan",
+      "gu": "પટોસણ",
+      "key": "banaskantha-palanpur-180"
+    },
+    {
+      "sr": "181",
+      "code": "181",
+      "en": "Takarwada",
+      "gu": "ટાકરવાડા",
+      "key": "banaskantha-palanpur-181"
+    },
+    {
+      "sr": "182",
+      "code": "182",
+      "en": "Tokriya",
+      "gu": "ટોકરીયા",
+      "key": "banaskantha-palanpur-182"
+    },
+    {
+      "sr": "183",
+      "code": "183",
+      "en": "Badarpura (Kalusana)",
+      "gu": "બાદરપુરા(કાલુસણા)",
+      "key": "banaskantha-palanpur-183"
+    },
+    {
+      "sr": "184",
+      "code": "184",
+      "en": "Vasana (Jagana)",
+      "gu": "વાસણા (જગાણા)",
+      "key": "banaskantha-palanpur-184"
+    },
+    {
+      "sr": "185",
+      "code": "185",
+      "en": "Sedrasan",
+      "gu": "સેદ્રાસણ",
+      "key": "banaskantha-palanpur-185"
+    },
+    {
+      "sr": "186",
+      "code": "186",
+      "en": "Jasleni",
+      "gu": "જસલેણી",
+      "key": "banaskantha-palanpur-186"
+    },
+    {
+      "sr": "187",
+      "code": "187",
+      "en": "Kamalpur",
+      "gu": "કમાલપુર",
+      "key": "banaskantha-palanpur-187"
+    },
+    {
+      "sr": "188",
+      "code": "188",
+      "en": "Badargadh",
+      "gu": "બાદરગઢ",
+      "key": "banaskantha-palanpur-188"
+    },
+    {
+      "sr": "189",
+      "code": "189",
+      "en": "Fatepur",
+      "gu": "ફતેપુર",
+      "key": "banaskantha-palanpur-189"
+    },
+    {
+      "sr": "190",
+      "code": "190",
+      "en": "Kharodiya",
+      "gu": "ખરોડીયા",
+      "key": "banaskantha-palanpur-190"
+    },
+    {
+      "sr": "192",
+      "code": "192",
+      "en": "Surajpura",
+      "gu": "સૂરજપુરા",
+      "key": "banaskantha-palanpur-192"
+    },
+    {
+      "sr": "193",
+      "code": "193",
+      "en": "Laxmanpura",
+      "gu": "લક્ષ્મણપુરા",
+      "key": "banaskantha-palanpur-193"
+    },
+    {
+      "sr": "194",
+      "code": "194",
+      "en": "Sejalpura",
+      "gu": "સેજલપુરા",
+      "key": "banaskantha-palanpur-194"
+    }
+  ]
+}

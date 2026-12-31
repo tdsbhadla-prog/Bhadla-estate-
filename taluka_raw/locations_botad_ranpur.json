@@ -1,0 +1,260 @@
+{
+  "id": "ranpur",
+  "district": {
+    "en": "Botad",
+    "gu": "બોટાદ"
+  },
+  "taluka": {
+    "id": "ranpur",
+    "en": "Ranpur",
+    "gu": "રાણપુર"
+  },
+  "count": 35,
+  "villages": [
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Aniyali-Kasbati",
+      "gu": "અણીયાળી-કસ્બાતી",
+      "key": "botad-ranpur-025"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Aniyali-Kathi",
+      "gu": "અણીયાળી-કાઠી",
+      "key": "botad-ranpur-034"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Alau",
+      "gu": "અલઉ",
+      "key": "botad-ranpur-033"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Alampur",
+      "gu": "અલમપુર",
+      "key": "botad-ranpur-032"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Umrala",
+      "gu": "ઉમરાળા",
+      "key": "botad-ranpur-010"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Kundli",
+      "gu": "કુંડલી",
+      "key": "botad-ranpur-013"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Keriya",
+      "gu": "કેરીયા",
+      "key": "botad-ranpur-026"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Kinara",
+      "gu": "કીનારા",
+      "key": "botad-ranpur-016"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Khas",
+      "gu": "ખસ",
+      "key": "botad-ranpur-031"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Khokharnes",
+      "gu": "ખોખરનેશ",
+      "key": "botad-ranpur-029"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Gadhiya",
+      "gu": "ગઢીયા",
+      "key": "botad-ranpur-023"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Gunda",
+      "gu": "ગુંદા",
+      "key": "botad-ranpur-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Godhavata",
+      "gu": "ગોધાવટા",
+      "key": "botad-ranpur-004"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Chandarva",
+      "gu": "ચંદરવા",
+      "key": "botad-ranpur-036"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Charanki",
+      "gu": "ચારણકી",
+      "key": "botad-ranpur-006"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Jalila",
+      "gu": "જાળીલા",
+      "key": "botad-ranpur-001"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Derdi",
+      "gu": "દે૨ડી",
+      "key": "botad-ranpur-024"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Devgana",
+      "gu": "દેવગાણા",
+      "key": "botad-ranpur-015"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Devliya",
+      "gu": "દેવળીયા",
+      "key": "botad-ranpur-002"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Dharpipla",
+      "gu": "ધારપીંપળા",
+      "key": "botad-ranpur-008"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Nagnesh",
+      "gu": "નાગનેશ",
+      "key": "botad-ranpur-035"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Nani Vavdi",
+      "gu": "નાનીવાવડી",
+      "key": "botad-ranpur-012"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Patana",
+      "gu": "પાટણા",
+      "key": "botad-ranpur-021"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Panvi",
+      "gu": "પાણવી",
+      "key": "botad-ranpur-014"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Bagad",
+      "gu": "બગડ",
+      "key": "botad-ranpur-009"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Bubavav",
+      "gu": "બુબાવવ",
+      "key": "botad-ranpur-007"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Baraniya",
+      "gu": "બરાનીયા",
+      "key": "botad-ranpur-017"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Bodiya",
+      "gu": "બોડીયા",
+      "key": "botad-ranpur-011"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Malnapur",
+      "gu": "માલણપુર",
+      "key": "botad-ranpur-005"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Moti Vavdi",
+      "gu": "મોટીવાવડી",
+      "key": "botad-ranpur-018"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Rajpara",
+      "gu": "રાજપરા",
+      "key": "botad-ranpur-028"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Ranpur",
+      "gu": "રાણપુર",
+      "key": "botad-ranpur-027"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Vejalka",
+      "gu": "વેજલકા",
+      "key": "botad-ranpur-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Sundariyana",
+      "gu": "સુંદરીયાણા",
+      "key": "botad-ranpur-020"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Sanganpur",
+      "gu": "સાંગણપુર",
+      "key": "botad-ranpur-022"
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": "botad",
+  "district": {
+    "en": "Botad",
+    "gu": "બોટાદ"
+  },
+  "taluka": {
+    "id": "botad",
+    "en": "Botad",
+    "gu": "બોટાદ"
+  },
+  "count": 29,
+  "villages": [
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Kumbhara",
+      "gu": "કુંભારા",
+      "key": "botad-botad-017"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Keriya No. 1",
+      "gu": "કેરીયા નં. ૧",
+      "key": "botad-botad-046"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Keriya No. 2",
+      "gu": "કેરીયા નં. ૨",
+      "key": "botad-botad-040"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Kaniyad",
+      "gu": "કાનીયાડ",
+      "key": "botad-botad-013"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Kariyani",
+      "gu": "કારીયાણી",
+      "key": "botad-botad-043"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Khakhoi",
+      "gu": "ખાખોઈ",
+      "key": "botad-botad-030"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Gadhdiya",
+      "gu": "ગઢડીયા",
+      "key": "botad-botad-007"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Chakmapar",
+      "gu": "ચકમપર",
+      "key": "botad-botad-051"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Jotingda",
+      "gu": "જોટીંગડા",
+      "key": "botad-botad-033"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Jhamrala",
+      "gu": "ઝમરાળા",
+      "key": "botad-botad-042"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Jhariya",
+      "gu": "ઝરીયા",
+      "key": "botad-botad-023"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Jhinjhavadar",
+      "gu": "ઝીંઝાવદર",
+      "key": "botad-botad-047"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Dhankaniya",
+      "gu": "ઢાંકણીયા",
+      "key": "botad-botad-029"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Dhinkvali",
+      "gu": "ઢીંકવાળી",
+      "key": "botad-botad-026"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Turkha",
+      "gu": "તુરખા",
+      "key": "botad-botad-021"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Targhara",
+      "gu": "તરઘરા",
+      "key": "botad-botad-018"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Tajpar",
+      "gu": "તાજપર",
+      "key": "botad-botad-035"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Nagalpar",
+      "gu": "નાગલપર",
+      "key": "botad-botad-028"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Nana Chheda",
+      "gu": "નાના છૈડા",
+      "key": "botad-botad-005"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Nana Paliyaad",
+      "gu": "નાના પાળીયાદ",
+      "key": "botad-botad-014"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Nana Bhadla",
+      "gu": "નાના ભડલા",
+      "key": "botad-botad-001"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Nani Virva",
+      "gu": "નાની વીરવા",
+      "key": "botad-botad-015"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Pati",
+      "gu": "પાટી",
+      "key": "botad-botad-045"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Pipardi",
+      "gu": "પીપરડી",
+      "key": "botad-botad-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Pipliya",
+      "gu": "પીપળીયા",
+      "key": "botad-botad-004"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Babarkot",
+      "gu": "બાબરકોટ",
+      "key": "botad-botad-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Bodi",
+      "gu": "બોડી",
+      "key": "botad-botad-011"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Bhadravadi",
+      "gu": "ભદ્રાવડી",
+      "key": "botad-botad-020"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Bhambhan",
+      "gu": "ભાંભણ",
+      "key": "botad-botad-034"
+    }
+  ]
+}

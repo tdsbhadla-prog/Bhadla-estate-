@@ -1,0 +1,351 @@
+{
+  "id": "ghogha",
+  "district": {
+    "en": "Bhavnagar",
+    "gu": "ભાવનગર"
+  },
+  "taluka": {
+    "id": "ghogha",
+    "en": "Ghogha",
+    "gu": "ઘોઘા"
+  },
+  "count": 48,
+  "villages": [
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Avaniya",
+      "gu": "અવાણીયા",
+      "key": "bhavnagar-ghogha-006"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Ukharla",
+      "gu": "ઉખરલા",
+      "key": "bhavnagar-ghogha-016"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Odarka",
+      "gu": "ઓદરકા",
+      "key": "bhavnagar-ghogha-037"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Kukad",
+      "gu": "કુકડ",
+      "key": "bhavnagar-ghogha-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Kantala",
+      "gu": "કંટાળા",
+      "key": "bhavnagar-ghogha-041"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Kuda",
+      "gu": "કુડા",
+      "key": "bhavnagar-ghogha-028"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Kankot",
+      "gu": "કણકોટ",
+      "key": "bhavnagar-ghogha-003"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Kareda",
+      "gu": "કરેડા",
+      "key": "bhavnagar-ghogha-024"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Kharkadi",
+      "gu": "ખરકડી",
+      "key": "bhavnagar-ghogha-014"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Khantdi",
+      "gu": "ખાંટડી",
+      "key": "bhavnagar-ghogha-012"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Garibpura",
+      "gu": "ગરીબપરા",
+      "key": "bhavnagar-ghogha-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Goriyali",
+      "gu": "ગોરીયાળી",
+      "key": "bhavnagar-ghogha-046"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Ghogha",
+      "gu": "ઘોઘા",
+      "key": "bhavnagar-ghogha-048"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Chaniyala",
+      "gu": "ચણીયાળા",
+      "key": "bhavnagar-ghogha-043"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Chhaya",
+      "gu": "છાયા",
+      "key": "bhavnagar-ghogha-039"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Junapadar",
+      "gu": "જુનાપાદર",
+      "key": "bhavnagar-ghogha-011"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Tagdi",
+      "gu": "તગડી",
+      "key": "bhavnagar-ghogha-007"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Tansa",
+      "gu": "તણસા",
+      "key": "bhavnagar-ghogha-036"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Trambak",
+      "gu": "ત્રાંબક",
+      "key": "bhavnagar-ghogha-017"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Nathugadh",
+      "gu": "નથુગઢ",
+      "key": "bhavnagar-ghogha-034"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Navagam (Nana)",
+      "gu": "નવાગામ (નાના)",
+      "key": "bhavnagar-ghogha-042"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Nesvad",
+      "gu": "નેસવડ",
+      "key": "bhavnagar-ghogha-010"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Nana Khokhra",
+      "gu": "નાના ખોખરા",
+      "key": "bhavnagar-ghogha-015"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Padva",
+      "gu": "પડવા",
+      "key": "bhavnagar-ghogha-031"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Paniyala",
+      "gu": "પાણીયાળા",
+      "key": "bhavnagar-ghogha-020"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Pithalpur",
+      "gu": "પીથલપુર",
+      "key": "bhavnagar-ghogha-038"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Piparla",
+      "gu": "પીપરલા",
+      "key": "bhavnagar-ghogha-019"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Piram",
+      "gu": "પીરમ",
+      "key": "bhavnagar-ghogha-029"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Badi",
+      "gu": "બાડી",
+      "key": "bhavnagar-ghogha-025"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Bambhaniya",
+      "gu": "બાંભણીયા",
+      "key": "bhavnagar-ghogha-021"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Bhandar",
+      "gu": "ભંડાર",
+      "key": "bhavnagar-ghogha-001"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Bhavanipura",
+      "gu": "ભવાનીપુરા",
+      "key": "bhavnagar-ghogha-033"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Bhankhal",
+      "gu": "ભાંખલ",
+      "key": "bhavnagar-ghogha-047"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Bhikda",
+      "gu": "ભીકડા",
+      "key": "bhavnagar-ghogha-002"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Malekvadar",
+      "gu": "મલેકવદર",
+      "key": "bhavnagar-ghogha-030"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Mamsa",
+      "gu": "મામસા",
+      "key": "bhavnagar-ghogha-009"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Malpar",
+      "gu": "માલપર",
+      "key": "bhavnagar-ghogha-008"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Mota Khokhra",
+      "gu": "મોટા ખોખરા",
+      "key": "bhavnagar-ghogha-018"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Morchand",
+      "gu": "મોરચંદ",
+      "key": "bhavnagar-ghogha-032"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Rajpara",
+      "gu": "રાજપરા",
+      "key": "bhavnagar-ghogha-026"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Lakadiya",
+      "gu": "લાફડીયા",
+      "key": "bhavnagar-ghogha-044"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Lakhanaka",
+      "gu": "લાખણકા",
+      "key": "bhavnagar-ghogha-005"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Valukad",
+      "gu": "વાળુકડ",
+      "key": "bhavnagar-ghogha-004"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Vavdi",
+      "gu": "વાવડી",
+      "key": "bhavnagar-ghogha-035"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Samadhiyala",
+      "gu": "સમઢીયાળા",
+      "key": "bhavnagar-ghogha-013"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Sanodar",
+      "gu": "સાણોદર",
+      "key": "bhavnagar-ghogha-023"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Sarvadar",
+      "gu": "સારવદર",
+      "key": "bhavnagar-ghogha-022"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Hoidad",
+      "gu": "હોઈદડ",
+      "key": "bhavnagar-ghogha-027"
+    }
+  ]
+}

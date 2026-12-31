@@ -1,0 +1,92 @@
+{
+  "id": "maninagar",
+  "district": {
+    "en": "Ahmedabad",
+    "gu": "અમદાવાદ"
+  },
+  "taluka": {
+    "id": "maninagar",
+    "en": "Maninagar",
+    "gu": "મણિનગર"
+  },
+  "count": 11,
+  "villages": [
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Rakhial",
+      "gu": "રખિયાલ",
+      "key": "ahmedabad-maninagar-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Behrampura",
+      "gu": "બહેરામપુરા",
+      "key": "ahmedabad-maninagar-007"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Raj-Hirpur",
+      "gu": "રાજ-હીરપુર",
+      "key": "ahmedabad-maninagar-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Mithipur",
+      "gu": "મીઠીપુર",
+      "key": "ahmedabad-maninagar-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Bag-e-Firdos",
+      "gu": "બાગે-ફીરદોસ",
+      "key": "ahmedabad-maninagar-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Khokhra",
+      "gu": "ખોખરા",
+      "key": "ahmedabad-maninagar-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Narol",
+      "gu": "નારોલ",
+      "key": "ahmedabad-maninagar-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Isanpur",
+      "gu": "ઈસનપુર",
+      "key": "ahmedabad-maninagar-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Ghodasar",
+      "gu": "ઘોડાસર",
+      "key": "ahmedabad-maninagar-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Dani-Limda",
+      "gu": "દાણી-લીમડા",
+      "key": "ahmedabad-maninagar-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Shaher Kotda",
+      "gu": "શહેર કોટડા",
+      "key": "ahmedabad-maninagar-024"
+    }
+  ]
+}

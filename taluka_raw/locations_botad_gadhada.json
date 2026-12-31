@@ -1,0 +1,547 @@
+{
+  "id": "gadhada",
+  "district": {
+    "en": "Botad",
+    "gu": "બોટાદ"
+  },
+  "taluka": {
+    "id": "gadhada",
+    "en": "Gadhada",
+    "gu": "ગઢડા"
+  },
+  "count": 76,
+  "villages": [
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Adtala",
+      "gu": "અડતાળા",
+      "key": "botad-gadhada-030"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Anida",
+      "gu": "અનીડા",
+      "key": "botad-gadhada-067"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Ankdiya",
+      "gu": "આંકડીયા",
+      "key": "botad-gadhada-058"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Ingorala (Kha.)",
+      "gu": "ઈંગોરાળા (ખા.)",
+      "key": "botad-gadhada-007"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Ingorala (Gi.)",
+      "gu": "ઈંગોરાળા (ગી.)",
+      "key": "botad-gadhada-048"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Itariya",
+      "gu": "ઈતરીયા",
+      "key": "botad-gadhada-035"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Ishvariya",
+      "gu": "ઈશ્વરીયા",
+      "key": "botad-gadhada-027"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Ugamedi",
+      "gu": "ઉગામેડી",
+      "key": "botad-gadhada-024"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Kerala",
+      "gu": "કેરાળા",
+      "key": "botad-gadhada-032"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Kamparadi",
+      "gu": "કાંપરડી",
+      "key": "botad-gadhada-055"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Khijadiya",
+      "gu": "ખીજડીયા",
+      "key": "botad-gadhada-064"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Khopala",
+      "gu": "ખોપાળા",
+      "key": "botad-gadhada-043"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Gadhada",
+      "gu": "ગઢડા",
+      "key": "botad-gadhada-076"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Gadhali",
+      "gu": "ગઢાળી",
+      "key": "botad-gadhada-054"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Gundala",
+      "gu": "ગુંદાળા",
+      "key": "botad-gadhada-046"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Gala",
+      "gu": "ગાળા",
+      "key": "botad-gadhada-015"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Goradka",
+      "gu": "ગોરડકા",
+      "key": "botad-gadhada-012"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Ghogha Samdi",
+      "gu": "ઘોઘા સમડી",
+      "key": "botad-gadhada-052"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Chabhadiya",
+      "gu": "ચભાડીયા",
+      "key": "botad-gadhada-056"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Chiroda",
+      "gu": "ચીરોડા",
+      "key": "botad-gadhada-045"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Chosla",
+      "gu": "ચોસલા",
+      "key": "botad-gadhada-065"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Janda",
+      "gu": "જનડા",
+      "key": "botad-gadhada-008"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Junavadar",
+      "gu": "જુનવદર",
+      "key": "botad-gadhada-062"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Jalalpar",
+      "gu": "જલાલપર",
+      "key": "botad-gadhada-071"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Tatam",
+      "gu": "ટાટમ",
+      "key": "botad-gadhada-004"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Dhasa (Gam)",
+      "gu": "ઢસા(ગામ)",
+      "key": "botad-gadhada-069"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Tatana",
+      "gu": "તતાણા",
+      "key": "botad-gadhada-028"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Desala",
+      "gu": "દેરાળા",
+      "key": "botad-gadhada-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Dhrufniya",
+      "gu": "ધ્રુફણીયા",
+      "key": "botad-gadhada-002"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Nana Umarda",
+      "gu": "નાના ઉમરડા",
+      "key": "botad-gadhada-072"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Nana Jhinjhavadar",
+      "gu": "નાના ઝીંઝાવદર",
+      "key": "botad-gadhada-025"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Ningala",
+      "gu": "નીંગાળા",
+      "key": "botad-gadhada-009"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Padavadar",
+      "gu": "પડવદર",
+      "key": "botad-gadhada-047"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Prahladgadh",
+      "gu": "પ્રહલાદગઢ",
+      "key": "botad-gadhada-075"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Patana",
+      "gu": "પાટણા",
+      "key": "botad-gadhada-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Padapan",
+      "gu": "પાડાપાણ",
+      "key": "botad-gadhada-061"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Pipardi",
+      "gu": "પીપરડી",
+      "key": "botad-gadhada-051"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Pipal",
+      "gu": "પીપળ",
+      "key": "botad-gadhada-029"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Pipliya",
+      "gu": "પીપળીયા",
+      "key": "botad-gadhada-006"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Bodki",
+      "gu": "બોડકી",
+      "key": "botad-gadhada-040"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Bhandariya",
+      "gu": "ભંડારીયા",
+      "key": "botad-gadhada-068"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Bhimdad",
+      "gu": "ભીમડાદ",
+      "key": "botad-gadhada-003"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Meghvadiya",
+      "gu": "મેઘવડીયા",
+      "key": "botad-gadhada-013"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Mandavdhar",
+      "gu": "માંડવધાર",
+      "key": "botad-gadhada-031"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Mandva",
+      "gu": "માંડવા",
+      "key": "botad-gadhada-070"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Malpara",
+      "gu": "માલપરા",
+      "key": "botad-gadhada-059"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Mota Umarda",
+      "gu": "મોટા ઉમરડા",
+      "key": "botad-gadhada-073"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Moti Kundal",
+      "gu": "મોટી કુંડળ",
+      "key": "botad-gadhada-036"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Ratanpar",
+      "gu": "રતનપર",
+      "key": "botad-gadhada-017"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Ratanvav",
+      "gu": "રતનવાવ",
+      "key": "botad-gadhada-019"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Raliyana",
+      "gu": "રળીયાણા",
+      "key": "botad-gadhada-039"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Rasnal",
+      "gu": "રસનાળ",
+      "key": "botad-gadhada-063"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Rajpipla",
+      "gu": "રાજપીપળા",
+      "key": "botad-gadhada-057"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Rampara",
+      "gu": "રામપરા",
+      "key": "botad-gadhada-033"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Raypar",
+      "gu": "રાયપર",
+      "key": "botad-gadhada-018"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Rojmal",
+      "gu": "રોજમાળ",
+      "key": "botad-gadhada-022"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Lakhanaka",
+      "gu": "લાખણકા",
+      "key": "botad-gadhada-042"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Limbdiya",
+      "gu": "લીંબડીયા",
+      "key": "botad-gadhada-049"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Limbala",
+      "gu": "લીંબાળા",
+      "key": "botad-gadhada-066"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Limbali",
+      "gu": "લીંબાળી",
+      "key": "botad-gadhada-034"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Vanali",
+      "gu": "વનાળી",
+      "key": "botad-gadhada-041"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Vavdi",
+      "gu": "વાવડી",
+      "key": "botad-gadhada-037"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Vikliya",
+      "gu": "વિકળીયા",
+      "key": "botad-gadhada-074"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Viradi",
+      "gu": "વિરડી",
+      "key": "botad-gadhada-044"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Viravadi",
+      "gu": "વિરાવાડી",
+      "key": "botad-gadhada-021"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Sakhpar Nana",
+      "gu": "સખપર નાના",
+      "key": "botad-gadhada-011"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Sakhpar Mota",
+      "gu": "સખપર મોટા",
+      "key": "botad-gadhada-020"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Samadhiyala",
+      "gu": "સમઢીયાળા",
+      "key": "botad-gadhada-038"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Surka",
+      "gu": "સુરકા",
+      "key": "botad-gadhada-010"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Sanjnavadar",
+      "gu": "સાંજણાવદર",
+      "key": "botad-gadhada-053"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Salangpar Nanu",
+      "gu": "સાળંગપર નાનુ",
+      "key": "botad-gadhada-014"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Sitapar",
+      "gu": "સીતાપર",
+      "key": "botad-gadhada-050"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Siyanagar",
+      "gu": "સીયાનગર",
+      "key": "botad-gadhada-026"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Haripar",
+      "gu": "હરીપર",
+      "key": "botad-gadhada-023"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Hamapar",
+      "gu": "હામાપર",
+      "key": "botad-gadhada-005"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Holaya",
+      "gu": "હોળાયા",
+      "key": "botad-gadhada-016"
+    }
+  ]
+}

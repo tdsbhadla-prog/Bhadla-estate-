@@ -1,0 +1,582 @@
+{
+  "id": "limkheda",
+  "district": {
+    "en": "Dahod",
+    "gu": "દાહોદ"
+  },
+  "taluka": {
+    "id": "limkheda",
+    "en": "Limkheda",
+    "gu": "લીમખેડા"
+  },
+  "count": 81,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Agara (U)",
+      "gu": "અગારા(ઉ)",
+      "key": "dahod-limkheda-001"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Amba",
+      "gu": "આંબા",
+      "key": "dahod-limkheda-004"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Antarsuba",
+      "gu": "આંતરસુબા",
+      "key": "dahod-limkheda-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Andhari",
+      "gu": "અંધારી",
+      "key": "dahod-limkheda-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Umedpura",
+      "gu": "ઉમેદપુરા",
+      "key": "dahod-limkheda-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Usra",
+      "gu": "ઉસરા",
+      "key": "dahod-limkheda-009"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Katholiya",
+      "gu": "કથોલીયા",
+      "key": "dahod-limkheda-011"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Kankri Dungri",
+      "gu": "કાંકરીડુંગરી",
+      "key": "dahod-limkheda-013"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Kunadha",
+      "gu": "કુણધા",
+      "key": "dahod-limkheda-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Kunli",
+      "gu": "કુન્લી",
+      "key": "dahod-limkheda-017"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Kothara",
+      "gu": "કોઠારા",
+      "key": "dahod-limkheda-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Kamboi",
+      "gu": "કંબોઈ",
+      "key": "dahod-limkheda-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Khada",
+      "gu": "ખડદા",
+      "key": "dahod-limkheda-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Khirkhai",
+      "gu": "ખીરખાઈ",
+      "key": "dahod-limkheda-024"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Ghumli (U)",
+      "gu": "ઘુમણી(દુ)",
+      "key": "dahod-limkheda-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Goriya",
+      "gu": "ગોરીયા",
+      "key": "dahod-limkheda-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Ghuntiya",
+      "gu": "ઘુંટીયા",
+      "key": "dahod-limkheda-029"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Chatki",
+      "gu": "ચાટકી",
+      "key": "dahod-limkheda-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Chilakota",
+      "gu": "ચિલાકોટા",
+      "key": "dahod-limkheda-032"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Chaidiya",
+      "gu": "ચૈડીયા",
+      "key": "dahod-limkheda-034"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Chopatpalli",
+      "gu": "ચોપાટપાલ્લી",
+      "key": "dahod-limkheda-036"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Kheriya",
+      "gu": "ખેરીયા",
+      "key": "dahod-limkheda-039"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Jetpur (U)",
+      "gu": "જેતપુર(દુ)",
+      "key": "dahod-limkheda-042"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Junawadiya",
+      "gu": "જુનાવડીયા",
+      "key": "dahod-limkheda-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Zrola (U)",
+      "gu": "ઝરોલા(દુ)",
+      "key": "dahod-limkheda-045"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Zherjitgadh",
+      "gu": "ઝેરજીતગઢ",
+      "key": "dahod-limkheda-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Timba",
+      "gu": "ટીંબા",
+      "key": "dahod-limkheda-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Tutaghanti",
+      "gu": "ટુટાઘાંટી",
+      "key": "dahod-limkheda-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Dakara",
+      "gu": "ડકારા",
+      "key": "dahod-limkheda-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Dungra",
+      "gu": "ડુંગરા",
+      "key": "dahod-limkheda-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Dhudhela",
+      "gu": "ઢઢેલા",
+      "key": "dahod-limkheda-053"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Dalda",
+      "gu": "દાલડા",
+      "key": "dahod-limkheda-057"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Dantiya",
+      "gu": "દાંતિયા",
+      "key": "dahod-limkheda-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Degawada",
+      "gu": "દેગાવાડા",
+      "key": "dahod-limkheda-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Dewdhi",
+      "gu": "દેવધી",
+      "key": "dahod-limkheda-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Dudhiya",
+      "gu": "દુધીયા",
+      "key": "dahod-limkheda-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Dudhiyaghara",
+      "gu": "દુધીયાઘરા",
+      "key": "dahod-limkheda-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Dhanpur (U)",
+      "gu": "ધાનપુર(દુ)",
+      "key": "dahod-limkheda-064"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Nawawadiya",
+      "gu": "નવાવડીયા",
+      "key": "dahod-limkheda-067"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Nanamal",
+      "gu": "નાનામાળ",
+      "key": "dahod-limkheda-069"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Nana Hathighara",
+      "gu": "નાના હાથીઘરા",
+      "key": "dahod-limkheda-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Nani Bandibar",
+      "gu": "નાની બાંડીબાર",
+      "key": "dahod-limkheda-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Nani Vav",
+      "gu": "નાની વાવ",
+      "key": "dahod-limkheda-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Nani Waswani",
+      "gu": "નાની વાંસવાણી",
+      "key": "dahod-limkheda-074"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Ninamana Khakhariya",
+      "gu": "નીનામાના ખાખરીયા",
+      "key": "dahod-limkheda-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Ninamani Vav",
+      "gu": "નીનામાની વાવ",
+      "key": "dahod-limkheda-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Patwan",
+      "gu": "પટવાણ",
+      "key": "dahod-limkheda-078"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Parpata",
+      "gu": "પરપટા",
+      "key": "dahod-limkheda-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Parmarna Khakhariya",
+      "gu": "પરમારના ખાખરીયા",
+      "key": "dahod-limkheda-081"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Pratappura",
+      "gu": "પ્રતાપપુરા",
+      "key": "dahod-limkheda-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Patdi",
+      "gu": "પાટડી",
+      "key": "dahod-limkheda-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Padliya",
+      "gu": "પાડલીયા",
+      "key": "dahod-limkheda-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Pada",
+      "gu": "પાડા",
+      "key": "dahod-limkheda-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Padola",
+      "gu": "પાડોળા",
+      "key": "dahod-limkheda-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Paniya",
+      "gu": "પાણીયા",
+      "key": "dahod-limkheda-089"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Palli",
+      "gu": "પાલ્લી",
+      "key": "dahod-limkheda-093"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Piplapani",
+      "gu": "પીપળાપાણી",
+      "key": "dahod-limkheda-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Pipli",
+      "gu": "પીપળી",
+      "key": "dahod-limkheda-096"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Polisimad",
+      "gu": "પોલીસીમળ",
+      "key": "dahod-limkheda-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Fatehpura",
+      "gu": "ફતેપુરા",
+      "key": "dahod-limkheda-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Fulpari",
+      "gu": "ફુલપરી",
+      "key": "dahod-limkheda-100"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Bar",
+      "gu": "બાર",
+      "key": "dahod-limkheda-103"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Bara",
+      "gu": "બારા",
+      "key": "dahod-limkheda-104"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Bhimpura",
+      "gu": "ભીમપુરા",
+      "key": "dahod-limkheda-108"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Manli",
+      "gu": "માનલી",
+      "key": "dahod-limkheda-114"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Mota Mal",
+      "gu": "મોટા માળ",
+      "key": "dahod-limkheda-118"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Mota Hathighara",
+      "gu": "મોટા હાથીઘરા",
+      "key": "dahod-limkheda-119"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Moti Bandibar",
+      "gu": "મોટી બાંડીબાર",
+      "key": "dahod-limkheda-120"
+    },
+    {
+      "sr": "121",
+      "code": "121",
+      "en": "Moti Vav",
+      "gu": "મોટી વાવ",
+      "key": "dahod-limkheda-121"
+    },
+    {
+      "sr": "122",
+      "code": "122",
+      "en": "Moti Waswani",
+      "gu": "મોટી વાસવાણી",
+      "key": "dahod-limkheda-122"
+    },
+    {
+      "sr": "123",
+      "code": "123",
+      "en": "Mangalmahudi",
+      "gu": "મંગલમહુડી",
+      "key": "dahod-limkheda-123"
+    },
+    {
+      "sr": "125",
+      "code": "125",
+      "en": "Rai",
+      "gu": "રઈ",
+      "key": "dahod-limkheda-125"
+    },
+    {
+      "sr": "129",
+      "code": "129",
+      "en": "Limkheda",
+      "gu": "લીમખેડા",
+      "key": "dahod-limkheda-129"
+    },
+    {
+      "sr": "131",
+      "code": "131",
+      "en": "Lukhiawada",
+      "gu": "લુખાવાડા",
+      "key": "dahod-limkheda-131"
+    },
+    {
+      "sr": "132",
+      "code": "132",
+      "en": "Wateda",
+      "gu": "વટેડા",
+      "key": "dahod-limkheda-132"
+    },
+    {
+      "sr": "134",
+      "code": "134",
+      "en": "Wadela",
+      "gu": "વડેલા",
+      "key": "dahod-limkheda-134"
+    },
+    {
+      "sr": "136",
+      "code": "136",
+      "en": "Valundi",
+      "gu": "વલુંડી",
+      "key": "dahod-limkheda-136"
+    },
+    {
+      "sr": "141",
+      "code": "141",
+      "en": "Sati Faliya",
+      "gu": "સતીફળીયા",
+      "key": "dahod-limkheda-141"
+    },
+    {
+      "sr": "144",
+      "code": "144",
+      "en": "Shashta",
+      "gu": "શાષ્ટા",
+      "key": "dahod-limkheda-144"
+    },
+    {
+      "sr": "149",
+      "code": "149",
+      "en": "Hathiyawan",
+      "gu": "હાથીયાવન",
+      "key": "dahod-limkheda-149"
+    },
+    {
+      "sr": "153",
+      "code": "153",
+      "en": "Jada",
+      "gu": "જાદા",
+      "key": "dahod-limkheda-153"
+    }
+  ]
+}

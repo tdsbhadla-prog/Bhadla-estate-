@@ -1,0 +1,687 @@
+{
+  "id": "waghai",
+  "district": {
+    "en": "Dang",
+    "gu": "ડાંગ"
+  },
+  "taluka": {
+    "id": "waghai",
+    "en": "Waghai",
+    "gu": "વઘઈ"
+  },
+  "count": 96,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Daradi",
+      "gu": "દરડી",
+      "key": "dang-waghai-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Sawarkhadi",
+      "gu": "સાવરખડી",
+      "key": "dang-waghai-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Kosimda",
+      "gu": "કોસીમદા",
+      "key": "dang-waghai-003"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Kalibel",
+      "gu": "કાલીબેલ",
+      "key": "dang-waghai-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Bhujad",
+      "gu": "ભૂજાડ",
+      "key": "dang-waghai-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Bhenskatari",
+      "gu": "ભેંસકાતરી",
+      "key": "dang-waghai-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Enginpada (Kolbar)",
+      "gu": "એંજિનપાડા(કોલબાર)",
+      "key": "dang-waghai-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Bhongdiya",
+      "gu": "ભૌંગડિયા",
+      "key": "dang-waghai-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Wankan",
+      "gu": "વાંકન",
+      "key": "dang-waghai-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Pandharmal",
+      "gu": "પાંઢરમાળ",
+      "key": "dang-waghai-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Tekpada",
+      "gu": "ટેકપાડા",
+      "key": "dang-waghai-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Bhalkhet",
+      "gu": "ભાલખેત",
+      "key": "dang-waghai-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Khopariamba",
+      "gu": "ખોપરીઆંબા",
+      "key": "dang-waghai-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Divdyawan",
+      "gu": "દિવડથાવન",
+      "key": "dang-waghai-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Chikhla (Kalibelseja)",
+      "gu": "ચિખલા(કાલીબેલસેજા)",
+      "key": "dang-waghai-037"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Machhli",
+      "gu": "માછળી",
+      "key": "dang-waghai-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Khata",
+      "gu": "ખાતળ",
+      "key": "dang-waghai-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Patli",
+      "gu": "પાતળી",
+      "key": "dang-waghai-061"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Kakarda",
+      "gu": "કાકરદા",
+      "key": "dang-waghai-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Jamnapada",
+      "gu": "જામનપાડા",
+      "key": "dang-waghai-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Zavda",
+      "gu": "ઝાવડા",
+      "key": "dang-waghai-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Wanjatamba",
+      "gu": "વાંઝટઆંબા",
+      "key": "dang-waghai-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Kothlipada",
+      "gu": "કોથલીપાડા",
+      "key": "dang-waghai-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Kushamal",
+      "gu": "કુશમાળ",
+      "key": "dang-waghai-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Kalamkhet",
+      "gu": "કલમખેત",
+      "key": "dang-waghai-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Sodmal",
+      "gu": "સોડમાળ",
+      "key": "dang-waghai-070"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Goddiya",
+      "gu": "ગોદડીયા",
+      "key": "dang-waghai-082"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Sarwar",
+      "gu": "સરવર",
+      "key": "dang-waghai-103"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Gunjpeda",
+      "gu": "ગુંજપેડા",
+      "key": "dang-waghai-104"
+    },
+    {
+      "sr": "105",
+      "code": "105",
+      "en": "Ghodi",
+      "gu": "ઘોડી",
+      "key": "dang-waghai-105"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Dhoghalpada",
+      "gu": "ઘોઘલપાડા",
+      "key": "dang-waghai-106"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Chikar (Zavdaseja)",
+      "gu": "ચિકાર(ઝાવડાસેજા)",
+      "key": "dang-waghai-107"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Borigawtha (Waghai)",
+      "gu": "બોરીગાંવઠા(વઘઈ)",
+      "key": "dang-waghai-108"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Gira",
+      "gu": "ગીરા",
+      "key": "dang-waghai-109"
+    },
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Dabdar (Waghai)",
+      "gu": "દાબદર(વઘઈ)",
+      "key": "dang-waghai-110"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Kosimpatal",
+      "gu": "કોસીમપાતળ",
+      "key": "dang-waghai-111"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Kudkas",
+      "gu": "કુડકસ",
+      "key": "dang-waghai-112"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Kukadnakhi",
+      "gu": "કુકડનખી",
+      "key": "dang-waghai-113"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Chichinagavtha",
+      "gu": "ચીચીનાગાંવઠા",
+      "key": "dang-waghai-114"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Dhadhra",
+      "gu": "ઢાઢરા",
+      "key": "dang-waghai-115"
+    },
+    {
+      "sr": "147",
+      "code": "147",
+      "en": "Bhawadi",
+      "gu": "ભવાડી",
+      "key": "dang-waghai-147"
+    },
+    {
+      "sr": "149",
+      "code": "149",
+      "en": "Dodipada",
+      "gu": "દોડીપાડા",
+      "key": "dang-waghai-149"
+    },
+    {
+      "sr": "150",
+      "code": "150",
+      "en": "Barada",
+      "gu": "બરડા",
+      "key": "dang-waghai-150"
+    },
+    {
+      "sr": "151",
+      "code": "151",
+      "en": "Dagdiamba",
+      "gu": "દગડીઆંબા",
+      "key": "dang-waghai-151"
+    },
+    {
+      "sr": "152",
+      "code": "152",
+      "en": "Malin",
+      "gu": "મલીન",
+      "key": "dang-waghai-152"
+    },
+    {
+      "sr": "154",
+      "code": "154",
+      "en": "Amsarvalan",
+      "gu": "આંમસરવળણ",
+      "key": "dang-waghai-154"
+    },
+    {
+      "sr": "191",
+      "code": "191",
+      "en": "Bhendmal",
+      "gu": "ભેંડમાળ",
+      "key": "dang-waghai-191"
+    },
+    {
+      "sr": "192",
+      "code": "192",
+      "en": "Lawariya",
+      "gu": "લવારિયા",
+      "key": "dang-waghai-192"
+    },
+    {
+      "sr": "193",
+      "code": "193",
+      "en": "Boripada",
+      "gu": "બોરપાડા",
+      "key": "dang-waghai-193"
+    },
+    {
+      "sr": "194",
+      "code": "194",
+      "en": "Ambapada (Waghai)",
+      "gu": "આંબાપાડા(વઘઈ)",
+      "key": "dang-waghai-194"
+    },
+    {
+      "sr": "195",
+      "code": "195",
+      "en": "Uga (Rambhasseja)",
+      "gu": "ઉગા(રંભાસસેજા)",
+      "key": "dang-waghai-195"
+    },
+    {
+      "sr": "196",
+      "code": "196",
+      "en": "Wanarchond",
+      "gu": "વાનરચૌંડ",
+      "key": "dang-waghai-196"
+    },
+    {
+      "sr": "197",
+      "code": "197",
+      "en": "Dokpatal",
+      "gu": "ડોકપાતળ",
+      "key": "dang-waghai-197"
+    },
+    {
+      "sr": "198",
+      "code": "198",
+      "en": "Devipada",
+      "gu": "દેવીપાડા",
+      "key": "dang-waghai-198"
+    },
+    {
+      "sr": "199",
+      "code": "199",
+      "en": "Jamlapada",
+      "gu": "જામલાપાડા",
+      "key": "dang-waghai-199"
+    },
+    {
+      "sr": "200",
+      "code": "200",
+      "en": "Rambhas",
+      "gu": "રંભાસ",
+      "key": "dang-waghai-200"
+    },
+    {
+      "sr": "201",
+      "code": "201",
+      "en": "Baj",
+      "gu": "બાજ",
+      "key": "dang-waghai-201"
+    },
+    {
+      "sr": "202",
+      "code": "202",
+      "en": "Waghamal",
+      "gu": "વાઘમાળ",
+      "key": "dang-waghai-202"
+    },
+    {
+      "sr": "203",
+      "code": "203",
+      "en": "Lahan Dabdar",
+      "gu": "લહાનદાબદર",
+      "key": "dang-waghai-203"
+    },
+    {
+      "sr": "204",
+      "code": "204",
+      "en": "Moti Dabdar",
+      "gu": "મોટી દાબદર",
+      "key": "dang-waghai-204"
+    },
+    {
+      "sr": "231",
+      "code": "231",
+      "en": "Shivarimal",
+      "gu": "શિવારીમાળ",
+      "key": "dang-waghai-231"
+    },
+    {
+      "sr": "232",
+      "code": "232",
+      "en": "Chikar (Rambhasseja)",
+      "gu": "ચિકાર(રંભાસસેજા)",
+      "key": "dang-waghai-232"
+    },
+    {
+      "sr": "233",
+      "code": "233",
+      "en": "Barkhandhya",
+      "gu": "બારખાંધ્યા",
+      "key": "dang-waghai-233"
+    },
+    {
+      "sr": "234",
+      "code": "234",
+      "en": "Bhurbhendi",
+      "gu": "ભુરભેંડી",
+      "key": "dang-waghai-234"
+    },
+    {
+      "sr": "235",
+      "code": "235",
+      "en": "Dagadpada",
+      "gu": "દગડપાડા",
+      "key": "dang-waghai-235"
+    },
+    {
+      "sr": "236",
+      "code": "236",
+      "en": "Khirmarni",
+      "gu": "ખીરમાણી",
+      "key": "dang-waghai-236"
+    },
+    {
+      "sr": "237",
+      "code": "237",
+      "en": "Susarda",
+      "gu": "સુસરદા",
+      "key": "dang-waghai-237"
+    },
+    {
+      "sr": "238",
+      "code": "238",
+      "en": "Kunda",
+      "gu": "કૂંડા",
+      "key": "dang-waghai-238"
+    },
+    {
+      "sr": "239",
+      "code": "239",
+      "en": "Sadsadmal",
+      "gu": "સાદડમાળ",
+      "key": "dang-waghai-239"
+    },
+    {
+      "sr": "240",
+      "code": "240",
+      "en": "Sakarpatal",
+      "gu": "સાકરપાતળ",
+      "key": "dang-waghai-240"
+    },
+    {
+      "sr": "241",
+      "code": "241",
+      "en": "Chikhlda",
+      "gu": "ચીખલદા",
+      "key": "dang-waghai-241"
+    },
+    {
+      "sr": "242",
+      "code": "242",
+      "en": "Nanapada",
+      "gu": "નાનાપાડા",
+      "key": "dang-waghai-242"
+    },
+    {
+      "sr": "243",
+      "code": "243",
+      "en": "Kumarbandh",
+      "gu": "કુમારબંધ",
+      "key": "dang-waghai-243"
+    },
+    {
+      "sr": "244",
+      "code": "244",
+      "en": "Aherdi",
+      "gu": "આહેરડી",
+      "key": "dang-waghai-244"
+    },
+    {
+      "sr": "245",
+      "code": "245",
+      "en": "Ambapada (Sakarpatal)",
+      "gu": "આંબાપાડા(સાકરપાતળ",
+      "key": "dang-waghai-245"
+    },
+    {
+      "sr": "265",
+      "code": "265",
+      "en": "Bordahad",
+      "gu": "બોરદહાડ",
+      "key": "dang-waghai-265"
+    },
+    {
+      "sr": "266",
+      "code": "266",
+      "en": "Dhangdi",
+      "gu": "ધાંંગડી",
+      "key": "dang-waghai-266"
+    },
+    {
+      "sr": "267",
+      "code": "267",
+      "en": "Silotmal",
+      "gu": "સિલોટમાળ",
+      "key": "dang-waghai-267"
+    },
+    {
+      "sr": "268",
+      "code": "268",
+      "en": "Chichond",
+      "gu": "ચીચૌંડ",
+      "key": "dang-waghai-268"
+    },
+    {
+      "sr": "269",
+      "code": "269",
+      "en": "Bhadarpada",
+      "gu": "ભદરપાડા",
+      "key": "dang-waghai-269"
+    },
+    {
+      "sr": "270",
+      "code": "270",
+      "en": "Daguniya",
+      "gu": "દગૂનિયા",
+      "key": "dang-waghai-270"
+    },
+    {
+      "sr": "271",
+      "code": "271",
+      "en": "Barada (Manmodiseja)",
+      "gu": "બરડા(માનમોડીસેજા)",
+      "key": "dang-waghai-271"
+    },
+    {
+      "sr": "272",
+      "code": "272",
+      "en": "Supdahad",
+      "gu": "સુપદહાડ",
+      "key": "dang-waghai-272"
+    },
+    {
+      "sr": "273",
+      "code": "273",
+      "en": "Gundvahal",
+      "gu": "ગૂંદવહળ",
+      "key": "dang-waghai-273"
+    },
+    {
+      "sr": "274",
+      "code": "274",
+      "en": "Dasapada",
+      "gu": "દસાપાડા",
+      "key": "dang-waghai-274"
+    },
+    {
+      "sr": "291",
+      "code": "291",
+      "en": "Murambi",
+      "gu": "મુરંબી",
+      "key": "dang-waghai-291"
+    },
+    {
+      "sr": "292",
+      "code": "292",
+      "en": "Nadgchond",
+      "gu": "નડગચૌંડ",
+      "key": "dang-waghai-292"
+    },
+    {
+      "sr": "293",
+      "code": "293",
+      "en": "Ghodvahal",
+      "gu": "ઘોડવહળ",
+      "key": "dang-waghai-293"
+    },
+    {
+      "sr": "294",
+      "code": "294",
+      "en": "Nimbharpada",
+      "gu": "નિમ્ભારપાડા",
+      "key": "dang-waghai-294"
+    },
+    {
+      "sr": "295",
+      "code": "295",
+      "en": "Bondarmal",
+      "gu": "બોંડેરમાળ",
+      "key": "dang-waghai-295"
+    },
+    {
+      "sr": "296",
+      "code": "296",
+      "en": "Manmodi",
+      "gu": "માનમોડી",
+      "key": "dang-waghai-296"
+    },
+    {
+      "sr": "297",
+      "code": "297",
+      "en": "Kanchanpada",
+      "gu": "કાંચનપાડા",
+      "key": "dang-waghai-297"
+    },
+    {
+      "sr": "298",
+      "code": "298",
+      "en": "Lahan Malunga",
+      "gu": "લહાનમાળુંગા",
+      "key": "dang-waghai-298"
+    },
+    {
+      "sr": "299",
+      "code": "299",
+      "en": "Mota Malunga",
+      "gu": "મોટા માળુંગા",
+      "key": "dang-waghai-299"
+    },
+    {
+      "sr": "310",
+      "code": "310",
+      "en": "Waghai",
+      "gu": "વઘઈ",
+      "key": "dang-waghai-310"
+    },
+    {
+      "sr": "311",
+      "code": "311",
+      "en": "Dungarda",
+      "gu": "ડુંગરડા",
+      "key": "dang-waghai-311"
+    }
+  ]
+}

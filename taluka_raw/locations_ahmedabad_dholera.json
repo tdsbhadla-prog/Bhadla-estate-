@@ -1,0 +1,246 @@
+{
+  "id": "dholera",
+  "district": {
+    "en": "Ahmedabad",
+    "gu": "અમદાવાદ"
+  },
+  "taluka": {
+    "id": "dholera",
+    "en": "Dholera",
+    "gu": "ધોલેરા"
+  },
+  "count": 33,
+  "villages": [
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Sodhi",
+      "gu": "સોઢી",
+      "key": "ahmedabad-dholera-013"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Hebatpur",
+      "gu": "હેબતપુર",
+      "key": "ahmedabad-dholera-023"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Sangasar",
+      "gu": "સાંગાસર",
+      "key": "ahmedabad-dholera-028"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Ghanala",
+      "gu": "ઘનાળા",
+      "key": "ahmedabad-dholera-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Buranpur",
+      "gu": "બુરાનપુર",
+      "key": "ahmedabad-dholera-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Kamiyala",
+      "gu": "કમીયાળા",
+      "key": "ahmedabad-dholera-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Anandpur",
+      "gu": "આણંદપુર",
+      "key": "ahmedabad-dholera-038"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Pipli",
+      "gu": "પીંપળી",
+      "key": "ahmedabad-dholera-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Navagam",
+      "gu": "નવાગામ",
+      "key": "ahmedabad-dholera-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Valinda",
+      "gu": "વાલિંદા",
+      "key": "ahmedabad-dholera-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Ganf",
+      "gu": "ગાંફ",
+      "key": "ahmedabad-dholera-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Kasindra",
+      "gu": "કાસિંદ્રા",
+      "key": "ahmedabad-dholera-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Shela",
+      "gu": "શેલા",
+      "key": "ahmedabad-dholera-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Ambali",
+      "gu": "આંબલી",
+      "key": "ahmedabad-dholera-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Kamatlav",
+      "gu": "કામાતળાવ",
+      "key": "ahmedabad-dholera-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Gogla",
+      "gu": "ગોગલા",
+      "key": "ahmedabad-dholera-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Kadipur",
+      "gu": "કાદીપુર",
+      "key": "ahmedabad-dholera-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Bhadiyad",
+      "gu": "ભડીયાદ",
+      "key": "ahmedabad-dholera-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Cher",
+      "gu": "ચેર",
+      "key": "ahmedabad-dholera-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Otariya",
+      "gu": "ઓતારીયા",
+      "key": "ahmedabad-dholera-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Gorasu",
+      "gu": "ગોરાસુ",
+      "key": "ahmedabad-dholera-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Dholera",
+      "gu": "ધોલેરા",
+      "key": "ahmedabad-dholera-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Khun",
+      "gu": "ખુણ",
+      "key": "ahmedabad-dholera-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Bhimtalav",
+      "gu": "ભીમતળાવ",
+      "key": "ahmedabad-dholera-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Rahatalav",
+      "gu": "રાહતળાવ",
+      "key": "ahmedabad-dholera-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Mundi",
+      "gu": "મુંડી",
+      "key": "ahmedabad-dholera-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Sandhida",
+      "gu": "સાંઢીડા",
+      "key": "ahmedabad-dholera-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Panchi",
+      "gu": "પાંચી",
+      "key": "ahmedabad-dholera-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Bhanagadh",
+      "gu": "ભાણગઢ",
+      "key": "ahmedabad-dholera-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Mahadevpura",
+      "gu": "મહાદેવપુરા",
+      "key": "ahmedabad-dholera-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Mingalpur",
+      "gu": "મીંગલપુર",
+      "key": "ahmedabad-dholera-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Zankhi",
+      "gu": "ઝાંખી",
+      "key": "ahmedabad-dholera-066"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Bavliyari",
+      "gu": "બાવલીયારી",
+      "key": "ahmedabad-dholera-068"
+    }
+  ]
+}

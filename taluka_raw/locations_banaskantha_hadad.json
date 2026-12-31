@@ -1,0 +1,526 @@
+{
+  "id": "hadad",
+  "district": {
+    "en": "Banaskantha",
+    "gu": "બનાસકાંઠા"
+  },
+  "taluka": {
+    "id": "hadad",
+    "en": "Hadad",
+    "gu": "હડાદ"
+  },
+  "count": 73,
+  "villages": [
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Ranpur",
+      "gu": "રાણપુર",
+      "key": "banaskantha-hadad-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Khokhariyawas",
+      "gu": "ખોખરીયાવાસ",
+      "key": "banaskantha-hadad-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Tarangda",
+      "gu": "તારંગડા",
+      "key": "banaskantha-hadad-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Gana Pipli",
+      "gu": "ગનાપીંપળી",
+      "key": "banaskantha-hadad-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Machkoda",
+      "gu": "મચકોડા",
+      "key": "banaskantha-hadad-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Jawara",
+      "gu": "જવારા",
+      "key": "banaskantha-hadad-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Mahuda",
+      "gu": "મહુડા",
+      "key": "banaskantha-hadad-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Kesharpura",
+      "gu": "કેશરપુરા",
+      "key": "banaskantha-hadad-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Sarkla",
+      "gu": "સરકલા",
+      "key": "banaskantha-hadad-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Vadnal",
+      "gu": "વડનાલ",
+      "key": "banaskantha-hadad-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Dhrangiwas",
+      "gu": "ધ્રાંગીવાસ",
+      "key": "banaskantha-hadad-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Kodarvi Ranpur",
+      "gu": "કોદરવી રાણપુર",
+      "key": "banaskantha-hadad-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Begdiyawas",
+      "gu": "બેગડીયાવાસ",
+      "key": "banaskantha-hadad-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Hadad",
+      "gu": "હડાદ",
+      "key": "banaskantha-hadad-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Khatal",
+      "gu": "ખટાલ",
+      "key": "banaskantha-hadad-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Dhamanwa",
+      "gu": "ધામણવા",
+      "key": "banaskantha-hadad-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Gothda",
+      "gu": "ગોઠડા",
+      "key": "banaskantha-hadad-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Zunkali",
+      "gu": "ઝુંફાળી",
+      "key": "banaskantha-hadad-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Rupwas",
+      "gu": "રૂપવાસ",
+      "key": "banaskantha-hadad-037"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Manchhla",
+      "gu": "માંછલા",
+      "key": "banaskantha-hadad-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Deriyarda",
+      "gu": "ડેરીયારડા",
+      "key": "banaskantha-hadad-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Miranwas",
+      "gu": "મીરાંવાસ",
+      "key": "banaskantha-hadad-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Torniya",
+      "gu": "તોરણીથા",
+      "key": "banaskantha-hadad-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Raghpur",
+      "gu": "રાઘપુર",
+      "key": "banaskantha-hadad-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Sultanpur",
+      "gu": "સુલતાનપુર",
+      "key": "banaskantha-hadad-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Banodra",
+      "gu": "બાણોદરા",
+      "key": "banaskantha-hadad-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Virpur (Hadad)",
+      "gu": "વિરપુર(હડાદ)",
+      "key": "banaskantha-hadad-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Bamnoj",
+      "gu": "બામણોજ",
+      "key": "banaskantha-hadad-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Rayaniya",
+      "gu": "રાયણીયા",
+      "key": "banaskantha-hadad-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Mankanchampa",
+      "gu": "માંકણચંપા",
+      "key": "banaskantha-hadad-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Mohbatgadh (Hadad)",
+      "gu": "મહોબતગઢ(હડાદ)",
+      "key": "banaskantha-hadad-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Ghagdiya",
+      "gu": "ઘાગડીયા",
+      "key": "banaskantha-hadad-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Nava Vaskanth",
+      "gu": "નવાવાસકાંઠ",
+      "key": "banaskantha-hadad-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Unodra",
+      "gu": "ઊણોદરા",
+      "key": "banaskantha-hadad-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Amloi",
+      "gu": "આમલોઈ",
+      "key": "banaskantha-hadad-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Santpur",
+      "gu": "સાંતપુર",
+      "key": "banaskantha-hadad-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Khandhor Umbri",
+      "gu": "ખંઢોરઊંમરી",
+      "key": "banaskantha-hadad-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Kherani Umbri",
+      "gu": "ખેરાંનીઊંબરી",
+      "key": "banaskantha-hadad-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Khermal",
+      "gu": "ખેરમાળ",
+      "key": "banaskantha-hadad-065"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Bordiyala",
+      "gu": "બોરડીયાળા",
+      "key": "banaskantha-hadad-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Beda",
+      "gu": "બેડા",
+      "key": "banaskantha-hadad-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Chhota Bamodra",
+      "gu": "છોટા બામોદરા",
+      "key": "banaskantha-hadad-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Mota Bamodra",
+      "gu": "મોટા બામોદરા",
+      "key": "banaskantha-hadad-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Chhota Pipodra",
+      "gu": "છોટા પીપોદરા",
+      "key": "banaskantha-hadad-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Hathipagla",
+      "gu": "હાથીપગલા",
+      "key": "banaskantha-hadad-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Sanali",
+      "gu": "સણાલી",
+      "key": "banaskantha-hadad-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Rupura",
+      "gu": "રૂપપુરા",
+      "key": "banaskantha-hadad-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Mandali",
+      "gu": "મંડાલી",
+      "key": "banaskantha-hadad-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Khanto Nimgari",
+      "gu": "ખાંટોનીમગરી",
+      "key": "banaskantha-hadad-094"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Rani Umbri",
+      "gu": "રાણી ઊંબરી",
+      "key": "banaskantha-hadad-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Bhanpur",
+      "gu": "ભાણપુર",
+      "key": "banaskantha-hadad-096"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Udavas",
+      "gu": "ઊદાવાસ",
+      "key": "banaskantha-hadad-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Zamar",
+      "gu": "ઝામરૂ",
+      "key": "banaskantha-hadad-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Jodhsar",
+      "gu": "જોધસર",
+      "key": "banaskantha-hadad-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Jelana",
+      "gu": "જેલાણા",
+      "key": "banaskantha-hadad-101"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Vagdakhyari",
+      "gu": "વગદાકથારી",
+      "key": "banaskantha-hadad-102"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Barwas",
+      "gu": "બારવાસ",
+      "key": "banaskantha-hadad-103"
+    },
+    {
+      "sr": "122",
+      "code": "122",
+      "en": "Dalpura",
+      "gu": "દલપુરા",
+      "key": "banaskantha-hadad-122"
+    },
+    {
+      "sr": "123",
+      "code": "123",
+      "en": "Mordungra",
+      "gu": "મોરડુંગરા",
+      "key": "banaskantha-hadad-123"
+    },
+    {
+      "sr": "124",
+      "code": "124",
+      "en": "Samaiya",
+      "gu": "સામૈયા",
+      "key": "banaskantha-hadad-124"
+    },
+    {
+      "sr": "125",
+      "code": "125",
+      "en": "Sembal",
+      "gu": "સેંબલ",
+      "key": "banaskantha-hadad-125"
+    },
+    {
+      "sr": "126",
+      "code": "126",
+      "en": "Ranika",
+      "gu": "રાણીકા",
+      "key": "banaskantha-hadad-126"
+    },
+    {
+      "sr": "127",
+      "code": "127",
+      "en": "Umbra",
+      "gu": "ઊંબરા",
+      "key": "banaskantha-hadad-127"
+    },
+    {
+      "sr": "128",
+      "code": "128",
+      "en": "Sandhosi",
+      "gu": "સાંઢોસી",
+      "key": "banaskantha-hadad-128"
+    },
+    {
+      "sr": "129",
+      "code": "129",
+      "en": "Magwas",
+      "gu": "મગવાસ",
+      "key": "banaskantha-hadad-129"
+    },
+    {
+      "sr": "130",
+      "code": "130",
+      "en": "Thalwada",
+      "gu": "થલવાડા",
+      "key": "banaskantha-hadad-130"
+    },
+    {
+      "sr": "131",
+      "code": "131",
+      "en": "Pasiya",
+      "gu": "પાસીથા",
+      "key": "banaskantha-hadad-131"
+    },
+    {
+      "sr": "132",
+      "code": "132",
+      "en": "Kangar",
+      "gu": "કાનગર",
+      "key": "banaskantha-hadad-132"
+    },
+    {
+      "sr": "133",
+      "code": "133",
+      "en": "Nava Nun Padar",
+      "gu": "નવા નું પાદર",
+      "key": "banaskantha-hadad-133"
+    },
+    {
+      "sr": "134",
+      "code": "134",
+      "en": "Mankdi",
+      "gu": "માંકડી",
+      "key": "banaskantha-hadad-134"
+    },
+    {
+      "sr": "156",
+      "code": "156",
+      "en": "Vekri",
+      "gu": "વેકરી",
+      "key": "banaskantha-hadad-156"
+    },
+    {
+      "sr": "157",
+      "code": "157",
+      "en": "Kukdi",
+      "gu": "કુકડી",
+      "key": "banaskantha-hadad-157"
+    },
+    {
+      "sr": "176",
+      "code": "176",
+      "en": "Jaswantpura (Danta)",
+      "gu": "જસવંતપુરા(દાંતા)",
+      "key": "banaskantha-hadad-176"
+    }
+  ]
+}

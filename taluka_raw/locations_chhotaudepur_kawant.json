@@ -1,0 +1,855 @@
+{
+  "id": "kawant",
+  "district": {
+    "en": "Chhotaudepur",
+    "gu": "છોટાઉદેપુર"
+  },
+  "taluka": {
+    "id": "kawant",
+    "en": "Kawant",
+    "gu": "ક્વાંટ"
+  },
+  "count": 120,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Palasda",
+      "gu": "પલાસદા",
+      "key": "chhotaudepur-kawant-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Sinda",
+      "gu": "સીંહાદા",
+      "key": "chhotaudepur-kawant-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Kanalwa",
+      "gu": "કનલવા",
+      "key": "chhotaudepur-kawant-003"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Tawa",
+      "gu": "ટવા",
+      "key": "chhotaudepur-kawant-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Raypur",
+      "gu": "રાયપુર",
+      "key": "chhotaudepur-kawant-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Morangana",
+      "gu": "મોરાંગણા",
+      "key": "chhotaudepur-kawant-007"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Raychha",
+      "gu": "રાયછા",
+      "key": "chhotaudepur-kawant-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Chikhli",
+      "gu": "ચીખલી",
+      "key": "chhotaudepur-kawant-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Godha",
+      "gu": "ગોડધા",
+      "key": "chhotaudepur-kawant-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Gugliya",
+      "gu": "ગુગલીયા",
+      "key": "chhotaudepur-kawant-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Wantda",
+      "gu": "વાંટડા",
+      "key": "chhotaudepur-kawant-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Ghanpari",
+      "gu": "ઘનપરી",
+      "key": "chhotaudepur-kawant-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Ghanpur",
+      "gu": "ઘનપુર",
+      "key": "chhotaudepur-kawant-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Asar",
+      "gu": "અસાર",
+      "key": "chhotaudepur-kawant-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Zanzarzoj",
+      "gu": "ઝાંઝરઝોલ",
+      "key": "chhotaudepur-kawant-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Singalkuwa",
+      "gu": "સીંગલકુવા",
+      "key": "chhotaudepur-kawant-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Khatiyawant",
+      "gu": "ખાટીયાવાંટ",
+      "key": "chhotaudepur-kawant-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Zilawa",
+      "gu": "ઝીલાવા",
+      "key": "chhotaudepur-kawant-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Manawant",
+      "gu": "માણાવાંટ",
+      "key": "chhotaudepur-kawant-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Kaidawant",
+      "gu": "કૈડાવાંટ",
+      "key": "chhotaudepur-kawant-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Nani Ghodi",
+      "gu": "નાની ઘોડી",
+      "key": "chhotaudepur-kawant-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Nani Tokri",
+      "gu": "નાની ટોકરી",
+      "key": "chhotaudepur-kawant-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Karajwant",
+      "gu": "કરજવાંટ",
+      "key": "chhotaudepur-kawant-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Rumdiya",
+      "gu": "રૂમડીયા",
+      "key": "chhotaudepur-kawant-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Bhumsawada",
+      "gu": "ભુમસવાડા",
+      "key": "chhotaudepur-kawant-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Kochwad",
+      "gu": "કોચવડ",
+      "key": "chhotaudepur-kawant-029"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Rodha",
+      "gu": "રોડધા",
+      "key": "chhotaudepur-kawant-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Dungargam",
+      "gu": "ડુંગરગામ",
+      "key": "chhotaudepur-kawant-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Mota Ghoda",
+      "gu": "મોટા ઘોડા",
+      "key": "chhotaudepur-kawant-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Narkot",
+      "gu": "નારુકોટ",
+      "key": "chhotaudepur-kawant-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Mankodi",
+      "gu": "મંકોડી",
+      "key": "chhotaudepur-kawant-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Kherka",
+      "gu": "ખેરકા",
+      "key": "chhotaudepur-kawant-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Rangpur (Ka)",
+      "gu": "રંગપુર(ક)",
+      "key": "chhotaudepur-kawant-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Mundamor",
+      "gu": "મુંડામોર",
+      "key": "chhotaudepur-kawant-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Muglawant",
+      "gu": "મુગલાવાંટ",
+      "key": "chhotaudepur-kawant-039"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Lalpur",
+      "gu": "લાલપુર",
+      "key": "chhotaudepur-kawant-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Ucheda",
+      "gu": "ઉચેડા",
+      "key": "chhotaudepur-kawant-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Sodhwad",
+      "gu": "સોઢવડ",
+      "key": "chhotaudepur-kawant-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Mandwada",
+      "gu": "મંદવાડા",
+      "key": "chhotaudepur-kawant-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Zaroi",
+      "gu": "ઝરોઈ",
+      "key": "chhotaudepur-kawant-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Mota Wanta",
+      "gu": "મોટા વાંટા",
+      "key": "chhotaudepur-kawant-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Vijali",
+      "gu": "વીજળી",
+      "key": "chhotaudepur-kawant-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Deri",
+      "gu": "ડેરી",
+      "key": "chhotaudepur-kawant-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Chiliyawant (Kawant)",
+      "gu": "ચીલીયાવાંટ (ક્વાંટ)",
+      "key": "chhotaudepur-kawant-049"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Moti Tokri",
+      "gu": "મોટી ટોકરી",
+      "key": "chhotaudepur-kawant-051"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Undwa",
+      "gu": "ઉડવા",
+      "key": "chhotaudepur-kawant-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Musat (Ja)",
+      "gu": "મુસટ (જા)",
+      "key": "chhotaudepur-kawant-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Titod",
+      "gu": "ટીટોડ",
+      "key": "chhotaudepur-kawant-055"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Kelghara",
+      "gu": "કેલઘરા",
+      "key": "chhotaudepur-kawant-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Amsota",
+      "gu": "આમસોટા",
+      "key": "chhotaudepur-kawant-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Kasarwaw",
+      "gu": "કસરવાવ",
+      "key": "chhotaudepur-kawant-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Samalwant",
+      "gu": "સમલવાંટ",
+      "key": "chhotaudepur-kawant-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Dhaniwada",
+      "gu": "ધનીવાડા",
+      "key": "chhotaudepur-kawant-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Dhaniwadi",
+      "gu": "ધનીવાડી",
+      "key": "chhotaudepur-kawant-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Jamli (Mu)",
+      "gu": "જામલી (મુ)",
+      "key": "chhotaudepur-kawant-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Chapariya",
+      "gu": "ચાપરીયા",
+      "key": "chhotaudepur-kawant-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Moti Sankal",
+      "gu": "મોટી સાંકળ",
+      "key": "chhotaudepur-kawant-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Dewad",
+      "gu": "દેવદ",
+      "key": "chhotaudepur-kawant-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Athadungari",
+      "gu": "આથાડુંગરી",
+      "key": "chhotaudepur-kawant-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Kanabeda",
+      "gu": "કાનાબેડા",
+      "key": "chhotaudepur-kawant-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Chipan",
+      "gu": "ચીપાન",
+      "key": "chhotaudepur-kawant-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Jambha",
+      "gu": "જામ્ભા",
+      "key": "chhotaudepur-kawant-071"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Khandniya",
+      "gu": "ખાંડણીયા",
+      "key": "chhotaudepur-kawant-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Gajlawant",
+      "gu": "ગજલાવાંટ",
+      "key": "chhotaudepur-kawant-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Nalwant",
+      "gu": "નળવાંટ",
+      "key": "chhotaudepur-kawant-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Nakvindhya",
+      "gu": "નાકવીંધ્યા",
+      "key": "chhotaudepur-kawant-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Thambhla",
+      "gu": "થાંભલા",
+      "key": "chhotaudepur-kawant-077"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Katkawant",
+      "gu": "કાટકાવાંટ",
+      "key": "chhotaudepur-kawant-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Kharmada",
+      "gu": "ખરમડા",
+      "key": "chhotaudepur-kawant-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Wankaner",
+      "gu": "વાંકાનેર",
+      "key": "chhotaudepur-kawant-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Gaidetha",
+      "gu": "ગૈડેથા",
+      "key": "chhotaudepur-kawant-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Thadgam",
+      "gu": "થડગામ",
+      "key": "chhotaudepur-kawant-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Zhawant",
+      "gu": "ઝાલાવાંટ",
+      "key": "chhotaudepur-kawant-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Khandibara",
+      "gu": "ખાંડીબારા",
+      "key": "chhotaudepur-kawant-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Amalwant",
+      "gu": "અમલવાંટ",
+      "key": "chhotaudepur-kawant-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Zulwaniya",
+      "gu": "ઝુલવાણીયા",
+      "key": "chhotaudepur-kawant-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Damirpura",
+      "gu": "ડમીરપુરા",
+      "key": "chhotaudepur-kawant-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Gojariya",
+      "gu": "ગોજારીયા",
+      "key": "chhotaudepur-kawant-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Nawalja",
+      "gu": "નવાલજા",
+      "key": "chhotaudepur-kawant-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Chichba",
+      "gu": "ચિચબા",
+      "key": "chhotaudepur-kawant-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Singalda",
+      "gu": "સીંગલદા",
+      "key": "chhotaudepur-kawant-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Renada",
+      "gu": "રેણદા",
+      "key": "chhotaudepur-kawant-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Bhairetha",
+      "gu": "ભૈરેથા",
+      "key": "chhotaudepur-kawant-094"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Nana Wanta",
+      "gu": "નાના વાંટા",
+      "key": "chhotaudepur-kawant-096"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Vagudna",
+      "gu": "વગુદણા",
+      "key": "chhotaudepur-kawant-097"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Jamli (Va)",
+      "gu": "જામલી (વ)",
+      "key": "chhotaudepur-kawant-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Renadi",
+      "gu": "રેણદી",
+      "key": "chhotaudepur-kawant-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Wajepur",
+      "gu": "વજેપુર",
+      "key": "chhotaudepur-kawant-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Palaskuwa",
+      "gu": "પલાસકુવા",
+      "key": "chhotaudepur-kawant-101"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Rajawant",
+      "gu": "રાજાવાંટ",
+      "key": "chhotaudepur-kawant-102"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Kankapur",
+      "gu": "કાંકણપુર",
+      "key": "chhotaudepur-kawant-103"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Gelesar",
+      "gu": "ગેલેસર",
+      "key": "chhotaudepur-kawant-104"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Usela",
+      "gu": "ઉસેલા",
+      "key": "chhotaudepur-kawant-106"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Tadkachhla",
+      "gu": "તાડકાછલા",
+      "key": "chhotaudepur-kawant-107"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Artiya",
+      "gu": "આરતીયા",
+      "key": "chhotaudepur-kawant-108"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Sandiwasna",
+      "gu": "સૈડીવાસણ",
+      "key": "chhotaudepur-kawant-109"
+    },
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Nani Chikhli",
+      "gu": "નાની ચીખલી",
+      "key": "chhotaudepur-kawant-110"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Talav",
+      "gu": "તલાવ",
+      "key": "chhotaudepur-kawant-111"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Hathikhan",
+      "gu": "હાથીખાણ",
+      "key": "chhotaudepur-kawant-112"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Umadi",
+      "gu": "ઉમડી",
+      "key": "chhotaudepur-kawant-113"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Raysingpura (Ka)",
+      "gu": "રાયસીંગપુરા(ક)",
+      "key": "chhotaudepur-kawant-115"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Nakhal",
+      "gu": "નાખલ",
+      "key": "chhotaudepur-kawant-117"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Manka (Ka)",
+      "gu": "માણકા (ક)",
+      "key": "chhotaudepur-kawant-118"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Chhodwani",
+      "gu": "છોડવાની",
+      "key": "chhotaudepur-kawant-119"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Moti Kathai",
+      "gu": "મોટી કઢાઈ",
+      "key": "chhotaudepur-kawant-120"
+    },
+    {
+      "sr": "123",
+      "code": "123",
+      "en": "Padwani",
+      "gu": "પડવાણી",
+      "key": "chhotaudepur-kawant-123"
+    },
+    {
+      "sr": "124",
+      "code": "124",
+      "en": "Moghra",
+      "gu": "મોગરા",
+      "key": "chhotaudepur-kawant-124"
+    },
+    {
+      "sr": "125",
+      "code": "125",
+      "en": "Khasra",
+      "gu": "ખસરા",
+      "key": "chhotaudepur-kawant-125"
+    },
+    {
+      "sr": "126",
+      "code": "126",
+      "en": "Moti Chikhli",
+      "gu": "મોટી ચીખલી",
+      "key": "chhotaudepur-kawant-126"
+    },
+    {
+      "sr": "127",
+      "code": "127",
+      "en": "Kadipani",
+      "gu": "કડીપાણી",
+      "key": "chhotaudepur-kawant-127"
+    },
+    {
+      "sr": "128",
+      "code": "128",
+      "en": "Amba Dungar",
+      "gu": "આંબા ડુંગર",
+      "key": "chhotaudepur-kawant-128"
+    },
+    {
+      "sr": "129",
+      "code": "129",
+      "en": "Khandla",
+      "gu": "ખંડલા",
+      "key": "chhotaudepur-kawant-129"
+    },
+    {
+      "sr": "130",
+      "code": "130",
+      "en": "Karvi",
+      "gu": "કરવી",
+      "key": "chhotaudepur-kawant-130"
+    },
+    {
+      "sr": "131",
+      "code": "131",
+      "en": "Kotli",
+      "gu": "કોટલી",
+      "key": "chhotaudepur-kawant-131"
+    },
+    {
+      "sr": "132",
+      "code": "132",
+      "en": "Turkheda",
+      "gu": "તુરખેડા",
+      "key": "chhotaudepur-kawant-132"
+    },
+    {
+      "sr": "133",
+      "code": "133",
+      "en": "Sis",
+      "gu": "સીસ",
+      "key": "chhotaudepur-kawant-133"
+    },
+    {
+      "sr": "134",
+      "code": "134",
+      "en": "Pandhariya",
+      "gu": "પંઢરીયા",
+      "key": "chhotaudepur-kawant-134"
+    },
+    {
+      "sr": "135",
+      "code": "135",
+      "en": "Moti Zhaduli",
+      "gu": "મોટીઝડુલી",
+      "key": "chhotaudepur-kawant-135"
+    },
+    {
+      "sr": "137",
+      "code": "137",
+      "en": "Kawant",
+      "gu": "ક્વાંટ",
+      "key": "chhotaudepur-kawant-137"
+    },
+    {
+      "sr": "138",
+      "code": "138",
+      "en": "Nanakoshta",
+      "gu": "નાનાકોષ્ટા",
+      "key": "chhotaudepur-kawant-138"
+    }
+  ]
+}

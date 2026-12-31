@@ -1,0 +1,316 @@
+{
+  "id": "sathamba",
+  "district": {
+    "en": "Aravalli",
+    "gu": "અરવલ્લી"
+  },
+  "taluka": {
+    "id": "sathamba",
+    "en": "Sathamba",
+    "gu": "સાંઠબા"
+  },
+  "count": 43,
+  "villages": [
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Gotapur",
+      "gu": "ગોતાપુર",
+      "key": "aravalli-sathamba-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Prantwel",
+      "gu": "પ્રાંતવેલ",
+      "key": "aravalli-sathamba-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Semaliya",
+      "gu": "સેમાલીયા",
+      "key": "aravalli-sathamba-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Gharmadi Wanta",
+      "gu": "ઘરમડી વાંટા",
+      "key": "aravalli-sathamba-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Dalpatpura",
+      "gu": "દલપતપુરા",
+      "key": "aravalli-sathamba-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Rupnagar",
+      "gu": "રૂપનગર",
+      "key": "aravalli-sathamba-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Badarpura",
+      "gu": "બાદરપુરા",
+      "key": "aravalli-sathamba-075"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Kadwiya",
+      "gu": "કાદવીયા",
+      "key": "aravalli-sathamba-103"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Totu",
+      "gu": "ટોટુ",
+      "key": "aravalli-sathamba-104"
+    },
+    {
+      "sr": "105",
+      "code": "105",
+      "en": "Ahmadpura",
+      "gu": "અહમદપુરા",
+      "key": "aravalli-sathamba-105"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Jitpur (Ramsi)",
+      "gu": "જીતપુર (રામસી)",
+      "key": "aravalli-sathamba-106"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Ghom",
+      "gu": "ઘોમ",
+      "key": "aravalli-sathamba-108"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Pagiyana Muwada",
+      "gu": "પગીયાના મુવાડા",
+      "key": "aravalli-sathamba-109"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Kalajina Muwada",
+      "gu": "કલાજીના મુવાડા",
+      "key": "aravalli-sathamba-111"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Odha",
+      "gu": "ઓઢા",
+      "key": "aravalli-sathamba-112"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Ajabpura",
+      "gu": "અજબપુરા",
+      "key": "aravalli-sathamba-113"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Pipodra",
+      "gu": "પીપોદરા",
+      "key": "aravalli-sathamba-114"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Ganeshpura Sathamba",
+      "gu": "ગણેશપુરા સાંઠબા",
+      "key": "aravalli-sathamba-115"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Kojan",
+      "gu": "કોજણ",
+      "key": "aravalli-sathamba-116"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Sawela",
+      "gu": "સવેલા",
+      "key": "aravalli-sathamba-117"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Mahadevpura",
+      "gu": "મહાદેવપુરા",
+      "key": "aravalli-sathamba-118"
+    },
+    {
+      "sr": "140",
+      "code": "140",
+      "en": "Nagano Math",
+      "gu": "નાગાનો મઠ",
+      "key": "aravalli-sathamba-140"
+    },
+    {
+      "sr": "141",
+      "code": "141",
+      "en": "Talod",
+      "gu": "તાલોદ",
+      "key": "aravalli-sathamba-141"
+    },
+    {
+      "sr": "142",
+      "code": "142",
+      "en": "Vijayaganj",
+      "gu": "વિજયાગંજ",
+      "key": "aravalli-sathamba-142"
+    },
+    {
+      "sr": "143",
+      "code": "143",
+      "en": "Mudiya",
+      "gu": "મુડીયા",
+      "key": "aravalli-sathamba-143"
+    },
+    {
+      "sr": "144",
+      "code": "144",
+      "en": "Patel ni Muwada",
+      "gu": "પટેલ ની મુવાડા",
+      "key": "aravalli-sathamba-144"
+    },
+    {
+      "sr": "145",
+      "code": "145",
+      "en": "Sathamba",
+      "gu": "સાંઠબા",
+      "key": "aravalli-sathamba-145"
+    },
+    {
+      "sr": "146",
+      "code": "146",
+      "en": "Champlawat",
+      "gu": "ચંપલાવત",
+      "key": "aravalli-sathamba-146"
+    },
+    {
+      "sr": "147",
+      "code": "147",
+      "en": "Jalampura (Sathamba)",
+      "gu": "જલમપુરા (સાંઠબા)",
+      "key": "aravalli-sathamba-147"
+    },
+    {
+      "sr": "148",
+      "code": "148",
+      "en": "Wajawat",
+      "gu": "વજાવત",
+      "key": "aravalli-sathamba-148"
+    },
+    {
+      "sr": "149",
+      "code": "149",
+      "en": "Kashiyawat",
+      "gu": "કાશીયાવત",
+      "key": "aravalli-sathamba-149"
+    },
+    {
+      "sr": "150",
+      "code": "150",
+      "en": "Hathipura",
+      "gu": "હઠીપુરા",
+      "key": "aravalli-sathamba-150"
+    },
+    {
+      "sr": "151",
+      "code": "151",
+      "en": "Khari",
+      "gu": "ખારી",
+      "key": "aravalli-sathamba-151"
+    },
+    {
+      "sr": "152",
+      "code": "152",
+      "en": "Narsela",
+      "gu": "નારસેલા",
+      "key": "aravalli-sathamba-152"
+    },
+    {
+      "sr": "153",
+      "code": "153",
+      "en": "Indrana",
+      "gu": "ઈન્દ્રરાણ",
+      "key": "aravalli-sathamba-153"
+    },
+    {
+      "sr": "154",
+      "code": "154",
+      "en": "Bordi",
+      "gu": "બોરડી",
+      "key": "aravalli-sathamba-154"
+    },
+    {
+      "sr": "155",
+      "code": "155",
+      "en": "Motipura",
+      "gu": "મોતીપુરા",
+      "key": "aravalli-sathamba-155"
+    },
+    {
+      "sr": "161",
+      "code": "161",
+      "en": "Deroli",
+      "gu": "દેરોલી",
+      "key": "aravalli-sathamba-161"
+    },
+    {
+      "sr": "162",
+      "code": "162",
+      "en": "Munjina Muwada",
+      "gu": "મુનજીના મુવાડા",
+      "key": "aravalli-sathamba-162"
+    },
+    {
+      "sr": "163",
+      "code": "163",
+      "en": "Jhankhariya",
+      "gu": "ઝાંખરીયા",
+      "key": "aravalli-sathamba-163"
+    },
+    {
+      "sr": "167",
+      "code": "167",
+      "en": "Amodra",
+      "gu": "આમોદરા",
+      "key": "aravalli-sathamba-167"
+    },
+    {
+      "sr": "169",
+      "code": "169",
+      "en": "Takhatpura (Sathamba)",
+      "gu": "તખતપુરા(સાંઠબા)",
+      "key": "aravalli-sathamba-169"
+    },
+    {
+      "sr": "170",
+      "code": "170",
+      "en": "Dolpur (Sathamba)",
+      "gu": "દોલપુર (સાંઠબા)",
+      "key": "aravalli-sathamba-170"
+    }
+  ]
+}

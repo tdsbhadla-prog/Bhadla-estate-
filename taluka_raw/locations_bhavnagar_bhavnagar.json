@@ -1,0 +1,393 @@
+{
+  "id": "bhavnagar",
+  "district": {
+    "en": "Bhavnagar",
+    "gu": "ભાવનગર"
+  },
+  "taluka": {
+    "id": "bhavnagar",
+    "en": "Bhavnagar",
+    "gu": "ભાવનગર"
+  },
+  "count": 54,
+  "villages": [
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Adhelai",
+      "gu": "અધેળાઈ",
+      "key": "bhavnagar-bhavnagar-003"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Alapar",
+      "gu": "આલાપર",
+      "key": "bhavnagar-bhavnagar-055"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Undvi",
+      "gu": "ઉંડવી",
+      "key": "bhavnagar-bhavnagar-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Kamlej",
+      "gu": "કમળેજ",
+      "key": "bhavnagar-bhavnagar-022"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Kardej",
+      "gu": "કરદેજ",
+      "key": "bhavnagar-bhavnagar-060"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Kanatalav",
+      "gu": "કાનાતળાવ",
+      "key": "bhavnagar-bhavnagar-002"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Kalatalav",
+      "gu": "કાળાતળાવ",
+      "key": "bhavnagar-bhavnagar-018"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Kotda",
+      "gu": "કોટડા",
+      "key": "bhavnagar-bhavnagar-009"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Kobdi",
+      "gu": "કોબડી",
+      "key": "bhavnagar-bhavnagar-041"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Koliyak",
+      "gu": "કોળીયાક",
+      "key": "bhavnagar-bhavnagar-053"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Khadsaliya",
+      "gu": "ખડસલીયા",
+      "key": "bhavnagar-bhavnagar-057"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Kheta Khatli",
+      "gu": "ખેતા ખાટલી",
+      "key": "bhavnagar-bhavnagar-014"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Ganeshgadh",
+      "gu": "ગણેશગઢ",
+      "key": "bhavnagar-bhavnagar-010"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Gundala",
+      "gu": "ગુંદાળા",
+      "key": "bhavnagar-bhavnagar-008"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Gundi",
+      "gu": "ગુંદી",
+      "key": "bhavnagar-bhavnagar-052"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Juna Mathiya",
+      "gu": "જુના માઢીયા",
+      "key": "bhavnagar-bhavnagar-017"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Juna Ratanpar",
+      "gu": "જુના રતનપર",
+      "key": "bhavnagar-bhavnagar-050"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Jasvantpur",
+      "gu": "જસવંતપુર",
+      "key": "bhavnagar-bhavnagar-007"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Thalsar",
+      "gu": "થળસર",
+      "key": "bhavnagar-bhavnagar-058"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Thordi",
+      "gu": "થોરડી",
+      "key": "bhavnagar-bhavnagar-039"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Devliya",
+      "gu": "દેવળીયા",
+      "key": "bhavnagar-bhavnagar-019"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Narmad",
+      "gu": "નર્મદ",
+      "key": "bhavnagar-bhavnagar-013"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Nava Mathiya",
+      "gu": "નવા માઢીયા",
+      "key": "bhavnagar-bhavnagar-016"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Nava Ratanpar",
+      "gu": "નવા રતનપર",
+      "key": "bhavnagar-bhavnagar-051"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Nagdhaniba",
+      "gu": "નાગધણીંબા",
+      "key": "bhavnagar-bhavnagar-045"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Paliyad",
+      "gu": "પાળીયાદ",
+      "key": "bhavnagar-bhavnagar-020"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Pithalpur",
+      "gu": "પીંથલપુર",
+      "key": "bhavnagar-bhavnagar-040"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Fariyadka",
+      "gu": "ફરીયાદકા",
+      "key": "bhavnagar-bhavnagar-030"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Budhel",
+      "gu": "બુધેલ",
+      "key": "bhavnagar-bhavnagar-037"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Bhadbhadiya",
+      "gu": "ભડભડીયા",
+      "key": "bhavnagar-bhavnagar-056"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Bhadbhid",
+      "gu": "ભડભીડ",
+      "key": "bhavnagar-bhavnagar-006"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Bhandariya",
+      "gu": "ભંડારીયા",
+      "key": "bhavnagar-bhavnagar-044"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Bhadi",
+      "gu": "ભડી",
+      "key": "bhavnagar-bhavnagar-043"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Bhuteshwar",
+      "gu": "ભુતેશ્વર",
+      "key": "bhavnagar-bhavnagar-038"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Bhumbhli",
+      "gu": "ભુંભલી",
+      "key": "bhavnagar-bhavnagar-048"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Bhojpura",
+      "gu": "ભોજપરા",
+      "key": "bhavnagar-bhavnagar-032"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Malanka",
+      "gu": "માલણકા",
+      "key": "bhavnagar-bhavnagar-026"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Mithapar",
+      "gu": "મીઠાપર",
+      "key": "bhavnagar-bhavnagar-001"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Rajgadh",
+      "gu": "રાજગઢ",
+      "key": "bhavnagar-bhavnagar-005"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Rampar",
+      "gu": "રામપર",
+      "key": "bhavnagar-bhavnagar-047"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Lakhanaka",
+      "gu": "લાખણકા",
+      "key": "bhavnagar-bhavnagar-059"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Vartej",
+      "gu": "વરતેજ",
+      "key": "bhavnagar-bhavnagar-031"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Velavadar",
+      "gu": "વેળાવદર",
+      "key": "bhavnagar-bhavnagar-004"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Vavdi",
+      "gu": "વાવડી",
+      "key": "bhavnagar-bhavnagar-046"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Shedhavadar",
+      "gu": "શેઢાવદર",
+      "key": "bhavnagar-bhavnagar-035"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Shampura (Khodi)",
+      "gu": "શામપરા (ખોડી)",
+      "key": "bhavnagar-bhavnagar-033"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Shampura (Sidsar)",
+      "gu": "શામપરા (સીદસર)",
+      "key": "bhavnagar-bhavnagar-036"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Sanes",
+      "gu": "સનેસ",
+      "key": "bhavnagar-bhavnagar-012"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Surka",
+      "gu": "સુરકા",
+      "key": "bhavnagar-bhavnagar-049"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Sartanpar",
+      "gu": "સરતાનપર",
+      "key": "bhavnagar-bhavnagar-042"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Savaikot",
+      "gu": "સવાઈકોટ",
+      "key": "bhavnagar-bhavnagar-011"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Savainagar",
+      "gu": "સવાઈનગર",
+      "key": "bhavnagar-bhavnagar-015"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Sodvadar",
+      "gu": "સોડવદર",
+      "key": "bhavnagar-bhavnagar-034"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Hathab",
+      "gu": "હાથબ",
+      "key": "bhavnagar-bhavnagar-054"
+    }
+  ]
+}

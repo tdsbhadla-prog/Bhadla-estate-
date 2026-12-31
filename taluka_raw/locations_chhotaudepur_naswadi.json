@@ -1,0 +1,1548 @@
+{
+  "id": "naswadi",
+  "district": {
+    "en": "Chhotaudepur",
+    "gu": "છોટાઉદેપુર"
+  },
+  "taluka": {
+    "id": "naswadi",
+    "en": "Naswadi",
+    "gu": "નસવાડી"
+  },
+  "count": 219,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Chosalpura",
+      "gu": "ચોસલપુરા",
+      "key": "chhotaudepur-naswadi-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Dajipura",
+      "gu": "દાજીપુરા",
+      "key": "chhotaudepur-naswadi-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Kothiya",
+      "gu": "કોઠીયા",
+      "key": "chhotaudepur-naswadi-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Itiya",
+      "gu": "ઈટીયા",
+      "key": "chhotaudepur-naswadi-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Mahebutpura",
+      "gu": "મહેબુતપુરા",
+      "key": "chhotaudepur-naswadi-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Linda",
+      "gu": "લીંડા",
+      "key": "chhotaudepur-naswadi-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Pathakoi",
+      "gu": "પાથાકોઈ",
+      "key": "chhotaudepur-naswadi-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Chametha",
+      "gu": "ચામેઠા",
+      "key": "chhotaudepur-naswadi-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Dhamsiya",
+      "gu": "ધામસીયા",
+      "key": "chhotaudepur-naswadi-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Pothlipura",
+      "gu": "પોથલીપુરા",
+      "key": "chhotaudepur-naswadi-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Kamboya (Kuwa)",
+      "gu": "કંબોથા(કુવા)",
+      "key": "chhotaudepur-naswadi-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Rampuri",
+      "gu": "રામપુરી",
+      "key": "chhotaudepur-naswadi-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Haripura (Na)",
+      "gu": "હરીપુરા (ન)",
+      "key": "chhotaudepur-naswadi-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Anandpuri",
+      "gu": "આનંદપુરી",
+      "key": "chhotaudepur-naswadi-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Bhagwanpura (Naswadi)",
+      "gu": "ભગવાનપુરા(નસવાડી)",
+      "key": "chhotaudepur-naswadi-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Chunakhan",
+      "gu": "ચુનાખાણ",
+      "key": "chhotaudepur-naswadi-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Kothari",
+      "gu": "કોથારી",
+      "key": "chhotaudepur-naswadi-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Wegannar",
+      "gu": "વેગનનાર",
+      "key": "chhotaudepur-naswadi-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Sindhikuwa (Cha)",
+      "gu": "સીંધીકુવા(ચા)",
+      "key": "chhotaudepur-naswadi-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Waghiya Mahuda",
+      "gu": "વાઘીયામહુડા",
+      "key": "chhotaudepur-naswadi-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Sukapura",
+      "gu": "સુકાપુરા",
+      "key": "chhotaudepur-naswadi-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Sodat",
+      "gu": "સોડત",
+      "key": "chhotaudepur-naswadi-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Welari",
+      "gu": "વેલારી",
+      "key": "chhotaudepur-naswadi-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Ratanpura",
+      "gu": "રતનપુરા",
+      "key": "chhotaudepur-naswadi-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Kolamba",
+      "gu": "કોલંબા",
+      "key": "chhotaudepur-naswadi-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Timba",
+      "gu": "ટીમ્બા",
+      "key": "chhotaudepur-naswadi-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Dedki Amli",
+      "gu": "દેડકી આમલી",
+      "key": "chhotaudepur-naswadi-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Moghla",
+      "gu": "મોઘલા",
+      "key": "chhotaudepur-naswadi-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Kalidoli",
+      "gu": "કાળીડોળી",
+      "key": "chhotaudepur-naswadi-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Kesarpura",
+      "gu": "કેસરપુરા",
+      "key": "chhotaudepur-naswadi-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Damoli",
+      "gu": "દમોલી",
+      "key": "chhotaudepur-naswadi-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Hamirpura",
+      "gu": "હમીરપુરા",
+      "key": "chhotaudepur-naswadi-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Ambapura",
+      "gu": "આંબાપુરા",
+      "key": "chhotaudepur-naswadi-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Khareda",
+      "gu": "ખરેડા",
+      "key": "chhotaudepur-naswadi-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Khadkiya (Bhaka)",
+      "gu": "ખડકીયા (ભાકા)",
+      "key": "chhotaudepur-naswadi-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Bhaka",
+      "gu": "ભાકા",
+      "key": "chhotaudepur-naswadi-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Sindhdiya",
+      "gu": "સીંઘડીયા",
+      "key": "chhotaudepur-naswadi-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Dani",
+      "gu": "ડણી",
+      "key": "chhotaudepur-naswadi-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Vaghay",
+      "gu": "વઘાય",
+      "key": "chhotaudepur-naswadi-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Choramal",
+      "gu": "ચોરામલ",
+      "key": "chhotaudepur-naswadi-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Bhil Boriyad",
+      "gu": "ભીલ બોરીયાદ",
+      "key": "chhotaudepur-naswadi-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Khadkiya (Boriyad)",
+      "gu": "ખડકીયા (બોરીયાદ)",
+      "key": "chhotaudepur-naswadi-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Sodhliya",
+      "gu": "સોઢલીયા",
+      "key": "chhotaudepur-naswadi-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Haripura (Boriya)",
+      "gu": "હરીપુરા ( બોરીયા )",
+      "key": "chhotaudepur-naswadi-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Khokhra (Lawakoi)",
+      "gu": "ખોખરા (લાવાકોઈ)",
+      "key": "chhotaudepur-naswadi-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Kakadwani",
+      "gu": "કકડવાણી",
+      "key": "chhotaudepur-naswadi-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Palasni",
+      "gu": "પલાસણી",
+      "key": "chhotaudepur-naswadi-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Mordiya",
+      "gu": "મોરડીયા",
+      "key": "chhotaudepur-naswadi-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Wadiya (Jemalgadh)",
+      "gu": "વાડીયા(જેમલગઢ)",
+      "key": "chhotaudepur-naswadi-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Jajwa",
+      "gu": "જજવા",
+      "key": "chhotaudepur-naswadi-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Piplaj",
+      "gu": "પીપલાજ",
+      "key": "chhotaudepur-naswadi-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Kelniya",
+      "gu": "કેલણીયા",
+      "key": "chhotaudepur-naswadi-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Tadkayla",
+      "gu": "તડકાયલા",
+      "key": "chhotaudepur-naswadi-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Kandwa",
+      "gu": "કંડવા",
+      "key": "chhotaudepur-naswadi-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Kukawti",
+      "gu": "કુકાવટી",
+      "key": "chhotaudepur-naswadi-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Naswadi",
+      "gu": "નસવાડી",
+      "key": "chhotaudepur-naswadi-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Walpura",
+      "gu": "વાલપુરા",
+      "key": "chhotaudepur-naswadi-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Nannupura",
+      "gu": "નન્નુપુરા",
+      "key": "chhotaudepur-naswadi-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Jitpura",
+      "gu": "જીતપુરા",
+      "key": "chhotaudepur-naswadi-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Akona",
+      "gu": "આકોના",
+      "key": "chhotaudepur-naswadi-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Ghodi Simel",
+      "gu": "ઘોડી સિમેલ",
+      "key": "chhotaudepur-naswadi-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Raysingpura",
+      "gu": "રાયસીંગપુરા",
+      "key": "chhotaudepur-naswadi-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Bedikuwa",
+      "gu": "બેડીકુવા",
+      "key": "chhotaudepur-naswadi-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Wadiya (Kelniya)",
+      "gu": "વાડીયા (કેલનીયા)",
+      "key": "chhotaudepur-naswadi-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Bharoswadi",
+      "gu": "ભરોસવાડી",
+      "key": "chhotaudepur-naswadi-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Kolu",
+      "gu": "કોલુ",
+      "key": "chhotaudepur-naswadi-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Pala",
+      "gu": "પાલા",
+      "key": "chhotaudepur-naswadi-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Palsar",
+      "gu": "પાલસર",
+      "key": "chhotaudepur-naswadi-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Khodiya",
+      "gu": "ખોડીયા",
+      "key": "chhotaudepur-naswadi-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Pochamba",
+      "gu": "પોચંબા",
+      "key": "chhotaudepur-naswadi-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Wantda",
+      "gu": "વાંટડા",
+      "key": "chhotaudepur-naswadi-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Karmadi",
+      "gu": "કરમદી",
+      "key": "chhotaudepur-naswadi-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Thunpura",
+      "gu": "ઠુનપુરા",
+      "key": "chhotaudepur-naswadi-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Nawagam",
+      "gu": "નવગામ",
+      "key": "chhotaudepur-naswadi-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Dhori Kotardi",
+      "gu": "ધોરી કોતરડી",
+      "key": "chhotaudepur-naswadi-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Chandanpura",
+      "gu": "ચંદનપુરા",
+      "key": "chhotaudepur-naswadi-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Umarkoi",
+      "gu": "ઉમરકોઈ",
+      "key": "chhotaudepur-naswadi-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Rajpura",
+      "gu": "રાજપુરા",
+      "key": "chhotaudepur-naswadi-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Kandha",
+      "gu": "કાંધા",
+      "key": "chhotaudepur-naswadi-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Koli Boriyad",
+      "gu": "કોલી બોરીયાદ",
+      "key": "chhotaudepur-naswadi-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Raneda",
+      "gu": "રાનેડા",
+      "key": "chhotaudepur-naswadi-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Saripani",
+      "gu": "સરીપાણી",
+      "key": "chhotaudepur-naswadi-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Khichdiya (Maldungar)",
+      "gu": "ખીચડીયા (માલડુંગર)",
+      "key": "chhotaudepur-naswadi-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Kadkoy",
+      "gu": "કાડકોય",
+      "key": "chhotaudepur-naswadi-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Sengpur",
+      "gu": "સેંગપુર",
+      "key": "chhotaudepur-naswadi-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Borwani",
+      "gu": "બોરવાણી",
+      "key": "chhotaudepur-naswadi-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Matora",
+      "gu": "માતોરા",
+      "key": "chhotaudepur-naswadi-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Pankhada (Khichdiya)",
+      "gu": "પંખાડા (ખીચડીયા)",
+      "key": "chhotaudepur-naswadi-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Wankla",
+      "gu": "વંકલા",
+      "key": "chhotaudepur-naswadi-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Patdiya",
+      "gu": "પાટડીયા",
+      "key": "chhotaudepur-naswadi-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Bofra",
+      "gu": "બોફ્રા",
+      "key": "chhotaudepur-naswadi-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Dhandhniya",
+      "gu": "ઢાંઢણીયા",
+      "key": "chhotaudepur-naswadi-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Dabhen",
+      "gu": "ડાભેણ",
+      "key": "chhotaudepur-naswadi-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Kamlawasna",
+      "gu": "કમલાવાસણ",
+      "key": "chhotaudepur-naswadi-094"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Dhaniya Umarwa",
+      "gu": "ધનીયા ઉમરવા",
+      "key": "chhotaudepur-naswadi-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Batupalasdi",
+      "gu": "બટુપલાસદી",
+      "key": "chhotaudepur-naswadi-096"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Chhaktar Umarwa",
+      "gu": "છકતર ઊમરવા",
+      "key": "chhotaudepur-naswadi-097"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Borkhad",
+      "gu": "બોરખાડ",
+      "key": "chhotaudepur-naswadi-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Zher",
+      "gu": "ઝેર",
+      "key": "chhotaudepur-naswadi-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Jamli",
+      "gu": "જાંમલી",
+      "key": "chhotaudepur-naswadi-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Ranipura",
+      "gu": "રાણીપુરા",
+      "key": "chhotaudepur-naswadi-101"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Raypur",
+      "gu": "રાયપુર",
+      "key": "chhotaudepur-naswadi-102"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Khambhayta",
+      "gu": "ખંભાયતા",
+      "key": "chhotaudepur-naswadi-103"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Sandhiya",
+      "gu": "સાંઢીયા",
+      "key": "chhotaudepur-naswadi-104"
+    },
+    {
+      "sr": "105",
+      "code": "105",
+      "en": "Amroli",
+      "gu": "આમરોલી",
+      "key": "chhotaudepur-naswadi-105"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Zarkhli",
+      "gu": "ઝરખલી",
+      "key": "chhotaudepur-naswadi-106"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Wadali",
+      "gu": "વડદલી",
+      "key": "chhotaudepur-naswadi-107"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Kankuwasna",
+      "gu": "કંકુવાસણ",
+      "key": "chhotaudepur-naswadi-108"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Jemalgadh",
+      "gu": "જેમલગઢ",
+      "key": "chhotaudepur-naswadi-109"
+    },
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Rozhiya",
+      "gu": "રોઝીયા",
+      "key": "chhotaudepur-naswadi-110"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Sindhikuwa (Rozhiya)",
+      "gu": "સીંધીકુવા(રોઝીયા)",
+      "key": "chhotaudepur-naswadi-111"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Khapariya",
+      "gu": "ખાપરીયા",
+      "key": "chhotaudepur-naswadi-112"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Baroli",
+      "gu": "બરોલી",
+      "key": "chhotaudepur-naswadi-113"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Botiyakuwa",
+      "gu": "બોતીયાકુવા",
+      "key": "chhotaudepur-naswadi-114"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Kadikuwa",
+      "gu": "કડીકૂવા",
+      "key": "chhotaudepur-naswadi-115"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Haripura (Va)",
+      "gu": "હરિપુરા (વ)",
+      "key": "chhotaudepur-naswadi-116"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Bharwada",
+      "gu": "ભરવાડા",
+      "key": "chhotaudepur-naswadi-117"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Chhathi Amli",
+      "gu": "છઠ્ઠી આમલી",
+      "key": "chhotaudepur-naswadi-118"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Bhutkhan",
+      "gu": "ભુતખાન",
+      "key": "chhotaudepur-naswadi-119"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Khushalpura",
+      "gu": "ખુશાલપુરા",
+      "key": "chhotaudepur-naswadi-120"
+    },
+    {
+      "sr": "121",
+      "code": "121",
+      "en": "Udakotar",
+      "gu": "ઉડાકોતર",
+      "key": "chhotaudepur-naswadi-121"
+    },
+    {
+      "sr": "122",
+      "code": "122",
+      "en": "Wandariya",
+      "gu": "વાંદરીયા",
+      "key": "chhotaudepur-naswadi-122"
+    },
+    {
+      "sr": "123",
+      "code": "123",
+      "en": "Chhewat",
+      "gu": "છેવટ",
+      "key": "chhotaudepur-naswadi-123"
+    },
+    {
+      "sr": "124",
+      "code": "124",
+      "en": "Handli",
+      "gu": "હાંડલી",
+      "key": "chhotaudepur-naswadi-124"
+    },
+    {
+      "sr": "125",
+      "code": "125",
+      "en": "Ratakadav",
+      "gu": "રાતાકાદાવ",
+      "key": "chhotaudepur-naswadi-125"
+    },
+    {
+      "sr": "126",
+      "code": "126",
+      "en": "Ramapalasdi",
+      "gu": "રામાપલાસદી",
+      "key": "chhotaudepur-naswadi-126"
+    },
+    {
+      "sr": "127",
+      "code": "127",
+      "en": "Waguman",
+      "gu": "વગુમાં",
+      "key": "chhotaudepur-naswadi-127"
+    },
+    {
+      "sr": "128",
+      "code": "128",
+      "en": "Simalkhandu",
+      "gu": "સીમલખડું",
+      "key": "chhotaudepur-naswadi-128"
+    },
+    {
+      "sr": "129",
+      "code": "129",
+      "en": "Bagliya",
+      "gu": "બગલીયા",
+      "key": "chhotaudepur-naswadi-129"
+    },
+    {
+      "sr": "130",
+      "code": "130",
+      "en": "Waswani",
+      "gu": "વસવાણી",
+      "key": "chhotaudepur-naswadi-130"
+    },
+    {
+      "sr": "131",
+      "code": "131",
+      "en": "Nana Want",
+      "gu": "નાના વાંટ",
+      "key": "chhotaudepur-naswadi-131"
+    },
+    {
+      "sr": "132",
+      "code": "132",
+      "en": "Nani Zari",
+      "gu": "નાની ઝરી",
+      "key": "chhotaudepur-naswadi-132"
+    },
+    {
+      "sr": "133",
+      "code": "133",
+      "en": "Bilgam",
+      "gu": "બીલગામ",
+      "key": "chhotaudepur-naswadi-133"
+    },
+    {
+      "sr": "134",
+      "code": "134",
+      "en": "Moti Zari",
+      "gu": "મોટી ઝરી",
+      "key": "chhotaudepur-naswadi-134"
+    },
+    {
+      "sr": "135",
+      "code": "135",
+      "en": "Simel",
+      "gu": "સીમેલ",
+      "key": "chhotaudepur-naswadi-135"
+    },
+    {
+      "sr": "136",
+      "code": "136",
+      "en": "Gadh",
+      "gu": "ગઢ",
+      "key": "chhotaudepur-naswadi-136"
+    },
+    {
+      "sr": "137",
+      "code": "137",
+      "en": "Samarpura",
+      "gu": "સમરપુરા",
+      "key": "chhotaudepur-naswadi-137"
+    },
+    {
+      "sr": "138",
+      "code": "138",
+      "en": "Wadeshiya",
+      "gu": "વદેશીયા",
+      "key": "chhotaudepur-naswadi-138"
+    },
+    {
+      "sr": "139",
+      "code": "139",
+      "en": "Pani Mahuda",
+      "gu": "પાણી મહુડા",
+      "key": "chhotaudepur-naswadi-139"
+    },
+    {
+      "sr": "140",
+      "code": "140",
+      "en": "Kasumbiya",
+      "gu": "કસુંબીયા",
+      "key": "chhotaudepur-naswadi-140"
+    },
+    {
+      "sr": "141",
+      "code": "141",
+      "en": "Sankal (Tankhla)",
+      "gu": "સાંકળ (તણખલા)",
+      "key": "chhotaudepur-naswadi-141"
+    },
+    {
+      "sr": "142",
+      "code": "142",
+      "en": "Tankhla",
+      "gu": "તણખલા",
+      "key": "chhotaudepur-naswadi-142"
+    },
+    {
+      "sr": "143",
+      "code": "143",
+      "en": "Shankarwaw",
+      "gu": "શંકરવાવ",
+      "key": "chhotaudepur-naswadi-143"
+    },
+    {
+      "sr": "144",
+      "code": "144",
+      "en": "Khokhra (Tankhla)",
+      "gu": "ખોખરા (તણખલા)",
+      "key": "chhotaudepur-naswadi-144"
+    },
+    {
+      "sr": "145",
+      "code": "145",
+      "en": "Nakhalpura",
+      "gu": "નખલપુરા",
+      "key": "chhotaudepur-naswadi-145"
+    },
+    {
+      "sr": "146",
+      "code": "146",
+      "en": "Jakshi",
+      "gu": "જક્ષી",
+      "key": "chhotaudepur-naswadi-146"
+    },
+    {
+      "sr": "147",
+      "code": "147",
+      "en": "Ghatasa",
+      "gu": "ઘટાસા",
+      "key": "chhotaudepur-naswadi-147"
+    },
+    {
+      "sr": "148",
+      "code": "148",
+      "en": "Fatepur",
+      "gu": "ફતેપુર",
+      "key": "chhotaudepur-naswadi-148"
+    },
+    {
+      "sr": "149",
+      "code": "149",
+      "en": "Gothawant",
+      "gu": "ગોથાવાંટ",
+      "key": "chhotaudepur-naswadi-149"
+    },
+    {
+      "sr": "150",
+      "code": "150",
+      "en": "Katkuwa",
+      "gu": "કાટકુવા",
+      "key": "chhotaudepur-naswadi-150"
+    },
+    {
+      "sr": "151",
+      "code": "151",
+      "en": "Lawakoi",
+      "gu": "લાવાકોઈ",
+      "key": "chhotaudepur-naswadi-151"
+    },
+    {
+      "sr": "152",
+      "code": "152",
+      "en": "Fulwadi",
+      "gu": "ફુલવાડી",
+      "key": "chhotaudepur-naswadi-152"
+    },
+    {
+      "sr": "153",
+      "code": "153",
+      "en": "Ratanpur (Ka)",
+      "gu": "રતનપુર (ક)",
+      "key": "chhotaudepur-naswadi-153"
+    },
+    {
+      "sr": "154",
+      "code": "154",
+      "en": "Bhangiwad",
+      "gu": "ભંગીયાવાડ",
+      "key": "chhotaudepur-naswadi-154"
+    },
+    {
+      "sr": "155",
+      "code": "155",
+      "en": "Ghoda",
+      "gu": "ઘોડા",
+      "key": "chhotaudepur-naswadi-155"
+    },
+    {
+      "sr": "156",
+      "code": "156",
+      "en": "Ghuntiya Amba",
+      "gu": "ઘુંટીયા આંબા",
+      "key": "chhotaudepur-naswadi-156"
+    },
+    {
+      "sr": "157",
+      "code": "157",
+      "en": "Chhalwanta",
+      "gu": "છલવાંટા",
+      "key": "chhotaudepur-naswadi-157"
+    },
+    {
+      "sr": "158",
+      "code": "158",
+      "en": "Nani Kathai",
+      "gu": "નાની કડાઈ",
+      "key": "chhotaudepur-naswadi-158"
+    },
+    {
+      "sr": "159",
+      "code": "159",
+      "en": "Barimahuda",
+      "gu": "બારીમહુડા",
+      "key": "chhotaudepur-naswadi-159"
+    },
+    {
+      "sr": "160",
+      "code": "160",
+      "en": "Dugdha",
+      "gu": "દુગ્ધા",
+      "key": "chhotaudepur-naswadi-160"
+    },
+    {
+      "sr": "161",
+      "code": "161",
+      "en": "Mediaya",
+      "gu": "મેડીયા",
+      "key": "chhotaudepur-naswadi-161"
+    },
+    {
+      "sr": "162",
+      "code": "162",
+      "en": "Tarol",
+      "gu": "તરોલ",
+      "key": "chhotaudepur-naswadi-162"
+    },
+    {
+      "sr": "163",
+      "code": "163",
+      "en": "Hariyabar",
+      "gu": "હરીયાબાર",
+      "key": "chhotaudepur-naswadi-163"
+    },
+    {
+      "sr": "164",
+      "code": "164",
+      "en": "Bhagwanpura (Go)",
+      "gu": "ભગવાનપુરા (ગો)",
+      "key": "chhotaudepur-naswadi-164"
+    },
+    {
+      "sr": "165",
+      "code": "165",
+      "en": "Jitnagar",
+      "gu": "જીતનગર",
+      "key": "chhotaudepur-naswadi-165"
+    },
+    {
+      "sr": "166",
+      "code": "166",
+      "en": "Jambha (Jiwanpura)",
+      "gu": "જામ્ભા (જીવનપુરા)",
+      "key": "chhotaudepur-naswadi-166"
+    },
+    {
+      "sr": "167",
+      "code": "167",
+      "en": "Wankikhakhar",
+      "gu": "વાંકીખાખર",
+      "key": "chhotaudepur-naswadi-167"
+    },
+    {
+      "sr": "168",
+      "code": "168",
+      "en": "Jambughoda",
+      "gu": "જામ્બુઘોડા",
+      "key": "chhotaudepur-naswadi-168"
+    },
+    {
+      "sr": "169",
+      "code": "169",
+      "en": "Kaliyapura",
+      "gu": "કાળીયાપુરા",
+      "key": "chhotaudepur-naswadi-169"
+    },
+    {
+      "sr": "170",
+      "code": "170",
+      "en": "Simliya",
+      "gu": "સીમળીયા",
+      "key": "chhotaudepur-naswadi-170"
+    },
+    {
+      "sr": "171",
+      "code": "171",
+      "en": "Sukliwasna",
+      "gu": "સુકલીવાસણ",
+      "key": "chhotaudepur-naswadi-171"
+    },
+    {
+      "sr": "172",
+      "code": "172",
+      "en": "Ambada",
+      "gu": "અંબાડા",
+      "key": "chhotaudepur-naswadi-172"
+    },
+    {
+      "sr": "173",
+      "code": "173",
+      "en": "Pankhada (Ji)",
+      "gu": "પંખાડા (જી)",
+      "key": "chhotaudepur-naswadi-173"
+    },
+    {
+      "sr": "174",
+      "code": "174",
+      "en": "Nardha",
+      "gu": "નારધા",
+      "key": "chhotaudepur-naswadi-174"
+    },
+    {
+      "sr": "175",
+      "code": "175",
+      "en": "Kukarda",
+      "gu": "કુકરદા",
+      "key": "chhotaudepur-naswadi-175"
+    },
+    {
+      "sr": "176",
+      "code": "176",
+      "en": "Pisayta (Di)",
+      "gu": "પીસાયતા (ડી)",
+      "key": "chhotaudepur-naswadi-176"
+    },
+    {
+      "sr": "177",
+      "code": "177",
+      "en": "Ghensawadi",
+      "gu": "ઘેંસવાડી",
+      "key": "chhotaudepur-naswadi-177"
+    },
+    {
+      "sr": "178",
+      "code": "178",
+      "en": "Dekoy",
+      "gu": "ડેકોય",
+      "key": "chhotaudepur-naswadi-178"
+    },
+    {
+      "sr": "179",
+      "code": "179",
+      "en": "Reliya Amba",
+      "gu": "રેલીયા આંબા",
+      "key": "chhotaudepur-naswadi-179"
+    },
+    {
+      "sr": "180",
+      "code": "180",
+      "en": "Vithawant",
+      "gu": "વિથાવાંટ",
+      "key": "chhotaudepur-naswadi-180"
+    },
+    {
+      "sr": "181",
+      "code": "181",
+      "en": "Chawariya",
+      "gu": "ચાવરીયા",
+      "key": "chhotaudepur-naswadi-181"
+    },
+    {
+      "sr": "182",
+      "code": "182",
+      "en": "Damniya Amba",
+      "gu": "દામણીયાઆંબા",
+      "key": "chhotaudepur-naswadi-182"
+    },
+    {
+      "sr": "183",
+      "code": "183",
+      "en": "Andhni",
+      "gu": "આંધણી",
+      "key": "chhotaudepur-naswadi-183"
+    },
+    {
+      "sr": "184",
+      "code": "184",
+      "en": "Khermal",
+      "gu": "ખેરમાલ",
+      "key": "chhotaudepur-naswadi-184"
+    },
+    {
+      "sr": "185",
+      "code": "185",
+      "en": "Nani Zhaduli",
+      "gu": "નાની ઝડુલી",
+      "key": "chhotaudepur-naswadi-185"
+    },
+    {
+      "sr": "186",
+      "code": "186",
+      "en": "Kevdi",
+      "gu": "કેવડી",
+      "key": "chhotaudepur-naswadi-186"
+    },
+    {
+      "sr": "187",
+      "code": "187",
+      "en": "Khetnbar",
+      "gu": "ખેતનબાર",
+      "key": "chhotaudepur-naswadi-187"
+    },
+    {
+      "sr": "188",
+      "code": "188",
+      "en": "Ghatamli",
+      "gu": "ઘટામલી",
+      "key": "chhotaudepur-naswadi-188"
+    },
+    {
+      "sr": "189",
+      "code": "189",
+      "en": "Kaduli Mahudi",
+      "gu": "કડુલી મહુડી",
+      "key": "chhotaudepur-naswadi-189"
+    },
+    {
+      "sr": "190",
+      "code": "190",
+      "en": "Sindhipani",
+      "gu": "સીંધીપાની",
+      "key": "chhotaudepur-naswadi-190"
+    },
+    {
+      "sr": "191",
+      "code": "191",
+      "en": "Ranbor",
+      "gu": "રણબોર",
+      "key": "chhotaudepur-naswadi-191"
+    },
+    {
+      "sr": "192",
+      "code": "192",
+      "en": "Sankal (Pi)",
+      "gu": "સાંકળ (પી)",
+      "key": "chhotaudepur-naswadi-192"
+    },
+    {
+      "sr": "193",
+      "code": "193",
+      "en": "Matha Jaldhuni",
+      "gu": "માથા જલધુની",
+      "key": "chhotaudepur-naswadi-193"
+    },
+    {
+      "sr": "194",
+      "code": "194",
+      "en": "Budhajaldhuni",
+      "gu": "બુધાજલધુની",
+      "key": "chhotaudepur-naswadi-194"
+    },
+    {
+      "sr": "195",
+      "code": "195",
+      "en": "Khokhra (Boriyad)",
+      "gu": "ખોખરા (બોરીયાદ)",
+      "key": "chhotaudepur-naswadi-195"
+    },
+    {
+      "sr": "196",
+      "code": "196",
+      "en": "Dabba",
+      "gu": "ડબ્બા",
+      "key": "chhotaudepur-naswadi-196"
+    },
+    {
+      "sr": "197",
+      "code": "197",
+      "en": "Wadiya (Lawakoi)",
+      "gu": "વાડીયા (લાવાકોઈ)",
+      "key": "chhotaudepur-naswadi-197"
+    },
+    {
+      "sr": "198",
+      "code": "198",
+      "en": "Amta",
+      "gu": "આમતા",
+      "key": "chhotaudepur-naswadi-198"
+    },
+    {
+      "sr": "199",
+      "code": "199",
+      "en": "Nishana",
+      "gu": "નિશાના",
+      "key": "chhotaudepur-naswadi-199"
+    },
+    {
+      "sr": "200",
+      "code": "200",
+      "en": "Dharsimel",
+      "gu": "ધારસીમેલ",
+      "key": "chhotaudepur-naswadi-200"
+    },
+    {
+      "sr": "201",
+      "code": "201",
+      "en": "Kumetha",
+      "gu": "કુમેઠા",
+      "key": "chhotaudepur-naswadi-201"
+    },
+    {
+      "sr": "202",
+      "code": "202",
+      "en": "Kantiyabar",
+      "gu": "કાંટીયાબાર",
+      "key": "chhotaudepur-naswadi-202"
+    },
+    {
+      "sr": "203",
+      "code": "203",
+      "en": "Sariyapani",
+      "gu": "સરીયાપાણી",
+      "key": "chhotaudepur-naswadi-203"
+    },
+    {
+      "sr": "204",
+      "code": "204",
+      "en": "Radhani Pani",
+      "gu": "રાધાની પાણી",
+      "key": "chhotaudepur-naswadi-204"
+    },
+    {
+      "sr": "205",
+      "code": "205",
+      "en": "Talav",
+      "gu": "તલાવ",
+      "key": "chhotaudepur-naswadi-205"
+    },
+    {
+      "sr": "206",
+      "code": "206",
+      "en": "Harkhod",
+      "gu": "હરખોડ",
+      "key": "chhotaudepur-naswadi-206"
+    },
+    {
+      "sr": "207",
+      "code": "207",
+      "en": "Udet",
+      "gu": "ઉડેટ",
+      "key": "chhotaudepur-naswadi-207"
+    },
+    {
+      "sr": "208",
+      "code": "208",
+      "en": "Kunda",
+      "gu": "કુન્ડા",
+      "key": "chhotaudepur-naswadi-208"
+    },
+    {
+      "sr": "209",
+      "code": "209",
+      "en": "Ganiyabari",
+      "gu": "ગનીયાબારી",
+      "key": "chhotaudepur-naswadi-209"
+    },
+    {
+      "sr": "210",
+      "code": "210",
+      "en": "Sankdibari",
+      "gu": "સાંકડીબારી",
+      "key": "chhotaudepur-naswadi-210"
+    },
+    {
+      "sr": "211",
+      "code": "211",
+      "en": "Khenda",
+      "gu": "ખેન્દા",
+      "key": "chhotaudepur-naswadi-211"
+    },
+    {
+      "sr": "212",
+      "code": "212",
+      "en": "Pipalwani",
+      "gu": "પીપલવાણી",
+      "key": "chhotaudepur-naswadi-212"
+    },
+    {
+      "sr": "213",
+      "code": "213",
+      "en": "Thumna",
+      "gu": "ઠુમના",
+      "key": "chhotaudepur-naswadi-213"
+    },
+    {
+      "sr": "214",
+      "code": "214",
+      "en": "Chhoti Umar",
+      "gu": "છોટી ઉમર",
+      "key": "chhotaudepur-naswadi-214"
+    },
+    {
+      "sr": "215",
+      "code": "215",
+      "en": "Kuppa",
+      "gu": "કુપ્પા",
+      "key": "chhotaudepur-naswadi-215"
+    },
+    {
+      "sr": "216",
+      "code": "216",
+      "en": "Charbara",
+      "gu": "ચરબારા",
+      "key": "chhotaudepur-naswadi-216"
+    },
+    {
+      "sr": "217",
+      "code": "217",
+      "en": "Antras",
+      "gu": "અંતરાસ",
+      "key": "chhotaudepur-naswadi-217"
+    },
+    {
+      "sr": "218",
+      "code": "218",
+      "en": "Kada (Girkheda)",
+      "gu": "કાડાડા(ગીરખેડા)",
+      "key": "chhotaudepur-naswadi-218"
+    },
+    {
+      "sr": "219",
+      "code": "219",
+      "en": "Farkda (Kharkhada)",
+      "gu": "ફરકડા(ખરખાડા)",
+      "key": "chhotaudepur-naswadi-219"
+    }
+  ]
+}

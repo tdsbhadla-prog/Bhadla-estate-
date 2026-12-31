@@ -1,0 +1,379 @@
+{
+  "id": "bhanvad",
+  "district": {
+    "en": "Devbhumi Dwarka",
+    "gu": "દેવભુમિ દ્વારકા"
+  },
+  "taluka": {
+    "id": "bhanvad",
+    "en": "Bhanvad",
+    "gu": "ભાણવડ"
+  },
+  "count": 52,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Chandvad",
+      "gu": "ચાંદવડ",
+      "key": "devbhumi-dwarka-bhanvad-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Jampar",
+      "gu": "જામપર",
+      "key": "devbhumi-dwarka-bhanvad-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Shedhakhai",
+      "gu": "શેઢાખાઈ",
+      "key": "devbhumi-dwarka-bhanvad-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Chokhanda",
+      "gu": "ચોખંડા",
+      "key": "devbhumi-dwarka-bhanvad-004"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Kabarka",
+      "gu": "કબરકા",
+      "key": "devbhumi-dwarka-bhanvad-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Bhoriya",
+      "gu": "ભોરીયા",
+      "key": "devbhumi-dwarka-bhanvad-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Photdi",
+      "gu": "ફોટડી",
+      "key": "devbhumi-dwarka-bhanvad-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Morzar",
+      "gu": "મોરઝર",
+      "key": "devbhumi-dwarka-bhanvad-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Sevak Devdiya",
+      "gu": "સેવક દેવડીયા",
+      "key": "devbhumi-dwarka-bhanvad-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Gunda",
+      "gu": "ગુંદા",
+      "key": "devbhumi-dwarka-bhanvad-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Gundla",
+      "gu": "ગુંદલા",
+      "key": "devbhumi-dwarka-bhanvad-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Renta Kalavad",
+      "gu": "રેંટા કાલાવડ",
+      "key": "devbhumi-dwarka-bhanvad-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Kantoliya",
+      "gu": "કંટોલીયા",
+      "key": "devbhumi-dwarka-bhanvad-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Sajdiyari",
+      "gu": "સાજડીયારી",
+      "key": "devbhumi-dwarka-bhanvad-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Rojiwada",
+      "gu": "રોજીવાડા",
+      "key": "devbhumi-dwarka-bhanvad-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Navagam",
+      "gu": "નવાગામ",
+      "key": "devbhumi-dwarka-bhanvad-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Sai Devdiya",
+      "gu": "સઈ દેવડીયા",
+      "key": "devbhumi-dwarka-bhanvad-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Bodki",
+      "gu": "બોડકી",
+      "key": "devbhumi-dwarka-bhanvad-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Dharagar",
+      "gu": "ધારાગર",
+      "key": "devbhumi-dwarka-bhanvad-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Krishnagadh",
+      "gu": "કૃષ્ણગઢ",
+      "key": "devbhumi-dwarka-bhanvad-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Verad",
+      "gu": "વેરાડ",
+      "key": "devbhumi-dwarka-bhanvad-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Fatepur",
+      "gu": "ફતેપુર",
+      "key": "devbhumi-dwarka-bhanvad-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Rupamora",
+      "gu": "રૂપામોરા",
+      "key": "devbhumi-dwarka-bhanvad-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Ranparada",
+      "gu": "રાણપરડા",
+      "key": "devbhumi-dwarka-bhanvad-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Sankhla",
+      "gu": "સણખલા",
+      "key": "devbhumi-dwarka-bhanvad-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Zaresha",
+      "gu": "ઝારેરા",
+      "key": "devbhumi-dwarka-bhanvad-027"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Bhenkvad",
+      "gu": "ભેનકવડ",
+      "key": "devbhumi-dwarka-bhanvad-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Ambliyara",
+      "gu": "આંબલીયારા",
+      "key": "devbhumi-dwarka-bhanvad-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Bharatpur",
+      "gu": "ભરતપુર",
+      "key": "devbhumi-dwarka-bhanvad-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Mevasa",
+      "gu": "મેવાસા",
+      "key": "devbhumi-dwarka-bhanvad-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Ambardi",
+      "gu": "આંબરડી",
+      "key": "devbhumi-dwarka-bhanvad-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Vanavad",
+      "gu": "વાનાવડ",
+      "key": "devbhumi-dwarka-bhanvad-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Shiva",
+      "gu": "શીવા",
+      "key": "devbhumi-dwarka-bhanvad-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Mota Kalavad",
+      "gu": "મોટા કાલાવડ",
+      "key": "devbhumi-dwarka-bhanvad-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Timbdi",
+      "gu": "ટીંબડી",
+      "key": "devbhumi-dwarka-bhanvad-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Ghumli",
+      "gu": "ઘુમલી",
+      "key": "devbhumi-dwarka-bhanvad-038"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Mokhana",
+      "gu": "મોખાણા",
+      "key": "devbhumi-dwarka-bhanvad-041"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Dhebar",
+      "gu": "ઢેબર",
+      "key": "devbhumi-dwarka-bhanvad-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Bhavneshwar",
+      "gu": "ભવનેશ્વર",
+      "key": "devbhumi-dwarka-bhanvad-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Pachhtar",
+      "gu": "પાછતર",
+      "key": "devbhumi-dwarka-bhanvad-045"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Dudhala",
+      "gu": "દુધાળા",
+      "key": "devbhumi-dwarka-bhanvad-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Hathla",
+      "gu": "હાથલા",
+      "key": "devbhumi-dwarka-bhanvad-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Rojhda",
+      "gu": "રોઝડા",
+      "key": "devbhumi-dwarka-bhanvad-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Gadu",
+      "gu": "ગડુ",
+      "key": "devbhumi-dwarka-bhanvad-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Ranpar",
+      "gu": "રાણપર",
+      "key": "devbhumi-dwarka-bhanvad-051"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Pachhtardi",
+      "gu": "પાછતરડી",
+      "key": "devbhumi-dwarka-bhanvad-053"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Modpar",
+      "gu": "મોડપર",
+      "key": "devbhumi-dwarka-bhanvad-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Kalyanpar",
+      "gu": "કલ્યાણપર",
+      "key": "devbhumi-dwarka-bhanvad-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Katkola",
+      "gu": "કાટકોલા",
+      "key": "devbhumi-dwarka-bhanvad-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Jambusar",
+      "gu": "જંબુસર",
+      "key": "devbhumi-dwarka-bhanvad-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Jasapar",
+      "gu": "જસાપર",
+      "key": "devbhumi-dwarka-bhanvad-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Bhanvad",
+      "gu": "ભાણવડ",
+      "key": "devbhumi-dwarka-bhanvad-082"
+    }
+  ]
+}

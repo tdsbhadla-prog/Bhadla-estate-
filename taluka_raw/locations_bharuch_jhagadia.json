@@ -1,0 +1,890 @@
+{
+  "id": "jhagadia",
+  "district": {
+    "en": "Bharuch",
+    "gu": "ભરૂચ"
+  },
+  "taluka": {
+    "id": "jhagadia",
+    "en": "Jhagadia",
+    "gu": "ઝગડિયા"
+  },
+  "count": 125,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Tarsali",
+      "gu": "ટરસાલિ",
+      "key": "bharuch-jhagadia-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Patar",
+      "gu": "પટાર",
+      "key": "bharuch-jhagadia-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Todhidra",
+      "gu": "ટોઠીદરા",
+      "key": "bharuch-jhagadia-003"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Bhalod",
+      "gu": "ભાલોદ",
+      "key": "bharuch-jhagadia-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Rundh",
+      "gu": "રુંઢ",
+      "key": "bharuch-jhagadia-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Krishnapuri",
+      "gu": "કૃષ્ણપુરી",
+      "key": "bharuch-jhagadia-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Kantidra",
+      "gu": "કાંટીદરા",
+      "key": "bharuch-jhagadia-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Umadhra",
+      "gu": "ઉમધરા",
+      "key": "bharuch-jhagadia-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Wadhwana",
+      "gu": "વધવાણા",
+      "key": "bharuch-jhagadia-010"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Sarsad",
+      "gu": "સરસાદ",
+      "key": "bharuch-jhagadia-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Velugam",
+      "gu": "વેલુગામ",
+      "key": "bharuch-jhagadia-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Parwata",
+      "gu": "પરવટા",
+      "key": "bharuch-jhagadia-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Nanawasna",
+      "gu": "નાનાવાસણા",
+      "key": "bharuch-jhagadia-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Indor",
+      "gu": "ઈન્દોર",
+      "key": "bharuch-jhagadia-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Motawasna",
+      "gu": "મોટાવાસણા",
+      "key": "bharuch-jhagadia-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Panetha",
+      "gu": "પાણેથા",
+      "key": "bharuch-jhagadia-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Asha",
+      "gu": "અશા",
+      "key": "bharuch-jhagadia-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "S. Fichwada",
+      "gu": "સ.ફીચવાડા",
+      "key": "bharuch-jhagadia-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Dhundha",
+      "gu": "ઢુંઢા",
+      "key": "bharuch-jhagadia-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Madhuwada",
+      "gu": "મહુવાડા",
+      "key": "bharuch-jhagadia-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Bamalla",
+      "gu": "બામલ્લા",
+      "key": "bharuch-jhagadia-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Rumalpura",
+      "gu": "રૂમાલપુરા",
+      "key": "bharuch-jhagadia-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Jamboi",
+      "gu": "જાંબોઈ",
+      "key": "bharuch-jhagadia-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Sanjali",
+      "gu": "સંજાલી",
+      "key": "bharuch-jhagadia-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Pipdra",
+      "gu": "પીપદરા",
+      "key": "bharuch-jhagadia-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Wanakpor",
+      "gu": "વણાકપોર",
+      "key": "bharuch-jhagadia-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Jarsad",
+      "gu": "જરસાડ",
+      "key": "bharuch-jhagadia-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Prankad",
+      "gu": "પ્રાંકડ",
+      "key": "bharuch-jhagadia-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Pora",
+      "gu": "પોરા",
+      "key": "bharuch-jhagadia-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Avidha",
+      "gu": "અવીઘા",
+      "key": "bharuch-jhagadia-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Khadoli",
+      "gu": "ખડોલી",
+      "key": "bharuch-jhagadia-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Rajpardi",
+      "gu": "રાજપારડી",
+      "key": "bharuch-jhagadia-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Sarsa",
+      "gu": "સારસા",
+      "key": "bharuch-jhagadia-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "S. Haripara",
+      "gu": "સ.હરીપરા",
+      "key": "bharuch-jhagadia-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Rajpara",
+      "gu": "રાજપરા",
+      "key": "bharuch-jhagadia-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Tejpor",
+      "gu": "તેજપોર",
+      "key": "bharuch-jhagadia-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Uchhbal",
+      "gu": "ઉચ્છબ",
+      "key": "bharuch-jhagadia-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Achhaliya",
+      "gu": "અછાલીયા",
+      "key": "bharuch-jhagadia-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Umalla",
+      "gu": "ઉમલ્લા",
+      "key": "bharuch-jhagadia-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Du. Waghpur",
+      "gu": "દુ.વાઘપુરા",
+      "key": "bharuch-jhagadia-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Raysingpura",
+      "gu": "રાયસીંગપુરા",
+      "key": "bharuch-jhagadia-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Shir",
+      "gu": "શીર",
+      "key": "bharuch-jhagadia-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Tavdi",
+      "gu": "તવડી",
+      "key": "bharuch-jhagadia-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Khalak",
+      "gu": "ખાલક",
+      "key": "bharuch-jhagadia-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Kesharwa",
+      "gu": "કેશરવા",
+      "key": "bharuch-jhagadia-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Wala",
+      "gu": "વલા",
+      "key": "bharuch-jhagadia-048"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Dabhal",
+      "gu": "ડભાલ",
+      "key": "bharuch-jhagadia-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Kapat",
+      "gu": "કપાટ",
+      "key": "bharuch-jhagadia-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Rupniya",
+      "gu": "રૂપણીયા",
+      "key": "bharuch-jhagadia-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Nanasorwa",
+      "gu": "નાનાસોરવા",
+      "key": "bharuch-jhagadia-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Boridra (Sarkari)",
+      "gu": "બોરીદરા (સરકારી)",
+      "key": "bharuch-jhagadia-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Madhavpura",
+      "gu": "માધવપુરા",
+      "key": "bharuch-jhagadia-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Karad",
+      "gu": "કરાડ",
+      "key": "bharuch-jhagadia-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Simdhra",
+      "gu": "સીમધરા",
+      "key": "bharuch-jhagadia-057"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Ratanpur",
+      "gu": "રતનપુર",
+      "key": "bharuch-jhagadia-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Bhimpor",
+      "gu": "ભીમપોર",
+      "key": "bharuch-jhagadia-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Mali Pipar",
+      "gu": "માલીપીપર",
+      "key": "bharuch-jhagadia-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Samarpara",
+      "gu": "સમરપરા",
+      "key": "bharuch-jhagadia-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Motasorwa",
+      "gu": "મોટાસોરવા",
+      "key": "bharuch-jhagadia-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Bhilwada",
+      "gu": "બીલવાડા",
+      "key": "bharuch-jhagadia-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Ambakhadi",
+      "gu": "આંબાખાડી",
+      "key": "bharuch-jhagadia-065"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Mandvi",
+      "gu": "માંડવી",
+      "key": "bharuch-jhagadia-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Jamoli",
+      "gu": "જામોલી",
+      "key": "bharuch-jhagadia-070"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Kantol",
+      "gu": "કાંટોલ",
+      "key": "bharuch-jhagadia-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Razalwada",
+      "gu": "રઝલવાડા",
+      "key": "bharuch-jhagadia-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Kadwali",
+      "gu": "કદવાલી",
+      "key": "bharuch-jhagadia-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Gundiya",
+      "gu": "ગુંડેચા",
+      "key": "bharuch-jhagadia-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Maljipura",
+      "gu": "માલજીપરા",
+      "key": "bharuch-jhagadia-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Bhuri",
+      "gu": "ભુરી",
+      "key": "bharuch-jhagadia-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Dumala Haripara",
+      "gu": "દુમાલા હરીપરા",
+      "key": "bharuch-jhagadia-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Waghpara (Sarkari)",
+      "gu": "વાઘપરા (સરકારી)",
+      "key": "bharuch-jhagadia-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Limodra",
+      "gu": "લીમોદરા",
+      "key": "bharuch-jhagadia-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Uchediya",
+      "gu": "ઉચેડીયા",
+      "key": "bharuch-jhagadia-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Gowali Bet",
+      "gu": "ગોવાલી બેટ",
+      "key": "bharuch-jhagadia-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Gowali",
+      "gu": "ગોવાલી",
+      "key": "bharuch-jhagadia-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Nanasanj",
+      "gu": "નાનાસાંજા",
+      "key": "bharuch-jhagadia-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Ranipura",
+      "gu": "રાણીપુરા",
+      "key": "bharuch-jhagadia-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Motasanj",
+      "gu": "મોટાસાંજા",
+      "key": "bharuch-jhagadia-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Sultanpura",
+      "gu": "સુલતાનપુરા",
+      "key": "bharuch-jhagadia-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Kunwarpara",
+      "gu": "કુંવરપરા",
+      "key": "bharuch-jhagadia-088"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Amod",
+      "gu": "આમોદ",
+      "key": "bharuch-jhagadia-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Amalzar",
+      "gu": "આમલઝર",
+      "key": "bharuch-jhagadia-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Choki",
+      "gu": "ચોકી",
+      "key": "bharuch-jhagadia-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Pipalpan",
+      "gu": "પીપલપાન",
+      "key": "bharuch-jhagadia-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Jespor",
+      "gu": "જેસપોર",
+      "key": "bharuch-jhagadia-094"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Dholi",
+      "gu": "ધોલી",
+      "key": "bharuch-jhagadia-095"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Kakarpor",
+      "gu": "કાકરપોર",
+      "key": "bharuch-jhagadia-099"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Baleshwar",
+      "gu": "બલેશ્વર",
+      "key": "bharuch-jhagadia-114"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Jhagadia",
+      "gu": "ઝગડીયા",
+      "key": "bharuch-jhagadia-115"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Rampor",
+      "gu": "રામપોર",
+      "key": "bharuch-jhagadia-116"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Damlai",
+      "gu": "ડમલાઈ",
+      "key": "bharuch-jhagadia-117"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Padwaniya",
+      "gu": "પડવાણીયા",
+      "key": "bharuch-jhagadia-118"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Andharkachhla",
+      "gu": "અંધારકાછલા",
+      "key": "bharuch-jhagadia-119"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Dholakuva",
+      "gu": "ધોળાકુવા",
+      "key": "bharuch-jhagadia-120"
+    },
+    {
+      "sr": "122",
+      "code": "122",
+      "en": "Wandhewad",
+      "gu": "વંઠેવાડ",
+      "key": "bharuch-jhagadia-122"
+    },
+    {
+      "sr": "123",
+      "code": "123",
+      "en": "Khariya",
+      "gu": "ખારીયા",
+      "key": "bharuch-jhagadia-123"
+    },
+    {
+      "sr": "124",
+      "code": "124",
+      "en": "Fulwadi",
+      "gu": "ફુલવાડી",
+      "key": "bharuch-jhagadia-124"
+    },
+    {
+      "sr": "125",
+      "code": "125",
+      "en": "Boridra (Dumala)",
+      "gu": "બોરીદરા (દુમાલા)",
+      "key": "bharuch-jhagadia-125"
+    },
+    {
+      "sr": "126",
+      "code": "126",
+      "en": "Mulad",
+      "gu": "મુલદ",
+      "key": "bharuch-jhagadia-126"
+    },
+    {
+      "sr": "128",
+      "code": "128",
+      "en": "Kharchi Bhilwada",
+      "gu": "ખરચી ભીલવાડા",
+      "key": "bharuch-jhagadia-128"
+    },
+    {
+      "sr": "129",
+      "code": "129",
+      "en": "Kharchi",
+      "gu": "ખરચી",
+      "key": "bharuch-jhagadia-129"
+    },
+    {
+      "sr": "130",
+      "code": "130",
+      "en": "Kapalsadi",
+      "gu": "કપલસાડી",
+      "key": "bharuch-jhagadia-130"
+    },
+    {
+      "sr": "131",
+      "code": "131",
+      "en": "Selod",
+      "gu": "સેલોદ",
+      "key": "bharuch-jhagadia-131"
+    },
+    {
+      "sr": "132",
+      "code": "132",
+      "en": "Padal",
+      "gu": "પડાલ",
+      "key": "bharuch-jhagadia-132"
+    },
+    {
+      "sr": "133",
+      "code": "133",
+      "en": "Moran",
+      "gu": "મોરણ",
+      "key": "bharuch-jhagadia-133"
+    },
+    {
+      "sr": "153",
+      "code": "153",
+      "en": "Anadhra",
+      "gu": "અણધરા",
+      "key": "bharuch-jhagadia-153"
+    },
+    {
+      "sr": "154",
+      "code": "154",
+      "en": "Shiyali",
+      "gu": "શીયાલી",
+      "key": "bharuch-jhagadia-154"
+    },
+    {
+      "sr": "155",
+      "code": "155",
+      "en": "Wasna",
+      "gu": "વાસણા",
+      "key": "bharuch-jhagadia-155"
+    },
+    {
+      "sr": "156",
+      "code": "156",
+      "en": "Rajpor",
+      "gu": "રાજપોર",
+      "key": "bharuch-jhagadia-156"
+    },
+    {
+      "sr": "157",
+      "code": "157",
+      "en": "Navagam Mota",
+      "gu": "નવાગામ મોટા",
+      "key": "bharuch-jhagadia-157"
+    },
+    {
+      "sr": "158",
+      "code": "158",
+      "en": "Sardarpura",
+      "gu": "સરદારપુરા",
+      "key": "bharuch-jhagadia-158"
+    },
+    {
+      "sr": "159",
+      "code": "159",
+      "en": "Untiya",
+      "gu": "ઉંટીયા",
+      "key": "bharuch-jhagadia-159"
+    },
+    {
+      "sr": "160",
+      "code": "160",
+      "en": "Dagheda",
+      "gu": "દઘેડા",
+      "key": "bharuch-jhagadia-160"
+    },
+    {
+      "sr": "161",
+      "code": "161",
+      "en": "Randedi",
+      "gu": "રંદેડી",
+      "key": "bharuch-jhagadia-161"
+    },
+    {
+      "sr": "162",
+      "code": "162",
+      "en": "Limet",
+      "gu": "લીમેટ",
+      "key": "bharuch-jhagadia-162"
+    },
+    {
+      "sr": "163",
+      "code": "163",
+      "en": "Talodra",
+      "gu": "તલોદરા",
+      "key": "bharuch-jhagadia-163"
+    },
+    {
+      "sr": "164",
+      "code": "164",
+      "en": "Panwadi",
+      "gu": "પાનવાડી",
+      "key": "bharuch-jhagadia-164"
+    },
+    {
+      "sr": "165",
+      "code": "165",
+      "en": "Borjai",
+      "gu": "બોરજાઈ",
+      "key": "bharuch-jhagadia-165"
+    },
+    {
+      "sr": "166",
+      "code": "166",
+      "en": "Dharoli",
+      "gu": "ધારોલી",
+      "key": "bharuch-jhagadia-166"
+    },
+    {
+      "sr": "167",
+      "code": "167",
+      "en": "Bhojpor",
+      "gu": "ભોજપોર",
+      "key": "bharuch-jhagadia-167"
+    },
+    {
+      "sr": "168",
+      "code": "168",
+      "en": "Ambos",
+      "gu": "આંબોસ",
+      "key": "bharuch-jhagadia-168"
+    },
+    {
+      "sr": "172",
+      "code": "172",
+      "en": "Jhajpor",
+      "gu": "ઝાઝપોર",
+      "key": "bharuch-jhagadia-172"
+    },
+    {
+      "sr": "174",
+      "code": "174",
+      "en": "Or",
+      "gu": "ઓર",
+      "key": "bharuch-jhagadia-174"
+    },
+    {
+      "sr": "176",
+      "code": "176",
+      "en": "Wali",
+      "gu": "વલી",
+      "key": "bharuch-jhagadia-176"
+    },
+    {
+      "sr": "178",
+      "code": "178",
+      "en": "Du. Malpor",
+      "gu": "દુઃમાલપોર",
+      "key": "bharuch-jhagadia-178"
+    }
+  ]
+}

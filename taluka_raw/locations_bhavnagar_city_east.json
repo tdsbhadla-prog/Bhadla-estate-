@@ -1,0 +1,43 @@
+{
+  "id": "bhavnagar_city_east",
+  "district": {
+    "en": "Bhavnagar",
+    "gu": "ભાવનગર"
+  },
+  "taluka": {
+    "id": "bhavnagar_city_east",
+    "en": "Bhavnagar City (East)",
+    "gu": "ભાવનગર શહેર (પુર્વ)"
+  },
+  "count": 4,
+  "villages": [
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Ruva",
+      "gu": "રુવા",
+      "key": "bhavnagar-bhavnagar-city-east-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Akwada",
+      "gu": "અકવાડા",
+      "key": "bhavnagar-bhavnagar-city-east-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Tarsamiya",
+      "gu": "તરસમીયા",
+      "key": "bhavnagar-bhavnagar-city-east-007"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Adhewada",
+      "gu": "અધેવાડા",
+      "key": "bhavnagar-bhavnagar-city-east-009"
+    }
+  ]
+}

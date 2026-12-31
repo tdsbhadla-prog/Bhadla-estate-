@@ -1,0 +1,414 @@
+{
+  "id": "ogad",
+  "district": {
+    "en": "Banaskantha",
+    "gu": "બનાસકાંઠા"
+  },
+  "taluka": {
+    "id": "ogad",
+    "en": "Ogad",
+    "gu": "ઓગડ"
+  },
+  "count": 57,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Terwada",
+      "gu": "તરવાડા",
+      "key": "banaskantha-ogad-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Isarwa",
+      "gu": "ઈસરવા",
+      "key": "banaskantha-ogad-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Kanthariya",
+      "gu": "કંથેરીયા",
+      "key": "banaskantha-ogad-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Gothda",
+      "gu": "ગોઠડા",
+      "key": "banaskantha-ogad-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Katediya",
+      "gu": "કાટેડીયા",
+      "key": "banaskantha-ogad-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Nekoi",
+      "gu": "નેકોઈ",
+      "key": "banaskantha-ogad-006"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Khasa",
+      "gu": "ખસા",
+      "key": "banaskantha-ogad-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Kakar",
+      "gu": "કાકર",
+      "key": "banaskantha-ogad-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Indramana",
+      "gu": "ઈન્દ્રમાણા",
+      "key": "banaskantha-ogad-030"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Vibhanesda",
+      "gu": "વિભાનેસડા",
+      "key": "banaskantha-ogad-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Devddarbar",
+      "gu": "દેવદરબાર",
+      "key": "banaskantha-ogad-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Rajpur",
+      "gu": "રાજપુર",
+      "key": "banaskantha-ogad-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Kudwa",
+      "gu": "કુડવા",
+      "key": "banaskantha-ogad-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Nathpura",
+      "gu": "નાથપુરા",
+      "key": "banaskantha-ogad-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Kashipura",
+      "gu": "કાશીપુરા",
+      "key": "banaskantha-ogad-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Fatepura",
+      "gu": "ફતેપુરા",
+      "key": "banaskantha-ogad-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Nasratpura",
+      "gu": "નસરતપુરા",
+      "key": "banaskantha-ogad-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Ruvel",
+      "gu": "રુવેલ",
+      "key": "banaskantha-ogad-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Varsda",
+      "gu": "વરસડા",
+      "key": "banaskantha-ogad-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Madla",
+      "gu": "માડલા",
+      "key": "banaskantha-ogad-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Zakhel",
+      "gu": "જાખેલ",
+      "key": "banaskantha-ogad-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Shirwada",
+      "gu": "શીરવાડા",
+      "key": "banaskantha-ogad-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Changa",
+      "gu": "ચાંગા",
+      "key": "banaskantha-ogad-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Adhgam",
+      "gu": "અધગામ",
+      "key": "banaskantha-ogad-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Maidkol",
+      "gu": "મૈડકોલ",
+      "key": "banaskantha-ogad-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Thara",
+      "gu": "થરા",
+      "key": "banaskantha-ogad-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Vada",
+      "gu": "વડા",
+      "key": "banaskantha-ogad-049"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Balochpura",
+      "gu": "બલોચપુરા",
+      "key": "banaskantha-ogad-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Tana",
+      "gu": "તાણા",
+      "key": "banaskantha-ogad-065"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Bhavnagar",
+      "gu": "ભાવનગર",
+      "key": "banaskantha-ogad-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Ranakpur",
+      "gu": "રાણકપુર",
+      "key": "banaskantha-ogad-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Nekariya",
+      "gu": "નેકારીયા",
+      "key": "banaskantha-ogad-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Jotada",
+      "gu": "જોટાડા",
+      "key": "banaskantha-ogad-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Padar",
+      "gu": "પાદર",
+      "key": "banaskantha-ogad-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Tantiyana",
+      "gu": "તાંતિયાણા",
+      "key": "banaskantha-ogad-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Ratanpura (Una)",
+      "gu": "રતનપુરા(ઉણા)",
+      "key": "banaskantha-ogad-073"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Una",
+      "gu": "ઉણા",
+      "key": "banaskantha-ogad-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Savpura",
+      "gu": "સવપુરા",
+      "key": "banaskantha-ogad-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Bhalgam",
+      "gu": "ભલગામ",
+      "key": "banaskantha-ogad-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Karsanpura",
+      "gu": "કરશનપુરા",
+      "key": "banaskantha-ogad-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Khengarpura",
+      "gu": "ખેંગારપુરા",
+      "key": "banaskantha-ogad-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Anadpura",
+      "gu": "આંણદપુરા",
+      "key": "banaskantha-ogad-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Nava",
+      "gu": "નવા",
+      "key": "banaskantha-ogad-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Runi",
+      "gu": "રુણી",
+      "key": "banaskantha-ogad-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Khariya",
+      "gu": "ખારીયા",
+      "key": "banaskantha-ogad-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Nana Jampur",
+      "gu": "નાના જામપુર",
+      "key": "banaskantha-ogad-084"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Mota Jampur",
+      "gu": "મોટા જામપુર",
+      "key": "banaskantha-ogad-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Totana",
+      "gu": "ટોટાણા",
+      "key": "banaskantha-ogad-094"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Odha",
+      "gu": "ઓઢા",
+      "key": "banaskantha-ogad-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Shiya",
+      "gu": "શિયા",
+      "key": "banaskantha-ogad-096"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Bhatrewadi",
+      "gu": "ભટ્રેવાડી",
+      "key": "banaskantha-ogad-097"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Manpur (Una)",
+      "gu": "માનપુર(ઉણા)",
+      "key": "banaskantha-ogad-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Valpura",
+      "gu": "વાલપુરા",
+      "key": "banaskantha-ogad-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Sudrosan",
+      "gu": "સુદ્રોસણ",
+      "key": "banaskantha-ogad-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Sohanpura",
+      "gu": "સોહનપુરા",
+      "key": "banaskantha-ogad-101"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Chembhla",
+      "gu": "ચેમ્ભલા",
+      "key": "banaskantha-ogad-102"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Sadujivas",
+      "gu": "સદુજીવાસ",
+      "key": "banaskantha-ogad-103"
+    }
+  ]
+}

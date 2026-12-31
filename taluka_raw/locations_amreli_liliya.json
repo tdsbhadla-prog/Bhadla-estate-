@@ -1,0 +1,274 @@
+{
+  "id": "liliya",
+  "district": {
+    "en": "Amreli",
+    "gu": "અમરેલી"
+  },
+  "taluka": {
+    "id": "liliya",
+    "en": "Liliya",
+    "gu": "લીલીયા"
+  },
+  "count": 37,
+  "villages": [
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Antaliya",
+      "gu": "અંટાળીયા",
+      "key": "amreli-liliya-002"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Amba",
+      "gu": "આંબા",
+      "key": "amreli-liliya-024"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Ingorala",
+      "gu": "ઈંગોરાળા",
+      "key": "amreli-liliya-037"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Eklera",
+      "gu": "એકલેરા",
+      "key": "amreli-liliya-006"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Kankot Nana",
+      "gu": "કણકોટ નાના",
+      "key": "amreli-liliya-009"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Kankot Mota",
+      "gu": "કણકોટ મોટા",
+      "key": "amreli-liliya-025"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Kuntana",
+      "gu": "કુંતાણા",
+      "key": "amreli-liliya-019"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Kankach",
+      "gu": "ક્રાંકચ",
+      "key": "amreli-liliya-033"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Kalyanpar",
+      "gu": "કલ્યાણપર",
+      "key": "amreli-liliya-011"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Khara",
+      "gu": "ખારા",
+      "key": "amreli-liliya-018"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Gundaran",
+      "gu": "ગુંદરણ",
+      "key": "amreli-liliya-007"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Godhavadar",
+      "gu": "ગોઢાવદર",
+      "key": "amreli-liliya-015"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Jatroda",
+      "gu": "જાત્રોડા",
+      "key": "amreli-liliya-001"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Timbdi",
+      "gu": "ટીંબડી",
+      "key": "amreli-liliya-031"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Dhangla",
+      "gu": "ઢાંગલા",
+      "key": "amreli-liliya-004"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Punjapadar",
+      "gu": "પુંજાપાદર",
+      "key": "amreli-liliya-023"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Putliya",
+      "gu": "પુતળીયા",
+      "key": "amreli-liliya-014"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Panch Talavda",
+      "gu": "પાંચ તલાવડા",
+      "key": "amreli-liliya-008"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Piplava",
+      "gu": "પીપળવા",
+      "key": "amreli-liliya-021"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Bavada",
+      "gu": "બવાડા",
+      "key": "amreli-liliya-036"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Bavadi",
+      "gu": "બવાડી",
+      "key": "amreli-liliya-035"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Bodiya",
+      "gu": "બોડીયા",
+      "key": "amreli-liliya-017"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Bhensavdi",
+      "gu": "ભેંસવડી",
+      "key": "amreli-liliya-026"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Bhensan",
+      "gu": "ભેંસાણ",
+      "key": "amreli-liliya-016"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Bhoringda",
+      "gu": "ભોરીંગડા",
+      "key": "amreli-liliya-032"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Rajkot Nana",
+      "gu": "રાજકોટ નાના",
+      "key": "amreli-liliya-010"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Liliya",
+      "gu": "લીલીયા",
+      "key": "amreli-liliya-022"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Liliya Nana",
+      "gu": "લીલીયા નાના",
+      "key": "amreli-liliya-029"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Lonka",
+      "gu": "લોંકા",
+      "key": "amreli-liliya-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Lonki",
+      "gu": "લોંકી",
+      "key": "amreli-liliya-028"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Vaghaniya",
+      "gu": "વાઘણીયા",
+      "key": "amreli-liliya-030"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Sedhavadar",
+      "gu": "સેઢાવદર",
+      "key": "amreli-liliya-034"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Sanaliya",
+      "gu": "સનાળીયા",
+      "key": "amreli-liliya-020"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Saldi",
+      "gu": "સલડી",
+      "key": "amreli-liliya-013"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Sajantimba",
+      "gu": "સાજણટીંબા",
+      "key": "amreli-liliya-003"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Haripur",
+      "gu": "હરીપુર",
+      "key": "amreli-liliya-005"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Hathigadh",
+      "gu": "હાથીગઢ",
+      "key": "amreli-liliya-012"
+    }
+  ]
+}

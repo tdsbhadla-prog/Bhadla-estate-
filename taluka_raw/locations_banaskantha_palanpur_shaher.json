@@ -1,0 +1,22 @@
+{
+  "id": "palanpur-shaher",
+  "district": {
+    "en": "Banaskantha",
+    "gu": "બનાસકાંઠા"
+  },
+  "taluka": {
+    "id": "palanpur-shaher",
+    "en": "Palanpur Shaher",
+    "gu": "પાલનપુર શહેર"
+  },
+  "count": 1,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Palanpur",
+      "gu": "પાલનપુર",
+      "key": "banaskantha-palanpur-shaher-001"
+    }
+  ]
+}

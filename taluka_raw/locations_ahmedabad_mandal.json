@@ -1,0 +1,274 @@
+{
+  "id": "mandal",
+  "district": {
+    "en": "Ahmedabad",
+    "gu": "અમદાવાદ"
+  },
+  "taluka": {
+    "id": "mandal",
+    "en": "Mandal",
+    "gu": "માંડલ"
+  },
+  "count": 37,
+  "villages": [
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Rakhiyana",
+      "gu": "રખીયાના",
+      "key": "ahmedabad-mandal-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Vanpardi",
+      "gu": "વનપરડી",
+      "key": "ahmedabad-mandal-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Shinaj",
+      "gu": "શીણજ",
+      "key": "ahmedabad-mandal-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Anandpura",
+      "gu": "આનંદપુરા",
+      "key": "ahmedabad-mandal-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Kanpura (Shi)",
+      "gu": "કાનપુરા (શી)",
+      "key": "ahmedabad-mandal-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Endla",
+      "gu": "ઐંદલા",
+      "key": "ahmedabad-mandal-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Karshanpura",
+      "gu": "કરશનપુરા",
+      "key": "ahmedabad-mandal-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Dedhasana",
+      "gu": "ઢેઢાસણા",
+      "key": "ahmedabad-mandal-011"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Sher",
+      "gu": "શેર",
+      "key": "ahmedabad-mandal-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Mithapur",
+      "gu": "મીઠાપુર",
+      "key": "ahmedabad-mandal-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Dalod",
+      "gu": "દાલોદ",
+      "key": "ahmedabad-mandal-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Varmor",
+      "gu": "વરમોર",
+      "key": "ahmedabad-mandal-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Vinzuvada",
+      "gu": "વિન્ઝુવાડા",
+      "key": "ahmedabad-mandal-017"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Trent",
+      "gu": "ટ્રેન્ટ",
+      "key": "ahmedabad-mandal-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Solgam",
+      "gu": "સોલગામ",
+      "key": "ahmedabad-mandal-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Sadra",
+      "gu": "સાદરા",
+      "key": "ahmedabad-mandal-022"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Nana Ubhda",
+      "gu": "નાના ઉભડા",
+      "key": "ahmedabad-mandal-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Ribdi",
+      "gu": "રીબડી",
+      "key": "ahmedabad-mandal-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Navagam",
+      "gu": "નવાગામ",
+      "key": "ahmedabad-mandal-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Kadvasan",
+      "gu": "કડવાસણ",
+      "key": "ahmedabad-mandal-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Kayrol",
+      "gu": "કાયરોલ",
+      "key": "ahmedabad-mandal-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Zanzarva",
+      "gu": "ઝાંઝરવા",
+      "key": "ahmedabad-mandal-029"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Vasana Ku",
+      "gu": "વાસણા કુ",
+      "key": "ahmedabad-mandal-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Vinchhan",
+      "gu": "વિંછણ",
+      "key": "ahmedabad-mandal-032"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Vithlapur",
+      "gu": "વિઠલાપુર",
+      "key": "ahmedabad-mandal-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Jalisana",
+      "gu": "જાલીસણા",
+      "key": "ahmedabad-mandal-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Nayakpur",
+      "gu": "નાયકપુર",
+      "key": "ahmedabad-mandal-036"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Odki",
+      "gu": "ઓડકી",
+      "key": "ahmedabad-mandal-038"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Sitapur",
+      "gu": "સીતાપુર",
+      "key": "ahmedabad-mandal-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Hansalpur (Be.)",
+      "gu": "હાંસલપુર (બે.)",
+      "key": "ahmedabad-mandal-041"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Mandal",
+      "gu": "માંડલ",
+      "key": "ahmedabad-mandal-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Ukardi",
+      "gu": "ઉકરડી",
+      "key": "ahmedabad-mandal-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Manpura",
+      "gu": "માનપુરા",
+      "key": "ahmedabad-mandal-048"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Ughrojpura",
+      "gu": "ઉઘરોજપુરા",
+      "key": "ahmedabad-mandal-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Koonpur",
+      "gu": "કૂણપુર",
+      "key": "ahmedabad-mandal-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Ughroj",
+      "gu": "ઉઘરોજ",
+      "key": "ahmedabad-mandal-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Dadhana",
+      "gu": "દઢાણા",
+      "key": "ahmedabad-mandal-053"
+    }
+  ]
+}

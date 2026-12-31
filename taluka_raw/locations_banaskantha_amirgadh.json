@@ -1,0 +1,498 @@
+{
+  "id": "amirgadh",
+  "district": {
+    "en": "Banaskantha",
+    "gu": "બનાસકાંઠા"
+  },
+  "taluka": {
+    "id": "amirgadh",
+    "en": "Amirgadh",
+    "gu": "અમીરગઢ"
+  },
+  "count": 69,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Vaghoriya",
+      "gu": "વાધોરીયા",
+      "key": "banaskantha-amirgadh-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Khara",
+      "gu": "ખારા",
+      "key": "banaskantha-amirgadh-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Manpuriya",
+      "gu": "માનપુરીયા",
+      "key": "banaskantha-amirgadh-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Aval",
+      "gu": "અવાળા",
+      "key": "banaskantha-amirgadh-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Vera",
+      "gu": "વેરા",
+      "key": "banaskantha-amirgadh-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Ghanta",
+      "gu": "ઘાંટા",
+      "key": "banaskantha-amirgadh-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Kapasiya",
+      "gu": "કપાસીથા",
+      "key": "banaskantha-amirgadh-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Sonwadi",
+      "gu": "સોનવાડી",
+      "key": "banaskantha-amirgadh-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Isvani",
+      "gu": "ઈસવાણી",
+      "key": "banaskantha-amirgadh-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Savaniya",
+      "gu": "સવાનીયા",
+      "key": "banaskantha-amirgadh-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Khari",
+      "gu": "ખારી",
+      "key": "banaskantha-amirgadh-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Zaba",
+      "gu": "ઝાબા",
+      "key": "banaskantha-amirgadh-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Rabariya",
+      "gu": "રબારીયા",
+      "key": "banaskantha-amirgadh-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Dabheli",
+      "gu": "ડાભેલી",
+      "key": "banaskantha-amirgadh-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Gadhda",
+      "gu": "ગઢડા",
+      "key": "banaskantha-amirgadh-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Aval",
+      "gu": "આવલ",
+      "key": "banaskantha-amirgadh-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Juni Roh",
+      "gu": "જુની રોહ",
+      "key": "banaskantha-amirgadh-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Amirgadh",
+      "gu": "અમીરગઢ",
+      "key": "banaskantha-amirgadh-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Kakwada",
+      "gu": "કાકવાડા",
+      "key": "banaskantha-amirgadh-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Kidotar",
+      "gu": "કીડોતર",
+      "key": "banaskantha-amirgadh-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Jorapura (Amirgadh)",
+      "gu": "જોરાપુરા(અમીરગઢ)",
+      "key": "banaskantha-amirgadh-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Sarotra",
+      "gu": "સરોત્રા",
+      "key": "banaskantha-amirgadh-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Kali Mati",
+      "gu": "કાળી માટી",
+      "key": "banaskantha-amirgadh-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Lakshmipura (A)",
+      "gu": "લક્ષ્મીપુરા (અ)",
+      "key": "banaskantha-amirgadh-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Balundra",
+      "gu": "બાલુંદ્રા",
+      "key": "banaskantha-amirgadh-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Juni Sarotri",
+      "gu": "જુની સરોત્રી",
+      "key": "banaskantha-amirgadh-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Iqbalgadh",
+      "gu": "ઈકબાલગઢ",
+      "key": "banaskantha-amirgadh-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Deri",
+      "gu": "ડેરી",
+      "key": "banaskantha-amirgadh-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Umarkot",
+      "gu": "ઉમરકોટ",
+      "key": "banaskantha-amirgadh-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Karza",
+      "gu": "કરઝા",
+      "key": "banaskantha-amirgadh-030"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Bantawada",
+      "gu": "બાંટાવાડા",
+      "key": "banaskantha-amirgadh-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Rajpuriya",
+      "gu": "રાજપુરીયા",
+      "key": "banaskantha-amirgadh-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Jethi",
+      "gu": "જેથી",
+      "key": "banaskantha-amirgadh-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Zanzarva",
+      "gu": "ઝાંઝરવા",
+      "key": "banaskantha-amirgadh-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Ambapani",
+      "gu": "આંબાપાણી",
+      "key": "banaskantha-amirgadh-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Madliya",
+      "gu": "માડલીયા",
+      "key": "banaskantha-amirgadh-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Rabaran",
+      "gu": "રબારણ",
+      "key": "banaskantha-amirgadh-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Khajuriya",
+      "gu": "ખજુરીયા",
+      "key": "banaskantha-amirgadh-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Dholiya",
+      "gu": "ઢોલીયા",
+      "key": "banaskantha-amirgadh-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Bhamariya",
+      "gu": "ભમરીયા",
+      "key": "banaskantha-amirgadh-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Ghanghu",
+      "gu": "ઘાંધુ",
+      "key": "banaskantha-amirgadh-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Khuniya",
+      "gu": "ખુણીયા",
+      "key": "banaskantha-amirgadh-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Khapa",
+      "gu": "ખાપા",
+      "key": "banaskantha-amirgadh-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Dungarpura",
+      "gu": "ડુંગરપુરા",
+      "key": "banaskantha-amirgadh-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Nichlo Bandh",
+      "gu": "નીચલો બંધ",
+      "key": "banaskantha-amirgadh-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Uplobandh",
+      "gu": "ઉપલોબંધ",
+      "key": "banaskantha-amirgadh-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Karmadi",
+      "gu": "કરમદી",
+      "key": "banaskantha-amirgadh-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Dhanpura (Dho.)",
+      "gu": "ધનપુરા(ઢો.)",
+      "key": "banaskantha-amirgadh-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Dabhela",
+      "gu": "ડાભેલા",
+      "key": "banaskantha-amirgadh-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Ajapur Mota",
+      "gu": "અજાપુર મોટા",
+      "key": "banaskantha-amirgadh-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Surela",
+      "gu": "સુરેલા",
+      "key": "banaskantha-amirgadh-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Ajapur Vanka",
+      "gu": "અજાપુરવાંકા",
+      "key": "banaskantha-amirgadh-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Kansara",
+      "gu": "કંસારા",
+      "key": "banaskantha-amirgadh-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Vagaddi",
+      "gu": "વગદડી",
+      "key": "banaskantha-amirgadh-059"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Rampura (Vadla)",
+      "gu": "રાંમપુરા (વડલા)",
+      "key": "banaskantha-amirgadh-087"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Khemrajiya",
+      "gu": "ખેમરાજીયા",
+      "key": "banaskantha-amirgadh-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Virampur",
+      "gu": "વીરમપુર",
+      "key": "banaskantha-amirgadh-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Kanpura",
+      "gu": "કાનપુરા",
+      "key": "banaskantha-amirgadh-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Kengora",
+      "gu": "કેગોરા",
+      "key": "banaskantha-amirgadh-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Khapra",
+      "gu": "ખાપરા",
+      "key": "banaskantha-amirgadh-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Gavra",
+      "gu": "ગવરા",
+      "key": "banaskantha-amirgadh-094"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Ganji",
+      "gu": "ગાજી",
+      "key": "banaskantha-amirgadh-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Ghoda",
+      "gu": "ઘોડા",
+      "key": "banaskantha-amirgadh-096"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Chiknavas",
+      "gu": "ચીકનવાસ",
+      "key": "banaskantha-amirgadh-097"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Dabhchatra",
+      "gu": "ડાભચતરા",
+      "key": "banaskantha-amirgadh-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Tathodi",
+      "gu": "ટાઢોડી",
+      "key": "banaskantha-amirgadh-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Dhanpura (Vi)",
+      "gu": "ધનપુરા (વિ)",
+      "key": "banaskantha-amirgadh-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Pedcholi",
+      "gu": "પેડચોલી",
+      "key": "banaskantha-amirgadh-101"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Bhayla",
+      "gu": "ભાયલા",
+      "key": "banaskantha-amirgadh-102"
+    }
+  ]
+}

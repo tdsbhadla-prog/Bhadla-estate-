@@ -1,0 +1,379 @@
+{
+  "id": "detroj_rampura",
+  "district": {
+    "en": "Ahmedabad",
+    "gu": "અમદાવાદ"
+  },
+  "taluka": {
+    "id": "detroj_rampura",
+    "en": "Detroj-Rampura",
+    "gu": "દેત્રોજ-રામપુરા"
+  },
+  "count": 52,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Abhasana",
+      "gu": "અબાસણા",
+      "key": "ahmedabad-detroj-rampura-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Amarpura",
+      "gu": "અમરપુરા",
+      "key": "ahmedabad-detroj-rampura-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Ashoknagar",
+      "gu": "અશોકનગર",
+      "key": "ahmedabad-detroj-rampura-003"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Bamroli",
+      "gu": "બામરોલી",
+      "key": "ahmedabad-detroj-rampura-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Bantai",
+      "gu": "બાન્ટાઈ",
+      "key": "ahmedabad-detroj-rampura-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Bhagapura",
+      "gu": "ભગાપુરા",
+      "key": "ahmedabad-detroj-rampura-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Bhankoda",
+      "gu": "ભંકોડા",
+      "key": "ahmedabad-detroj-rampura-008"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Bhoyani",
+      "gu": "ભોયણી",
+      "key": "ahmedabad-detroj-rampura-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Bhoyanipura",
+      "gu": "ભોયણીપુરા",
+      "key": "ahmedabad-detroj-rampura-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Boska",
+      "gu": "બોસ્કા",
+      "key": "ahmedabad-detroj-rampura-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Chhaniyar",
+      "gu": "છનીયાર",
+      "key": "ahmedabad-detroj-rampura-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Dabhsar",
+      "gu": "ડાભસર",
+      "key": "ahmedabad-detroj-rampura-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Damodaripura",
+      "gu": "દામોદરીપુરા",
+      "key": "ahmedabad-detroj-rampura-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Dangarva",
+      "gu": "ડાંગરવા",
+      "key": "ahmedabad-detroj-rampura-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Dekavada",
+      "gu": "દેકાવાડા",
+      "key": "ahmedabad-detroj-rampura-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Detroj",
+      "gu": "દેત્રોજ",
+      "key": "ahmedabad-detroj-rampura-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Fatehpura",
+      "gu": "ફતેહપુરા",
+      "key": "ahmedabad-detroj-rampura-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Gamanpura",
+      "gu": "ગમાનપુરા",
+      "key": "ahmedabad-detroj-rampura-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Ghatisana",
+      "gu": "ઘટીસણા",
+      "key": "ahmedabad-detroj-rampura-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Ghelda",
+      "gu": "ઘેલડા",
+      "key": "ahmedabad-detroj-rampura-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Gunjala",
+      "gu": "ગુંજાલા",
+      "key": "ahmedabad-detroj-rampura-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Hathipura",
+      "gu": "હઠીપુરા",
+      "key": "ahmedabad-detroj-rampura-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Indrapura",
+      "gu": "ઈન્દ્રપુરા",
+      "key": "ahmedabad-detroj-rampura-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Jaspura",
+      "gu": "જસપુરા",
+      "key": "ahmedabad-detroj-rampura-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Jethipura",
+      "gu": "જેઠીપુરા",
+      "key": "ahmedabad-detroj-rampura-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Kanj",
+      "gu": "કાંઝ",
+      "key": "ahmedabad-detroj-rampura-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Frantrodi",
+      "gu": "ફ્રાંત્રોડી",
+      "key": "ahmedabad-detroj-rampura-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Kointiya",
+      "gu": "કોઈન્તીયા",
+      "key": "ahmedabad-detroj-rampura-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Kukvav",
+      "gu": "કુકવાવ",
+      "key": "ahmedabad-detroj-rampura-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Madrisana",
+      "gu": "મદ્રીસણા",
+      "key": "ahmedabad-detroj-rampura-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Mausana",
+      "gu": "મારૂસણા",
+      "key": "ahmedabad-detroj-rampura-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Moti Rantai",
+      "gu": "મોટીરાન્તાઈ",
+      "key": "ahmedabad-detroj-rampura-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Nadishala",
+      "gu": "નદીશાળા",
+      "key": "ahmedabad-detroj-rampura-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Nana Karanpura",
+      "gu": "નાના કરણપુરા",
+      "key": "ahmedabad-detroj-rampura-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Nani Rantai",
+      "gu": "નાની રાન્તાઈ",
+      "key": "ahmedabad-detroj-rampura-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Nathpura",
+      "gu": "નાથપુરા",
+      "key": "ahmedabad-detroj-rampura-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Mota Karanpura",
+      "gu": "મોટા કરણપુરા",
+      "key": "ahmedabad-detroj-rampura-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Odhav",
+      "gu": "ઓઢવ",
+      "key": "ahmedabad-detroj-rampura-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Panar",
+      "gu": "પનાર",
+      "key": "ahmedabad-detroj-rampura-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Rajpura",
+      "gu": "રાજપુરા",
+      "key": "ahmedabad-detroj-rampura-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Rampura",
+      "gu": "રામપુરા",
+      "key": "ahmedabad-detroj-rampura-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Ratanpura",
+      "gu": "રતનપુરા",
+      "key": "ahmedabad-detroj-rampura-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Rudatal",
+      "gu": "રૂદાતલ",
+      "key": "ahmedabad-detroj-rampura-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Sadatpura",
+      "gu": "સદાતપુરા",
+      "key": "ahmedabad-detroj-rampura-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Sangpura",
+      "gu": "સંગપુરા",
+      "key": "ahmedabad-detroj-rampura-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Shihor",
+      "gu": "શિહોર",
+      "key": "ahmedabad-detroj-rampura-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Shobhasan",
+      "gu": "શોભાસણ",
+      "key": "ahmedabad-detroj-rampura-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Sujpura",
+      "gu": "સુજપુરા",
+      "key": "ahmedabad-detroj-rampura-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Sunvala",
+      "gu": "સુંવાળા",
+      "key": "ahmedabad-detroj-rampura-051"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Umedpura",
+      "gu": "ઉમેદપુરા",
+      "key": "ahmedabad-detroj-rampura-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Vasana (Chhaniyar)",
+      "gu": "વાસણા(છનીયાર)",
+      "key": "ahmedabad-detroj-rampura-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Gitapur",
+      "gu": "ગીતાપુર",
+      "key": "ahmedabad-detroj-rampura-055"
+    }
+  ]
+}

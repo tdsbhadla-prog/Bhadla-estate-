@@ -1,0 +1,316 @@
+{
+  "id": "jafrabad",
+  "district": {
+    "en": "Amreli",
+    "gu": "અમરેલી"
+  },
+  "taluka": {
+    "id": "jafrabad",
+    "en": "Jafrabad",
+    "gu": "જાફરાબાદ"
+  },
+  "count": 43,
+  "villages": [
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Ebhalvad",
+      "gu": "એભલવડ",
+      "key": "amreli-jafrabad-002"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Kadiyali",
+      "gu": "કડિયાળી",
+      "key": "amreli-jafrabad-041"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Kerala",
+      "gu": "કેરાળા",
+      "key": "amreli-jafrabad-037"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Kagvadar",
+      "gu": "કાગવદર",
+      "key": "amreli-jafrabad-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Koli Kanthariya",
+      "gu": "કોળી કંથારીયા",
+      "key": "amreli-jafrabad-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Khalsa Kanthariya",
+      "gu": "ખાલસા કંથારીયા",
+      "key": "amreli-jafrabad-011"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Ghenspur",
+      "gu": "ઘેંસપુર",
+      "key": "amreli-jafrabad-033"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Chitrasar",
+      "gu": "ચીત્રાસર",
+      "key": "amreli-jafrabad-035"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Chhelana",
+      "gu": "છેલણા",
+      "key": "amreli-jafrabad-019"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Juni Jikadri",
+      "gu": "જુની જીકાદ્રી",
+      "key": "amreli-jafrabad-014"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Jafrabad",
+      "gu": "જાફરાબાદ",
+      "key": "amreli-jafrabad-043"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Timbi",
+      "gu": "ટીંબી",
+      "key": "amreli-jafrabad-017"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Dudhala",
+      "gu": "દુધાળા",
+      "key": "amreli-jafrabad-022"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Dharabandar",
+      "gu": "ધારાબંદર",
+      "key": "amreli-jafrabad-038"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Dholadri",
+      "gu": "ધોળાદ્રી",
+      "key": "amreli-jafrabad-023"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Navi Jikadri",
+      "gu": "નવી જીકાદ્રી",
+      "key": "amreli-jafrabad-013"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Nageshri",
+      "gu": "નાગેશ્રી",
+      "key": "amreli-jafrabad-024"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Pati Mansa",
+      "gu": "પાટી માણસા",
+      "key": "amreli-jafrabad-001"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Pichhdi",
+      "gu": "પીછડી",
+      "key": "amreli-jafrabad-005"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Fayariya",
+      "gu": "ફાયરિયા",
+      "key": "amreli-jafrabad-004"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Balana",
+      "gu": "બલાણા",
+      "key": "amreli-jafrabad-040"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Babarkot",
+      "gu": "બાબરકોટ",
+      "key": "amreli-jafrabad-032"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Balani Vav",
+      "gu": "બાલાનીવાવ",
+      "key": "amreli-jafrabad-012"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Bhatvadar",
+      "gu": "ભટવદર",
+      "key": "amreli-jafrabad-007"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Bhankodar",
+      "gu": "ભાંકોદર",
+      "key": "amreli-jafrabad-029"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Bhada",
+      "gu": "ભાડા",
+      "key": "amreli-jafrabad-018"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Mithapur",
+      "gu": "મીઠાપુર",
+      "key": "amreli-jafrabad-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Mitiyala",
+      "gu": "મીતીયાળા",
+      "key": "amreli-jafrabad-026"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Mota Mansa",
+      "gu": "મોટા માણસા",
+      "key": "amreli-jafrabad-016"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Rohisa",
+      "gu": "રોહીસા",
+      "key": "amreli-jafrabad-039"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Lunsapur",
+      "gu": "લુણસાપુર",
+      "key": "amreli-jafrabad-028"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Lodhpur",
+      "gu": "લોઠપુર",
+      "key": "amreli-jafrabad-008"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Lor",
+      "gu": "લોર",
+      "key": "amreli-jafrabad-003"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Vadli",
+      "gu": "વડલી",
+      "key": "amreli-jafrabad-036"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Vadhera",
+      "gu": "વઢેરા",
+      "key": "amreli-jafrabad-042"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Vankh",
+      "gu": "વાંઢ",
+      "key": "amreli-jafrabad-027"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Varahswarup",
+      "gu": "વારાહસ્વરૂપ",
+      "key": "amreli-jafrabad-031"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Shiyalbet",
+      "gu": "શીયાળબેટ",
+      "key": "amreli-jafrabad-030"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Sarovda",
+      "gu": "સરોવડા",
+      "key": "amreli-jafrabad-006"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Sakariya Nana",
+      "gu": "સાકરીયા નાના",
+      "key": "amreli-jafrabad-020"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Sakariya Mota",
+      "gu": "સાકરીયા મોટા",
+      "key": "amreli-jafrabad-034"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Sokhda",
+      "gu": "સોખડા",
+      "key": "amreli-jafrabad-021"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Hemal",
+      "gu": "હેમાળ",
+      "key": "amreli-jafrabad-015"
+    }
+  ]
+}

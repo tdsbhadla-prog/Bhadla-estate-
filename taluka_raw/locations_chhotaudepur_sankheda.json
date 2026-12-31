@@ -1,0 +1,841 @@
+{
+  "id": "sankheda",
+  "district": {
+    "en": "Chhotaudepur",
+    "gu": "છોટાઉદેપુર"
+  },
+  "taluka": {
+    "id": "sankheda",
+    "en": "Sankheda",
+    "gu": "સંખેડા"
+  },
+  "count": 118,
+  "villages": [
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Sanoli",
+      "gu": "સણોલી",
+      "key": "chhotaudepur-sankheda-019"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Kherwa",
+      "gu": "ખેરવા",
+      "key": "chhotaudepur-sankheda-031"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Kandewar",
+      "gu": "કંડેવાર",
+      "key": "chhotaudepur-sankheda-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Fanta",
+      "gu": "ફાંટા",
+      "key": "chhotaudepur-sankheda-043"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Malu",
+      "gu": "માલુ",
+      "key": "chhotaudepur-sankheda-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Kawitha",
+      "gu": "કાવિઠા",
+      "key": "chhotaudepur-sankheda-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Undi",
+      "gu": "ઉંડી",
+      "key": "chhotaudepur-sankheda-047"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Fafat",
+      "gu": "ફાફટ",
+      "key": "chhotaudepur-sankheda-050"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Ambapura",
+      "gu": "આંબાપુરા",
+      "key": "chhotaudepur-sankheda-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Morad",
+      "gu": "મોરડ",
+      "key": "chhotaudepur-sankheda-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Dholi",
+      "gu": "ધોળી",
+      "key": "chhotaudepur-sankheda-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Shekhanpura",
+      "gu": "શોખનપુરા",
+      "key": "chhotaudepur-sankheda-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Biliya",
+      "gu": "બીલીયા",
+      "key": "chhotaudepur-sankheda-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Wadeli",
+      "gu": "વડેલી",
+      "key": "chhotaudepur-sankheda-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Fatepur",
+      "gu": "ફતેપુર",
+      "key": "chhotaudepur-sankheda-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Nurpur",
+      "gu": "નુરપુર",
+      "key": "chhotaudepur-sankheda-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Bhulwan",
+      "gu": "ભુલવણ",
+      "key": "chhotaudepur-sankheda-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Lotiya",
+      "gu": "લોટીયા",
+      "key": "chhotaudepur-sankheda-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Hareshwar",
+      "gu": "હરેશ્વર",
+      "key": "chhotaudepur-sankheda-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Kasumbiya",
+      "gu": "કસુંબીયા",
+      "key": "chhotaudepur-sankheda-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Anandpura",
+      "gu": "આનંદપુરા",
+      "key": "chhotaudepur-sankheda-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Kanteshwar",
+      "gu": "કંટેશ્વર",
+      "key": "chhotaudepur-sankheda-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Golagamdi",
+      "gu": "ગોલાગામડી",
+      "key": "chhotaudepur-sankheda-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Chhuchhapura",
+      "gu": "છુછાપુરા",
+      "key": "chhotaudepur-sankheda-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Akhtiyarpura",
+      "gu": "અખત્યારપુરા",
+      "key": "chhotaudepur-sankheda-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Gojpur",
+      "gu": "ગોજપુર",
+      "key": "chhotaudepur-sankheda-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Talkpur",
+      "gu": "તલકપુર",
+      "key": "chhotaudepur-sankheda-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Ankankheda",
+      "gu": "આંકાખેડા",
+      "key": "chhotaudepur-sankheda-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Sundarpura",
+      "gu": "સુંદરપુરા",
+      "key": "chhotaudepur-sankheda-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Ghoda (Cho)",
+      "gu": "ઘોડા(ચો)",
+      "key": "chhotaudepur-sankheda-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Amroli",
+      "gu": "આમરોલી",
+      "key": "chhotaudepur-sankheda-088"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Chhatrapura",
+      "gu": "છત્રપુરા",
+      "key": "chhotaudepur-sankheda-090"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Geharpura",
+      "gu": "ગેહરપુરા",
+      "key": "chhotaudepur-sankheda-093"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Sarsinda (Cho)",
+      "gu": "સરસીંડા(ચો)",
+      "key": "chhotaudepur-sankheda-097"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Chorangla",
+      "gu": "ચોરંગલા",
+      "key": "chhotaudepur-sankheda-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Timba",
+      "gu": "ટીંબા",
+      "key": "chhotaudepur-sankheda-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Deroli",
+      "gu": "દેરોલી",
+      "key": "chhotaudepur-sankheda-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Kachhata",
+      "gu": "કછાટા",
+      "key": "chhotaudepur-sankheda-101"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Vatwatiya",
+      "gu": "વટવટીયા",
+      "key": "chhotaudepur-sankheda-102"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Sarsinda (Chhachha)",
+      "gu": "સરસીંડા(છાછા)",
+      "key": "chhotaudepur-sankheda-103"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Sarsinda (Z)",
+      "gu": "સરસીંડા(ઝ)",
+      "key": "chhotaudepur-sankheda-104"
+    },
+    {
+      "sr": "105",
+      "code": "105",
+      "en": "Vejliya",
+      "gu": "વેજલીયા",
+      "key": "chhotaudepur-sankheda-105"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Hansapura",
+      "gu": "હાંસાપુરા",
+      "key": "chhotaudepur-sankheda-106"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Nagarwada",
+      "gu": "નાગરવાડા",
+      "key": "chhotaudepur-sankheda-107"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Manpur",
+      "gu": "માનપુર",
+      "key": "chhotaudepur-sankheda-108"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Manjrol",
+      "gu": "માંજરોલ",
+      "key": "chhotaudepur-sankheda-109"
+    },
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Wadli",
+      "gu": "વડદલી",
+      "key": "chhotaudepur-sankheda-110"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Govindpura",
+      "gu": "ગોવિંદપુરા",
+      "key": "chhotaudepur-sankheda-111"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Aritha",
+      "gu": "અરીઠા",
+      "key": "chhotaudepur-sankheda-112"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Pipalsat",
+      "gu": "પીપલસટ",
+      "key": "chhotaudepur-sankheda-113"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Handod",
+      "gu": "હાંડોદ",
+      "key": "chhotaudepur-sankheda-114"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Pipliya",
+      "gu": "પીપળીયા",
+      "key": "chhotaudepur-sankheda-115"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Gunder",
+      "gu": "ગુંડેર",
+      "key": "chhotaudepur-sankheda-116"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Malpur",
+      "gu": "માલપુર",
+      "key": "chhotaudepur-sankheda-117"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Khandupura",
+      "gu": "ખંડુપુરા",
+      "key": "chhotaudepur-sankheda-118"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Zampa",
+      "gu": "ઝાંપા",
+      "key": "chhotaudepur-sankheda-119"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Timbi",
+      "gu": "ટીંબી",
+      "key": "chhotaudepur-sankheda-120"
+    },
+    {
+      "sr": "121",
+      "code": "121",
+      "en": "Bhatpur",
+      "gu": "ભાટપુર",
+      "key": "chhotaudepur-sankheda-121"
+    },
+    {
+      "sr": "122",
+      "code": "122",
+      "en": "Kuberpura",
+      "gu": "કુબેરપુરા",
+      "key": "chhotaudepur-sankheda-122"
+    },
+    {
+      "sr": "123",
+      "code": "123",
+      "en": "Ramsingpur",
+      "gu": "રામસીંગપુર",
+      "key": "chhotaudepur-sankheda-123"
+    },
+    {
+      "sr": "124",
+      "code": "124",
+      "en": "Sardarpura",
+      "gu": "સરદારપુરા",
+      "key": "chhotaudepur-sankheda-124"
+    },
+    {
+      "sr": "125",
+      "code": "125",
+      "en": "Waghetha",
+      "gu": "વાઘેથા",
+      "key": "chhotaudepur-sankheda-125"
+    },
+    {
+      "sr": "126",
+      "code": "126",
+      "en": "Wadla (Cho)",
+      "gu": "વડદલા (ચો)",
+      "key": "chhotaudepur-sankheda-126"
+    },
+    {
+      "sr": "131",
+      "code": "131",
+      "en": "Wasna",
+      "gu": "વાસણા",
+      "key": "chhotaudepur-sankheda-131"
+    },
+    {
+      "sr": "132",
+      "code": "132",
+      "en": "Taleti",
+      "gu": "તળેટી",
+      "key": "chhotaudepur-sankheda-132"
+    },
+    {
+      "sr": "133",
+      "code": "133",
+      "en": "Lachhras",
+      "gu": "લાછરસ",
+      "key": "chhotaudepur-sankheda-133"
+    },
+    {
+      "sr": "134",
+      "code": "134",
+      "en": "Bahadurpur",
+      "gu": "બહાદરપુર",
+      "key": "chhotaudepur-sankheda-134"
+    },
+    {
+      "sr": "135",
+      "code": "135",
+      "en": "Ramsari",
+      "gu": "રામસરી",
+      "key": "chhotaudepur-sankheda-135"
+    },
+    {
+      "sr": "136",
+      "code": "136",
+      "en": "Kanankuwa",
+      "gu": "કાણાંકુવા",
+      "key": "chhotaudepur-sankheda-136"
+    },
+    {
+      "sr": "137",
+      "code": "137",
+      "en": "Padwan",
+      "gu": "પડવાણ",
+      "key": "chhotaudepur-sankheda-137"
+    },
+    {
+      "sr": "138",
+      "code": "138",
+      "en": "Amarpur",
+      "gu": "અમરપુર",
+      "key": "chhotaudepur-sankheda-138"
+    },
+    {
+      "sr": "139",
+      "code": "139",
+      "en": "Indral",
+      "gu": "ઈન્દ્ર્રાલ",
+      "key": "chhotaudepur-sankheda-139"
+    },
+    {
+      "sr": "140",
+      "code": "140",
+      "en": "Shri Gam Kanbi",
+      "gu": "શ્રી ગામ કણબી",
+      "key": "chhotaudepur-sankheda-140"
+    },
+    {
+      "sr": "141",
+      "code": "141",
+      "en": "Khunwad",
+      "gu": "ખુનવાડ",
+      "key": "chhotaudepur-sankheda-141"
+    },
+    {
+      "sr": "142",
+      "code": "142",
+      "en": "Damapura",
+      "gu": "દામાપુરા",
+      "key": "chhotaudepur-sankheda-142"
+    },
+    {
+      "sr": "143",
+      "code": "143",
+      "en": "Ghoda (Bo)",
+      "gu": "ઘોડા (બો)",
+      "key": "chhotaudepur-sankheda-143"
+    },
+    {
+      "sr": "144",
+      "code": "144",
+      "en": "Pratappura",
+      "gu": "પ્રતાપપુરા",
+      "key": "chhotaudepur-sankheda-144"
+    },
+    {
+      "sr": "145",
+      "code": "145",
+      "en": "Wadiya (Ra)",
+      "gu": "વડીયા(રા)",
+      "key": "chhotaudepur-sankheda-145"
+    },
+    {
+      "sr": "146",
+      "code": "146",
+      "en": "Raypur",
+      "gu": "રાયપુર",
+      "key": "chhotaudepur-sankheda-146"
+    },
+    {
+      "sr": "147",
+      "code": "147",
+      "en": "Sardiya",
+      "gu": "સરડીયા",
+      "key": "chhotaudepur-sankheda-147"
+    },
+    {
+      "sr": "148",
+      "code": "148",
+      "en": "Gundiya",
+      "gu": "ગુંડીયા",
+      "key": "chhotaudepur-sankheda-148"
+    },
+    {
+      "sr": "149",
+      "code": "149",
+      "en": "Kadwakuwa",
+      "gu": "કડવાકુઈ",
+      "key": "chhotaudepur-sankheda-149"
+    },
+    {
+      "sr": "150",
+      "code": "150",
+      "en": "Mobhiya",
+      "gu": "મોભીયા",
+      "key": "chhotaudepur-sankheda-150"
+    },
+    {
+      "sr": "151",
+      "code": "151",
+      "en": "Ratanpur (Ka)",
+      "gu": "રતનપુર (ક)",
+      "key": "chhotaudepur-sankheda-151"
+    },
+    {
+      "sr": "152",
+      "code": "152",
+      "en": "Damoli",
+      "gu": "દમોલી",
+      "key": "chhotaudepur-sankheda-152"
+    },
+    {
+      "sr": "153",
+      "code": "153",
+      "en": "Kotali",
+      "gu": "કોટાલી",
+      "key": "chhotaudepur-sankheda-153"
+    },
+    {
+      "sr": "154",
+      "code": "154",
+      "en": "Tankhla",
+      "gu": "તણખલા",
+      "key": "chhotaudepur-sankheda-154"
+    },
+    {
+      "sr": "155",
+      "code": "155",
+      "en": "Diwalipura",
+      "gu": "દિવાળીપુરા",
+      "key": "chhotaudepur-sankheda-155"
+    },
+    {
+      "sr": "156",
+      "code": "156",
+      "en": "Rampura",
+      "gu": "રામપુરા",
+      "key": "chhotaudepur-sankheda-156"
+    },
+    {
+      "sr": "157",
+      "code": "157",
+      "en": "Wadiya (Bi)",
+      "gu": "વડીયા(બી)",
+      "key": "chhotaudepur-sankheda-157"
+    },
+    {
+      "sr": "158",
+      "code": "158",
+      "en": "Karali",
+      "gu": "કરાલી",
+      "key": "chhotaudepur-sankheda-158"
+    },
+    {
+      "sr": "159",
+      "code": "159",
+      "en": "Bihora",
+      "gu": "બીહોરા",
+      "key": "chhotaudepur-sankheda-159"
+    },
+    {
+      "sr": "160",
+      "code": "160",
+      "en": "Kashipura",
+      "gu": "કાશીપુરા",
+      "key": "chhotaudepur-sankheda-160"
+    },
+    {
+      "sr": "161",
+      "code": "161",
+      "en": "Chamarwada",
+      "gu": "ચમરવાડા",
+      "key": "chhotaudepur-sankheda-161"
+    },
+    {
+      "sr": "162",
+      "code": "162",
+      "en": "Sajanpura",
+      "gu": "સજાણપુરા",
+      "key": "chhotaudepur-sankheda-162"
+    },
+    {
+      "sr": "163",
+      "code": "163",
+      "en": "Wasna (Se)",
+      "gu": "વાસણ(સે)",
+      "key": "chhotaudepur-sankheda-163"
+    },
+    {
+      "sr": "164",
+      "code": "164",
+      "en": "Angari",
+      "gu": "અંગારી",
+      "key": "chhotaudepur-sankheda-164"
+    },
+    {
+      "sr": "165",
+      "code": "165",
+      "en": "Gamdi Shekhlal",
+      "gu": "ગામડી શેખલાલ",
+      "key": "chhotaudepur-sankheda-165"
+    },
+    {
+      "sr": "166",
+      "code": "166",
+      "en": "Dudhpur",
+      "gu": "દુધપુર",
+      "key": "chhotaudepur-sankheda-166"
+    },
+    {
+      "sr": "167",
+      "code": "167",
+      "en": "Katholi",
+      "gu": "કઠોલી",
+      "key": "chhotaudepur-sankheda-167"
+    },
+    {
+      "sr": "168",
+      "code": "168",
+      "en": "Nandpur",
+      "gu": "નંદપુર",
+      "key": "chhotaudepur-sankheda-168"
+    },
+    {
+      "sr": "169",
+      "code": "169",
+      "en": "Gaudiya",
+      "gu": "ગૈડીયા",
+      "key": "chhotaudepur-sankheda-169"
+    },
+    {
+      "sr": "170",
+      "code": "170",
+      "en": "Bortalav",
+      "gu": "બોરતલાવ",
+      "key": "chhotaudepur-sankheda-170"
+    },
+    {
+      "sr": "171",
+      "code": "171",
+      "en": "Chandpur",
+      "gu": "ચાંદપુર",
+      "key": "chhotaudepur-sankheda-171"
+    },
+    {
+      "sr": "172",
+      "code": "172",
+      "en": "Virampura",
+      "gu": "વિરમપુરા",
+      "key": "chhotaudepur-sankheda-172"
+    },
+    {
+      "sr": "173",
+      "code": "173",
+      "en": "Sandhra",
+      "gu": "સણધરા",
+      "key": "chhotaudepur-sankheda-173"
+    },
+    {
+      "sr": "175",
+      "code": "175",
+      "en": "Garada",
+      "gu": "ગરડા",
+      "key": "chhotaudepur-sankheda-175"
+    },
+    {
+      "sr": "176",
+      "code": "176",
+      "en": "Welpur",
+      "gu": "વેલપુર",
+      "key": "chhotaudepur-sankheda-176"
+    },
+    {
+      "sr": "177",
+      "code": "177",
+      "en": "Shri Gam Dhanaka",
+      "gu": "શ્રી ગામ ઘાણકા",
+      "key": "chhotaudepur-sankheda-177"
+    },
+    {
+      "sr": "178",
+      "code": "178",
+      "en": "Soytha",
+      "gu": "સોયથા",
+      "key": "chhotaudepur-sankheda-178"
+    },
+    {
+      "sr": "179",
+      "code": "179",
+      "en": "Sonagir",
+      "gu": "સોનગીર",
+      "key": "chhotaudepur-sankheda-179"
+    },
+    {
+      "sr": "180",
+      "code": "180",
+      "en": "Kothiya",
+      "gu": "કોઠીયા",
+      "key": "chhotaudepur-sankheda-180"
+    },
+    {
+      "sr": "181",
+      "code": "181",
+      "en": "Ghantoli",
+      "gu": "ઘંટોલી",
+      "key": "chhotaudepur-sankheda-181"
+    },
+    {
+      "sr": "182",
+      "code": "182",
+      "en": "Parwata",
+      "gu": "પરવટા",
+      "key": "chhotaudepur-sankheda-182"
+    },
+    {
+      "sr": "183",
+      "code": "183",
+      "en": "Lunadra",
+      "gu": "લુણાદ્રા",
+      "key": "chhotaudepur-sankheda-183"
+    },
+    {
+      "sr": "184",
+      "code": "184",
+      "en": "Sinhadra",
+      "gu": "સિંહાદ્રા",
+      "key": "chhotaudepur-sankheda-184"
+    },
+    {
+      "sr": "185",
+      "code": "185",
+      "en": "Sankheda",
+      "gu": "સંખેડા",
+      "key": "chhotaudepur-sankheda-185"
+    },
+    {
+      "sr": "186",
+      "code": "186",
+      "en": "Sarangpur",
+      "gu": "સારંગપુર",
+      "key": "chhotaudepur-sankheda-186"
+    }
+  ]
+}

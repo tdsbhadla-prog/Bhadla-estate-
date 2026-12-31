@@ -1,0 +1,106 @@
+{
+  "id": "sabarmati",
+  "district": {
+    "en": "Ahmedabad",
+    "gu": "અમદાવાદ"
+  },
+  "taluka": {
+    "id": "sabarmati",
+    "en": "Sabarmati",
+    "gu": "સાબરમતી"
+  },
+  "count": 13,
+  "villages": [
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Paldi",
+      "gu": "પાલડી",
+      "key": "ahmedabad-sabarmati-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Kocharab",
+      "gu": "કોચરબ",
+      "key": "ahmedabad-sabarmati-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Chhadavad",
+      "gu": "છડાવડ",
+      "key": "ahmedabad-sabarmati-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Vadaj",
+      "gu": "વાડજ",
+      "key": "ahmedabad-sabarmati-021"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Vasna",
+      "gu": "વાસણા",
+      "key": "ahmedabad-sabarmati-023"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Achher",
+      "gu": "અચ્છેર",
+      "key": "ahmedabad-sabarmati-025"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Changijpur",
+      "gu": "ચંગીજપુર",
+      "key": "ahmedabad-sabarmati-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Usmanpura",
+      "gu": "ઉસ્માનપુરા",
+      "key": "ahmedabad-sabarmati-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Chandlodiya",
+      "gu": "ચાંદલોડીયા",
+      "key": "ahmedabad-sabarmati-029"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Ranip",
+      "gu": "રાણીપ",
+      "key": "ahmedabad-sabarmati-034"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Kali",
+      "gu": "કાળી",
+      "key": "ahmedabad-sabarmati-036"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Motera",
+      "gu": "મોટેરા",
+      "key": "ahmedabad-sabarmati-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Chandkheda",
+      "gu": "ચાંદખેડા",
+      "key": "ahmedabad-sabarmati-048"
+    }
+  ]
+}

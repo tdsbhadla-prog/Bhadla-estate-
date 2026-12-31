@@ -1,0 +1,337 @@
+{
+  "id": "hansot",
+  "district": {
+    "en": "Bharuch",
+    "gu": "ભરૂચ"
+  },
+  "taluka": {
+    "id": "hansot",
+    "en": "Hansot",
+    "gu": "હાંસોટ"
+  },
+  "count": 46,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Wansnoli",
+      "gu": "વાંસનોલી",
+      "key": "bharuch-hansot-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Pardi",
+      "gu": "પારડી",
+      "key": "bharuch-hansot-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Ambheta",
+      "gu": "અંભેટા",
+      "key": "bharuch-hansot-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Utraj",
+      "gu": "ઉતરાજ",
+      "key": "bharuch-hansot-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Shera",
+      "gu": "શેરા",
+      "key": "bharuch-hansot-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Modhiya",
+      "gu": "મોઢીયા",
+      "key": "bharuch-hansot-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Digas",
+      "gu": "દીગસ",
+      "key": "bharuch-hansot-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Mangrol",
+      "gu": "માંગરોલ",
+      "key": "bharuch-hansot-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Kalam",
+      "gu": "કલમ",
+      "key": "bharuch-hansot-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Asta",
+      "gu": "આસ્તા",
+      "key": "bharuch-hansot-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Alwa",
+      "gu": "અલવા",
+      "key": "bharuch-hansot-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Kanta-Sayna",
+      "gu": "કાંટા-સાયણ",
+      "key": "bharuch-hansot-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Badodra",
+      "gu": "બાડોદરા",
+      "key": "bharuch-hansot-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Katpor",
+      "gu": "કતપોર",
+      "key": "bharuch-hansot-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Dantrai",
+      "gu": "દંત્રાઈ",
+      "key": "bharuch-hansot-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Malnapor",
+      "gu": "માલણપોર",
+      "key": "bharuch-hansot-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Rayma",
+      "gu": "રાયમા",
+      "key": "bharuch-hansot-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Walner",
+      "gu": "વાલનેર",
+      "key": "bharuch-hansot-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Kudadra",
+      "gu": "કુડાદરા",
+      "key": "bharuch-hansot-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Rohid",
+      "gu": "રોહીદ",
+      "key": "bharuch-hansot-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Kathodra",
+      "gu": "કઠોદરા",
+      "key": "bharuch-hansot-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Ghodadra",
+      "gu": "ઘોડાદરા",
+      "key": "bharuch-hansot-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Pandwai",
+      "gu": "પંડવાઈ",
+      "key": "bharuch-hansot-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Dungra",
+      "gu": "ડુંગરા",
+      "key": "bharuch-hansot-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Parwat",
+      "gu": "પરવટ",
+      "key": "bharuch-hansot-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Sunevkalla",
+      "gu": "સુણેવકલ્લા",
+      "key": "bharuch-hansot-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Aniyadra",
+      "gu": "અણીયાદરા",
+      "key": "bharuch-hansot-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Bholav",
+      "gu": "બોલાવ",
+      "key": "bharuch-hansot-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Wadhwana",
+      "gu": "વધવાણ",
+      "key": "bharuch-hansot-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Chhilodra",
+      "gu": "છીલોદ્રા",
+      "key": "bharuch-hansot-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Jetpor",
+      "gu": "જેતપોર",
+      "key": "bharuch-hansot-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Wamleshwar",
+      "gu": "વમલેશ્વર",
+      "key": "bharuch-hansot-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Kantiyajal",
+      "gu": "કંટીયાજાલ",
+      "key": "bharuch-hansot-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Samli",
+      "gu": "સમલી",
+      "key": "bharuch-hansot-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Ankalva",
+      "gu": "આંકલવા",
+      "key": "bharuch-hansot-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Dhamrad",
+      "gu": "ધમરાડ",
+      "key": "bharuch-hansot-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Sunevkhurd",
+      "gu": "સુણેવખુર્દ",
+      "key": "bharuch-hansot-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Balota",
+      "gu": "બાલોતા",
+      "key": "bharuch-hansot-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Ilav",
+      "gu": "ઈલાવ",
+      "key": "bharuch-hansot-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Sadol",
+      "gu": "સાડોલ",
+      "key": "bharuch-hansot-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Asarma",
+      "gu": "આસરમા",
+      "key": "bharuch-hansot-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Obha",
+      "gu": "ઓભા",
+      "key": "bharuch-hansot-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Panjroli",
+      "gu": "પાંજરોલી",
+      "key": "bharuch-hansot-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Amod",
+      "gu": "આમોદ",
+      "key": "bharuch-hansot-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Kharch",
+      "gu": "ખરચ",
+      "key": "bharuch-hansot-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Hansot",
+      "gu": "હાંસોટ",
+      "key": "bharuch-hansot-046"
+    }
+  ]
+}

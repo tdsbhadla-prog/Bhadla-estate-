@@ -1,0 +1,148 @@
+{
+  "id": "ghatlodiya",
+  "district": {
+    "en": "Ahmedabad",
+    "gu": "અમદાવાદ"
+  },
+  "taluka": {
+    "id": "ghatlodiya",
+    "en": "Ghatlodiya",
+    "gu": "ઘાટલોડીયા"
+  },
+  "count": 19,
+  "villages": [
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Memnagar",
+      "gu": "મેમનગર",
+      "key": "ahmedabad-ghatlodiya-033"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Ghatlodiya",
+      "gu": "ઘાટલોડીયા",
+      "key": "ahmedabad-ghatlodiya-035"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Tragad",
+      "gu": "ત્રાગડ",
+      "key": "ahmedabad-ghatlodiya-045"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Charodi",
+      "gu": "છારોડી",
+      "key": "ahmedabad-ghatlodiya-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Ognaj",
+      "gu": "ઓગણજ",
+      "key": "ahmedabad-ghatlodiya-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Jagatpur",
+      "gu": "જગતપુર",
+      "key": "ahmedabad-ghatlodiya-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Chenpur",
+      "gu": "ચેનપુર",
+      "key": "ahmedabad-ghatlodiya-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Shilaj",
+      "gu": "શીલજ",
+      "key": "ahmedabad-ghatlodiya-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Thaltej",
+      "gu": "થલતેજ",
+      "key": "ahmedabad-ghatlodiya-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Bodakdev",
+      "gu": "બોડકદેવ",
+      "key": "ahmedabad-ghatlodiya-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Ambali",
+      "gu": "આંબલી",
+      "key": "ahmedabad-ghatlodiya-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Gota",
+      "gu": "ગોતા",
+      "key": "ahmedabad-ghatlodiya-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Sola",
+      "gu": "સોલા",
+      "key": "ahmedabad-ghatlodiya-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Bhadaj",
+      "gu": "ભાડજ",
+      "key": "ahmedabad-ghatlodiya-059"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Bopal",
+      "gu": "બોપલ",
+      "key": "ahmedabad-ghatlodiya-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Dhuma",
+      "gu": "ધુમા",
+      "key": "ahmedabad-ghatlodiya-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Khodiyar",
+      "gu": "ખોડીયાર",
+      "key": "ahmedabad-ghatlodiya-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Lapkaman",
+      "gu": "લપકામણ",
+      "key": "ahmedabad-ghatlodiya-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Lilapur",
+      "gu": "લીલાપુર",
+      "key": "ahmedabad-ghatlodiya-065"
+    }
+  ]
+}

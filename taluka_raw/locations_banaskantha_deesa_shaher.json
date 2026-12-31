@@ -1,0 +1,29 @@
+{
+  "id": "deesa-shaher",
+  "district": {
+    "en": "Banaskantha",
+    "gu": "બનાસકાંઠા"
+  },
+  "taluka": {
+    "id": "deesa-shaher",
+    "en": "Deesa Shaher",
+    "gu": "ડીસા શહેર"
+  },
+  "count": 2,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Rajpur",
+      "gu": "રાજપુર",
+      "key": "banaskantha-deesa-shaher-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Nava Deesa",
+      "gu": "નવા ડીસા",
+      "key": "banaskantha-deesa-shaher-002"
+    }
+  ]
+}

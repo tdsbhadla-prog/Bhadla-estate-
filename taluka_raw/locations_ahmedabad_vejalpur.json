@@ -1,0 +1,92 @@
+{
+  "id": "vejalpur",
+  "district": {
+    "en": "Ahmedabad",
+    "gu": "અમદાવાદ"
+  },
+  "taluka": {
+    "id": "vejalpur",
+    "en": "Vejalpur",
+    "gu": "વેજલપુર"
+  },
+  "count": 11,
+  "villages": [
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Vejalpur",
+      "gu": "વેજલપુર",
+      "key": "ahmedabad-vejalpur-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Sarkhej",
+      "gu": "સરખેજ",
+      "key": "ahmedabad-vejalpur-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Okaf",
+      "gu": "ઓકાફ",
+      "key": "ahmedabad-vejalpur-032"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Makarba",
+      "gu": "મકરબા",
+      "key": "ahmedabad-vejalpur-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Vastrapur",
+      "gu": "વસ્ત્રાપુર",
+      "key": "ahmedabad-vejalpur-041"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Maktampur",
+      "gu": "મક્તમપુર",
+      "key": "ahmedabad-vejalpur-043"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Jodhpur",
+      "gu": "જોધપુર",
+      "key": "ahmedabad-vejalpur-046"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Fatehwadi",
+      "gu": "ફતેહવાડી",
+      "key": "ahmedabad-vejalpur-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Vanazar",
+      "gu": "વણાઝર",
+      "key": "ahmedabad-vejalpur-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Bakrol-Badrabad",
+      "gu": "બાકરોલ-બાદરાબાદ",
+      "key": "ahmedabad-vejalpur-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Badrabad",
+      "gu": "બાદરાબાદ",
+      "key": "ahmedabad-vejalpur-064"
+    }
+  ]
+}

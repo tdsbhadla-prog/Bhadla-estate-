@@ -1,0 +1,365 @@
+{
+  "id": "fatehpura",
+  "district": {
+    "en": "Dahod",
+    "gu": "દાહોદ"
+  },
+  "taluka": {
+    "id": "fatehpura",
+    "en": "Fatehpura",
+    "gu": "ફતેપુરા"
+  },
+  "count": 50,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Fatehpura",
+      "gu": "ફતેપુરા",
+      "key": "dahod-fatehpura-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Karodiya Purva",
+      "gu": "કરોડીયાપૂર્વ",
+      "key": "dahod-fatehpura-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Vadwas",
+      "gu": "વડવાસ",
+      "key": "dahod-fatehpura-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Salra",
+      "gu": "સલરા",
+      "key": "dahod-fatehpura-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Dungar",
+      "gu": "ડુંગર",
+      "key": "dahod-fatehpura-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Gadra",
+      "gu": "ગડરા",
+      "key": "dahod-fatehpura-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Zher",
+      "gu": "ઝેર",
+      "key": "dahod-fatehpura-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Patwel",
+      "gu": "પાટવેલ",
+      "key": "dahod-fatehpura-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Aaptalai",
+      "gu": "આપતળાઈ",
+      "key": "dahod-fatehpura-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Nawagam",
+      "gu": "નવાગામ",
+      "key": "dahod-fatehpura-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Jagola",
+      "gu": "જગોલા",
+      "key": "dahod-fatehpura-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Nawatlav",
+      "gu": "નવાતળાવ",
+      "key": "dahod-fatehpura-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Wandariya Purva",
+      "gu": "વાંદરીયાપૂર્વ",
+      "key": "dahod-fatehpura-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Jalai",
+      "gu": "જલાઈ",
+      "key": "dahod-fatehpura-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Nani Charoli",
+      "gu": "નાનીચરોલી",
+      "key": "dahod-fatehpura-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Moti Charoli",
+      "gu": "મોટીચરોલી",
+      "key": "dahod-fatehpura-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Chhalor",
+      "gu": "છાલોર",
+      "key": "dahod-fatehpura-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Piplara",
+      "gu": "પીપલારા",
+      "key": "dahod-fatehpura-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Barsaleda",
+      "gu": "બારસાલેડા",
+      "key": "dahod-fatehpura-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Ghughas",
+      "gu": "ઘુઘસ",
+      "key": "dahod-fatehpura-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Karmel",
+      "gu": "કરમેલ",
+      "key": "dahod-fatehpura-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Mormahudi",
+      "gu": "મોરમહુડી",
+      "key": "dahod-fatehpura-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Moti Shero",
+      "gu": "મોટીશેરો",
+      "key": "dahod-fatehpura-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Valundi",
+      "gu": "વલુંડી",
+      "key": "dahod-fatehpura-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Wawdi Purva",
+      "gu": "વાવડીપૂર્વ",
+      "key": "dahod-fatehpura-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Bhiyor",
+      "gu": "ભીચોર",
+      "key": "dahod-fatehpura-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Dungra",
+      "gu": "ડુંગરા",
+      "key": "dahod-fatehpura-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Wangad",
+      "gu": "વાંગડ",
+      "key": "dahod-fatehpura-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Fatehgadi",
+      "gu": "ફતેગડી",
+      "key": "dahod-fatehpura-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Maghwa",
+      "gu": "માઘવા",
+      "key": "dahod-fatehpura-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Vatli",
+      "gu": "વટલી",
+      "key": "dahod-fatehpura-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Pipliya",
+      "gu": "પીપલીયા",
+      "key": "dahod-fatehpura-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Dhudhela",
+      "gu": "ઢઢેલા",
+      "key": "dahod-fatehpura-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Inta",
+      "gu": "ઈંટા",
+      "key": "dahod-fatehpura-034"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Dungaranapani",
+      "gu": "ડુંગરાનાપાણી",
+      "key": "dahod-fatehpura-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Moti Rel Purva",
+      "gu": "મોટીરેલપૂર્વ",
+      "key": "dahod-fatehpura-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Moti Nadukan",
+      "gu": "મોટીનાદુકણ",
+      "key": "dahod-fatehpura-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Nani Nadukan",
+      "gu": "નાનીનાદુકણ",
+      "key": "dahod-fatehpura-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Kupda",
+      "gu": "કુપડા",
+      "key": "dahod-fatehpura-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Jatnanamuvada",
+      "gu": "જતનનામુવાડા",
+      "key": "dahod-fatehpura-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Limdiya",
+      "gu": "લીમડીયા",
+      "key": "dahod-fatehpura-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Ratanpurnesh",
+      "gu": "રતનપુરનેશ",
+      "key": "dahod-fatehpura-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Kankasiya",
+      "gu": "કંકાસીયા",
+      "key": "dahod-fatehpura-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Neshdamorni",
+      "gu": "નેશડામોરની",
+      "key": "dahod-fatehpura-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Kumanamuvada",
+      "gu": "કુમાનામુવાડા",
+      "key": "dahod-fatehpura-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Nani Rel Purva",
+      "gu": "નાનીરેલપૂર્વ",
+      "key": "dahod-fatehpura-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Nana Sarnaiya",
+      "gu": "નાનાસરણૈયા",
+      "key": "dahod-fatehpura-049"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Bariyanihathod",
+      "gu": "બારીયાનીહાથોડ",
+      "key": "dahod-fatehpura-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Bawanihathod",
+      "gu": "બાવાનીહાથોડ",
+      "key": "dahod-fatehpura-053"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Waghwadla",
+      "gu": "વાઘવડલા",
+      "key": "dahod-fatehpura-063"
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "id": "dwarka",
+  "district": {
+    "en": "Devbhumi Dwarka",
+    "gu": "દેવભુમિ દ્વારકા"
+  },
+  "taluka": {
+    "id": "dwarka",
+    "en": "Dwarka",
+    "gu": "દ્વારકા"
+  },
+  "count": 45,
+  "villages": [
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Arambhada",
+      "gu": "આરંભડા",
+      "key": "devbhumi-dwarka-dwarka-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Bhimrana",
+      "gu": "ભીમરાણા",
+      "key": "devbhumi-dwarka-dwarka-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Padli",
+      "gu": "પાડલી",
+      "key": "devbhumi-dwarka-dwarka-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Hamusar",
+      "gu": "હમુસર",
+      "key": "devbhumi-dwarka-dwarka-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Shamlasar",
+      "gu": "શામળાસર",
+      "key": "devbhumi-dwarka-dwarka-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Positra",
+      "gu": "પોશીત્રા",
+      "key": "devbhumi-dwarka-dwarka-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Rajpara",
+      "gu": "રાજપરા",
+      "key": "devbhumi-dwarka-dwarka-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Goriyari",
+      "gu": "ગોરીયારી",
+      "key": "devbhumi-dwarka-dwarka-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Ghadechi",
+      "gu": "ઘડેથી",
+      "key": "devbhumi-dwarka-dwarka-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Mojap",
+      "gu": "મોજપ",
+      "key": "devbhumi-dwarka-dwarka-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Batisa",
+      "gu": "બાટીસા",
+      "key": "devbhumi-dwarka-dwarka-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Rangasar",
+      "gu": "રાંગાસર",
+      "key": "devbhumi-dwarka-dwarka-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Nageshwar",
+      "gu": "નાગેશ્વર",
+      "key": "devbhumi-dwarka-dwarka-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Mulvel",
+      "gu": "મુળવેલ",
+      "key": "devbhumi-dwarka-dwarka-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Khatumbha",
+      "gu": "ખતુંમ્ભા",
+      "key": "devbhumi-dwarka-dwarka-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Kalyanpur",
+      "gu": "કલ્યાણપુર",
+      "key": "devbhumi-dwarka-dwarka-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Vasai",
+      "gu": "વસઈ",
+      "key": "devbhumi-dwarka-dwarka-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Makanpur",
+      "gu": "મકનપુર",
+      "key": "devbhumi-dwarka-dwarka-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Shivrajpur",
+      "gu": "શીવરાજપુર",
+      "key": "devbhumi-dwarka-dwarka-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Varwala",
+      "gu": "વરવાળા",
+      "key": "devbhumi-dwarka-dwarka-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Tobar",
+      "gu": "ટોબર",
+      "key": "devbhumi-dwarka-dwarka-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Mevasa",
+      "gu": "મેવાસા",
+      "key": "devbhumi-dwarka-dwarka-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Dhrasanvel",
+      "gu": "ધ્રાસણવેલ",
+      "key": "devbhumi-dwarka-dwarka-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Mulvasar",
+      "gu": "મુળવાસર",
+      "key": "devbhumi-dwarka-dwarka-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Aniyari",
+      "gu": "અણીયારી",
+      "key": "devbhumi-dwarka-dwarka-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Tupani",
+      "gu": "ટુપણી",
+      "key": "devbhumi-dwarka-dwarka-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Nana Bhavda",
+      "gu": "નાના ભાવડા",
+      "key": "devbhumi-dwarka-dwarka-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Mota Bhavda",
+      "gu": "મોટા ભાવડા",
+      "key": "devbhumi-dwarka-dwarka-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Korada",
+      "gu": "કોરાડા",
+      "key": "devbhumi-dwarka-dwarka-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Bardiya",
+      "gu": "બરડીયા",
+      "key": "devbhumi-dwarka-dwarka-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Vachchhu",
+      "gu": "વાચ્છુ",
+      "key": "devbhumi-dwarka-dwarka-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Dhinki",
+      "gu": "ધીણકી",
+      "key": "devbhumi-dwarka-dwarka-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Charkla",
+      "gu": "ચરકલા",
+      "key": "devbhumi-dwarka-dwarka-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Lovrali",
+      "gu": "લોવરાલી",
+      "key": "devbhumi-dwarka-dwarka-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Gorinja",
+      "gu": "ગોરીંજા",
+      "key": "devbhumi-dwarka-dwarka-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Juni Dhrevad",
+      "gu": "જુની ધ્રેવાડ",
+      "key": "devbhumi-dwarka-dwarka-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Navi Dhrevad",
+      "gu": "નવી ધ્રેવાડ",
+      "key": "devbhumi-dwarka-dwarka-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Meripur",
+      "gu": "મેરીપુર",
+      "key": "devbhumi-dwarka-dwarka-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Okhamadhi",
+      "gu": "ઓખામઢી",
+      "key": "devbhumi-dwarka-dwarka-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Kuranga",
+      "gu": "કુરંગા",
+      "key": "devbhumi-dwarka-dwarka-041"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Bet",
+      "gu": "બેટ",
+      "key": "devbhumi-dwarka-dwarka-061"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Mithapur",
+      "gu": "મીઠાપુર",
+      "key": "devbhumi-dwarka-dwarka-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Okha",
+      "gu": "ઓખા",
+      "key": "devbhumi-dwarka-dwarka-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Dwarka",
+      "gu": "દ્વારકા",
+      "key": "devbhumi-dwarka-dwarka-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Surajkaradi",
+      "gu": "સુરજકરાડી",
+      "key": "devbhumi-dwarka-dwarka-081"
+    }
+  ]
+}

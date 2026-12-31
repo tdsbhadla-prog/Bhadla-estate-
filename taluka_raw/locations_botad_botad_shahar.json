@@ -1,0 +1,22 @@
+{
+  "id": "botad-shahar",
+  "district": {
+    "en": "Botad",
+    "gu": "બોટાદ"
+  },
+  "taluka": {
+    "id": "botad-shahar",
+    "en": "Botad Shahar",
+    "gu": "બોટાદ શહેર"
+  },
+  "count": 1,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Botad (City)",
+      "gu": "બોટાદ (સીટી)",
+      "key": "botad-botad-shahar-001"
+    }
+  ]
+}

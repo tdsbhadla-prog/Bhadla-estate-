@@ -1,0 +1,323 @@
+{
+  "id": "dhandhuka",
+  "district": {
+    "en": "Ahmedabad",
+    "gu": "અમદાવાદ"
+  },
+  "taluka": {
+    "id": "dhandhuka",
+    "en": "Dhandhuka",
+    "gu": "ધંધુકા"
+  },
+  "count": 44,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Khadol",
+      "gu": "ખડોળ",
+      "key": "ahmedabad-dhandhuka-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Zanzarka",
+      "gu": "ઝાંઝરકા",
+      "key": "ahmedabad-dhandhuka-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Nanatradiya",
+      "gu": "નાનાત્રાડીયા",
+      "key": "ahmedabad-dhandhuka-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Motatradiya",
+      "gu": "મોટાત્રાડીયા",
+      "key": "ahmedabad-dhandhuka-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Bajarda",
+      "gu": "બાજરડા",
+      "key": "ahmedabad-dhandhuka-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Sarval",
+      "gu": "સરવાળ",
+      "key": "ahmedabad-dhandhuka-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Adval",
+      "gu": "અડવાળ",
+      "key": "ahmedabad-dhandhuka-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Rayka",
+      "gu": "રાયકા",
+      "key": "ahmedabad-dhandhuka-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Jaliya",
+      "gu": "જાલીયા",
+      "key": "ahmedabad-dhandhuka-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Charodiya",
+      "gu": "છારોડીયા",
+      "key": "ahmedabad-dhandhuka-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Vasna",
+      "gu": "વાસણા",
+      "key": "ahmedabad-dhandhuka-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Chhasiyana",
+      "gu": "છસીયાણા",
+      "key": "ahmedabad-dhandhuka-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Galsana",
+      "gu": "ગલસાણા",
+      "key": "ahmedabad-dhandhuka-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Morsiya",
+      "gu": "મોરસીયા",
+      "key": "ahmedabad-dhandhuka-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Vagad",
+      "gu": "વાગડ",
+      "key": "ahmedabad-dhandhuka-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Gunjar",
+      "gu": "ગુંજાર",
+      "key": "ahmedabad-dhandhuka-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Kotda",
+      "gu": "કોટડા",
+      "key": "ahmedabad-dhandhuka-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Khasta",
+      "gu": "ખસ્તા",
+      "key": "ahmedabad-dhandhuka-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Kothdiya",
+      "gu": "કોઠડીયા",
+      "key": "ahmedabad-dhandhuka-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Rojka",
+      "gu": "રોજકા",
+      "key": "ahmedabad-dhandhuka-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Padana",
+      "gu": "પડાણા",
+      "key": "ahmedabad-dhandhuka-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Salasar",
+      "gu": "સાલાસર",
+      "key": "ahmedabad-dhandhuka-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Ani Bhimji",
+      "gu": "અણી ભીમજી",
+      "key": "ahmedabad-dhandhuka-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Jaska",
+      "gu": "જસ્કા",
+      "key": "ahmedabad-dhandhuka-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Zinzar",
+      "gu": "ઝીંઝર",
+      "key": "ahmedabad-dhandhuka-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Kharad",
+      "gu": "ખરડ",
+      "key": "ahmedabad-dhandhuka-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Afaru",
+      "gu": "આફરૂ",
+      "key": "ahmedabad-dhandhuka-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Bhalgamda",
+      "gu": "ભલગામડા",
+      "key": "ahmedabad-dhandhuka-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Tagdi",
+      "gu": "તગડી",
+      "key": "ahmedabad-dhandhuka-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Parbadi",
+      "gu": "પરબડી",
+      "key": "ahmedabad-dhandhuka-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Haripura",
+      "gu": "હરિપુરા",
+      "key": "ahmedabad-dhandhuka-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Dhandhuka",
+      "gu": "ધંધુકા",
+      "key": "ahmedabad-dhandhuka-032"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Fedra",
+      "gu": "ફેદરા",
+      "key": "ahmedabad-dhandhuka-034"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Fatepur",
+      "gu": "ફતેપુર",
+      "key": "ahmedabad-dhandhuka-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Pachham",
+      "gu": "પચ્છમ",
+      "key": "ahmedabad-dhandhuka-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Ratanpur",
+      "gu": "રતનપુર",
+      "key": "ahmedabad-dhandhuka-041"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Umargadh",
+      "gu": "ઉમરગઢ",
+      "key": "ahmedabad-dhandhuka-067"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Pipal",
+      "gu": "પીપળ",
+      "key": "ahmedabad-dhandhuka-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Unchdi",
+      "gu": "ઉંચડી",
+      "key": "ahmedabad-dhandhuka-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Hadala",
+      "gu": "હડાળા",
+      "key": "ahmedabad-dhandhuka-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Dholi",
+      "gu": "ધોળી",
+      "key": "ahmedabad-dhandhuka-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Jashapar",
+      "gu": "જશાપર",
+      "key": "ahmedabad-dhandhuka-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Vakhatpar",
+      "gu": "વખતપર",
+      "key": "ahmedabad-dhandhuka-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Rangpur",
+      "gu": "રંગપુર",
+      "key": "ahmedabad-dhandhuka-076"
+    }
+  ]
+}

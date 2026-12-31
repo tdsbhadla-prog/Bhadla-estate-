@@ -1,0 +1,309 @@
+{
+  "id": "kadwal",
+  "district": {
+    "en": "Chhotaudepur",
+    "gu": "છોટાઉદેપુર"
+  },
+  "taluka": {
+    "id": "kadwal",
+    "en": "Kadwal",
+    "gu": "કદવાલ"
+  },
+  "count": 42,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Kanda",
+      "gu": "કંડા",
+      "key": "chhotaudepur-kadwal-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Borakanda",
+      "gu": "બોરાકંડા",
+      "key": "chhotaudepur-kadwal-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Bhikhapura",
+      "gu": "ભીખાપુરા",
+      "key": "chhotaudepur-kadwal-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Gadh",
+      "gu": "ગઢ",
+      "key": "chhotaudepur-kadwal-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Jogpura (Dungar)",
+      "gu": "જોગપુરા (ડુંગર)",
+      "key": "chhotaudepur-kadwal-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Chuli",
+      "gu": "ચુલી",
+      "key": "chhotaudepur-kadwal-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Muwada",
+      "gu": "મુવાડા",
+      "key": "chhotaudepur-kadwal-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Samdi",
+      "gu": "સમડી",
+      "key": "chhotaudepur-kadwal-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Virpur",
+      "gu": "વિરપુર",
+      "key": "chhotaudepur-kadwal-009"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Jambha",
+      "gu": "જાંમ્ભા",
+      "key": "chhotaudepur-kadwal-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Khatas",
+      "gu": "ખટાસ",
+      "key": "chhotaudepur-kadwal-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Oliya Uchakalam",
+      "gu": "ઓલીયાકલમ",
+      "key": "chhotaudepur-kadwal-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Mota Amadra (Ka)",
+      "gu": "મોટા અમાદરા (ક)",
+      "key": "chhotaudepur-kadwal-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Nana Amadra (Ka)",
+      "gu": "નાના અમાદરા (ક)",
+      "key": "chhotaudepur-kadwal-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Kadwal",
+      "gu": "કદવાલ",
+      "key": "chhotaudepur-kadwal-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Rajpur (Ka)",
+      "gu": "રાજપુર (ક)",
+      "key": "chhotaudepur-kadwal-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Kadwapura",
+      "gu": "કડવાપુરા",
+      "key": "chhotaudepur-kadwal-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Moti Khandi",
+      "gu": "મોટી ખાંડી",
+      "key": "chhotaudepur-kadwal-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Kheda",
+      "gu": "ખેડા",
+      "key": "chhotaudepur-kadwal-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Wasangadh",
+      "gu": "વસનગઢ",
+      "key": "chhotaudepur-kadwal-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Ghata",
+      "gu": "ઘાટા",
+      "key": "chhotaudepur-kadwal-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Kundal",
+      "gu": "કુંડલ",
+      "key": "chhotaudepur-kadwal-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Aambhakhunt",
+      "gu": "આંમ્બાખુંટ",
+      "key": "chhotaudepur-kadwal-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Motipura (Ka)",
+      "gu": "મોતીપુરા (ક)",
+      "key": "chhotaudepur-kadwal-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Satun",
+      "gu": "સટુન",
+      "key": "chhotaudepur-kadwal-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Bar",
+      "gu": "બાર",
+      "key": "chhotaudepur-kadwal-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Udhanitha",
+      "gu": "ઉઢણીથા",
+      "key": "chhotaudepur-kadwal-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Gundi",
+      "gu": "ગુન્દી",
+      "key": "chhotaudepur-kadwal-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Wadoth",
+      "gu": "વડોથ",
+      "key": "chhotaudepur-kadwal-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Pani",
+      "gu": "પાની",
+      "key": "chhotaudepur-kadwal-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Nani Khandi",
+      "gu": "નાની ખાંડી",
+      "key": "chhotaudepur-kadwal-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Kalikuva",
+      "gu": "કાલીકુઈ",
+      "key": "chhotaudepur-kadwal-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Zari",
+      "gu": "ઝરી",
+      "key": "chhotaudepur-kadwal-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Bhabhar",
+      "gu": "ભાભર",
+      "key": "chhotaudepur-kadwal-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Itwada (Dungar)",
+      "gu": "ઈટવાડા (ડુંગર)",
+      "key": "chhotaudepur-kadwal-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Jogpura (Dumala)",
+      "gu": "જોગપુરા (દુમાલા)",
+      "key": "chhotaudepur-kadwal-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Kewda",
+      "gu": "કેવડા",
+      "key": "chhotaudepur-kadwal-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Dhanpur",
+      "gu": "ધનપુર",
+      "key": "chhotaudepur-kadwal-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Chethapur",
+      "gu": "ચેથાપુર",
+      "key": "chhotaudepur-kadwal-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Lunaja",
+      "gu": "લુનાજા",
+      "key": "chhotaudepur-kadwal-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Mudhai",
+      "gu": "મુઢાઈ",
+      "key": "chhotaudepur-kadwal-042"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Chaina",
+      "gu": "ચૈણા",
+      "key": "chhotaudepur-kadwal-044"
+    }
+  ]
+}

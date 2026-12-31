@@ -1,0 +1,50 @@
+{
+  "id": "bhavnagar_city_west",
+  "district": {
+    "en": "Bhavnagar",
+    "gu": "ભાવનગર"
+  },
+  "taluka": {
+    "id": "bhavnagar_city_west",
+    "en": "Bhavnagar City (West)",
+    "gu": "ભાવનગર શહેર (પશ્ચિમ)"
+  },
+  "count": 5,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Chitra",
+      "gu": "ચિત્રા",
+      "key": "bhavnagar-bhavnagar-city-west-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Fulsar",
+      "gu": "ફુલસર",
+      "key": "bhavnagar-bhavnagar-city-west-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Vadva",
+      "gu": "વડવા",
+      "key": "bhavnagar-bhavnagar-city-west-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Nari",
+      "gu": "નારી",
+      "key": "bhavnagar-bhavnagar-city-west-004"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Sidsar",
+      "gu": "સીદસર",
+      "key": "bhavnagar-bhavnagar-city-west-008"
+    }
+  ]
+}

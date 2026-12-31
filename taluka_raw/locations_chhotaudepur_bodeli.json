@@ -1,0 +1,1079 @@
+{
+  "id": "bodeli",
+  "district": {
+    "en": "Chhotaudepur",
+    "gu": "છોટાઉદેપુર"
+  },
+  "taluka": {
+    "id": "bodeli",
+    "en": "Bodeli",
+    "gu": "બોડેલી"
+  },
+  "count": 152,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Sagwa",
+      "gu": "સાગવા",
+      "key": "chhotaudepur-bodeli-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Zand",
+      "gu": "ઝંડ",
+      "key": "chhotaudepur-bodeli-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Lambhiya",
+      "gu": "લાંભીયા",
+      "key": "chhotaudepur-bodeli-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Motaraska",
+      "gu": "મોટારાસ્કા",
+      "key": "chhotaudepur-bodeli-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Bobdakuwa",
+      "gu": "બોબડાકુવા",
+      "key": "chhotaudepur-bodeli-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Naniraski",
+      "gu": "નાનીરાસ્કી",
+      "key": "chhotaudepur-bodeli-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Kathiyari",
+      "gu": "કઠીયારી",
+      "key": "chhotaudepur-bodeli-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Jesingpura",
+      "gu": "જેસીંગપુરા",
+      "key": "chhotaudepur-bodeli-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Motipura",
+      "gu": "મોતીપુરા",
+      "key": "chhotaudepur-bodeli-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Gajipura",
+      "gu": "ગાજીપુરા",
+      "key": "chhotaudepur-bodeli-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Targol",
+      "gu": "તરગોળ",
+      "key": "chhotaudepur-bodeli-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Rajpari",
+      "gu": "રાજપરી",
+      "key": "chhotaudepur-bodeli-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Achhali",
+      "gu": "અછાલી",
+      "key": "chhotaudepur-bodeli-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Wanderda",
+      "gu": "વાંદરડા",
+      "key": "chhotaudepur-bodeli-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Khandiya",
+      "gu": "ખાંડીયા",
+      "key": "chhotaudepur-bodeli-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Kharakuwa",
+      "gu": "ખારાકુવા",
+      "key": "chhotaudepur-bodeli-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Pachhisgam",
+      "gu": "પચ્ચીંસગામ",
+      "key": "chhotaudepur-bodeli-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Bamkuwa",
+      "gu": "બમકુઈ",
+      "key": "chhotaudepur-bodeli-018"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Morkhla",
+      "gu": "મોરખલા",
+      "key": "chhotaudepur-bodeli-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Lawed",
+      "gu": "લવેડ",
+      "key": "chhotaudepur-bodeli-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Kundi Uchakalam",
+      "gu": "કુંડી ઉચાકલમ",
+      "key": "chhotaudepur-bodeli-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Ratanpur Thana",
+      "gu": "રતનપુર થાણા",
+      "key": "chhotaudepur-bodeli-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Kathmandwa",
+      "gu": "કઠમાંડવા",
+      "key": "chhotaudepur-bodeli-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Nawapura",
+      "gu": "નવાપુરા",
+      "key": "chhotaudepur-bodeli-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Garol",
+      "gu": "ગરોલ",
+      "key": "chhotaudepur-bodeli-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Samadhi",
+      "gu": "સમધી",
+      "key": "chhotaudepur-bodeli-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Salpura",
+      "gu": "સાલપુરા",
+      "key": "chhotaudepur-bodeli-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Zankharpura",
+      "gu": "ઝાંખરપુરા",
+      "key": "chhotaudepur-bodeli-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Rajkherwa",
+      "gu": "રાજખેરવા",
+      "key": "chhotaudepur-bodeli-030"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Alikherwa",
+      "gu": "અલીખેરવા",
+      "key": "chhotaudepur-bodeli-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Dhokliya",
+      "gu": "ઢોકલીયા",
+      "key": "chhotaudepur-bodeli-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Kadila",
+      "gu": "કડીલા",
+      "key": "chhotaudepur-bodeli-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Bamroli",
+      "gu": "બામરોલી",
+      "key": "chhotaudepur-bodeli-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Patna",
+      "gu": "પાટણા",
+      "key": "chhotaudepur-bodeli-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Pitha",
+      "gu": "પીઠા",
+      "key": "chhotaudepur-bodeli-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Jojwa",
+      "gu": "જોજવા",
+      "key": "chhotaudepur-bodeli-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Surya",
+      "gu": "સુર્યા",
+      "key": "chhotaudepur-bodeli-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Kum.T.Bahadurpura",
+      "gu": "કું.ટ.બહાદરપુરા",
+      "key": "chhotaudepur-bodeli-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Dormar",
+      "gu": "ડોરમાર",
+      "key": "chhotaudepur-bodeli-041"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Khokhariweri",
+      "gu": "ખોખરીવેરી",
+      "key": "chhotaudepur-bodeli-044"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Bhadrali",
+      "gu": "ભદ્રાલી",
+      "key": "chhotaudepur-bodeli-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Pichhwada",
+      "gu": "પીછુવાડા",
+      "key": "chhotaudepur-bodeli-049"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Mankni",
+      "gu": "માંકણી",
+      "key": "chhotaudepur-bodeli-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Kathola",
+      "gu": "કથોલા",
+      "key": "chhotaudepur-bodeli-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Mudhiyari",
+      "gu": "મુઢીયારી",
+      "key": "chhotaudepur-bodeli-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Bamroli",
+      "gu": "બામરોલી",
+      "key": "chhotaudepur-bodeli-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Shivjipura",
+      "gu": "શિવજીપુરા",
+      "key": "chhotaudepur-bodeli-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Wajpur",
+      "gu": "વાજપુર",
+      "key": "chhotaudepur-bodeli-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Walothi",
+      "gu": "વાલોઠી",
+      "key": "chhotaudepur-bodeli-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Mota Katwa",
+      "gu": "મોટા કાટવા",
+      "key": "chhotaudepur-bodeli-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Nana Katwa",
+      "gu": "નાના કાટવા",
+      "key": "chhotaudepur-bodeli-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Patalpur",
+      "gu": "પાતલપુર",
+      "key": "chhotaudepur-bodeli-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Dharoli",
+      "gu": "ધારોલી",
+      "key": "chhotaudepur-bodeli-061"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Fatepura",
+      "gu": "ફતેપુરા",
+      "key": "chhotaudepur-bodeli-062"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Jogipura",
+      "gu": "જોગીપુરા",
+      "key": "chhotaudepur-bodeli-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Dholpur",
+      "gu": "ધોલપુર",
+      "key": "chhotaudepur-bodeli-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Fazalpur",
+      "gu": "ફાજલપુર",
+      "key": "chhotaudepur-bodeli-065"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Fata",
+      "gu": "ફાટા",
+      "key": "chhotaudepur-bodeli-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Uchapan",
+      "gu": "ઉચાપાન",
+      "key": "chhotaudepur-bodeli-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Ghagharpura",
+      "gu": "ઘાઘરપુરા",
+      "key": "chhotaudepur-bodeli-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Segwa Simdi",
+      "gu": "સેગવા સીમડી",
+      "key": "chhotaudepur-bodeli-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Waghwa",
+      "gu": "વાઘવા",
+      "key": "chhotaudepur-bodeli-080"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Dabherai",
+      "gu": "ડભેરાઈ",
+      "key": "chhotaudepur-bodeli-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Gogdiya",
+      "gu": "ગોગડીયા",
+      "key": "chhotaudepur-bodeli-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Motipura (Gadoth)",
+      "gu": "મોતીપુરા (ગડોત)",
+      "key": "chhotaudepur-bodeli-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Nani Bumdi",
+      "gu": "નાની બુમડી",
+      "key": "chhotaudepur-bodeli-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Chhachhadra",
+      "gu": "છછાદરા",
+      "key": "chhotaudepur-bodeli-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Khodiya",
+      "gu": "ખોડીયા",
+      "key": "chhotaudepur-bodeli-092"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Panoj",
+      "gu": "પાણોજ",
+      "key": "chhotaudepur-bodeli-094"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Savjipura",
+      "gu": "સવજીપુરા",
+      "key": "chhotaudepur-bodeli-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Kapdiya",
+      "gu": "કાપડીયા",
+      "key": "chhotaudepur-bodeli-096"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Moti Bumdi",
+      "gu": "મોટી બુમડી",
+      "key": "chhotaudepur-bodeli-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Patiya",
+      "gu": "પાટીયા",
+      "key": "chhotaudepur-bodeli-099"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Nana Butiyapura",
+      "gu": "નાના બુટીયાપુરા",
+      "key": "chhotaudepur-bodeli-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Mota Butiyapura",
+      "gu": "મોટા બુટીયાપુરા",
+      "key": "chhotaudepur-bodeli-101"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Wisadi",
+      "gu": "વીસાડી",
+      "key": "chhotaudepur-bodeli-102"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Ranbhun",
+      "gu": "રણભુન",
+      "key": "chhotaudepur-bodeli-103"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Pandhra",
+      "gu": "પાંધરા",
+      "key": "chhotaudepur-bodeli-104"
+    },
+    {
+      "sr": "105",
+      "code": "105",
+      "en": "Amalpur",
+      "gu": "અમલપુર",
+      "key": "chhotaudepur-bodeli-105"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Gadoth",
+      "gu": "ગડોથ",
+      "key": "chhotaudepur-bodeli-106"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Pratapnagar",
+      "gu": "પ્રતાપનગર",
+      "key": "chhotaudepur-bodeli-107"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Khandiwaw",
+      "gu": "ખાંડીવાવ",
+      "key": "chhotaudepur-bodeli-108"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Moti Tejawaw",
+      "gu": "મોટી તેજાવાવ",
+      "key": "chhotaudepur-bodeli-109"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Nani Tejawaw",
+      "gu": "નાની તેજાવાવ",
+      "key": "chhotaudepur-bodeli-120"
+    },
+    {
+      "sr": "121",
+      "code": "121",
+      "en": "Chapargota",
+      "gu": "ચાપરગોટા",
+      "key": "chhotaudepur-bodeli-121"
+    },
+    {
+      "sr": "122",
+      "code": "122",
+      "en": "Jiwanpura",
+      "gu": "જીવનપુરા",
+      "key": "chhotaudepur-bodeli-122"
+    },
+    {
+      "sr": "123",
+      "code": "123",
+      "en": "Timbi",
+      "gu": "ટીંમ્બી",
+      "key": "chhotaudepur-bodeli-123"
+    },
+    {
+      "sr": "124",
+      "code": "124",
+      "en": "Dholiwaw",
+      "gu": "ધોળીવાવ",
+      "key": "chhotaudepur-bodeli-124"
+    },
+    {
+      "sr": "125",
+      "code": "125",
+      "en": "Tokarwa",
+      "gu": "ટોકરવા",
+      "key": "chhotaudepur-bodeli-125"
+    },
+    {
+      "sr": "126",
+      "code": "126",
+      "en": "Chaychak",
+      "gu": "ચાયચક",
+      "key": "chhotaudepur-bodeli-126"
+    },
+    {
+      "sr": "127",
+      "code": "127",
+      "en": "Simliya",
+      "gu": "સીમળીયા",
+      "key": "chhotaudepur-bodeli-127"
+    },
+    {
+      "sr": "128",
+      "code": "128",
+      "en": "Muladhar",
+      "gu": "મુલધર",
+      "key": "chhotaudepur-bodeli-128"
+    },
+    {
+      "sr": "129",
+      "code": "129",
+      "en": "Jabugam",
+      "gu": "જબુગામ",
+      "key": "chhotaudepur-bodeli-129"
+    },
+    {
+      "sr": "130",
+      "code": "130",
+      "en": "Tadkachhla",
+      "gu": "તાડકાછલા",
+      "key": "chhotaudepur-bodeli-130"
+    },
+    {
+      "sr": "131",
+      "code": "131",
+      "en": "Wanta",
+      "gu": "વાંટા",
+      "key": "chhotaudepur-bodeli-131"
+    },
+    {
+      "sr": "132",
+      "code": "132",
+      "en": "Wadghari",
+      "gu": "વડઘરી",
+      "key": "chhotaudepur-bodeli-132"
+    },
+    {
+      "sr": "134",
+      "code": "134",
+      "en": "Khadkla",
+      "gu": "ખડકલા",
+      "key": "chhotaudepur-bodeli-134"
+    },
+    {
+      "sr": "135",
+      "code": "135",
+      "en": "Gaudiya",
+      "gu": "ગૈડીયા",
+      "key": "chhotaudepur-bodeli-135"
+    },
+    {
+      "sr": "136",
+      "code": "136",
+      "en": "Polanpur",
+      "gu": "પોલનપુર",
+      "key": "chhotaudepur-bodeli-136"
+    },
+    {
+      "sr": "137",
+      "code": "137",
+      "en": "Khadiyakuwa",
+      "gu": "ખાડીયાકુવા",
+      "key": "chhotaudepur-bodeli-137"
+    },
+    {
+      "sr": "149",
+      "code": "149",
+      "en": "Sakhandra",
+      "gu": "સખાન્દ્ર્રા",
+      "key": "chhotaudepur-bodeli-149"
+    },
+    {
+      "sr": "150",
+      "code": "150",
+      "en": "Dharoliya (Sa)",
+      "gu": "ધરોલીયા (સ)",
+      "key": "chhotaudepur-bodeli-150"
+    },
+    {
+      "sr": "151",
+      "code": "151",
+      "en": "Wantda",
+      "gu": "વાંટડા",
+      "key": "chhotaudepur-bodeli-151"
+    },
+    {
+      "sr": "172",
+      "code": "172",
+      "en": "Sherpura",
+      "gu": "શેરપુરા",
+      "key": "chhotaudepur-bodeli-172"
+    },
+    {
+      "sr": "173",
+      "code": "173",
+      "en": "Walpari",
+      "gu": "વાલપરી",
+      "key": "chhotaudepur-bodeli-173"
+    },
+    {
+      "sr": "174",
+      "code": "174",
+      "en": "Dhodaj",
+      "gu": "ધોડજ",
+      "key": "chhotaudepur-bodeli-174"
+    },
+    {
+      "sr": "175",
+      "code": "175",
+      "en": "Chhatrali",
+      "gu": "છત્રાલી",
+      "key": "chhotaudepur-bodeli-175"
+    },
+    {
+      "sr": "176",
+      "code": "176",
+      "en": "Sadhari",
+      "gu": "સડધરી",
+      "key": "chhotaudepur-bodeli-176"
+    },
+    {
+      "sr": "177",
+      "code": "177",
+      "en": "Kothiya",
+      "gu": "કોઠીયા",
+      "key": "chhotaudepur-bodeli-177"
+    },
+    {
+      "sr": "178",
+      "code": "178",
+      "en": "Nana Amadra (Chh)",
+      "gu": "નાના અમાદરા (છ)",
+      "key": "chhotaudepur-bodeli-178"
+    },
+    {
+      "sr": "179",
+      "code": "179",
+      "en": "Mota Amadar (Chh)",
+      "gu": "મોટા અમાદાર (છ)",
+      "key": "chhotaudepur-bodeli-179"
+    },
+    {
+      "sr": "180",
+      "code": "180",
+      "en": "Kadachhla",
+      "gu": "કડાછલા",
+      "key": "chhotaudepur-bodeli-180"
+    },
+    {
+      "sr": "181",
+      "code": "181",
+      "en": "Chundheli",
+      "gu": "ચુંધેલી",
+      "key": "chhotaudepur-bodeli-181"
+    },
+    {
+      "sr": "182",
+      "code": "182",
+      "en": "Simal Ghoda",
+      "gu": "સીમલ ઘોડા",
+      "key": "chhotaudepur-bodeli-182"
+    },
+    {
+      "sr": "183",
+      "code": "183",
+      "en": "Khareda",
+      "gu": "ખરેડા",
+      "key": "chhotaudepur-bodeli-183"
+    },
+    {
+      "sr": "184",
+      "code": "184",
+      "en": "Bhorada",
+      "gu": "ભોરદા",
+      "key": "chhotaudepur-bodeli-184"
+    },
+    {
+      "sr": "185",
+      "code": "185",
+      "en": "Nani Want",
+      "gu": "નાની વાંટ",
+      "key": "chhotaudepur-bodeli-185"
+    },
+    {
+      "sr": "186",
+      "code": "186",
+      "en": "Ferkuwa",
+      "gu": "ફેરકુવા",
+      "key": "chhotaudepur-bodeli-186"
+    },
+    {
+      "sr": "187",
+      "code": "187",
+      "en": "Bodeli",
+      "gu": "બોડેલી",
+      "key": "chhotaudepur-bodeli-187"
+    },
+    {
+      "sr": "196",
+      "code": "196",
+      "en": "Juna Timbarwa",
+      "gu": "જુના ટીમ્બરવા",
+      "key": "chhotaudepur-bodeli-196"
+    },
+    {
+      "sr": "197",
+      "code": "197",
+      "en": "Nawa Timbarwa",
+      "gu": "નવા ટીમ્બરવા",
+      "key": "chhotaudepur-bodeli-197"
+    },
+    {
+      "sr": "198",
+      "code": "198",
+      "en": "Wanadha",
+      "gu": "વણાઘા",
+      "key": "chhotaudepur-bodeli-198"
+    },
+    {
+      "sr": "199",
+      "code": "199",
+      "en": "Badaliya",
+      "gu": "બડાલીયા",
+      "key": "chhotaudepur-bodeli-199"
+    },
+    {
+      "sr": "200",
+      "code": "200",
+      "en": "Chalamli",
+      "gu": "ચલામલી",
+      "key": "chhotaudepur-bodeli-200"
+    },
+    {
+      "sr": "201",
+      "code": "201",
+      "en": "Mota Want",
+      "gu": "મોટા વાંટ",
+      "key": "chhotaudepur-bodeli-201"
+    },
+    {
+      "sr": "202",
+      "code": "202",
+      "en": "Rajwasna",
+      "gu": "રાજવાસણા",
+      "key": "chhotaudepur-bodeli-202"
+    },
+    {
+      "sr": "203",
+      "code": "203",
+      "en": "Un",
+      "gu": "ઉન",
+      "key": "chhotaudepur-bodeli-203"
+    },
+    {
+      "sr": "204",
+      "code": "204",
+      "en": "Rajbodeli",
+      "gu": "રાજબોડેલી",
+      "key": "chhotaudepur-bodeli-204"
+    },
+    {
+      "sr": "205",
+      "code": "205",
+      "en": "Nawagam",
+      "gu": "નવાગામ",
+      "key": "chhotaudepur-bodeli-205"
+    },
+    {
+      "sr": "206",
+      "code": "206",
+      "en": "Wadiwada",
+      "gu": "વડીવાડા",
+      "key": "chhotaudepur-bodeli-206"
+    },
+    {
+      "sr": "207",
+      "code": "207",
+      "en": "Athwali",
+      "gu": "અથવાલી",
+      "key": "chhotaudepur-bodeli-207"
+    },
+    {
+      "sr": "208",
+      "code": "208",
+      "en": "Mawli",
+      "gu": "માવલી",
+      "key": "chhotaudepur-bodeli-208"
+    },
+    {
+      "sr": "209",
+      "code": "209",
+      "en": "Bhilwaniya",
+      "gu": "ભીલવાણીયા",
+      "key": "chhotaudepur-bodeli-209"
+    },
+    {
+      "sr": "210",
+      "code": "210",
+      "en": "Zoz",
+      "gu": "ઝોઝ",
+      "key": "chhotaudepur-bodeli-210"
+    },
+    {
+      "sr": "211",
+      "code": "211",
+      "en": "Unda",
+      "gu": "ઉનડા",
+      "key": "chhotaudepur-bodeli-211"
+    },
+    {
+      "sr": "212",
+      "code": "212",
+      "en": "Utkoi",
+      "gu": "ઉટકોઈ",
+      "key": "chhotaudepur-bodeli-212"
+    },
+    {
+      "sr": "216",
+      "code": "216",
+      "en": "Alhadpura",
+      "gu": "અલ્હાદપુરા",
+      "key": "chhotaudepur-bodeli-216"
+    },
+    {
+      "sr": "217",
+      "code": "217",
+      "en": "Ajali",
+      "gu": "અજાલી",
+      "key": "chhotaudepur-bodeli-217"
+    },
+    {
+      "sr": "218",
+      "code": "218",
+      "en": "Modasar",
+      "gu": "મોડાસર",
+      "key": "chhotaudepur-bodeli-218"
+    },
+    {
+      "sr": "219",
+      "code": "219",
+      "en": "Waniyadri",
+      "gu": "વણીયાદ્રી",
+      "key": "chhotaudepur-bodeli-219"
+    },
+    {
+      "sr": "220",
+      "code": "220",
+      "en": "Saniyadri",
+      "gu": "સણીયાદ્રી",
+      "key": "chhotaudepur-bodeli-220"
+    },
+    {
+      "sr": "221",
+      "code": "221",
+      "en": "Tandalja",
+      "gu": "તાંદલજા",
+      "key": "chhotaudepur-bodeli-221"
+    },
+    {
+      "sr": "222",
+      "code": "222",
+      "en": "Bhojpur",
+      "gu": "ભોજપુર",
+      "key": "chhotaudepur-bodeli-222"
+    },
+    {
+      "sr": "223",
+      "code": "223",
+      "en": "Ganeshwad",
+      "gu": "ગણેશવડ",
+      "key": "chhotaudepur-bodeli-223"
+    },
+    {
+      "sr": "224",
+      "code": "224",
+      "en": "Lathod",
+      "gu": "લઢોદ",
+      "key": "chhotaudepur-bodeli-224"
+    },
+    {
+      "sr": "225",
+      "code": "225",
+      "en": "Wadla (Wa)",
+      "gu": "વડદલા(વા)",
+      "key": "chhotaudepur-bodeli-225"
+    },
+    {
+      "sr": "226",
+      "code": "226",
+      "en": "Sargi",
+      "gu": "સરગી",
+      "key": "chhotaudepur-bodeli-226"
+    },
+    {
+      "sr": "227",
+      "code": "227",
+      "en": "Desan",
+      "gu": "દેસણ",
+      "key": "chhotaudepur-bodeli-227"
+    },
+    {
+      "sr": "228",
+      "code": "228",
+      "en": "Kosindra",
+      "gu": "કોસિન્દ્ર્રા",
+      "key": "chhotaudepur-bodeli-228"
+    },
+    {
+      "sr": "229",
+      "code": "229",
+      "en": "Chikhodra",
+      "gu": "ચિખોદ્રા",
+      "key": "chhotaudepur-bodeli-229"
+    },
+    {
+      "sr": "230",
+      "code": "230",
+      "en": "Ghelpur",
+      "gu": "ઘેલપુર",
+      "key": "chhotaudepur-bodeli-230"
+    },
+    {
+      "sr": "231",
+      "code": "231",
+      "en": "Wadatalav",
+      "gu": "વડાતલાવ",
+      "key": "chhotaudepur-bodeli-231"
+    }
+  ]
+}

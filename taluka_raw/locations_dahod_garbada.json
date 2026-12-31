@@ -1,0 +1,253 @@
+{
+  "id": "garbada",
+  "district": {
+    "en": "Dahod",
+    "gu": "દાહોદ"
+  },
+  "taluka": {
+    "id": "garbada",
+    "en": "Garbada",
+    "gu": "ગરબાડા"
+  },
+  "count": 34,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Ablod",
+      "gu": "અભલોડ",
+      "key": "dahod-garbada-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Nandwa",
+      "gu": "નાંંદવા",
+      "key": "dahod-garbada-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Panchwada",
+      "gu": "પાંચવાડા",
+      "key": "dahod-garbada-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Dewdha",
+      "gu": "દેવધા",
+      "key": "dahod-garbada-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Sahada",
+      "gu": "સહાડા",
+      "key": "dahod-garbada-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Jambua",
+      "gu": "જાંબુઆ",
+      "key": "dahod-garbada-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Gulbar",
+      "gu": "ગુલબાર",
+      "key": "dahod-garbada-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Nimach",
+      "gu": "નીમચ",
+      "key": "dahod-garbada-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Chandla",
+      "gu": "ચંદલા",
+      "key": "dahod-garbada-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Minakyar",
+      "gu": "મીનાકથાર",
+      "key": "dahod-garbada-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Bhutardi",
+      "gu": "ભુતરડી",
+      "key": "dahod-garbada-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Patiya Zhol",
+      "gu": "પાટીયાઝોલ",
+      "key": "dahod-garbada-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Zari Buzarg",
+      "gu": "ઝરીબુઝર્ગ",
+      "key": "dahod-garbada-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Jesawada",
+      "gu": "જેસાવાડા",
+      "key": "dahod-garbada-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Ambli",
+      "gu": "આંબલી",
+      "key": "dahod-garbada-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Gangarda",
+      "gu": "ગાંગરડા",
+      "key": "dahod-garbada-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Simliya Buzarg",
+      "gu": "સીમલીયા બુઝર્ગ",
+      "key": "dahod-garbada-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Gangardi",
+      "gu": "ગાંગરડી",
+      "key": "dahod-garbada-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Bharsada",
+      "gu": "ભરસડા",
+      "key": "dahod-garbada-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Nalwai",
+      "gu": "નળવાઈ",
+      "key": "dahod-garbada-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Nandhelav",
+      "gu": "નંઢેલાવ",
+      "key": "dahod-garbada-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Chharchhoda",
+      "gu": "છરછોડા",
+      "key": "dahod-garbada-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Boriyala",
+      "gu": "બોરીયાલા",
+      "key": "dahod-garbada-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Bhe",
+      "gu": "ભે",
+      "key": "dahod-garbada-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Patiya",
+      "gu": "પાટીયા",
+      "key": "dahod-garbada-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Dadur",
+      "gu": "દાદુર",
+      "key": "dahod-garbada-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Tunki Waju",
+      "gu": "ટુંકીવજુ",
+      "key": "dahod-garbada-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Tunki Anop",
+      "gu": "ટુકીઅનોપ",
+      "key": "dahod-garbada-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Pandi",
+      "gu": "પાંદડી",
+      "key": "dahod-garbada-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Matwa",
+      "gu": "માતવા",
+      "key": "dahod-garbada-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Wajelav",
+      "gu": "વજેલાવ",
+      "key": "dahod-garbada-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Nelsur",
+      "gu": "નેલસુર",
+      "key": "dahod-garbada-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Wadwa",
+      "gu": "વડવા",
+      "key": "dahod-garbada-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Garbada",
+      "gu": "ગરબાડા",
+      "key": "dahod-garbada-034"
+    }
+  ]
+}

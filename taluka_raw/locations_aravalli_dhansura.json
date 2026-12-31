@@ -1,0 +1,519 @@
+{
+  "id": "dhansura",
+  "district": {
+    "en": "Aravalli",
+    "gu": "અરવલ્લી"
+  },
+  "taluka": {
+    "id": "dhansura",
+    "en": "Dhansura",
+    "gu": "ધનસુરા"
+  },
+  "count": 72,
+  "villages": [
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Khanpurni Muwadi",
+      "gu": "ખાનપુરની મુવાડી",
+      "key": "aravalli-dhansura-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Hirapur Kampo",
+      "gu": "હીરાપુરા કંપા",
+      "key": "aravalli-dhansura-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Nana",
+      "gu": "નાણા",
+      "key": "aravalli-dhansura-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Galalni Muwadi",
+      "gu": "ગલાલની મુવાડી",
+      "key": "aravalli-dhansura-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Akarund",
+      "gu": "આકરુન્ડ",
+      "key": "aravalli-dhansura-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Hirapur",
+      "gu": "હીરાપુર",
+      "key": "aravalli-dhansura-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Panchkuhada",
+      "gu": "પાંચકુહાડા",
+      "key": "aravalli-dhansura-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Jalampura (Nana)",
+      "gu": "જલમપુરા(નાણા)",
+      "key": "aravalli-dhansura-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Karoli",
+      "gu": "કરોલી",
+      "key": "aravalli-dhansura-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Chogamda",
+      "gu": "ચોગમડા",
+      "key": "aravalli-dhansura-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Jaswantpur (Amodra)",
+      "gu": "જસવન્તપુર(આમોદરા)",
+      "key": "aravalli-dhansura-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Kesharpura (Bilwaniya)",
+      "gu": "કેશરપુરા(બીલવણીયા)",
+      "key": "aravalli-dhansura-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Dhamaniya",
+      "gu": "ધામણીયા",
+      "key": "aravalli-dhansura-016"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Bhantudevno Math",
+      "gu": "ભાંટુદેવનો મઠ",
+      "key": "aravalli-dhansura-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Gadhda Kot",
+      "gu": "ગઢડા કોટ",
+      "key": "aravalli-dhansura-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Wantda Suka",
+      "gu": "વાંટડા સુકા",
+      "key": "aravalli-dhansura-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Karnapur",
+      "gu": "કરણપુર",
+      "key": "aravalli-dhansura-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Sardisarkhandi",
+      "gu": "સરડીસરખંડી",
+      "key": "aravalli-dhansura-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Khadol",
+      "gu": "ખડોલ",
+      "key": "aravalli-dhansura-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Sengyani Rayan",
+      "gu": "સેંગયાની રાયણ",
+      "key": "aravalli-dhansura-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Chhewadiya",
+      "gu": "છેવાડીયા",
+      "key": "aravalli-dhansura-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Motipura",
+      "gu": "મોતીપુરા",
+      "key": "aravalli-dhansura-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Simli",
+      "gu": "સીમલી",
+      "key": "aravalli-dhansura-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Kamli",
+      "gu": "કામલી",
+      "key": "aravalli-dhansura-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Kheda",
+      "gu": "ખેડા",
+      "key": "aravalli-dhansura-029"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Pothda",
+      "gu": "પોથડા",
+      "key": "aravalli-dhansura-031"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Lalugam",
+      "gu": "લાલુગામ",
+      "key": "aravalli-dhansura-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Rampura Kampo",
+      "gu": "રામપુરા કંપો",
+      "key": "aravalli-dhansura-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Amarpura",
+      "gu": "અમરપુરા",
+      "key": "aravalli-dhansura-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Udepur",
+      "gu": "ઉદેપુર",
+      "key": "aravalli-dhansura-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Kesharpura Kampo",
+      "gu": "કેશરપુરા કંપો",
+      "key": "aravalli-dhansura-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Rampurgam",
+      "gu": "રામપુરગામ",
+      "key": "aravalli-dhansura-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Haripura Kampo",
+      "gu": "હરીપુરા કંપા",
+      "key": "aravalli-dhansura-040"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Patyo",
+      "gu": "પાટ્યો",
+      "key": "aravalli-dhansura-049"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Wakhatpura",
+      "gu": "વખતપુરા",
+      "key": "aravalli-dhansura-054"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Alwa (Khilodiya)",
+      "gu": "અલવા(ખિલોડીયા)",
+      "key": "aravalli-dhansura-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Gopalpura",
+      "gu": "ગોપાલપુરા",
+      "key": "aravalli-dhansura-058"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Danlpur",
+      "gu": "દાંલપુર",
+      "key": "aravalli-dhansura-061"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Lalpur",
+      "gu": "લાલપુર",
+      "key": "aravalli-dhansura-091"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Bilwaniya",
+      "gu": "બીલવણીયા",
+      "key": "aravalli-dhansura-097"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Ramos",
+      "gu": "રમોસ",
+      "key": "aravalli-dhansura-098"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Amodra",
+      "gu": "આમોદરા",
+      "key": "aravalli-dhansura-100"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Jashwantpura",
+      "gu": "જશવંતપુરા",
+      "key": "aravalli-dhansura-101"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Shinol",
+      "gu": "શિણોલ",
+      "key": "aravalli-dhansura-102"
+    },
+    {
+      "sr": "103",
+      "code": "103",
+      "en": "Rahiyol",
+      "gu": "રહીથોલ",
+      "key": "aravalli-dhansura-103"
+    },
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Rupana",
+      "gu": "રૂપણા",
+      "key": "aravalli-dhansura-110"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Kolwada",
+      "gu": "કોલવડા",
+      "key": "aravalli-dhansura-111"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Shika",
+      "gu": "શીકા",
+      "key": "aravalli-dhansura-112"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Antisara",
+      "gu": "અંતીસરા",
+      "key": "aravalli-dhansura-113"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Bhensawada",
+      "gu": "ભેંસાવાડા",
+      "key": "aravalli-dhansura-114"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Fanjodiya",
+      "gu": "ફંજોડીયા",
+      "key": "aravalli-dhansura-116"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Jalampur (Kidi)",
+      "gu": "જલમપુર(કિડિ)",
+      "key": "aravalli-dhansura-117"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Kidi",
+      "gu": "કીડી",
+      "key": "aravalli-dhansura-119"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Kashipura",
+      "gu": "કાશીપુરા",
+      "key": "aravalli-dhansura-120"
+    },
+    {
+      "sr": "121",
+      "code": "121",
+      "en": "Fnal",
+      "gu": "ફનાલ",
+      "key": "aravalli-dhansura-121"
+    },
+    {
+      "sr": "122",
+      "code": "122",
+      "en": "Rampur (Wadagam)",
+      "gu": "રામપુર (વડાગામ)",
+      "key": "aravalli-dhansura-122"
+    },
+    {
+      "sr": "123",
+      "code": "123",
+      "en": "Ambasar",
+      "gu": "અંબાસર",
+      "key": "aravalli-dhansura-123"
+    },
+    {
+      "sr": "125",
+      "code": "125",
+      "en": "Lalinono Math",
+      "gu": "લાલીનો મઠ",
+      "key": "aravalli-dhansura-125"
+    },
+    {
+      "sr": "126",
+      "code": "126",
+      "en": "Nawalpur",
+      "gu": "નવલપુર",
+      "key": "aravalli-dhansura-126"
+    },
+    {
+      "sr": "127",
+      "code": "127",
+      "en": "Khilodiya",
+      "gu": "ખિલોડીયા",
+      "key": "aravalli-dhansura-127"
+    },
+    {
+      "sr": "129",
+      "code": "129",
+      "en": "Jitpur (Wadagam)",
+      "gu": "જીતપુર (વડાગામ)",
+      "key": "aravalli-dhansura-129"
+    },
+    {
+      "sr": "130",
+      "code": "130",
+      "en": "Rajpur (Wadagam)",
+      "gu": "રાજપુર (વડાગામ)",
+      "key": "aravalli-dhansura-130"
+    },
+    {
+      "sr": "131",
+      "code": "131",
+      "en": "Moti Vav",
+      "gu": "મોટી વાવ",
+      "key": "aravalli-dhansura-131"
+    },
+    {
+      "sr": "132",
+      "code": "132",
+      "en": "Borwai",
+      "gu": "બોરવાઈ",
+      "key": "aravalli-dhansura-132"
+    },
+    {
+      "sr": "133",
+      "code": "133",
+      "en": "Wadagam",
+      "gu": "વડાગામ",
+      "key": "aravalli-dhansura-133"
+    },
+    {
+      "sr": "134",
+      "code": "134",
+      "en": "Nani Vav",
+      "gu": "નાની વાવ",
+      "key": "aravalli-dhansura-134"
+    },
+    {
+      "sr": "135",
+      "code": "135",
+      "en": "Jamtha",
+      "gu": "જામઠા",
+      "key": "aravalli-dhansura-135"
+    },
+    {
+      "sr": "136",
+      "code": "136",
+      "en": "Butal",
+      "gu": "બુટાલ",
+      "key": "aravalli-dhansura-136"
+    },
+    {
+      "sr": "137",
+      "code": "137",
+      "en": "Malekpur",
+      "gu": "મલેકપુર",
+      "key": "aravalli-dhansura-137"
+    },
+    {
+      "sr": "138",
+      "code": "138",
+      "en": "Dhansura",
+      "gu": "ધનસુરા",
+      "key": "aravalli-dhansura-138"
+    },
+    {
+      "sr": "139",
+      "code": "139",
+      "en": "Ramana",
+      "gu": "રમાણા",
+      "key": "aravalli-dhansura-139"
+    },
+    {
+      "sr": "140",
+      "code": "140",
+      "en": "Barnoli",
+      "gu": "બારનોલી",
+      "key": "aravalli-dhansura-140"
+    }
+  ]
+}

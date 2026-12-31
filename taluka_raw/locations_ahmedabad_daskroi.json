@@ -1,0 +1,428 @@
+{
+  "id": "daskroi",
+  "district": {
+    "en": "Ahmedabad",
+    "gu": "અમદાવાદ"
+  },
+  "taluka": {
+    "id": "daskroi",
+    "en": "Daskroi",
+    "gu": "દશક્રોઈ"
+  },
+  "count": 59,
+  "villages": [
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Enasan",
+      "gu": "એણાસણ",
+      "key": "ahmedabad-daskroi-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Aslali",
+      "gu": "અસલાલી",
+      "key": "ahmedabad-daskroi-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Badodra",
+      "gu": "બડોદરા",
+      "key": "ahmedabad-daskroi-004"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Bakrol-Bujrang",
+      "gu": "બાકરોલ-બુજરંગ",
+      "key": "ahmedabad-daskroi-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Bareja",
+      "gu": "બારેજા",
+      "key": "ahmedabad-daskroi-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Barejadi",
+      "gu": "બારેજડી",
+      "key": "ahmedabad-daskroi-009"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Bharkunda",
+      "gu": "ભરકુંડા",
+      "key": "ahmedabad-daskroi-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Bhat",
+      "gu": "ભાત",
+      "key": "ahmedabad-daskroi-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Bhavda",
+      "gu": "ભાવડા",
+      "key": "ahmedabad-daskroi-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Bhuval",
+      "gu": "ભુવાલ",
+      "key": "ahmedabad-daskroi-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Bhuvaldi",
+      "gu": "ભુવાલડી",
+      "key": "ahmedabad-daskroi-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Bibipur",
+      "gu": "બીબીપુર",
+      "key": "ahmedabad-daskroi-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Bilasiya",
+      "gu": "બીલાસીયા",
+      "key": "ahmedabad-daskroi-017"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Chandiyel",
+      "gu": "ચાંદીયેલ",
+      "key": "ahmedabad-daskroi-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Chavlaj",
+      "gu": "ચવલજ",
+      "key": "ahmedabad-daskroi-021"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Chosar",
+      "gu": "ચોસર",
+      "key": "ahmedabad-daskroi-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Devdi",
+      "gu": "દેવડી",
+      "key": "ahmedabad-daskroi-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Dhamatvan",
+      "gu": "ધામતવાણ",
+      "key": "ahmedabad-daskroi-026"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Gamdi",
+      "gu": "ગામડી",
+      "key": "ahmedabad-daskroi-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Gatrad",
+      "gu": "ગતરાડ",
+      "key": "ahmedabad-daskroi-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Geratnagar",
+      "gu": "ગેરતનગર",
+      "key": "ahmedabad-daskroi-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Geratpur",
+      "gu": "ગેરતપુર",
+      "key": "ahmedabad-daskroi-031"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Girmtha",
+      "gu": "ગીરમથા",
+      "key": "ahmedabad-daskroi-033"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Govinda",
+      "gu": "ગોવિંદડા",
+      "key": "ahmedabad-daskroi-035"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Harniyav",
+      "gu": "હરણીયાવ",
+      "key": "ahmedabad-daskroi-037"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Hirapur",
+      "gu": "હીરાપુર",
+      "key": "ahmedabad-daskroi-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Huka",
+      "gu": "હુકા",
+      "key": "ahmedabad-daskroi-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Istolabad",
+      "gu": "ઈસ્ટોલાબાદ",
+      "key": "ahmedabad-daskroi-042"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Jetalpur",
+      "gu": "જેતલપુર",
+      "key": "ahmedabad-daskroi-044"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Kanaabha",
+      "gu": "કણભા",
+      "key": "ahmedabad-daskroi-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Kaniyel",
+      "gu": "કાણીયેલ",
+      "key": "ahmedabad-daskroi-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Kasindra",
+      "gu": "કાસીન્દ્રા",
+      "key": "ahmedabad-daskroi-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Kathwada",
+      "gu": "કઠવાડા",
+      "key": "ahmedabad-daskroi-049"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Kubadthal",
+      "gu": "કુબડથલ",
+      "key": "ahmedabad-daskroi-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Kuha",
+      "gu": "કુહા",
+      "key": "ahmedabad-daskroi-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Kunjad",
+      "gu": "કુંજાડ",
+      "key": "ahmedabad-daskroi-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Lalpur",
+      "gu": "લાલપુર",
+      "key": "ahmedabad-daskroi-054"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Mahijda",
+      "gu": "મહીજડા",
+      "key": "ahmedabad-daskroi-059"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Memadpur",
+      "gu": "મેમદપુર",
+      "key": "ahmedabad-daskroi-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Miroli",
+      "gu": "મીરોલી",
+      "key": "ahmedabad-daskroi-061"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Nandej",
+      "gu": "નાંદેજ",
+      "key": "ahmedabad-daskroi-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Navapura",
+      "gu": "નવાપુરા",
+      "key": "ahmedabad-daskroi-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Navrangpura",
+      "gu": "નવરંગપુરા",
+      "key": "ahmedabad-daskroi-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Naz",
+      "gu": "નાઝ",
+      "key": "ahmedabad-daskroi-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Od",
+      "gu": "ઓડ",
+      "key": "ahmedabad-daskroi-067"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Paldi-Kankaj",
+      "gu": "પાલડી-કાંકજ",
+      "key": "ahmedabad-daskroi-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Parthol",
+      "gu": "પરઠોલ",
+      "key": "ahmedabad-daskroi-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Pashunj",
+      "gu": "પશુંજ",
+      "key": "ahmedabad-daskroi-071"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Ranodra",
+      "gu": "રણોદરા",
+      "key": "ahmedabad-daskroi-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Ropda",
+      "gu": "રોપડા",
+      "key": "ahmedabad-daskroi-074"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Singarva",
+      "gu": "સીગરવા",
+      "key": "ahmedabad-daskroi-076"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Tiba",
+      "gu": "ટીબાં",
+      "key": "ahmedabad-daskroi-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Undel",
+      "gu": "ઉંઢેલ",
+      "key": "ahmedabad-daskroi-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Vadod",
+      "gu": "વડોદ",
+      "key": "ahmedabad-daskroi-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Vanch",
+      "gu": "વાંચ",
+      "key": "ahmedabad-daskroi-082"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Vasai",
+      "gu": "વસઈ",
+      "key": "ahmedabad-daskroi-084"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Vahelal",
+      "gu": "વહેલાલ",
+      "key": "ahmedabad-daskroi-087"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Visalpur",
+      "gu": "વિસલપુર",
+      "key": "ahmedabad-daskroi-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Zanu",
+      "gu": "ઝાણુ",
+      "key": "ahmedabad-daskroi-090"
+    }
+  ]
+}

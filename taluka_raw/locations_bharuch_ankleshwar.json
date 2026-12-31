@@ -1,0 +1,442 @@
+{
+  "id": "ankleshwar",
+  "district": {
+    "en": "Bharuch",
+    "gu": "ભરૂચ"
+  },
+  "taluka": {
+    "id": "ankleshwar",
+    "en": "Ankleshwar",
+    "gu": "અંકલેશ્વર"
+  },
+  "count": 61,
+  "villages": [
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Sajod",
+      "gu": "સજોદ",
+      "key": "bharuch-ankleshwar-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Pungam",
+      "gu": "પુનગામ",
+      "key": "bharuch-ankleshwar-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Haripura",
+      "gu": "હરીપુરા",
+      "key": "bharuch-ankleshwar-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Sakkarpor",
+      "gu": "સક્કરપોર",
+      "key": "bharuch-ankleshwar-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Diwi",
+      "gu": "દીવી",
+      "key": "bharuch-ankleshwar-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Diwa",
+      "gu": "દીવા",
+      "key": "bharuch-ankleshwar-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Surwadi",
+      "gu": "સુરવાડી",
+      "key": "bharuch-ankleshwar-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Borbhatha",
+      "gu": "બોરભાઠા",
+      "key": "bharuch-ankleshwar-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Sarfuddin",
+      "gu": "સરફ્દ્દીન",
+      "key": "bharuch-ankleshwar-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Borbhatha Bet",
+      "gu": "બોરભાઠા બેટ",
+      "key": "bharuch-ankleshwar-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Kansiya",
+      "gu": "કાંસીયા",
+      "key": "bharuch-ankleshwar-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Chapra",
+      "gu": "છાપરા",
+      "key": "bharuch-ankleshwar-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Mandwa Buzarg",
+      "gu": "માંડવા બુઝર્ગ",
+      "key": "bharuch-ankleshwar-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Samor",
+      "gu": "સામોર",
+      "key": "bharuch-ankleshwar-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Andada",
+      "gu": "અંદાડા",
+      "key": "bharuch-ankleshwar-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Amratpura",
+      "gu": "અમરતપુરા",
+      "key": "bharuch-ankleshwar-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Matied",
+      "gu": "માટીએડ",
+      "key": "bharuch-ankleshwar-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Uchhali",
+      "gu": "ઉછાલી",
+      "key": "bharuch-ankleshwar-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Sarangpur",
+      "gu": "સારંગપુર",
+      "key": "bharuch-ankleshwar-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Gadkhol",
+      "gu": "ગડખોલ",
+      "key": "bharuch-ankleshwar-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Amboli",
+      "gu": "આંબોલી",
+      "key": "bharuch-ankleshwar-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Boidra",
+      "gu": "બોઈદ્રા",
+      "key": "bharuch-ankleshwar-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Nangal",
+      "gu": "નાંગલ",
+      "key": "bharuch-ankleshwar-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Kanwa",
+      "gu": "કાનવા",
+      "key": "bharuch-ankleshwar-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Sarthan",
+      "gu": "સરથાણ",
+      "key": "bharuch-ankleshwar-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Hajat",
+      "gu": "હજાત",
+      "key": "bharuch-ankleshwar-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Adol",
+      "gu": "અડોલ",
+      "key": "bharuch-ankleshwar-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Umarwada",
+      "gu": "ઉમરવાડા",
+      "key": "bharuch-ankleshwar-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Safipura",
+      "gu": "સાફીપુરા",
+      "key": "bharuch-ankleshwar-030"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Bhadkodra",
+      "gu": "ભદકોદ્રા",
+      "key": "bharuch-ankleshwar-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Piraman",
+      "gu": "પીરામણ",
+      "key": "bharuch-ankleshwar-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Jitali",
+      "gu": "જીતાલી",
+      "key": "bharuch-ankleshwar-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Dadhal",
+      "gu": "દઢાલ",
+      "key": "bharuch-ankleshwar-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Kararvel",
+      "gu": "કરારવેલ",
+      "key": "bharuch-ankleshwar-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Avadhar",
+      "gu": "અવાદર",
+      "key": "bharuch-ankleshwar-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Piprod",
+      "gu": "પીપરોડ",
+      "key": "bharuch-ankleshwar-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Pardi Mokha",
+      "gu": "પારડીમોખા",
+      "key": "bharuch-ankleshwar-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Segpur",
+      "gu": "સેગપુર",
+      "key": "bharuch-ankleshwar-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Kosamdi",
+      "gu": "કોસમડી",
+      "key": "bharuch-ankleshwar-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Bakrol",
+      "gu": "બાકરોલ",
+      "key": "bharuch-ankleshwar-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Sanjali",
+      "gu": "સંજાલી",
+      "key": "bharuch-ankleshwar-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Alunj",
+      "gu": "આલુંજ",
+      "key": "bharuch-ankleshwar-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Piludra",
+      "gu": "પીલુદરા",
+      "key": "bharuch-ankleshwar-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Telwa",
+      "gu": "તેલવા",
+      "key": "bharuch-ankleshwar-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Motwan",
+      "gu": "મોતવાણ",
+      "key": "bharuch-ankleshwar-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Pardi Idrish",
+      "gu": "પારડીઈદ્રીશ",
+      "key": "bharuch-ankleshwar-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Adadara",
+      "gu": "અડાદરા",
+      "key": "bharuch-ankleshwar-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Sisodra",
+      "gu": "સીસોદરા",
+      "key": "bharuch-ankleshwar-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Untiyadra",
+      "gu": "ઉંટીયાદરા",
+      "key": "bharuch-ankleshwar-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Karmali",
+      "gu": "કરમાલી",
+      "key": "bharuch-ankleshwar-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Rawidra",
+      "gu": "રવિદરા",
+      "key": "bharuch-ankleshwar-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Panoli",
+      "gu": "પાનોલી",
+      "key": "bharuch-ankleshwar-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Kharod",
+      "gu": "ખરોડ",
+      "key": "bharuch-ankleshwar-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Bhadi",
+      "gu": "ભાદી",
+      "key": "bharuch-ankleshwar-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Bharan",
+      "gu": "ભરણ",
+      "key": "bharuch-ankleshwar-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Tariya",
+      "gu": "તરીયા",
+      "key": "bharuch-ankleshwar-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Ghanturiya",
+      "gu": "ઘંતુરીયા",
+      "key": "bharuch-ankleshwar-059"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Naugama",
+      "gu": "નૌગામા",
+      "key": "bharuch-ankleshwar-061"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Kapodra",
+      "gu": "કાપોદ્રા",
+      "key": "bharuch-ankleshwar-063"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Motali",
+      "gu": "મોતાલી",
+      "key": "bharuch-ankleshwar-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Ankleshwar",
+      "gu": "અંકલેશ્વર",
+      "key": "bharuch-ankleshwar-067"
+    }
+  ]
+}

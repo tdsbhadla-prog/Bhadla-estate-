@@ -1,0 +1,106 @@
+{
+  "id": "vatva",
+  "district": {
+    "en": "Ahmedabad",
+    "gu": "અમદાવાદ"
+  },
+  "taluka": {
+    "id": "vatva",
+    "en": "Vatva",
+    "gu": "વટવા"
+  },
+  "count": 13,
+  "villages": [
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Odhav",
+      "gu": "ઓઢવ",
+      "key": "ahmedabad-vatva-005"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Shahwadi",
+      "gu": "શાહવાડી",
+      "key": "ahmedabad-vatva-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Gyaspur",
+      "gu": "ગ્યાસપુર",
+      "key": "ahmedabad-vatva-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Piplaj",
+      "gu": "પીપળજ",
+      "key": "ahmedabad-vatva-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Saijpur-Gopalpur",
+      "gu": "સઈજપુર-ગોપાલપુર",
+      "key": "ahmedabad-vatva-011"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Vastral",
+      "gu": "વસ્ત્રાલ",
+      "key": "ahmedabad-vatva-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Ramol",
+      "gu": "રામોલ",
+      "key": "ahmedabad-vatva-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Vinzol",
+      "gu": "વિઝોંલ",
+      "key": "ahmedabad-vatva-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Kamod",
+      "gu": "કમોડ",
+      "key": "ahmedabad-vatva-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Lakshmipura",
+      "gu": "લક્ષ્મીપુરા",
+      "key": "ahmedabad-vatva-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Hathijan",
+      "gu": "હાથીજણ",
+      "key": "ahmedabad-vatva-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Labha",
+      "gu": "લાભાં",
+      "key": "ahmedabad-vatva-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Vatva",
+      "gu": "વટવા",
+      "key": "ahmedabad-vatva-034"
+    }
+  ]
+}

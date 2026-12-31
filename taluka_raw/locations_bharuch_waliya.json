@@ -1,0 +1,428 @@
+{
+  "id": "waliya",
+  "district": {
+    "en": "Bharuch",
+    "gu": "ભરૂચ"
+  },
+  "taluka": {
+    "id": "waliya",
+    "en": "Waliya",
+    "gu": "વાલીયા"
+  },
+  "count": 59,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Konth",
+      "gu": "કોંઢ",
+      "key": "bharuch-waliya-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Watariya",
+      "gu": "વટારીયા",
+      "key": "bharuch-waliya-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Naldhari",
+      "gu": "નલધરી",
+      "key": "bharuch-waliya-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Hirapor",
+      "gu": "હીરાપોર",
+      "key": "bharuch-waliya-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Waliya",
+      "gu": "વાલીયા",
+      "key": "bharuch-waliya-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Dholgam",
+      "gu": "ધોળગામ",
+      "key": "bharuch-waliya-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Bhilod",
+      "gu": "ભીલોડ",
+      "key": "bharuch-waliya-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Waghadkhod",
+      "gu": "વાગડખોડ",
+      "key": "bharuch-waliya-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Singla",
+      "gu": "સીંગલા",
+      "key": "bharuch-waliya-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Kesargam",
+      "gu": "કેસરગામ",
+      "key": "bharuch-waliya-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Pathar",
+      "gu": "પઠાર",
+      "key": "bharuch-waliya-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Chanderiya",
+      "gu": "ચંદેરીયા",
+      "key": "bharuch-waliya-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Dajipara",
+      "gu": "દાજીપરા",
+      "key": "bharuch-waliya-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Kothliwav",
+      "gu": "કોથલીવાવ",
+      "key": "bharuch-waliya-014"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Singalwan",
+      "gu": "સીંગલવાણ",
+      "key": "bharuch-waliya-016"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Shir",
+      "gu": "શીર",
+      "key": "bharuch-waliya-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Dolatpur",
+      "gu": "દોલતપુર",
+      "key": "bharuch-waliya-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Itkala",
+      "gu": "ઈટકલા",
+      "key": "bharuch-waliya-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Pithor",
+      "gu": "પીઠોર",
+      "key": "bharuch-waliya-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Wandariya",
+      "gu": "વાંદરીયા",
+      "key": "bharuch-waliya-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Daheli",
+      "gu": "ડહેલી",
+      "key": "bharuch-waliya-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Desad",
+      "gu": "દેસાડ",
+      "key": "bharuch-waliya-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Kanerav",
+      "gu": "કનેરાવ",
+      "key": "bharuch-waliya-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Dungri",
+      "gu": "ડુંગરી",
+      "key": "bharuch-waliya-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Dodwada",
+      "gu": "દોડવાડા",
+      "key": "bharuch-waliya-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Siludi",
+      "gu": "સીલુડી",
+      "key": "bharuch-waliya-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Ghoda",
+      "gu": "ઘોડા",
+      "key": "bharuch-waliya-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Gandhu",
+      "gu": "ગાંધુ",
+      "key": "bharuch-waliya-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Pansoli",
+      "gu": "પણસોલી",
+      "key": "bharuch-waliya-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Karsad",
+      "gu": "કરસાડ",
+      "key": "bharuch-waliya-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Sinada",
+      "gu": "સીનાડા",
+      "key": "bharuch-waliya-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Sodgam",
+      "gu": "સોડગામ",
+      "key": "bharuch-waliya-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Tuna",
+      "gu": "તુણા",
+      "key": "bharuch-waliya-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Umargam",
+      "gu": "ઉમરગામ",
+      "key": "bharuch-waliya-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Choramla",
+      "gu": "ચોરઆમલા",
+      "key": "bharuch-waliya-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Jambugam",
+      "gu": "જબુગામ",
+      "key": "bharuch-waliya-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Nawapara",
+      "gu": "નવાપરા",
+      "key": "bharuch-waliya-058"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Sewad",
+      "gu": "સેવડ",
+      "key": "bharuch-waliya-059"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Gundiya",
+      "gu": "ગુંદીયા",
+      "key": "bharuch-waliya-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Rajpara",
+      "gu": "રાજપરા",
+      "key": "bharuch-waliya-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Bhamadiya",
+      "gu": "ભમાડીયા",
+      "key": "bharuch-waliya-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Vitthal gam",
+      "gu": "વિઠ્ઠલગામ",
+      "key": "bharuch-waliya-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Rajgad",
+      "gu": "રાજગઢ",
+      "key": "bharuch-waliya-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Kosamadi",
+      "gu": "કોસમાડી",
+      "key": "bharuch-waliya-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Luna",
+      "gu": "લુણા",
+      "key": "bharuch-waliya-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Kara",
+      "gu": "કરા",
+      "key": "bharuch-waliya-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Joli",
+      "gu": "જોલી",
+      "key": "bharuch-waliya-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Mela",
+      "gu": "મેલા",
+      "key": "bharuch-waliya-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Dansoli",
+      "gu": "દણસોલી",
+      "key": "bharuch-waliya-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Bharadiya",
+      "gu": "ભરાડીયા",
+      "key": "bharuch-waliya-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Patal",
+      "gu": "પાતલ",
+      "key": "bharuch-waliya-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Nikoli",
+      "gu": "નિકોલી",
+      "key": "bharuch-waliya-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Hola Kotar",
+      "gu": "હોલા કોતર",
+      "key": "bharuch-waliya-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Mokhadi",
+      "gu": "મોખડી",
+      "key": "bharuch-waliya-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Jamaniya",
+      "gu": "જામણીયા",
+      "key": "bharuch-waliya-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Rundha",
+      "gu": "રુંધા",
+      "key": "bharuch-waliya-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Mirapor",
+      "gu": "મીરાપોર",
+      "key": "bharuch-waliya-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Sabariya",
+      "gu": "સાબરીયા",
+      "key": "bharuch-waliya-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Pethiya",
+      "gu": "પેટીયા",
+      "key": "bharuch-waliya-093"
+    }
+  ]
+}

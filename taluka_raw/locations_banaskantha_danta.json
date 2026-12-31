@@ -1,0 +1,806 @@
+{
+  "id": "danta",
+  "district": {
+    "en": "Banaskantha",
+    "gu": "બનાસકાંઠા"
+  },
+  "taluka": {
+    "id": "danta",
+    "en": "Danta",
+    "gu": "દાંતા"
+  },
+  "count": 113,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Guda",
+      "gu": "ગુડા",
+      "key": "banaskantha-danta-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Sembalpani",
+      "gu": "સેંબલપાણી",
+      "key": "banaskantha-danta-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Bedapani",
+      "gu": "બેડાપાણી",
+      "key": "banaskantha-danta-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Sarhad Chhapri",
+      "gu": "સરહદછાપરી",
+      "key": "banaskantha-danta-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Amblimal",
+      "gu": "આંબલીમાળ",
+      "key": "banaskantha-danta-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Ghoda Tankni",
+      "gu": "ઘોડા ટાંકણી",
+      "key": "banaskantha-danta-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Khokharbilli",
+      "gu": "ખોખર્બીલ્લી",
+      "key": "banaskantha-danta-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Koteshwar",
+      "gu": "કોટેશવર",
+      "key": "banaskantha-danta-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Zariwav",
+      "gu": "ઝરીવાવ",
+      "key": "banaskantha-danta-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Padliya",
+      "gu": "પાડલીયા",
+      "key": "banaskantha-danta-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Dabhchatra",
+      "gu": "ડાભચતરા",
+      "key": "banaskantha-danta-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Naivada",
+      "gu": "નાઈવાડા",
+      "key": "banaskantha-danta-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Kengora",
+      "gu": "કેંગોરા",
+      "key": "banaskantha-danta-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Viramveri",
+      "gu": "વિરમવેરી",
+      "key": "banaskantha-danta-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Kumbhariya",
+      "gu": "કુંભારીયા",
+      "key": "banaskantha-danta-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Rinchhdi",
+      "gu": "રીંછડી",
+      "key": "banaskantha-danta-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Jetvas",
+      "gu": "જેતવાસ",
+      "key": "banaskantha-danta-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Chikhla",
+      "gu": "ચીખલા",
+      "key": "banaskantha-danta-018"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Zambera",
+      "gu": "ઝંબેરા",
+      "key": "banaskantha-danta-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Panchha",
+      "gu": "પાન્છા",
+      "key": "banaskantha-danta-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Dhabhavali Vav",
+      "gu": "ધાબાવળી વાવ",
+      "key": "banaskantha-danta-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Ghareda",
+      "gu": "ઘરેડા",
+      "key": "banaskantha-danta-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Shiyawada",
+      "gu": "શિયાવાડા",
+      "key": "banaskantha-danta-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Pimplavali Vav",
+      "gu": "પીંપળાવાળી વાવ",
+      "key": "banaskantha-danta-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Devaliyavali Vav",
+      "gu": "દેવળીયાવાળી વાવ",
+      "key": "banaskantha-danta-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Taleti",
+      "gu": "તળેટી",
+      "key": "banaskantha-danta-045"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Bhadrmal",
+      "gu": "ભદ્રમાળ",
+      "key": "banaskantha-danta-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Chori",
+      "gu": "ચોરી",
+      "key": "banaskantha-danta-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Mal",
+      "gu": "માળ",
+      "key": "banaskantha-danta-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Harivav",
+      "gu": "હરિવાવ",
+      "key": "banaskantha-danta-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Vashi",
+      "gu": "વશી",
+      "key": "banaskantha-danta-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Divdi",
+      "gu": "દીવડી",
+      "key": "banaskantha-danta-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Kansa",
+      "gu": "કાંસા",
+      "key": "banaskantha-danta-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Hedo",
+      "gu": "હેડો",
+      "key": "banaskantha-danta-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Vaghdaiya",
+      "gu": "વાઘડાયા",
+      "key": "banaskantha-danta-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Pethapur",
+      "gu": "પેથાપુર",
+      "key": "banaskantha-danta-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Patliya",
+      "gu": "પાતળીયા",
+      "key": "banaskantha-danta-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Manpur (Pethapur)",
+      "gu": "માનપુર(પેથાપુર)",
+      "key": "banaskantha-danta-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Kheroj",
+      "gu": "ખેરોજ",
+      "key": "banaskantha-danta-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Danta",
+      "gu": "દાંતા",
+      "key": "banaskantha-danta-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Kanbhiyavas",
+      "gu": "કણબીયાવાસ",
+      "key": "banaskantha-danta-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Vadvesa",
+      "gu": "વડવેશા",
+      "key": "banaskantha-danta-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Mota Pipodra",
+      "gu": "મોટા પીપોદરા",
+      "key": "banaskantha-danta-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Chokibor",
+      "gu": "ચોકીબોર",
+      "key": "banaskantha-danta-084"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Jasvantgadh (Bhemal)",
+      "gu": "જસવંતગઢ(ભેમાળ)",
+      "key": "banaskantha-danta-097"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Khaivad",
+      "gu": "ખાઈવાડ",
+      "key": "banaskantha-danta-104"
+    },
+    {
+      "sr": "105",
+      "code": "105",
+      "en": "Panundra",
+      "gu": "પાણુંદરા",
+      "key": "banaskantha-danta-105"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Gadh (Kundel)",
+      "gu": "ગઢ(કુંડેલ)",
+      "key": "banaskantha-danta-106"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Ratanpur",
+      "gu": "રતનપુર",
+      "key": "banaskantha-danta-107"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Punjpur",
+      "gu": "પુંજપુર",
+      "key": "banaskantha-danta-108"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Balvantpura",
+      "gu": "બળવંતપુરા",
+      "key": "banaskantha-danta-109"
+    },
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Velwada",
+      "gu": "વેલવાડા",
+      "key": "banaskantha-danta-110"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Ganchhera",
+      "gu": "ગંછેરા",
+      "key": "banaskantha-danta-111"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Karanpur",
+      "gu": "કરણપુર",
+      "key": "banaskantha-danta-112"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Motasda",
+      "gu": "મોટાસડા",
+      "key": "banaskantha-danta-113"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Mohbatgadh (Danta)",
+      "gu": "મહોબતગઢ(દાંતા)",
+      "key": "banaskantha-danta-114"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Nanasda",
+      "gu": "નાનાસડા",
+      "key": "banaskantha-danta-115"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Jagtapura",
+      "gu": "જગતાપુરા",
+      "key": "banaskantha-danta-116"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Gangva",
+      "gu": "ગંગવા",
+      "key": "banaskantha-danta-117"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Nargadh",
+      "gu": "નારગઢ",
+      "key": "banaskantha-danta-118"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Thana",
+      "gu": "થાણા",
+      "key": "banaskantha-danta-119"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Kundel",
+      "gu": "કુંડેલ",
+      "key": "banaskantha-danta-120"
+    },
+    {
+      "sr": "121",
+      "code": "121",
+      "en": "Pith (Navanagar)",
+      "gu": "પીઠ(નવાનગર)",
+      "key": "banaskantha-danta-121"
+    },
+    {
+      "sr": "135",
+      "code": "135",
+      "en": "Gorad",
+      "gu": "ગોરાડ",
+      "key": "banaskantha-danta-135"
+    },
+    {
+      "sr": "136",
+      "code": "136",
+      "en": "Manpur (Gorad)",
+      "gu": "માનપુર(ગોરાડ)",
+      "key": "banaskantha-danta-136"
+    },
+    {
+      "sr": "137",
+      "code": "137",
+      "en": "Ganipur",
+      "gu": "ગાજીપુર",
+      "key": "banaskantha-danta-137"
+    },
+    {
+      "sr": "138",
+      "code": "138",
+      "en": "Gadh (Mahudi)",
+      "gu": "ગઢ(મહૂડી)",
+      "key": "banaskantha-danta-138"
+    },
+    {
+      "sr": "139",
+      "code": "139",
+      "en": "Vadsan",
+      "gu": "વડુસણ",
+      "key": "banaskantha-danta-139"
+    },
+    {
+      "sr": "140",
+      "code": "140",
+      "en": "Paniyari",
+      "gu": "પાણીયારી",
+      "key": "banaskantha-danta-140"
+    },
+    {
+      "sr": "141",
+      "code": "141",
+      "en": "Godhni",
+      "gu": "ગોધણી",
+      "key": "banaskantha-danta-141"
+    },
+    {
+      "sr": "142",
+      "code": "142",
+      "en": "Aderan (Na)",
+      "gu": "અડેરણ(ન)",
+      "key": "banaskantha-danta-142"
+    },
+    {
+      "sr": "143",
+      "code": "143",
+      "en": "Abhapura",
+      "gu": "અભાપુરા",
+      "key": "banaskantha-danta-143"
+    },
+    {
+      "sr": "144",
+      "code": "144",
+      "en": "Toda",
+      "gu": "ટોડા",
+      "key": "banaskantha-danta-144"
+    },
+    {
+      "sr": "145",
+      "code": "145",
+      "en": "Amrapura",
+      "gu": "અમરાપુરા",
+      "key": "banaskantha-danta-145"
+    },
+    {
+      "sr": "146",
+      "code": "146",
+      "en": "Harigadh",
+      "gu": "હરિગઢ",
+      "key": "banaskantha-danta-146"
+    },
+    {
+      "sr": "147",
+      "code": "147",
+      "en": "Bamniya",
+      "gu": "બામણીયા",
+      "key": "banaskantha-danta-147"
+    },
+    {
+      "sr": "148",
+      "code": "148",
+      "en": "Nagel",
+      "gu": "નાગેલ",
+      "key": "banaskantha-danta-148"
+    },
+    {
+      "sr": "149",
+      "code": "149",
+      "en": "Jasvantpura (Bhan)",
+      "gu": "જસવંતપુરા(ભાં)",
+      "key": "banaskantha-danta-149"
+    },
+    {
+      "sr": "150",
+      "code": "150",
+      "en": "Navavas",
+      "gu": "નવાવાસ",
+      "key": "banaskantha-danta-150"
+    },
+    {
+      "sr": "151",
+      "code": "151",
+      "en": "Vajasna",
+      "gu": "વજાસણા",
+      "key": "banaskantha-danta-151"
+    },
+    {
+      "sr": "152",
+      "code": "152",
+      "en": "Nani Tundiya",
+      "gu": "નાની ટુંડીયા",
+      "key": "banaskantha-danta-152"
+    },
+    {
+      "sr": "153",
+      "code": "153",
+      "en": "Jasvapura",
+      "gu": "જસવાપુરા",
+      "key": "banaskantha-danta-153"
+    },
+    {
+      "sr": "154",
+      "code": "154",
+      "en": "Mahudi",
+      "gu": "મહુડી",
+      "key": "banaskantha-danta-154"
+    },
+    {
+      "sr": "155",
+      "code": "155",
+      "en": "Chorasna",
+      "gu": "ચોરાસણ",
+      "key": "banaskantha-danta-155"
+    },
+    {
+      "sr": "158",
+      "code": "158",
+      "en": "Dhunali",
+      "gu": "ધુનાલી",
+      "key": "banaskantha-danta-158"
+    },
+    {
+      "sr": "159",
+      "code": "159",
+      "en": "Senkda",
+      "gu": "સેંકડા",
+      "key": "banaskantha-danta-159"
+    },
+    {
+      "sr": "160",
+      "code": "160",
+      "en": "Navaniya",
+      "gu": "નવાણીયા",
+      "key": "banaskantha-danta-160"
+    },
+    {
+      "sr": "161",
+      "code": "161",
+      "en": "Kothlapur",
+      "gu": "કોથલાપુર",
+      "key": "banaskantha-danta-161"
+    },
+    {
+      "sr": "162",
+      "code": "162",
+      "en": "Tekri",
+      "gu": "ટેકરી",
+      "key": "banaskantha-danta-162"
+    },
+    {
+      "sr": "163",
+      "code": "163",
+      "en": "Virpur (Lotol)",
+      "gu": "વિરપુર(લોટોલ)",
+      "key": "banaskantha-danta-163"
+    },
+    {
+      "sr": "164",
+      "code": "164",
+      "en": "Lotol",
+      "gu": "લોટોલ",
+      "key": "banaskantha-danta-164"
+    },
+    {
+      "sr": "165",
+      "code": "165",
+      "en": "Solsanda",
+      "gu": "સોલસંડા",
+      "key": "banaskantha-danta-165"
+    },
+    {
+      "sr": "166",
+      "code": "166",
+      "en": "Pruthvirajgadh",
+      "gu": "પૃથ્વીરાજગઢ",
+      "key": "banaskantha-danta-166"
+    },
+    {
+      "sr": "167",
+      "code": "167",
+      "en": "Motipura",
+      "gu": "મોતીપુરા",
+      "key": "banaskantha-danta-167"
+    },
+    {
+      "sr": "168",
+      "code": "168",
+      "en": "Madhusudanpura",
+      "gu": "મધુસુદનપુરા",
+      "key": "banaskantha-danta-168"
+    },
+    {
+      "sr": "169",
+      "code": "169",
+      "en": "Aderan (Ta)",
+      "gu": "અડેરણ(ત)",
+      "key": "banaskantha-danta-169"
+    },
+    {
+      "sr": "170",
+      "code": "170",
+      "en": "Bhachdiya",
+      "gu": "ભચડીયા",
+      "key": "banaskantha-danta-170"
+    },
+    {
+      "sr": "171",
+      "code": "171",
+      "en": "Ranol",
+      "gu": "રાણોલ",
+      "key": "banaskantha-danta-171"
+    },
+    {
+      "sr": "172",
+      "code": "172",
+      "en": "Rangpur",
+      "gu": "રંગપુર",
+      "key": "banaskantha-danta-172"
+    },
+    {
+      "sr": "173",
+      "code": "173",
+      "en": "Kantivas",
+      "gu": "કાંટીવાસ",
+      "key": "banaskantha-danta-173"
+    },
+    {
+      "sr": "174",
+      "code": "174",
+      "en": "Ambaghata",
+      "gu": "આંબાઘાટા",
+      "key": "banaskantha-danta-174"
+    },
+    {
+      "sr": "175",
+      "code": "175",
+      "en": "Savaipura",
+      "gu": "સવાઈપુરા",
+      "key": "banaskantha-danta-175"
+    },
+    {
+      "sr": "177",
+      "code": "177",
+      "en": "Bhankhri",
+      "gu": "ભાંખરી",
+      "key": "banaskantha-danta-177"
+    },
+    {
+      "sr": "178",
+      "code": "178",
+      "en": "Semliya",
+      "gu": "સેંબલીથા",
+      "key": "banaskantha-danta-178"
+    },
+    {
+      "sr": "179",
+      "code": "179",
+      "en": "Bhavangadh",
+      "gu": "ભવાનગઢ",
+      "key": "banaskantha-danta-179"
+    },
+    {
+      "sr": "180",
+      "code": "180",
+      "en": "Ummedpura",
+      "gu": "ઊમેદપુરા",
+      "key": "banaskantha-danta-180"
+    },
+    {
+      "sr": "181",
+      "code": "181",
+      "en": "Jorapura",
+      "gu": "જોરાપુરા",
+      "key": "banaskantha-danta-181"
+    },
+    {
+      "sr": "182",
+      "code": "182",
+      "en": "Vijlasan",
+      "gu": "વિજલાસણ",
+      "key": "banaskantha-danta-182"
+    },
+    {
+      "sr": "183",
+      "code": "183",
+      "en": "Ghantodi",
+      "gu": "ઘંટોડી",
+      "key": "banaskantha-danta-183"
+    },
+    {
+      "sr": "184",
+      "code": "184",
+      "en": "Jitpur",
+      "gu": "જીતપુર",
+      "key": "banaskantha-danta-184"
+    },
+    {
+      "sr": "185",
+      "code": "185",
+      "en": "Ambaji",
+      "gu": "અંબાજી",
+      "key": "banaskantha-danta-185"
+    },
+    {
+      "sr": "186",
+      "code": "186",
+      "en": "Mandliyawala",
+      "gu": "માંડલીયાળા",
+      "key": "banaskantha-danta-186"
+    },
+    {
+      "sr": "187",
+      "code": "187",
+      "en": "Kunvarsi",
+      "gu": "કુંવારસી",
+      "key": "banaskantha-danta-187"
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "id": "babra",
+  "district": {
+    "en": "Amreli",
+    "gu": "અમરેલી"
+  },
+  "taluka": {
+    "id": "babra",
+    "en": "Babra",
+    "gu": "બાબરા"
+  },
+  "count": 58,
+  "villages": [
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Amarvalpar",
+      "gu": "અમરવાલપર",
+      "key": "amreli-babra-050"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Amrapara",
+      "gu": "અમરાપરા",
+      "key": "amreli-babra-057"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Ingorala",
+      "gu": "ઈગોરાલા",
+      "key": "amreli-babra-053"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Ishvariya",
+      "gu": "ઈશ્વરીયા",
+      "key": "amreli-babra-020"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Isapar",
+      "gu": "ઈસાપર",
+      "key": "amreli-babra-030"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Untvad",
+      "gu": "ઉંટવડ",
+      "key": "amreli-babra-015"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Kundal Nani",
+      "gu": "કુંડળ નાની",
+      "key": "amreli-babra-022"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Karanuki",
+      "gu": "કરણુકી",
+      "key": "amreli-babra-013"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Kariyana",
+      "gu": "કરીયાણા",
+      "key": "amreli-babra-019"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Kalorana",
+      "gu": "કલોરાણા",
+      "key": "amreli-babra-002"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Kunvargadh",
+      "gu": "કુંવરગઢ",
+      "key": "amreli-babra-040"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Kidi",
+      "gu": "કીડી",
+      "key": "amreli-babra-021"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Kotdapitha",
+      "gu": "કોટડાપીઠા",
+      "key": "amreli-babra-010"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Khambhala",
+      "gu": "ખંભાળા",
+      "key": "amreli-babra-005"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Khakhariya",
+      "gu": "ખાખરીયા",
+      "key": "amreli-babra-026"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Khanpar",
+      "gu": "ખાનપર",
+      "key": "amreli-babra-001"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Khijdiya Kotda",
+      "gu": "ખીજડીયા કોટડા",
+      "key": "amreli-babra-044"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Gamapipliya",
+      "gu": "ગમાપીપળીયા",
+      "key": "amreli-babra-037"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Garani",
+      "gu": "ગરણી",
+      "key": "amreli-babra-011"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Galkotdi",
+      "gu": "ગળકોટડી",
+      "key": "amreli-babra-039"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Ghughrala",
+      "gu": "ઘુઘરાળા",
+      "key": "amreli-babra-028"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Chhamardi",
+      "gu": "છમારડી",
+      "key": "amreli-babra-038"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Charkha",
+      "gu": "ચરખા",
+      "key": "amreli-babra-027"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Jivapar",
+      "gu": "જીવાપર",
+      "key": "amreli-babra-047"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Tramboda",
+      "gu": "ત્રંબોડા",
+      "key": "amreli-babra-036"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Taivadar",
+      "gu": "તાઈવદર",
+      "key": "amreli-babra-018"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Thorkhan",
+      "gu": "થોરખાણ",
+      "key": "amreli-babra-033"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Dared",
+      "gu": "દરેડ",
+      "key": "amreli-babra-025"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Devaliya Mota",
+      "gu": "દેવળીયા મોટા",
+      "key": "amreli-babra-042"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Dharai",
+      "gu": "ધરાઈ",
+      "key": "amreli-babra-046"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Nadala",
+      "gu": "નડાળા",
+      "key": "amreli-babra-031"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Navaniya",
+      "gu": "નવાણીયા",
+      "key": "amreli-babra-014"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Nilvala",
+      "gu": "નીલવળા",
+      "key": "amreli-babra-017"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Nondhanvadar",
+      "gu": "નોંધણવદર",
+      "key": "amreli-babra-034"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Pansada",
+      "gu": "પાનસડા",
+      "key": "amreli-babra-012"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Pir Khijdiya",
+      "gu": "પીર ખીજડીયા",
+      "key": "amreli-babra-049"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Fulzar",
+      "gu": "ફુલઝર",
+      "key": "amreli-babra-043"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Barvala",
+      "gu": "બરવાળા",
+      "key": "amreli-babra-024"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Balel Piperia",
+      "gu": "બળેલ પીપરીયા",
+      "key": "amreli-babra-045"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Babra",
+      "gu": "બાબરા",
+      "key": "amreli-babra-058"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Bhildi",
+      "gu": "ભીલડી",
+      "key": "amreli-babra-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Bhila",
+      "gu": "ભીલા",
+      "key": "amreli-babra-055"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Mitha Khijdiya",
+      "gu": "મીથા ખીજડીયા",
+      "key": "amreli-babra-029"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Ranpar",
+      "gu": "રાણપર",
+      "key": "amreli-babra-032"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Raypar",
+      "gu": "રાયપર",
+      "key": "amreli-babra-008"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Lunki",
+      "gu": "લુણકી",
+      "key": "amreli-babra-052"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Lalka",
+      "gu": "લાલકા",
+      "key": "amreli-babra-003"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Lon Kotda",
+      "gu": "લોન કોટડા",
+      "key": "amreli-babra-035"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Valardi",
+      "gu": "વલારડી",
+      "key": "amreli-babra-048"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Vankiya",
+      "gu": "વાંકીયા",
+      "key": "amreli-babra-004"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Vandliya",
+      "gu": "વાંસલીયા",
+      "key": "amreli-babra-056"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Vavda",
+      "gu": "વાવડા",
+      "key": "amreli-babra-009"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Vavdi",
+      "gu": "વાવડી",
+      "key": "amreli-babra-041"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Sukavla",
+      "gu": "સુકવળા",
+      "key": "amreli-babra-007"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Sukhpar",
+      "gu": "સુખપર",
+      "key": "amreli-babra-006"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Samadhiyala",
+      "gu": "સમઢીયાળા",
+      "key": "amreli-babra-016"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Sirvanaya",
+      "gu": "સીરવાણાયા",
+      "key": "amreli-babra-023"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Hathigadh",
+      "gu": "હાથીગઢ",
+      "key": "amreli-babra-051"
+    }
+  ]
+}

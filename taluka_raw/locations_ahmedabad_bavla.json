@@ -1,0 +1,351 @@
+{
+  "id": "bavla",
+  "district": {
+    "en": "Ahmedabad",
+    "gu": "અમદાવાદ"
+  },
+  "taluka": {
+    "id": "bavla",
+    "en": "Bavla",
+    "gu": "બાવળા"
+  },
+  "count": 48,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Hasannagar",
+      "gu": "હસનનગર",
+      "key": "ahmedabad-bavla-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Sarla",
+      "gu": "સરલા",
+      "key": "ahmedabad-bavla-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Gundanapara",
+      "gu": "ગુંદાનાપરા",
+      "key": "ahmedabad-bavla-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Vasna (Na)",
+      "gu": "વાસણા (ના)",
+      "key": "ahmedabad-bavla-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Kerala",
+      "gu": "કેરાળા",
+      "key": "ahmedabad-bavla-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Zekda",
+      "gu": "ઝેકડા",
+      "key": "ahmedabad-bavla-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Amipura",
+      "gu": "અમીપુરા",
+      "key": "ahmedabad-bavla-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Durgi",
+      "gu": "દુર્ગી",
+      "key": "ahmedabad-bavla-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Meni",
+      "gu": "મેણી",
+      "key": "ahmedabad-bavla-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Saljada",
+      "gu": "સાલજડા",
+      "key": "ahmedabad-bavla-010"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Lagdana",
+      "gu": "લગદાણા",
+      "key": "ahmedabad-bavla-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Baldana",
+      "gu": "બલદાણા",
+      "key": "ahmedabad-bavla-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Dev Dholera",
+      "gu": "દેવ ધોલેરા",
+      "key": "ahmedabad-bavla-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Kanotar",
+      "gu": "કાણોતર",
+      "key": "ahmedabad-bavla-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Dedhal",
+      "gu": "ઢેઢાલ",
+      "key": "ahmedabad-bavla-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Kavla",
+      "gu": "કવલા",
+      "key": "ahmedabad-bavla-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Kaliveji",
+      "gu": "કાલીવેજી",
+      "key": "ahmedabad-bavla-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Ranesar",
+      "gu": "રાણેસર",
+      "key": "ahmedabad-bavla-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Sakodra",
+      "gu": "સાકોદરા",
+      "key": "ahmedabad-bavla-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Juval-Rupavati",
+      "gu": "જુવાલ-રૂપાવટી",
+      "key": "ahmedabad-bavla-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Rasham",
+      "gu": "રાશમ",
+      "key": "ahmedabad-bavla-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Kalyangadh",
+      "gu": "કલ્યાણગઢ",
+      "key": "ahmedabad-bavla-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Bhamsara",
+      "gu": "ભામસરા",
+      "key": "ahmedabad-bavla-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Kochariya",
+      "gu": "કોચરીયા",
+      "key": "ahmedabad-bavla-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Devadthal",
+      "gu": "દેવડથલ",
+      "key": "ahmedabad-bavla-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Dumali",
+      "gu": "દુમાલી",
+      "key": "ahmedabad-bavla-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Sankod",
+      "gu": "સાંકોડ",
+      "key": "ahmedabad-bavla-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Rupal",
+      "gu": "રૂપાલ",
+      "key": "ahmedabad-bavla-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Chiyada",
+      "gu": "ચિયાડા",
+      "key": "ahmedabad-bavla-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Chhabasar",
+      "gu": "છબાસર",
+      "key": "ahmedabad-bavla-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Kesardi",
+      "gu": "કેસરડી",
+      "key": "ahmedabad-bavla-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Dahegamda",
+      "gu": "દહેગામડા",
+      "key": "ahmedabad-bavla-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Bhayla",
+      "gu": "ભાયલા",
+      "key": "ahmedabad-bavla-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Maital",
+      "gu": "મૈટાલ",
+      "key": "ahmedabad-bavla-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Rohika",
+      "gu": "રોહિકા",
+      "key": "ahmedabad-bavla-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Rajoda",
+      "gu": "રજોડા",
+      "key": "ahmedabad-bavla-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Kavitha",
+      "gu": "કાવીઠા",
+      "key": "ahmedabad-bavla-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Mithapur",
+      "gu": "મીઠાપુર",
+      "key": "ahmedabad-bavla-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Bagodara",
+      "gu": "બગોદરા",
+      "key": "ahmedabad-bavla-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Nanodra",
+      "gu": "નાનોદરા",
+      "key": "ahmedabad-bavla-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Gangad",
+      "gu": "ગાંગડ",
+      "key": "ahmedabad-bavla-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Shiyal",
+      "gu": "શિયાળ",
+      "key": "ahmedabad-bavla-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Bavla",
+      "gu": "બાવળા",
+      "key": "ahmedabad-bavla-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Adroda",
+      "gu": "આદરોડા",
+      "key": "ahmedabad-bavla-045"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Memar",
+      "gu": "મેમર",
+      "key": "ahmedabad-bavla-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Dhingda",
+      "gu": "ધીંગડા",
+      "key": "ahmedabad-bavla-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Dhanwada",
+      "gu": "ધનવાડા",
+      "key": "ahmedabad-bavla-053"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Vasna Dedhal",
+      "gu": "વાસણા ઢેઢાલ",
+      "key": "ahmedabad-bavla-060"
+    }
+  ]
+}

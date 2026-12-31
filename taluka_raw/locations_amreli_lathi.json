@@ -1,0 +1,372 @@
+{
+  "id": "lathi",
+  "district": {
+    "en": "Amreli",
+    "gu": "અમરેલી"
+  },
+  "taluka": {
+    "id": "lathi",
+    "en": "Lathi",
+    "gu": "લાઠી"
+  },
+  "count": 51,
+  "villages": [
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Afala",
+      "gu": "અફાળા",
+      "key": "amreli-lathi-033"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Adtala",
+      "gu": "અડતાલા",
+      "key": "amreli-lathi-014"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Ali Udepur",
+      "gu": "અલીઉદેપુર",
+      "key": "amreli-lathi-030"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Ambardi",
+      "gu": "આંબરડી",
+      "key": "amreli-lathi-007"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Asodar",
+      "gu": "આસોદર",
+      "key": "amreli-lathi-044"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Ingorala",
+      "gu": "ઈંગોરાળા",
+      "key": "amreli-lathi-043"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Karkoliya",
+      "gu": "કરકોલીયા",
+      "key": "amreli-lathi-005"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Kerala",
+      "gu": "કેરાળા",
+      "key": "amreli-lathi-031"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Keriya",
+      "gu": "કેરીયા",
+      "key": "amreli-lathi-012"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Krishnagadh",
+      "gu": "કૃષ્ણગઢ",
+      "key": "amreli-lathi-045"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Kanchardi",
+      "gu": "કાંચરડી",
+      "key": "amreli-lathi-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Ghufniya",
+      "gu": "ઘુફણીયા",
+      "key": "amreli-lathi-022"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Dhamel",
+      "gu": "ધામેલ",
+      "key": "amreli-lathi-039"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Chavand",
+      "gu": "ચાવંડ",
+      "key": "amreli-lathi-003"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Chhabadiya",
+      "gu": "છભાડીયા",
+      "key": "amreli-lathi-035"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Jarkhiya",
+      "gu": "જરખીયા",
+      "key": "amreli-lathi-015"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Toda",
+      "gu": "ટોડા",
+      "key": "amreli-lathi-028"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Dhansa",
+      "gu": "ઠાંસા",
+      "key": "amreli-lathi-025"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Tajpar",
+      "gu": "તાજપર",
+      "key": "amreli-lathi-027"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Dudhala Bhai",
+      "gu": "દુધાલા ભાઈ",
+      "key": "amreli-lathi-048"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Dudhala Lathi",
+      "gu": "દુધાળા લાઠી",
+      "key": "amreli-lathi-032"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Derdi-Janbhai",
+      "gu": "ડેરડી-જાનબાઈ",
+      "key": "amreli-lathi-006"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Dahithara",
+      "gu": "દહીંથરા",
+      "key": "amreli-lathi-026"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Damnagar",
+      "gu": "દામનગર",
+      "key": "amreli-lathi-101"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Narangadh",
+      "gu": "નારણગઢ",
+      "key": "amreli-lathi-008"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Punja par",
+      "gu": "પુંજાપર",
+      "key": "amreli-lathi-001"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Pratapgadh",
+      "gu": "પ્રતાપગઢ",
+      "key": "amreli-lathi-016"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Padarshinga",
+      "gu": "પાડરશીંગા",
+      "key": "amreli-lathi-041"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Piplava",
+      "gu": "પીપળવા",
+      "key": "amreli-lathi-009"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Bhatvadar",
+      "gu": "ભટવદર",
+      "key": "amreli-lathi-037"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Bhurkhiya",
+      "gu": "ભુરખીયા",
+      "key": "amreli-lathi-018"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Bhalvav",
+      "gu": "ભાલવાવ",
+      "key": "amreli-lathi-038"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Bhingrad",
+      "gu": "ભીંગરાડ",
+      "key": "amreli-lathi-034"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Matirala",
+      "gu": "મતીરાળા",
+      "key": "amreli-lathi-047"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Methali",
+      "gu": "મેથળી",
+      "key": "amreli-lathi-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Memda",
+      "gu": "મેંમદા",
+      "key": "amreli-lathi-020"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Muliyapat",
+      "gu": "મુળીયાપાટ",
+      "key": "amreli-lathi-024"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Malviya Pipliya",
+      "gu": "માલવીયા પીપરીયા",
+      "key": "amreli-lathi-029"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Rajkot Nana",
+      "gu": "રાજકોટ નાના",
+      "key": "amreli-lathi-010"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Rabhda",
+      "gu": "રાભડા",
+      "key": "amreli-lathi-036"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Rampar",
+      "gu": "રામપર",
+      "key": "amreli-lathi-017"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Luvariya",
+      "gu": "લુવારીયા",
+      "key": "amreli-lathi-046"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Lathi",
+      "gu": "લાઠી",
+      "key": "amreli-lathi-100"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Virpur",
+      "gu": "વીરપુર",
+      "key": "amreli-lathi-011"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Shekhpipliya",
+      "gu": "શેખપીપરીયા",
+      "key": "amreli-lathi-002"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Shakhpur",
+      "gu": "શાખપુર",
+      "key": "amreli-lathi-049"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Suvagadh",
+      "gu": "સુવાગઢ",
+      "key": "amreli-lathi-023"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Hajiradhar",
+      "gu": "હજીરાધાર",
+      "key": "amreli-lathi-040"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Harsurpur",
+      "gu": "હરસુરપુર",
+      "key": "amreli-lathi-013"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Havtad",
+      "gu": "હાવતડ",
+      "key": "amreli-lathi-042"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Hirana",
+      "gu": "હીરાણા",
+      "key": "amreli-lathi-004"
+    }
+  ]
+}

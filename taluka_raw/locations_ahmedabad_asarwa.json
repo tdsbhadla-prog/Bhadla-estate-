@@ -1,0 +1,85 @@
+{
+  "id": "asarwa",
+  "district": {
+    "en": "Ahmedabad",
+    "gu": "અમદાવાદ"
+  },
+  "taluka": {
+    "id": "asarwa",
+    "en": "Asarwa",
+    "gu": "અસારવા"
+  },
+  "count": 10,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Dariyapur-Kajipur",
+      "gu": "દરીયાપુર-કાઝીપુર",
+      "key": "ahmedabad-asarwa-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Hansol",
+      "gu": "હાંસોલ",
+      "key": "ahmedabad-asarwa-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Kotarpur",
+      "gu": "કોતરપુર",
+      "key": "ahmedabad-asarwa-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Nikol",
+      "gu": "નિકોલ",
+      "key": "ahmedabad-asarwa-004"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Naroda",
+      "gu": "નરોડા",
+      "key": "ahmedabad-asarwa-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Sardarnagar",
+      "gu": "સરદારનગર",
+      "key": "ahmedabad-asarwa-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Sejpur Bogha",
+      "gu": "સેજપુર બોઘા",
+      "key": "ahmedabad-asarwa-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Asarwa",
+      "gu": "અસારવા",
+      "key": "ahmedabad-asarwa-015"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Muthiya",
+      "gu": "મુઠીયા",
+      "key": "ahmedabad-asarwa-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Hanspura",
+      "gu": "હંસપુરા",
+      "key": "ahmedabad-asarwa-026"
+    }
+  ]
+}

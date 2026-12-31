@@ -1,0 +1,407 @@
+{
+  "id": "khambha",
+  "district": {
+    "en": "Amreli",
+    "gu": "અમરેલી"
+  },
+  "taluka": {
+    "id": "khambha",
+    "en": "Khambha",
+    "gu": "ખાંભા"
+  },
+  "count": 56,
+  "villages": [
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Anida",
+      "gu": "અનીડા",
+      "key": "amreli-khambha-006"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Aabliyala",
+      "gu": "આબલીયાળા",
+      "key": "amreli-khambha-032"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Ingorala",
+      "gu": "ઈંગોરાળા",
+      "key": "amreli-khambha-007"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Umariya",
+      "gu": "ઉમરીયા",
+      "key": "amreli-khambha-012"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Kantala",
+      "gu": "કંટાળા",
+      "key": "amreli-khambha-029"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Katarpura",
+      "gu": "કાતરપરા",
+      "key": "amreli-khambha-047"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Kotda",
+      "gu": "કોટડા",
+      "key": "amreli-khambha-005"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Kodiya",
+      "gu": "કોદીયા",
+      "key": "amreli-khambha-046"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Khadadhar",
+      "gu": "ખડાધાર",
+      "key": "amreli-khambha-023"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Khambha",
+      "gu": "ખાંભા",
+      "key": "amreli-khambha-015"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Gidardi",
+      "gu": "ગીદરડી",
+      "key": "amreli-khambha-019"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Gorana",
+      "gu": "ગોરાણા",
+      "key": "amreli-khambha-041"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Ghunghvana",
+      "gu": "ઘુંઘવાણા",
+      "key": "amreli-khambha-030"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Dhari Nani",
+      "gu": "ધારી નાની",
+      "key": "amreli-khambha-010"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Dhavdiya",
+      "gu": "ધાવડીયા",
+      "key": "amreli-khambha-017"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Chakrava",
+      "gu": "ચકરાવા",
+      "key": "amreli-khambha-026"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Juna Malknes",
+      "gu": "જુના માલકનેસ",
+      "key": "amreli-khambha-044"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Jamka",
+      "gu": "જામકા",
+      "key": "amreli-khambha-042"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Jukiyali",
+      "gu": "જુકીયાળી",
+      "key": "amreli-khambha-003"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Jivapar",
+      "gu": "જીવાપર",
+      "key": "amreli-khambha-043"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Dedan",
+      "gu": "ડેડાણ",
+      "key": "amreli-khambha-040"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Trakuda",
+      "gu": "ત્રાકુંડા",
+      "key": "amreli-khambha-055"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Tataniya",
+      "gu": "તાતણીયા",
+      "key": "amreli-khambha-016"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Talda",
+      "gu": "તાલડા",
+      "key": "amreli-khambha-028"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Dadli",
+      "gu": "દડલી",
+      "key": "amreli-khambha-031"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Dathiyali",
+      "gu": "દાઠીયાળી",
+      "key": "amreli-khambha-014"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Nava Malknes",
+      "gu": "નવા માલકનેસ",
+      "key": "amreli-khambha-045"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Nesdi No. 2",
+      "gu": "નેસડી નં-૨",
+      "key": "amreli-khambha-049"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Nanudi",
+      "gu": "નાનુડી",
+      "key": "amreli-khambha-013"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Nana Visavadar",
+      "gu": "નાના વીસાવદર",
+      "key": "amreli-khambha-009"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Ningala No. 2",
+      "gu": "નિંગાળા નં-૨",
+      "key": "amreli-khambha-050"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Pachpachiya",
+      "gu": "પચપચીયા",
+      "key": "amreli-khambha-033"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Pati",
+      "gu": "પાટી",
+      "key": "amreli-khambha-051"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Piplia",
+      "gu": "પીપરીયા",
+      "key": "amreli-khambha-034"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Pipalva",
+      "gu": "પીપળવા",
+      "key": "amreli-khambha-020"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Babarpur",
+      "gu": "બાબરપુર",
+      "key": "amreli-khambha-025"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Barman Nana",
+      "gu": "બારમણ નાના",
+      "key": "amreli-khambha-038"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Barman Mota",
+      "gu": "બારમણ મોટા",
+      "key": "amreli-khambha-037"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Borala",
+      "gu": "બોરાળા",
+      "key": "amreli-khambha-024"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Bhundni",
+      "gu": "ભુંડણી",
+      "key": "amreli-khambha-039"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Bhad",
+      "gu": "ભાડ",
+      "key": "amreli-khambha-008"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Bhaniya",
+      "gu": "ભાણીયા",
+      "key": "amreli-khambha-018"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Bhavardi",
+      "gu": "ભાવરડી",
+      "key": "amreli-khambha-021"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Munjiyasar",
+      "gu": "મુંજીયાસર",
+      "key": "amreli-khambha-048"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Rugnathpur",
+      "gu": "રૂગનાથપુર",
+      "key": "amreli-khambha-002"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Rabarika",
+      "gu": "રબારીકા",
+      "key": "amreli-khambha-036"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Raydi",
+      "gu": "રાયડી",
+      "key": "amreli-khambha-052"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Lasa",
+      "gu": "લાસા",
+      "key": "amreli-khambha-011"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Vankiya",
+      "gu": "વાંકીયા",
+      "key": "amreli-khambha-004"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Vangadhra",
+      "gu": "વાંગધ્રા",
+      "key": "amreli-khambha-056"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Samadhiyala No. 2",
+      "gu": "સમઢીયાળા નં-૨",
+      "key": "amreli-khambha-054"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Samadhiyala Mota",
+      "gu": "સમઢીયાળા મોટા",
+      "key": "amreli-khambha-001"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Sarakdiya (Divan)",
+      "gu": "સરાકડીયા (દિવાન)",
+      "key": "amreli-khambha-022"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Sarakdiya Mota",
+      "gu": "સરાકડીયા મોટા",
+      "key": "amreli-khambha-053"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Salva",
+      "gu": "સાળવા",
+      "key": "amreli-khambha-035"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Hanumanpur",
+      "gu": "હનમાનપુર",
+      "key": "amreli-khambha-027"
+    }
+  ]
+}

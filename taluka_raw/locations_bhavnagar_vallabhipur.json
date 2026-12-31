@@ -1,0 +1,435 @@
+{
+  "id": "vallabhipur",
+  "district": {
+    "en": "Bhavnagar",
+    "gu": "ભાવનગર"
+  },
+  "taluka": {
+    "id": "vallabhipur",
+    "en": "Vallabhipur",
+    "gu": "વલ્લભીપુર"
+  },
+  "count": 60,
+  "villages": [
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Anandpur",
+      "gu": "આણંદપુર",
+      "key": "bhavnagar-vallabhipur-048"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Italiya",
+      "gu": "ઈટાળીયા",
+      "key": "bhavnagar-vallabhipur-021"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Ujalvav",
+      "gu": "ઉજળવાવ",
+      "key": "bhavnagar-vallabhipur-006"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Kanthariya",
+      "gu": "કંથારીયા",
+      "key": "bhavnagar-vallabhipur-037"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Kalyanpar",
+      "gu": "કલ્યાણપર",
+      "key": "bhavnagar-vallabhipur-045"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Kanpar",
+      "gu": "કાનપર",
+      "key": "bhavnagar-vallabhipur-024"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Kala Talav",
+      "gu": "કાળા તળાવ",
+      "key": "bhavnagar-vallabhipur-028"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Kheta Timbi",
+      "gu": "ખેતાં ટીંબી",
+      "key": "bhavnagar-vallabhipur-031"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Gheldi",
+      "gu": "ઘેલડી",
+      "key": "bhavnagar-vallabhipur-057"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Chamardi",
+      "gu": "ચમારડી",
+      "key": "bhavnagar-vallabhipur-054"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Chada",
+      "gu": "ચાડા",
+      "key": "bhavnagar-vallabhipur-012"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Juna Ratanpar",
+      "gu": "જુના રતનપર",
+      "key": "bhavnagar-vallabhipur-011"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Juna Rampar",
+      "gu": "જુના રામપર",
+      "key": "bhavnagar-vallabhipur-051"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Juni Rajasthali",
+      "gu": "જુની રાજસ્થળી",
+      "key": "bhavnagar-vallabhipur-050"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Jalalpur",
+      "gu": "જલાલપુર",
+      "key": "bhavnagar-vallabhipur-008"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Jaliya (Bha)",
+      "gu": "જાળીયા (ભા)",
+      "key": "bhavnagar-vallabhipur-014"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Totaniyala",
+      "gu": "તોતણીયાળા",
+      "key": "bhavnagar-vallabhipur-009"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Dudadhar",
+      "gu": "દુદાધાર",
+      "key": "bhavnagar-vallabhipur-029"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Dared",
+      "gu": "દરેડ",
+      "key": "bhavnagar-vallabhipur-013"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Datretiya",
+      "gu": "દાત્રેટીયા",
+      "key": "bhavnagar-vallabhipur-004"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Nava Rampar",
+      "gu": "નવા રામપર",
+      "key": "bhavnagar-vallabhipur-052"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Navagam (Ga)",
+      "gu": "નવાગામ (ગા)",
+      "key": "bhavnagar-vallabhipur-034"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Navagam-2",
+      "gu": "નવાગામ-૨",
+      "key": "bhavnagar-vallabhipur-038"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Navaniya",
+      "gu": "નવાણીયા",
+      "key": "bhavnagar-vallabhipur-025"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Navi Dharai",
+      "gu": "નવી ધરાઈ",
+      "key": "bhavnagar-vallabhipur-059"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Navi Rajasthali",
+      "gu": "નવી રાજસ્થળી",
+      "key": "bhavnagar-vallabhipur-058"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Nashitpur",
+      "gu": "નશીતપુર",
+      "key": "bhavnagar-vallabhipur-010"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Pachhegam",
+      "gu": "પચ્છેગામ",
+      "key": "bhavnagar-vallabhipur-040"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Patna",
+      "gu": "પાટણા",
+      "key": "bhavnagar-vallabhipur-005"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Pati",
+      "gu": "પાટી",
+      "key": "bhavnagar-vallabhipur-053"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Panvi",
+      "gu": "પાણવી",
+      "key": "bhavnagar-vallabhipur-001"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Palanpur",
+      "gu": "પાલનપુર",
+      "key": "bhavnagar-vallabhipur-047"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Pipliya",
+      "gu": "પીપરીયા",
+      "key": "bhavnagar-vallabhipur-023"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Pipal",
+      "gu": "પીપળ",
+      "key": "bhavnagar-vallabhipur-015"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Pipli",
+      "gu": "પીપળી",
+      "key": "bhavnagar-vallabhipur-049"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Bhojpura",
+      "gu": "ભોજપરા",
+      "key": "bhavnagar-vallabhipur-022"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Bhoraniya",
+      "gu": "ભોરણીયા",
+      "key": "bhavnagar-vallabhipur-017"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Meghvadar",
+      "gu": "મેઘવદર",
+      "key": "bhavnagar-vallabhipur-042"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Melana",
+      "gu": "મેલાણા",
+      "key": "bhavnagar-vallabhipur-027"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Mul Dharai",
+      "gu": "મુળ ધરાઈ",
+      "key": "bhavnagar-vallabhipur-007"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Mevasa",
+      "gu": "મેવાસા",
+      "key": "bhavnagar-vallabhipur-019"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Malpara",
+      "gu": "માલપરા",
+      "key": "bhavnagar-vallabhipur-003"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Moti Dharai",
+      "gu": "મોટી ધરાઈ",
+      "key": "bhavnagar-vallabhipur-018"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Monpur",
+      "gu": "મોણપુર",
+      "key": "bhavnagar-vallabhipur-036"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Rangpur",
+      "gu": "રંગપુર",
+      "key": "bhavnagar-vallabhipur-016"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Ratanpar (Ga)",
+      "gu": "રતનપર (ગા)",
+      "key": "bhavnagar-vallabhipur-020"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Rajpara (Bhayati)",
+      "gu": "રાજપરા (ભાયાતી)",
+      "key": "bhavnagar-vallabhipur-026"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Rajpara (Bhal)",
+      "gu": "રાજપરા (ભાલ)",
+      "key": "bhavnagar-vallabhipur-056"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Rajpipla",
+      "gu": "રાજપીપળા",
+      "key": "bhavnagar-vallabhipur-055"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Lunadhra",
+      "gu": "લુણધરા",
+      "key": "bhavnagar-vallabhipur-002"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Lakhanaka",
+      "gu": "લાખણકા",
+      "key": "bhavnagar-vallabhipur-043"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Limda",
+      "gu": "લીંમડા",
+      "key": "bhavnagar-vallabhipur-033"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Loliyana",
+      "gu": "લોલીયાણા",
+      "key": "bhavnagar-vallabhipur-030"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Vallabhipur",
+      "gu": "વલ્લભીપુર",
+      "key": "bhavnagar-vallabhipur-060"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Velavadar",
+      "gu": "વેળાવદર",
+      "key": "bhavnagar-vallabhipur-041"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Vavdi",
+      "gu": "વાવડી",
+      "key": "bhavnagar-vallabhipur-044"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Virdi",
+      "gu": "વીરડી",
+      "key": "bhavnagar-vallabhipur-046"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Shahpur",
+      "gu": "શાહપુર",
+      "key": "bhavnagar-vallabhipur-035"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Hadmatiya",
+      "gu": "હડમતીયા",
+      "key": "bhavnagar-vallabhipur-032"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Haliyad",
+      "gu": "હળીયાદ",
+      "key": "bhavnagar-vallabhipur-039"
+    }
+  ]
+}

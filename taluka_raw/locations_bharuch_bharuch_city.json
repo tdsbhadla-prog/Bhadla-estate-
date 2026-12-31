@@ -1,0 +1,64 @@
+{
+  "id": "bharuch_city",
+  "district": {
+    "en": "Bharuch",
+    "gu": "ભરૂચ"
+  },
+  "taluka": {
+    "id": "bharuch_city",
+    "en": "Bharuch City",
+    "gu": "ભરૂચ શહેર"
+  },
+  "count": 7,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Maktampur",
+      "gu": "મકતમપુર",
+      "key": "bharuch-bharuch_city-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Ali",
+      "gu": "આલી",
+      "key": "bharuch-bharuch_city-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Vejalpur",
+      "gu": "વેજલપુર",
+      "key": "bharuch-bharuch_city-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Kasak",
+      "gu": "કસક",
+      "key": "bharuch-bharuch_city-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Dungri",
+      "gu": "ડુગરી",
+      "key": "bharuch-bharuch_city-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Mojampor",
+      "gu": "મોજમપોર",
+      "key": "bharuch-bharuch_city-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Kanbivaga",
+      "gu": "કણબીવગા",
+      "key": "bharuch-bharuch_city-007"
+    }
+  ]
+}

@@ -1,0 +1,624 @@
+{
+  "id": "jetpur_pavi",
+  "district": {
+    "en": "Chhotaudepur",
+    "gu": "છોટાઉદેપુર"
+  },
+  "taluka": {
+    "id": "jetpur_pavi",
+    "en": "Jetpur Pavi",
+    "gu": "જેતપુર પાવી"
+  },
+  "count": 87,
+  "villages": [
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Sagadra",
+      "gu": "સાગદ્રા",
+      "key": "chhotaudepur-jetpur-pavi-043"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Dungarwant",
+      "gu": "ડુંગરવાંટ",
+      "key": "chhotaudepur-jetpur-pavi-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Ghuntiya",
+      "gu": "ઘુંટીયા",
+      "key": "chhotaudepur-jetpur-pavi-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Raypur",
+      "gu": "રાયપુર",
+      "key": "chhotaudepur-jetpur-pavi-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Hathipagla",
+      "gu": "હાથીપગલા",
+      "key": "chhotaudepur-jetpur-pavi-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Bhanpur",
+      "gu": "ભાનપુર",
+      "key": "chhotaudepur-jetpur-pavi-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Narwaniya",
+      "gu": "નરવાણિયા",
+      "key": "chhotaudepur-jetpur-pavi-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Zhab (Wa)",
+      "gu": "ઝાબ (વા)",
+      "key": "chhotaudepur-jetpur-pavi-051"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Limbani",
+      "gu": "લીંબાણી",
+      "key": "chhotaudepur-jetpur-pavi-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Kathwakuwa",
+      "gu": "કઠવાકુવા",
+      "key": "chhotaudepur-jetpur-pavi-061"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Maghiya",
+      "gu": "મગીયા",
+      "key": "chhotaudepur-jetpur-pavi-063"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Bhanpuri",
+      "gu": "ભાનપુરી",
+      "key": "chhotaudepur-jetpur-pavi-064"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Wanki",
+      "gu": "વાંકી",
+      "key": "chhotaudepur-jetpur-pavi-065"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Moti Bej",
+      "gu": "મોટીબેજ",
+      "key": "chhotaudepur-jetpur-pavi-066"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Nani Bej",
+      "gu": "નાની બેજ",
+      "key": "chhotaudepur-jetpur-pavi-067"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Gambhirpura",
+      "gu": "ગંભીરપુરા",
+      "key": "chhotaudepur-jetpur-pavi-068"
+    },
+    {
+      "sr": "069",
+      "code": "069",
+      "en": "Ghuntanwada",
+      "gu": "ઘુંટણવડ",
+      "key": "chhotaudepur-jetpur-pavi-069"
+    },
+    {
+      "sr": "070",
+      "code": "070",
+      "en": "Sihod",
+      "gu": "સીહોદ",
+      "key": "chhotaudepur-jetpur-pavi-070"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Khandiya Amadar",
+      "gu": "ખાંડીયા અમાદર",
+      "key": "chhotaudepur-jetpur-pavi-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Umarwa",
+      "gu": "ઉમરવા",
+      "key": "chhotaudepur-jetpur-pavi-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Rampura",
+      "gu": "રામપુરા",
+      "key": "chhotaudepur-jetpur-pavi-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Paliya",
+      "gu": "પાલીયા",
+      "key": "chhotaudepur-jetpur-pavi-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Koliyari",
+      "gu": "કોલીયારી",
+      "key": "chhotaudepur-jetpur-pavi-075"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Thalki",
+      "gu": "ઠલકી",
+      "key": "chhotaudepur-jetpur-pavi-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Tarapur",
+      "gu": "તારાપુર",
+      "key": "chhotaudepur-jetpur-pavi-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Waw",
+      "gu": "વાવ",
+      "key": "chhotaudepur-jetpur-pavi-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Pavi",
+      "gu": "પાવી",
+      "key": "chhotaudepur-jetpur-pavi-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Nani Rasli",
+      "gu": "નાની રાસલી",
+      "key": "chhotaudepur-jetpur-pavi-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Lodhan",
+      "gu": "લોઢણ",
+      "key": "chhotaudepur-jetpur-pavi-086"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Sajod",
+      "gu": "સજોડ",
+      "key": "chhotaudepur-jetpur-pavi-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Moti Rasli",
+      "gu": "મોટી રાસલી",
+      "key": "chhotaudepur-jetpur-pavi-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Wankol",
+      "gu": "વાંકોલ",
+      "key": "chhotaudepur-jetpur-pavi-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Mesra",
+      "gu": "મેસરા",
+      "key": "chhotaudepur-jetpur-pavi-094"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Moti Amrol",
+      "gu": "મોટી આમરોલ",
+      "key": "chhotaudepur-jetpur-pavi-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Aniyadri",
+      "gu": "અનીયાદ્રી",
+      "key": "chhotaudepur-jetpur-pavi-096"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Shithol",
+      "gu": "શિથોલ",
+      "key": "chhotaudepur-jetpur-pavi-097"
+    },
+    {
+      "sr": "110",
+      "code": "110",
+      "en": "Suskal",
+      "gu": "સુસ્કાલ",
+      "key": "chhotaudepur-jetpur-pavi-110"
+    },
+    {
+      "sr": "111",
+      "code": "111",
+      "en": "Bhensawdi",
+      "gu": "ભેંસાવડી",
+      "key": "chhotaudepur-jetpur-pavi-111"
+    },
+    {
+      "sr": "112",
+      "code": "112",
+      "en": "Ambadi",
+      "gu": "અંબાડી",
+      "key": "chhotaudepur-jetpur-pavi-112"
+    },
+    {
+      "sr": "113",
+      "code": "113",
+      "en": "Chudel",
+      "gu": "ચુડેલ",
+      "key": "chhotaudepur-jetpur-pavi-113"
+    },
+    {
+      "sr": "114",
+      "code": "114",
+      "en": "Tamboliya",
+      "gu": "તંબોલીયા",
+      "key": "chhotaudepur-jetpur-pavi-114"
+    },
+    {
+      "sr": "115",
+      "code": "115",
+      "en": "Sengpur",
+      "gu": "સેંગપુર",
+      "key": "chhotaudepur-jetpur-pavi-115"
+    },
+    {
+      "sr": "116",
+      "code": "116",
+      "en": "Kodiwaw",
+      "gu": "કોડીવાવ",
+      "key": "chhotaudepur-jetpur-pavi-116"
+    },
+    {
+      "sr": "117",
+      "code": "117",
+      "en": "Harakhpur",
+      "gu": "હરખપુર",
+      "key": "chhotaudepur-jetpur-pavi-117"
+    },
+    {
+      "sr": "118",
+      "code": "118",
+      "en": "Barawand",
+      "gu": "બારાવાંડ",
+      "key": "chhotaudepur-jetpur-pavi-118"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Kunkana",
+      "gu": "કુંકણા",
+      "key": "chhotaudepur-jetpur-pavi-119"
+    },
+    {
+      "sr": "138",
+      "code": "138",
+      "en": "Ratanpur",
+      "gu": "રતનપુર",
+      "key": "chhotaudepur-jetpur-pavi-138"
+    },
+    {
+      "sr": "139",
+      "code": "139",
+      "en": "Chhota Nagar",
+      "gu": "છોટાનગર",
+      "key": "chhotaudepur-jetpur-pavi-139"
+    },
+    {
+      "sr": "140",
+      "code": "140",
+      "en": "Majigam",
+      "gu": "મજીગામ",
+      "key": "chhotaudepur-jetpur-pavi-140"
+    },
+    {
+      "sr": "141",
+      "code": "141",
+      "en": "Wawdi",
+      "gu": "વાવડી",
+      "key": "chhotaudepur-jetpur-pavi-141"
+    },
+    {
+      "sr": "142",
+      "code": "142",
+      "en": "Bordha",
+      "gu": "બોરધા",
+      "key": "chhotaudepur-jetpur-pavi-142"
+    },
+    {
+      "sr": "143",
+      "code": "143",
+      "en": "Degla",
+      "gu": "દેગલા",
+      "key": "chhotaudepur-jetpur-pavi-143"
+    },
+    {
+      "sr": "144",
+      "code": "144",
+      "en": "Sajuli",
+      "gu": "સજૂલી",
+      "key": "chhotaudepur-jetpur-pavi-144"
+    },
+    {
+      "sr": "145",
+      "code": "145",
+      "en": "Nani Amrol",
+      "gu": "નાની આમરોલ",
+      "key": "chhotaudepur-jetpur-pavi-145"
+    },
+    {
+      "sr": "146",
+      "code": "146",
+      "en": "Bandi",
+      "gu": "બાંડી",
+      "key": "chhotaudepur-jetpur-pavi-146"
+    },
+    {
+      "sr": "147",
+      "code": "147",
+      "en": "Gajra",
+      "gu": "ગજરા",
+      "key": "chhotaudepur-jetpur-pavi-147"
+    },
+    {
+      "sr": "148",
+      "code": "148",
+      "en": "Devmori",
+      "gu": "દેવમોરી",
+      "key": "chhotaudepur-jetpur-pavi-148"
+    },
+    {
+      "sr": "152",
+      "code": "152",
+      "en": "Kalarani",
+      "gu": "કલારાણી",
+      "key": "chhotaudepur-jetpur-pavi-152"
+    },
+    {
+      "sr": "153",
+      "code": "153",
+      "en": "Deriya",
+      "gu": "ડેરીયા",
+      "key": "chhotaudepur-jetpur-pavi-153"
+    },
+    {
+      "sr": "154",
+      "code": "154",
+      "en": "Kosum",
+      "gu": "કોસુમ",
+      "key": "chhotaudepur-jetpur-pavi-154"
+    },
+    {
+      "sr": "155",
+      "code": "155",
+      "en": "Gharoliya (Bhi)",
+      "gu": "ઘરોલીયા (ભી)",
+      "key": "chhotaudepur-jetpur-pavi-155"
+    },
+    {
+      "sr": "156",
+      "code": "156",
+      "en": "Ambazati",
+      "gu": "આંબાઝટી",
+      "key": "chhotaudepur-jetpur-pavi-156"
+    },
+    {
+      "sr": "157",
+      "code": "157",
+      "en": "Zhab (Sa)",
+      "gu": "ઝાબ (સા)",
+      "key": "chhotaudepur-jetpur-pavi-157"
+    },
+    {
+      "sr": "158",
+      "code": "158",
+      "en": "Ghodiyaala",
+      "gu": "ઘોડીયાલા",
+      "key": "chhotaudepur-jetpur-pavi-158"
+    },
+    {
+      "sr": "159",
+      "code": "159",
+      "en": "Pandharwa",
+      "gu": "પંઢરવા",
+      "key": "chhotaudepur-jetpur-pavi-159"
+    },
+    {
+      "sr": "160",
+      "code": "160",
+      "en": "Kawra",
+      "gu": "કાવરા",
+      "key": "chhotaudepur-jetpur-pavi-160"
+    },
+    {
+      "sr": "161",
+      "code": "161",
+      "en": "Pratappura",
+      "gu": "પ્રતાપપુરા",
+      "key": "chhotaudepur-jetpur-pavi-161"
+    },
+    {
+      "sr": "162",
+      "code": "162",
+      "en": "Chimli",
+      "gu": "ચીમલી",
+      "key": "chhotaudepur-jetpur-pavi-162"
+    },
+    {
+      "sr": "163",
+      "code": "163",
+      "en": "Sadhli",
+      "gu": "સાઢલી",
+      "key": "chhotaudepur-jetpur-pavi-163"
+    },
+    {
+      "sr": "164",
+      "code": "164",
+      "en": "Panibar",
+      "gu": "પાનીબાર",
+      "key": "chhotaudepur-jetpur-pavi-164"
+    },
+    {
+      "sr": "165",
+      "code": "165",
+      "en": "Saloj",
+      "gu": "સાલોજ",
+      "key": "chhotaudepur-jetpur-pavi-165"
+    },
+    {
+      "sr": "166",
+      "code": "166",
+      "en": "Bhindol",
+      "gu": "ભીંડોલ",
+      "key": "chhotaudepur-jetpur-pavi-166"
+    },
+    {
+      "sr": "167",
+      "code": "167",
+      "en": "Rajpur (Bhi)",
+      "gu": "રાજપુર (ભી)",
+      "key": "chhotaudepur-jetpur-pavi-167"
+    },
+    {
+      "sr": "168",
+      "code": "168",
+      "en": "Karsan",
+      "gu": "કરસન",
+      "key": "chhotaudepur-jetpur-pavi-168"
+    },
+    {
+      "sr": "169",
+      "code": "169",
+      "en": "Haripura",
+      "gu": "હરિપુરા",
+      "key": "chhotaudepur-jetpur-pavi-169"
+    },
+    {
+      "sr": "170",
+      "code": "170",
+      "en": "Udwa",
+      "gu": "ઉડવા",
+      "key": "chhotaudepur-jetpur-pavi-170"
+    },
+    {
+      "sr": "171",
+      "code": "171",
+      "en": "Karali",
+      "gu": "કરાલી",
+      "key": "chhotaudepur-jetpur-pavi-171"
+    },
+    {
+      "sr": "187",
+      "code": "187",
+      "en": "Navi Rudhi",
+      "gu": "નવી રૂઢી",
+      "key": "chhotaudepur-jetpur-pavi-187"
+    },
+    {
+      "sr": "188",
+      "code": "188",
+      "en": "Juni Rudhi",
+      "gu": "જુની રૂઢી",
+      "key": "chhotaudepur-jetpur-pavi-188"
+    },
+    {
+      "sr": "189",
+      "code": "189",
+      "en": "Mora Dungari",
+      "gu": "મોરા ડુંગરી",
+      "key": "chhotaudepur-jetpur-pavi-189"
+    },
+    {
+      "sr": "190",
+      "code": "190",
+      "en": "Jitnagar",
+      "gu": "જીતનગર",
+      "key": "chhotaudepur-jetpur-pavi-190"
+    },
+    {
+      "sr": "191",
+      "code": "191",
+      "en": "Karajwant",
+      "gu": "કરજવાંટ",
+      "key": "chhotaudepur-jetpur-pavi-191"
+    },
+    {
+      "sr": "192",
+      "code": "192",
+      "en": "Thabhla",
+      "gu": "થાભલા",
+      "key": "chhotaudepur-jetpur-pavi-192"
+    },
+    {
+      "sr": "193",
+      "code": "193",
+      "en": "Sajwa",
+      "gu": "સજવા",
+      "key": "chhotaudepur-jetpur-pavi-193"
+    },
+    {
+      "sr": "194",
+      "code": "194",
+      "en": "Ambalag",
+      "gu": "આંબાલગ",
+      "key": "chhotaudepur-jetpur-pavi-194"
+    },
+    {
+      "sr": "195",
+      "code": "195",
+      "en": "Wankla",
+      "gu": "વંકલા",
+      "key": "chhotaudepur-jetpur-pavi-195"
+    },
+    {
+      "sr": "213",
+      "code": "213",
+      "en": "Jetpur",
+      "gu": "જેતપુર",
+      "key": "chhotaudepur-jetpur-pavi-213"
+    }
+  ]
+}

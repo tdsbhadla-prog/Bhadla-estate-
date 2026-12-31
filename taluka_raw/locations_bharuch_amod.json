@@ -1,0 +1,393 @@
+{
+  "id": "amod",
+  "district": {
+    "en": "Bharuch",
+    "gu": "ભરૂચ"
+  },
+  "taluka": {
+    "id": "amod",
+    "en": "Amod",
+    "gu": "આમોદ"
+  },
+  "count": 54,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Ranipura",
+      "gu": "રાણીપુરા",
+      "key": "bharuch-amod-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Wadiya",
+      "gu": "વાડીયા",
+      "key": "bharuch-amod-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Chaklad",
+      "gu": "ચકલાદ",
+      "key": "bharuch-amod-003"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Dadapor",
+      "gu": "દાદાપોર",
+      "key": "bharuch-amod-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Kobla",
+      "gu": "કોબલા",
+      "key": "bharuch-amod-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Manjola",
+      "gu": "મંજોલા",
+      "key": "bharuch-amod-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Rogh",
+      "gu": "રોઘ",
+      "key": "bharuch-amod-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Vedcha",
+      "gu": "વેડચા",
+      "key": "bharuch-amod-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Wasna",
+      "gu": "વાસણા",
+      "key": "bharuch-amod-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Matar Talpad",
+      "gu": "માતર તલપદ",
+      "key": "bharuch-amod-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Sunthodra",
+      "gu": "સુંઠોદરા",
+      "key": "bharuch-amod-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Ajamnagar",
+      "gu": "આજમનગર",
+      "key": "bharuch-amod-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Bhimpura",
+      "gu": "ભીમપુરા",
+      "key": "bharuch-amod-014"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Pursa",
+      "gu": "પુરસા",
+      "key": "bharuch-amod-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Machhasara",
+      "gu": "મછાસરા",
+      "key": "bharuch-amod-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Mangrol",
+      "gu": "માંગરોલ",
+      "key": "bharuch-amod-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Walipor",
+      "gu": "વલીપોર",
+      "key": "bharuch-amod-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Denwa",
+      "gu": "દેણવા",
+      "key": "bharuch-amod-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Roza Tankariya",
+      "gu": "રોઝા ટંકારિયા",
+      "key": "bharuch-amod-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Intola",
+      "gu": "ઈંટોલા",
+      "key": "bharuch-amod-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Buwa",
+      "gu": "બુવા",
+      "key": "bharuch-amod-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Asnera",
+      "gu": "આસનેરા",
+      "key": "bharuch-amod-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Nahiyer",
+      "gu": "નાહિયેર",
+      "key": "bharuch-amod-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Sonama",
+      "gu": "સોનામા",
+      "key": "bharuch-amod-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Shrikothi",
+      "gu": "શ્રીકોઠી",
+      "key": "bharuch-amod-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Sarbhan",
+      "gu": "સરભાણ",
+      "key": "bharuch-amod-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Malkinpura",
+      "gu": "માલકીનપુરા",
+      "key": "bharuch-amod-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Danda",
+      "gu": "દાંદા",
+      "key": "bharuch-amod-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Telod",
+      "gu": "તેલોદ",
+      "key": "bharuch-amod-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Ochhan",
+      "gu": "ઓચ્છણ",
+      "key": "bharuch-amod-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Karena",
+      "gu": "કરેણા",
+      "key": "bharuch-amod-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Ikhar",
+      "gu": "ઈખર",
+      "key": "bharuch-amod-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Dora",
+      "gu": "દોરા",
+      "key": "bharuch-amod-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Dhamnad",
+      "gu": "ધમણાદ",
+      "key": "bharuch-amod-036"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Ninam",
+      "gu": "નિણમ",
+      "key": "bharuch-amod-037"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Tegwa",
+      "gu": "તેગવા",
+      "key": "bharuch-amod-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Bodka",
+      "gu": "બોડકા",
+      "key": "bharuch-amod-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Kerwada",
+      "gu": "કેરવાડા",
+      "key": "bharuch-amod-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Kolwana",
+      "gu": "કોલવણા",
+      "key": "bharuch-amod-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Samiyala",
+      "gu": "સમીયાલા",
+      "key": "bharuch-amod-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Tanchha",
+      "gu": "તણછા",
+      "key": "bharuch-amod-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Anor",
+      "gu": "અણોર",
+      "key": "bharuch-amod-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Simartha",
+      "gu": "સીમરથા",
+      "key": "bharuch-amod-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Kothi Vantarsa",
+      "gu": "કોઠી વાંતરસા",
+      "key": "bharuch-amod-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Vantarsa",
+      "gu": "વાંતરસા",
+      "key": "bharuch-amod-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Kurchan",
+      "gu": "કુરચણ",
+      "key": "bharuch-amod-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Ranada",
+      "gu": "રનાડા",
+      "key": "bharuch-amod-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Sudi",
+      "gu": "સુડી",
+      "key": "bharuch-amod-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Samni",
+      "gu": "સમની",
+      "key": "bharuch-amod-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Keslu",
+      "gu": "કેસલુ",
+      "key": "bharuch-amod-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Amod",
+      "gu": "આમોદ",
+      "key": "bharuch-amod-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Achhod",
+      "gu": "આછોદ",
+      "key": "bharuch-amod-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Matar Vanta",
+      "gu": "માતર વાંટા",
+      "key": "bharuch-amod-055"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Adwala",
+      "gu": "અડવાલા",
+      "key": "bharuch-amod-059"
+    }
+  ]
+}

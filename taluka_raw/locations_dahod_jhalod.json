@@ -1,0 +1,302 @@
+{
+  "id": "jhalod",
+  "district": {
+    "en": "Dahod",
+    "gu": "દાહોદ"
+  },
+  "taluka": {
+    "id": "jhalod",
+    "en": "Jhalod",
+    "gu": "ઝાલોદ"
+  },
+  "count": 41,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Jhalod",
+      "gu": "ઝાલોદ",
+      "key": "dahod-jhalod-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Rajpur",
+      "gu": "રાજપુર",
+      "key": "dahod-jhalod-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Welpura",
+      "gu": "વેલપુરા",
+      "key": "dahod-jhalod-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Sitawatli",
+      "gu": "સીતાવટલી",
+      "key": "dahod-jhalod-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Garadu",
+      "gu": "ગરાડું",
+      "key": "dahod-jhalod-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Jetpur",
+      "gu": "જેતપુર",
+      "key": "dahod-jhalod-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Kaljini Sarswani",
+      "gu": "કલજીની સરસવાણી",
+      "key": "dahod-jhalod-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Devjini Sarswani",
+      "gu": "દેવજીની સરસવાણી",
+      "key": "dahod-jhalod-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Dhawdiya",
+      "gu": "ધાવડીયા",
+      "key": "dahod-jhalod-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Anwarpura",
+      "gu": "અનવરપુરા",
+      "key": "dahod-jhalod-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Bambela",
+      "gu": "બંબેલા",
+      "key": "dahod-jhalod-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Ambazaran",
+      "gu": "આંબાઝરણ",
+      "key": "dahod-jhalod-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Rajdiya",
+      "gu": "રાજડીયા",
+      "key": "dahod-jhalod-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Kheda",
+      "gu": "ખેડા",
+      "key": "dahod-jhalod-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Munkhosla",
+      "gu": "મુનખોસલા",
+      "key": "dahod-jhalod-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Kaliya Talav",
+      "gu": "કાળીયા તલાવ",
+      "key": "dahod-jhalod-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Mahudi",
+      "gu": "મહુડી",
+      "key": "dahod-jhalod-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Hadmatkhunta",
+      "gu": "હડમતખુંટા",
+      "key": "dahod-jhalod-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Chhasiya",
+      "gu": "છાસીયા",
+      "key": "dahod-jhalod-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Gheswa",
+      "gu": "ઘેસવા",
+      "key": "dahod-jhalod-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Thuthikankasiya",
+      "gu": "ઠુઠીકંકાસીયા",
+      "key": "dahod-jhalod-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Madhanisar",
+      "gu": "મધાનીસર",
+      "key": "dahod-jhalod-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Fulpura",
+      "gu": "ફુલપુરા",
+      "key": "dahod-jhalod-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Jafarpura",
+      "gu": "જાફરપુરા",
+      "key": "dahod-jhalod-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Gamdi",
+      "gu": "ગામડી",
+      "key": "dahod-jhalod-025"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Raypura",
+      "gu": "રાયપુરા",
+      "key": "dahod-jhalod-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Rampura",
+      "gu": "રામપુરા",
+      "key": "dahod-jhalod-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Timachi",
+      "gu": "ટીમાચી",
+      "key": "dahod-jhalod-028"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Kharsana",
+      "gu": "ખરસાણા",
+      "key": "dahod-jhalod-029"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Shankarpura",
+      "gu": "શંકરપુરા",
+      "key": "dahod-jhalod-030"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Therka",
+      "gu": "થેરકા",
+      "key": "dahod-jhalod-031"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Chitrodiya",
+      "gu": "ચિત્રોડીયા",
+      "key": "dahod-jhalod-032"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Vagela",
+      "gu": "વગેલા",
+      "key": "dahod-jhalod-033"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Paniya",
+      "gu": "પાણીયા",
+      "key": "dahod-jhalod-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Ghodiya",
+      "gu": "ઘોડીયા",
+      "key": "dahod-jhalod-035"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Khakhariya",
+      "gu": "ખાખરીયા",
+      "key": "dahod-jhalod-036"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Nansalai",
+      "gu": "નાનસલાઈ",
+      "key": "dahod-jhalod-060"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Melaniya",
+      "gu": "મેલણીયા",
+      "key": "dahod-jhalod-061"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Kadwal",
+      "gu": "કદવાલ",
+      "key": "dahod-jhalod-063"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Sanpoi",
+      "gu": "સાંપોઈ",
+      "key": "dahod-jhalod-079"
+    },
+    {
+      "sr": "102",
+      "code": "102",
+      "en": "Bajarwada",
+      "gu": "બાજરવાડા",
+      "key": "dahod-jhalod-102"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "id": "bagasra",
+  "district": {
+    "en": "Amreli",
+    "gu": "અમરેલી"
+  },
+  "taluka": {
+    "id": "bagasra",
+    "en": "Bagasra",
+    "gu": "બગસરા"
+  },
+  "count": 36,
+  "villages": [
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Adpur",
+      "gu": "આદપુર",
+      "key": "amreli-bagasra-057"
+    },
+    {
+      "sr": "106",
+      "code": "106",
+      "en": "Kadaya",
+      "gu": "કડાયા",
+      "key": "amreli-bagasra-106"
+    },
+    {
+      "sr": "104",
+      "code": "104",
+      "en": "Kagdad",
+      "gu": "કાગદડી",
+      "key": "amreli-bagasra-104"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Khari",
+      "gu": "ખારી",
+      "key": "amreli-bagasra-050"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Khijdiya",
+      "gu": "ખીજડીયા",
+      "key": "amreli-bagasra-037"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Ghantiyan",
+      "gu": "ઘંટીયાણ",
+      "key": "amreli-bagasra-058"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Charan Pipli",
+      "gu": "ચારણપીપળી",
+      "key": "amreli-bagasra-056"
+    },
+    {
+      "sr": "063",
+      "code": "063",
+      "en": "Jethiyavadar",
+      "gu": "જેઠીયાવદર",
+      "key": "amreli-bagasra-063"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Jamka",
+      "gu": "જામકા",
+      "key": "amreli-bagasra-007"
+    },
+    {
+      "sr": "067",
+      "code": "067",
+      "en": "Zanzariya Juna",
+      "gu": "ઝાંઝરીયા જુના",
+      "key": "amreli-bagasra-067"
+    },
+    {
+      "sr": "065",
+      "code": "065",
+      "en": "Zanzariya Nava",
+      "gu": "ઝાંઝરીયા નવા",
+      "key": "amreli-bagasra-065"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Deri Pipliya",
+      "gu": "ડેરીપીપળીયા",
+      "key": "amreli-bagasra-055"
+    },
+    {
+      "sr": "062",
+      "code": "062",
+      "en": "Natvarnagar",
+      "gu": "નટવરનગર",
+      "key": "amreli-bagasra-062"
+    },
+    {
+      "sr": "101",
+      "code": "101",
+      "en": "Nava Pipliya",
+      "gu": "નવા પીપરીયા",
+      "key": "amreli-bagasra-101"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Pithdiya",
+      "gu": "પીઠડીયા",
+      "key": "amreli-bagasra-045"
+    },
+    {
+      "sr": "100",
+      "code": "100",
+      "en": "Bagasra",
+      "gu": "બગસરા",
+      "key": "amreli-bagasra-100"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Balapur",
+      "gu": "બાલાપુર",
+      "key": "amreli-bagasra-047"
+    },
+    {
+      "sr": "061",
+      "code": "061",
+      "en": "Munjiyasar Nana",
+      "gu": "મુંજીયાસર નાના",
+      "key": "amreli-bagasra-061"
+    },
+    {
+      "sr": "060",
+      "code": "060",
+      "en": "Munjiyasar Mota",
+      "gu": "મુંજીયાસર મોટા",
+      "key": "amreli-bagasra-060"
+    },
+    {
+      "sr": "059",
+      "code": "059",
+      "en": "Manekvada",
+      "gu": "માણેકવાડા",
+      "key": "amreli-bagasra-059"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Mavjinjva",
+      "gu": "માવજીંજવા",
+      "key": "amreli-bagasra-051"
+    },
+    {
+      "sr": "066",
+      "code": "066",
+      "en": "Rafala",
+      "gu": "રફાળા",
+      "key": "amreli-bagasra-066"
+    },
+    {
+      "sr": "109",
+      "code": "109",
+      "en": "Lundhiya",
+      "gu": "લુંધીયા",
+      "key": "amreli-bagasra-109"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Vaghaniya Juna",
+      "gu": "વાઘણીયા જુના",
+      "key": "amreli-bagasra-049"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Vaghaniya Nava",
+      "gu": "વાઘણીયા નવા",
+      "key": "amreli-bagasra-044"
+    },
+    {
+      "sr": "107",
+      "code": "107",
+      "en": "Shapar",
+      "gu": "શાપર",
+      "key": "amreli-bagasra-107"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Shilana",
+      "gu": "શીલાણા",
+      "key": "amreli-bagasra-009"
+    },
+    {
+      "sr": "108",
+      "code": "108",
+      "en": "Sudavad",
+      "gu": "સુડાવડ",
+      "key": "amreli-bagasra-108"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Sanaliya",
+      "gu": "સનાળીયા",
+      "key": "amreli-bagasra-001"
+    },
+    {
+      "sr": "068",
+      "code": "068",
+      "en": "Samadhiyala",
+      "gu": "સમઢીયાળા",
+      "key": "amreli-bagasra-068"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Hadala",
+      "gu": "હડાળા",
+      "key": "amreli-bagasra-048"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Hulariya",
+      "gu": "હુલરીયા",
+      "key": "amreli-bagasra-011"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Haliyad Juni",
+      "gu": "હળીયાદ જુની",
+      "key": "amreli-bagasra-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Haliyad Navi",
+      "gu": "હળીયાદ નવી",
+      "key": "amreli-bagasra-053"
+    },
+    {
+      "sr": "064",
+      "code": "064",
+      "en": "Hamapur",
+      "gu": "હામાપુર",
+      "key": "amreli-bagasra-064"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Halariya",
+      "gu": "હાલરીયા",
+      "key": "amreli-bagasra-012"
+    }
+  ]
+}

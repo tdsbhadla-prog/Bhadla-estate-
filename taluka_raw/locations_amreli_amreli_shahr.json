@@ -1,0 +1,22 @@
+{
+  "id": "amreli-shahr",
+  "district": {
+    "en": "Amreli",
+    "gu": "અમરેલી"
+  },
+  "taluka": {
+    "id": "amreli-shahr",
+    "en": "Amreli Shahr",
+    "gu": "અમરેલી શહેર"
+  },
+  "count": 1,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Amreli",
+      "gu": "અમરેલી",
+      "key": "amreli-amreli-shahr-001"
+    }
+  ]
+}

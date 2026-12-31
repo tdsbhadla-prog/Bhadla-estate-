@@ -1,0 +1,659 @@
+{
+  "id": "subir",
+  "district": {
+    "en": "Dang",
+    "gu": "ડાંગ"
+  },
+  "taluka": {
+    "id": "subir",
+    "en": "Subir",
+    "gu": "સુબીર"
+  },
+  "count": 92,
+  "villages": [
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Sajupada",
+      "gu": "સાજુપાડા",
+      "key": "dang-subir-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Khokhari",
+      "gu": "ખોખરી",
+      "key": "dang-subir-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Bardipada (Seja)",
+      "gu": "બરડીપાડા (સેજા)",
+      "key": "dang-subir-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Bandhpada",
+      "gu": "બંધપાડા",
+      "key": "dang-subir-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Dhulda",
+      "gu": "ધુલદા",
+      "key": "dang-subir-008"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Girmal",
+      "gu": "ગીરમાળ",
+      "key": "dang-subir-009"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Burthadi",
+      "gu": "બુરથડી",
+      "key": "dang-subir-010"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Gavdahad",
+      "gu": "ગાંવદહાડ",
+      "key": "dang-subir-011"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Jamnyamal",
+      "gu": "જામન્યામાળ",
+      "key": "dang-subir-012"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Shingana",
+      "gu": "શિંગાંણા",
+      "key": "dang-subir-013"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Nishana",
+      "gu": "નિશાણા",
+      "key": "dang-subir-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Kakshala",
+      "gu": "કાકશાળા",
+      "key": "dang-subir-015"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Jamala",
+      "gu": "જામાલા",
+      "key": "dang-subir-016"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Keshbandh",
+      "gu": "કેશબંધ",
+      "key": "dang-subir-017"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Timbarthwa",
+      "gu": "ટિમ્બરથવા",
+      "key": "dang-subir-018"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Biliamba",
+      "gu": "બિલીઆંબા",
+      "key": "dang-subir-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Jamansondha",
+      "gu": "જામનસૌંઢા",
+      "key": "dang-subir-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Mokhamal",
+      "gu": "મોખામાળ",
+      "key": "dang-subir-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Zarna",
+      "gu": "ઝરણા",
+      "key": "dang-subir-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Kadmal (Subir)",
+      "gu": "કડમાળ (સુબીર)",
+      "key": "dang-subir-023"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Kasadbar",
+      "gu": "કસાડબારી",
+      "key": "dang-subir-024"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Hadol",
+      "gu": "હાડોળ",
+      "key": "dang-subir-025"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Sawerdakasad",
+      "gu": "સાવરદાકસાડ",
+      "key": "dang-subir-038"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Mahal",
+      "gu": "મહાલ",
+      "key": "dang-subir-039"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Dhongiamba",
+      "gu": "ઢોંગીઆંબા",
+      "key": "dang-subir-040"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Iskhandi",
+      "gu": "ઈસખંડી",
+      "key": "dang-subir-041"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Lahan Kasad",
+      "gu": "લહાન કસાડ",
+      "key": "dang-subir-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Daher",
+      "gu": "દહેર",
+      "key": "dang-subir-043"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Subir",
+      "gu": "સુબીર",
+      "key": "dang-subir-044"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Behdun",
+      "gu": "બેહદૂન",
+      "key": "dang-subir-045"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Sawarpada",
+      "gu": "સાવરપાડા",
+      "key": "dang-subir-046"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Gaudhan",
+      "gu": "ગૌહાણ",
+      "key": "dang-subir-047"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Amthawa",
+      "gu": "આમથવા",
+      "key": "dang-subir-048"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Pipaldahad",
+      "gu": "પીપલદહાડ",
+      "key": "dang-subir-049"
+    },
+    {
+      "sr": "050",
+      "code": "050",
+      "en": "Bhondvihir",
+      "gu": "ભૌંડવિહીર",
+      "key": "dang-subir-050"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Karanjpada",
+      "gu": "કરંજપાડા",
+      "key": "dang-subir-051"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Shepruamba",
+      "gu": "શેપ્રુઆંબા",
+      "key": "dang-subir-052"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Jarsol",
+      "gu": "જારસોળ",
+      "key": "dang-subir-053"
+    },
+    {
+      "sr": "054",
+      "code": "054",
+      "en": "Kangaryamal",
+      "gu": "કાંગર્યામાળ",
+      "key": "dang-subir-054"
+    },
+    {
+      "sr": "055",
+      "code": "055",
+      "en": "Karanjda (Lavchaliseja)",
+      "gu": "કરંજડા(લવચાલિસેઝા",
+      "key": "dang-subir-055"
+    },
+    {
+      "sr": "056",
+      "code": "056",
+      "en": "Uga (Lavchali)",
+      "gu": "ઉગા (લવચાલી)",
+      "key": "dang-subir-056"
+    },
+    {
+      "sr": "057",
+      "code": "057",
+      "en": "Dhana",
+      "gu": "ધાણા",
+      "key": "dang-subir-057"
+    },
+    {
+      "sr": "058",
+      "code": "058",
+      "en": "Moti Kasad",
+      "gu": "મોટી કસાડ",
+      "key": "dang-subir-058"
+    },
+    {
+      "sr": "071",
+      "code": "071",
+      "en": "Gaygothan",
+      "gu": "ગાયગોઠણ",
+      "key": "dang-subir-071"
+    },
+    {
+      "sr": "072",
+      "code": "072",
+      "en": "Lavchali",
+      "gu": "લવચાલી",
+      "key": "dang-subir-072"
+    },
+    {
+      "sr": "073",
+      "code": "073",
+      "en": "Dhubdiya",
+      "gu": "ધૂબડિયા",
+      "key": "dang-subir-073"
+    },
+    {
+      "sr": "074",
+      "code": "074",
+      "en": "Hanwantpada (Pipaldahad)",
+      "gu": "હનવંતપાડા(પીપલદહાડ",
+      "key": "dang-subir-074"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Shivbara",
+      "gu": "શિવબારા",
+      "key": "dang-subir-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Pandharpada",
+      "gu": "પાંઢરપાડા",
+      "key": "dang-subir-076"
+    },
+    {
+      "sr": "077",
+      "code": "077",
+      "en": "Lahan Zadadar",
+      "gu": "લહાનઝાડદર",
+      "key": "dang-subir-077"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Moti Zadadar",
+      "gu": "મોટીઝાડદર",
+      "key": "dang-subir-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Jogthawa",
+      "gu": "જોગથવા",
+      "key": "dang-subir-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Chamarpada",
+      "gu": "ચમારપાડા",
+      "key": "dang-subir-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Juner",
+      "gu": "જુનેર",
+      "key": "dang-subir-081"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Mohpada",
+      "gu": "મોહપાડા",
+      "key": "dang-subir-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Khambhla",
+      "gu": "ખાંભલા",
+      "key": "dang-subir-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Amsarpada",
+      "gu": "આમસરપાડા",
+      "key": "dang-subir-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Bardipada (Nakatyahannant)",
+      "gu": "બરડીપાડા(નકટિયાહનવ",
+      "key": "dang-subir-086"
+    },
+    {
+      "sr": "087",
+      "code": "087",
+      "en": "Vahutiya",
+      "gu": "વાહુટીયા",
+      "key": "dang-subir-087"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Bibupada",
+      "gu": "બિબુપાડા",
+      "key": "dang-subir-088"
+    },
+    {
+      "sr": "089",
+      "code": "089",
+      "en": "Kel",
+      "gu": "કેળ",
+      "key": "dang-subir-089"
+    },
+    {
+      "sr": "090",
+      "code": "090",
+      "en": "Badigawtha",
+      "gu": "બદીગાંવઠા",
+      "key": "dang-subir-090"
+    },
+    {
+      "sr": "091",
+      "code": "091",
+      "en": "Barada (Khambhla Seja)",
+      "gu": "બરડા(ખંભલા સેજા)",
+      "key": "dang-subir-091"
+    },
+    {
+      "sr": "092",
+      "code": "092",
+      "en": "Khajurna",
+      "gu": "ખાજુર્ણા",
+      "key": "dang-subir-092"
+    },
+    {
+      "sr": "093",
+      "code": "093",
+      "en": "Bijurpada",
+      "gu": "બિજુરપાડા",
+      "key": "dang-subir-093"
+    },
+    {
+      "sr": "094",
+      "code": "094",
+      "en": "Chinchvihir",
+      "gu": "ચિંચવિહીર",
+      "key": "dang-subir-094"
+    },
+    {
+      "sr": "095",
+      "code": "095",
+      "en": "Sawerda",
+      "gu": "સાવરદા",
+      "key": "dang-subir-095"
+    },
+    {
+      "sr": "096",
+      "code": "096",
+      "en": "Kherindra",
+      "gu": "ખેરીન્દ્ર",
+      "key": "dang-subir-096"
+    },
+    {
+      "sr": "097",
+      "code": "097",
+      "en": "Kirli",
+      "gu": "કિરલી",
+      "key": "dang-subir-097"
+    },
+    {
+      "sr": "098",
+      "code": "098",
+      "en": "Padalkhadi",
+      "gu": "પાદલખડી",
+      "key": "dang-subir-098"
+    },
+    {
+      "sr": "099",
+      "code": "099",
+      "en": "Chikhli (Lavchaliseja)",
+      "gu": "ચીખલી(લવચાલીસેજા)",
+      "key": "dang-subir-099"
+    },
+    {
+      "sr": "119",
+      "code": "119",
+      "en": "Palsamal",
+      "gu": "પળસમાળ",
+      "key": "dang-subir-119"
+    },
+    {
+      "sr": "120",
+      "code": "120",
+      "en": "Kakadvihir",
+      "gu": "કાકડવિહીર",
+      "key": "dang-subir-120"
+    },
+    {
+      "sr": "121",
+      "code": "121",
+      "en": "Dholiaumber (Narayan)",
+      "gu": "ઢોલિયાઉંબર(નારાયણ",
+      "key": "dang-subir-121"
+    },
+    {
+      "sr": "122",
+      "code": "122",
+      "en": "Ambur",
+      "gu": "અંબૂર",
+      "key": "dang-subir-122"
+    },
+    {
+      "sr": "123",
+      "code": "123",
+      "en": "Malga",
+      "gu": "માળગા",
+      "key": "dang-subir-123"
+    },
+    {
+      "sr": "124",
+      "code": "124",
+      "en": "Bilbari",
+      "gu": "બીલબારી",
+      "key": "dang-subir-124"
+    },
+    {
+      "sr": "125",
+      "code": "125",
+      "en": "Dumariya",
+      "gu": "ડૂમરિયા",
+      "key": "dang-subir-125"
+    },
+    {
+      "sr": "126",
+      "code": "126",
+      "en": "Nakatyahannant",
+      "gu": "નકટયાહનવંત",
+      "key": "dang-subir-126"
+    },
+    {
+      "sr": "127",
+      "code": "127",
+      "en": "Zari",
+      "gu": "ઝરી",
+      "key": "dang-subir-127"
+    },
+    {
+      "sr": "128",
+      "code": "128",
+      "en": "Jamnya",
+      "gu": "જામન્યા",
+      "key": "dang-subir-128"
+    },
+    {
+      "sr": "129",
+      "code": "129",
+      "en": "Ahirpada",
+      "gu": "આહિરપાડા",
+      "key": "dang-subir-129"
+    },
+    {
+      "sr": "130",
+      "code": "130",
+      "en": "Satbabla",
+      "gu": "સાતબાબલા",
+      "key": "dang-subir-130"
+    },
+    {
+      "sr": "131",
+      "code": "131",
+      "en": "Chinchpada (Vadpada)",
+      "gu": "ચીંચપાડા (વડપાડા)",
+      "key": "dang-subir-131"
+    },
+    {
+      "sr": "132",
+      "code": "132",
+      "en": "Vadpada",
+      "gu": "વડપાડા",
+      "key": "dang-subir-132"
+    },
+    {
+      "sr": "133",
+      "code": "133",
+      "en": "Bokadmal",
+      "gu": "બોકડમાળ",
+      "key": "dang-subir-133"
+    },
+    {
+      "sr": "134",
+      "code": "134",
+      "en": "Piplaidevi",
+      "gu": "પીપલાઈદેવી",
+      "key": "dang-subir-134"
+    },
+    {
+      "sr": "135",
+      "code": "135",
+      "en": "Hindla",
+      "gu": "હિંદળા",
+      "key": "dang-subir-135"
+    },
+    {
+      "sr": "148",
+      "code": "148",
+      "en": "Gurudiya",
+      "gu": "ગુરૂડીયા",
+      "key": "dang-subir-148"
+    },
+    {
+      "sr": "169",
+      "code": "169",
+      "en": "Pipalpada",
+      "gu": "પીપલપાડા",
+      "key": "dang-subir-169"
+    },
+    {
+      "sr": "173",
+      "code": "173",
+      "en": "Garkhadi",
+      "gu": "ગારખડી",
+      "key": "dang-subir-173"
+    },
+    {
+      "sr": "176",
+      "code": "176",
+      "en": "Dhaniamba",
+      "gu": "ધાણીઆંબા",
+      "key": "dang-subir-176"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "id": "jesar",
+  "district": {
+    "en": "Bhavnagar",
+    "gu": "ભાવનગર"
+  },
+  "taluka": {
+    "id": "jesar",
+    "en": "Jesar",
+    "gu": "જેસર"
+  },
+  "count": 33,
+  "villages": [
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Karla",
+      "gu": "કરલા",
+      "key": "bhavnagar-jesar-001"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Itiya",
+      "gu": "ઈટીયા",
+      "key": "bhavnagar-jesar-002"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Kobadiya",
+      "gu": "કોબાડીયા",
+      "key": "bhavnagar-jesar-003"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Karjala",
+      "gu": "કરજાળા",
+      "key": "bhavnagar-jesar-004"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Chhapariyali",
+      "gu": "છાપરીયાળી",
+      "key": "bhavnagar-jesar-005"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Tol Saldi Chotili",
+      "gu": "ટોળ સલડી ચોટિલી",
+      "key": "bhavnagar-jesar-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Beda",
+      "gu": "બેડા",
+      "key": "bhavnagar-jesar-007"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Matalpar",
+      "gu": "માતલપર",
+      "key": "bhavnagar-jesar-008"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Dungarpar",
+      "gu": "ડુંગરપર",
+      "key": "bhavnagar-jesar-019"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Bhanvadiya",
+      "gu": "ભાણવડીયા",
+      "key": "bhavnagar-jesar-020"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Tataniya",
+      "gu": "તાતણીયા",
+      "key": "bhavnagar-jesar-021"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Bila",
+      "gu": "બીલા",
+      "key": "bhavnagar-jesar-022"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Saresha",
+      "gu": "સરેશ",
+      "key": "bhavnagar-jesar-023"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Ugalvan",
+      "gu": "ઉગલવાણ",
+      "key": "bhavnagar-jesar-026"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Shantinagar",
+      "gu": "શાંતીનગર",
+      "key": "bhavnagar-jesar-027"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Kotamoy",
+      "gu": "કોટામોય",
+      "key": "bhavnagar-jesar-028"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Kantodi",
+      "gu": "કાંત્રોડી",
+      "key": "bhavnagar-jesar-042"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Zankla",
+      "gu": "ઝડકલા",
+      "key": "bhavnagar-jesar-043"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Rabarika",
+      "gu": "રબારીકા",
+      "key": "bhavnagar-jesar-045"
+    },
+    {
+      "sr": "051",
+      "code": "051",
+      "en": "Pa",
+      "gu": "પા",
+      "key": "bhavnagar-jesar-051"
+    },
+    {
+      "sr": "075",
+      "code": "075",
+      "en": "Chok",
+      "gu": "ચોક",
+      "key": "bhavnagar-jesar-075"
+    },
+    {
+      "sr": "076",
+      "code": "076",
+      "en": "Athavej",
+      "gu": "અથાવેજ",
+      "key": "bhavnagar-jesar-076"
+    },
+    {
+      "sr": "078",
+      "code": "078",
+      "en": "Ranparda (Chok)",
+      "gu": "રાણપરડા(ચોક)",
+      "key": "bhavnagar-jesar-078"
+    },
+    {
+      "sr": "079",
+      "code": "079",
+      "en": "Depla",
+      "gu": "દેપલા",
+      "key": "bhavnagar-jesar-079"
+    },
+    {
+      "sr": "080",
+      "code": "080",
+      "en": "Rajpara (Chok)",
+      "gu": "રાજપરા(ચોક)",
+      "key": "bhavnagar-jesar-080"
+    },
+    {
+      "sr": "081",
+      "code": "081",
+      "en": "Sanala",
+      "gu": "સનાળા",
+      "key": "bhavnagar-jesar-081"
+    },
+    {
+      "sr": "082",
+      "code": "082",
+      "en": "Chiroda",
+      "gu": "ચિરોડા",
+      "key": "bhavnagar-jesar-082"
+    },
+    {
+      "sr": "083",
+      "code": "083",
+      "en": "Virpur (Chok)",
+      "gu": "વિરપુર(ચોક)",
+      "key": "bhavnagar-jesar-083"
+    },
+    {
+      "sr": "084",
+      "code": "084",
+      "en": "Chokiyapati",
+      "gu": "ચોકીયાપાટી",
+      "key": "bhavnagar-jesar-084"
+    },
+    {
+      "sr": "085",
+      "code": "085",
+      "en": "Shevdivadar",
+      "gu": "શેવડીવદર",
+      "key": "bhavnagar-jesar-085"
+    },
+    {
+      "sr": "086",
+      "code": "086",
+      "en": "Junapadar",
+      "gu": "જુનાપાદર",
+      "key": "bhavnagar-jesar-086"
+    },
+    {
+      "sr": "088",
+      "code": "088",
+      "en": "Morchupana",
+      "gu": "મોરચુપણા",
+      "key": "bhavnagar-jesar-088"
+    },
+    {
+      "sr": "135",
+      "code": "135",
+      "en": "Jesar",
+      "gu": "જેસર",
+      "key": "bhavnagar-jesar-135"
+    }
+  ]
+}

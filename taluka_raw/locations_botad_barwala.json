@@ -1,0 +1,183 @@
+{
+  "id": "barwala",
+  "district": {
+    "en": "Botad",
+    "gu": "બોટાદ"
+  },
+  "taluka": {
+    "id": "barwala",
+    "en": "Barwala",
+    "gu": "બરવાળા"
+  },
+  "count": 24,
+  "villages": [
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Ankevaliya",
+      "gu": "અંકેવાળીયા",
+      "key": "botad-barwala-005"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Kundal",
+      "gu": "કુંડળ",
+      "key": "botad-barwala-003"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Kapdiyali",
+      "gu": "કાપડીયાળી",
+      "key": "botad-barwala-025"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Khadsaliya",
+      "gu": "ખડસલીયા",
+      "key": "botad-barwala-001"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Khamidana",
+      "gu": "ખમીદાણા",
+      "key": "botad-barwala-022"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Khambhda",
+      "gu": "ખાંભડા",
+      "key": "botad-barwala-019"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Chanchariya",
+      "gu": "ચાંચરીયા",
+      "key": "botad-barwala-027"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Chokdi",
+      "gu": "ચોકડી",
+      "key": "botad-barwala-018"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Zarvliya",
+      "gu": "ઝરવલીયા",
+      "key": "botad-barwala-002"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Timbla",
+      "gu": "ટીંબલા",
+      "key": "botad-barwala-030"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Dhadhodar",
+      "gu": "ઢાઢોદર",
+      "key": "botad-barwala-026"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Nabhoi",
+      "gu": "નભોઈ",
+      "key": "botad-barwala-012"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Navda",
+      "gu": "નાવડા",
+      "key": "botad-barwala-008"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Pipariya",
+      "gu": "પીપરીયા",
+      "key": "botad-barwala-011"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Polarpur",
+      "gu": "પોલારપુર",
+      "key": "botad-barwala-017"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Barwala",
+      "gu": "બરવાળા",
+      "key": "botad-barwala-014"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Bela",
+      "gu": "બેલા",
+      "key": "botad-barwala-021"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Refda",
+      "gu": "રેફડા",
+      "key": "botad-barwala-032"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Ranpari",
+      "gu": "રાણપરી",
+      "key": "botad-barwala-031"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Rampara",
+      "gu": "રામપરા",
+      "key": "botad-barwala-024"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Rojid",
+      "gu": "રોજીદ",
+      "key": "botad-barwala-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Vahiya",
+      "gu": "વહીયા",
+      "key": "botad-barwala-007"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Vadhela",
+      "gu": "વાઢેલા",
+      "key": "botad-barwala-010"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Shahpur",
+      "gu": "શાહપુર",
+      "key": "botad-barwala-004"
+    }
+  ]
+}

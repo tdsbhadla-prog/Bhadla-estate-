@@ -1,0 +1,372 @@
+{
+  "id": "gariyadhar",
+  "district": {
+    "en": "Bhavnagar",
+    "gu": "ભાવનગર"
+  },
+  "taluka": {
+    "id": "gariyadhar",
+    "en": "Gariyadhar",
+    "gu": "ગારીયાધાર"
+  },
+  "count": 51,
+  "villages": [
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Anandpur",
+      "gu": "આણંદપુર",
+      "key": "bhavnagar-gariyadhar-009"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Khardi",
+      "gu": "ખારડી",
+      "key": "bhavnagar-gariyadhar-004"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Khodvadri",
+      "gu": "ખોડવદરી",
+      "key": "bhavnagar-gariyadhar-037"
+    },
+    {
+      "sr": "049",
+      "code": "049",
+      "en": "Gujarda",
+      "gu": "ગુજરડા",
+      "key": "bhavnagar-gariyadhar-049"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Ganeshgadh",
+      "gu": "ગણેશગઢ",
+      "key": "bhavnagar-gariyadhar-030"
+    },
+    {
+      "sr": "052",
+      "code": "052",
+      "en": "Gariyadhar",
+      "gu": "ગારીયાધાર",
+      "key": "bhavnagar-gariyadhar-052"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Chomal",
+      "gu": "ચોમલ",
+      "key": "bhavnagar-gariyadhar-023"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Jalvadar",
+      "gu": "જાલવદર",
+      "key": "bhavnagar-gariyadhar-033"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Jaliya",
+      "gu": "જાળીયા",
+      "key": "bhavnagar-gariyadhar-006"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Timba",
+      "gu": "ટીંબા",
+      "key": "bhavnagar-gariyadhar-020"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Dhansa",
+      "gu": "ઠાંસા",
+      "key": "bhavnagar-gariyadhar-043"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Damrala",
+      "gu": "ડમરાળા",
+      "key": "bhavnagar-gariyadhar-046"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Navagam",
+      "gu": "નવાગામ",
+      "key": "bhavnagar-gariyadhar-029"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Nana Charodiya",
+      "gu": "નાના ચારોડીયા",
+      "key": "bhavnagar-gariyadhar-008"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Nani Vavdi",
+      "gu": "નાની વાવડી",
+      "key": "bhavnagar-gariyadhar-026"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Pachhegam",
+      "gu": "પચ્છેગામ",
+      "key": "bhavnagar-gariyadhar-024"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Parvadi",
+      "gu": "પરવડી",
+      "key": "bhavnagar-gariyadhar-019"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Panchtobra",
+      "gu": "પાંચટોબરા",
+      "key": "bhavnagar-gariyadhar-017"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Pansada",
+      "gu": "પાનસડા",
+      "key": "bhavnagar-gariyadhar-005"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Paldi",
+      "gu": "પાલડી",
+      "key": "bhavnagar-gariyadhar-034"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Pipalva",
+      "gu": "પીપળવા",
+      "key": "bhavnagar-gariyadhar-016"
+    },
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Fayariya",
+      "gu": "ફાયરીયા",
+      "key": "bhavnagar-gariyadhar-025"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Bela",
+      "gu": "બેલા",
+      "key": "bhavnagar-gariyadhar-039"
+    },
+    {
+      "sr": "044",
+      "code": "044",
+      "en": "Bhandariya",
+      "gu": "ભંડારીયા",
+      "key": "bhavnagar-gariyadhar-044"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Bhamriya",
+      "gu": "ભમરીયા",
+      "key": "bhavnagar-gariyadhar-001"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Mesanka",
+      "gu": "મેસણકા",
+      "key": "bhavnagar-gariyadhar-036"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Manguka",
+      "gu": "માંગુકા",
+      "key": "bhavnagar-gariyadhar-010"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Mandvi",
+      "gu": "માંડવી",
+      "key": "bhavnagar-gariyadhar-002"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Mangadh",
+      "gu": "માનગઢ",
+      "key": "bhavnagar-gariyadhar-032"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Manpur",
+      "gu": "માનપુર",
+      "key": "bhavnagar-gariyadhar-003"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Manvilas",
+      "gu": "માનવિલાસ",
+      "key": "bhavnagar-gariyadhar-021"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Mota Charodiya",
+      "gu": "મોટા ચારોડીયા",
+      "key": "bhavnagar-gariyadhar-027"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Moti Vavdi",
+      "gu": "મોટી વાવડી",
+      "key": "bhavnagar-gariyadhar-012"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Morba",
+      "gu": "મોરબા",
+      "key": "bhavnagar-gariyadhar-038"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Ratanvav",
+      "gu": "રતનવાવ",
+      "key": "bhavnagar-gariyadhar-018"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Rupavati",
+      "gu": "રૂપાવટી",
+      "key": "bhavnagar-gariyadhar-035"
+    },
+    {
+      "sr": "053",
+      "code": "053",
+      "en": "Ranigam",
+      "gu": "રાણીગામ",
+      "key": "bhavnagar-gariyadhar-053"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Luvara",
+      "gu": "લુવારા",
+      "key": "bhavnagar-gariyadhar-042"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Velavadar",
+      "gu": "વેળાવદર",
+      "key": "bhavnagar-gariyadhar-040"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Virdi",
+      "gu": "વિરડી",
+      "key": "bhavnagar-gariyadhar-028"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Shivendranagar",
+      "gu": "શિવેન્દ્રનગર",
+      "key": "bhavnagar-gariyadhar-031"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Sukhpar",
+      "gu": "સુખપર",
+      "key": "bhavnagar-gariyadhar-014"
+    },
+    {
+      "sr": "048",
+      "code": "048",
+      "en": "Samadhiyala",
+      "gu": "સમઢીયાળા",
+      "key": "bhavnagar-gariyadhar-048"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Surnagar",
+      "gu": "સુરનગર",
+      "key": "bhavnagar-gariyadhar-013"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Surnivas",
+      "gu": "સુરનિવાસ",
+      "key": "bhavnagar-gariyadhar-015"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Saranbhada",
+      "gu": "સરંભડા",
+      "key": "bhavnagar-gariyadhar-041"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Survilas",
+      "gu": "સુરવિલાસ",
+      "key": "bhavnagar-gariyadhar-011"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Sandh Khakhra",
+      "gu": "સાંઢ ખાખરા",
+      "key": "bhavnagar-gariyadhar-022"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Satpada",
+      "gu": "સાતપડા",
+      "key": "bhavnagar-gariyadhar-047"
+    },
+    {
+      "sr": "045",
+      "code": "045",
+      "en": "Saringpur",
+      "gu": "સારીંગપુર",
+      "key": "bhavnagar-gariyadhar-045"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Sitapur",
+      "gu": "સીતાપુર",
+      "key": "bhavnagar-gariyadhar-007"
+    }
+  ]
+}

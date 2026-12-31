@@ -1,0 +1,330 @@
+{
+  "id": "kunkavav_vadiya",
+  "district": {
+    "en": "Amreli",
+    "gu": "અમરેલી"
+  },
+  "taluka": {
+    "id": "kunkavav_vadiya",
+    "en": "Kunkavav Vadiya",
+    "gu": "કુંકાવાવ વડિયા"
+  },
+  "count": 45,
+  "villages": [
+    {
+      "sr": "025",
+      "code": "025",
+      "en": "Anida",
+      "gu": "અનીડા",
+      "key": "amreli-kunkavav-vadiya-025"
+    },
+    {
+      "sr": "042",
+      "code": "042",
+      "en": "Amrapur",
+      "gu": "અમરાપુર",
+      "key": "amreli-kunkavav-vadiya-042"
+    },
+    {
+      "sr": "036",
+      "code": "036",
+      "en": "Arjansukh",
+      "gu": "અરજણસુખ",
+      "key": "amreli-kunkavav-vadiya-036"
+    },
+    {
+      "sr": "020",
+      "code": "020",
+      "en": "Ishvariya",
+      "gu": "ઈશ્વરીયા",
+      "key": "amreli-kunkavav-vadiya-020"
+    },
+    {
+      "sr": "030",
+      "code": "030",
+      "en": "Ujala Nava",
+      "gu": "ઉજળા નવા",
+      "key": "amreli-kunkavav-vadiya-030"
+    },
+    {
+      "sr": "024",
+      "code": "024",
+      "en": "Ujala Mota",
+      "gu": "ઉજળા મોટા",
+      "key": "amreli-kunkavav-vadiya-024"
+    },
+    {
+      "sr": "034",
+      "code": "034",
+      "en": "Kunkavav Nani",
+      "gu": "કુંકાવાવ નાની",
+      "key": "amreli-kunkavav-vadiya-034"
+    },
+    {
+      "sr": "035",
+      "code": "035",
+      "en": "Kunkavav Moti",
+      "gu": "કુંકાવાવ મોટી",
+      "key": "amreli-kunkavav-vadiya-035"
+    },
+    {
+      "sr": "032",
+      "code": "032",
+      "en": "Kolda",
+      "gu": "કોલડા",
+      "key": "amreli-kunkavav-vadiya-032"
+    },
+    {
+      "sr": "006",
+      "code": "006",
+      "en": "Khajuri",
+      "gu": "ખજુરી",
+      "key": "amreli-kunkavav-vadiya-006"
+    },
+    {
+      "sr": "007",
+      "code": "007",
+      "en": "Khajuri-Pipliya",
+      "gu": "ખજુરી-પીપલીયા",
+      "key": "amreli-kunkavav-vadiya-007"
+    },
+    {
+      "sr": "027",
+      "code": "027",
+      "en": "Khadkhad",
+      "gu": "ખડખડ",
+      "key": "amreli-kunkavav-vadiya-027"
+    },
+    {
+      "sr": "026",
+      "code": "026",
+      "en": "Khakhariya",
+      "gu": "ખાખરીયા",
+      "key": "amreli-kunkavav-vadiya-026"
+    },
+    {
+      "sr": "039",
+      "code": "039",
+      "en": "Khijdiya Hanuman",
+      "gu": "ખીજડીયા હનુમાન",
+      "key": "amreli-kunkavav-vadiya-039"
+    },
+    {
+      "sr": "037",
+      "code": "037",
+      "en": "Khijdiya-Khan",
+      "gu": "ખીજડીયા-ખાન",
+      "key": "amreli-kunkavav-vadiya-037"
+    },
+    {
+      "sr": "033",
+      "code": "033",
+      "en": "Jangar",
+      "gu": "જંગર",
+      "key": "amreli-kunkavav-vadiya-033"
+    },
+    {
+      "sr": "019",
+      "code": "019",
+      "en": "Jithudi",
+      "gu": "જીથુડી",
+      "key": "amreli-kunkavav-vadiya-019"
+    },
+    {
+      "sr": "008",
+      "code": "008",
+      "en": "Targhari",
+      "gu": "તરઘરી",
+      "key": "amreli-kunkavav-vadiya-008"
+    },
+    {
+      "sr": "010",
+      "code": "010",
+      "en": "Talali",
+      "gu": "તાલાળી",
+      "key": "amreli-kunkavav-vadiya-010"
+    },
+    {
+      "sr": "040",
+      "code": "040",
+      "en": "Tori",
+      "gu": "તોરી",
+      "key": "amreli-kunkavav-vadiya-040"
+    },
+    {
+      "sr": "014",
+      "code": "014",
+      "en": "Dadva (Randal)",
+      "gu": "દડવા(રાંદલ)",
+      "key": "amreli-kunkavav-vadiya-014"
+    },
+    {
+      "sr": "015",
+      "code": "015",
+      "en": "Devgam",
+      "gu": "દેવગામ",
+      "key": "amreli-kunkavav-vadiya-015"
+    },
+    {
+      "sr": "001",
+      "code": "001",
+      "en": "Devalki",
+      "gu": "દેવળકી",
+      "key": "amreli-kunkavav-vadiya-001"
+    },
+    {
+      "sr": "041",
+      "code": "041",
+      "en": "Najapur",
+      "gu": "નાજાપુર",
+      "key": "amreli-kunkavav-vadiya-041"
+    },
+    {
+      "sr": "038",
+      "code": "038",
+      "en": "Pipliya Dhundhiya",
+      "gu": "પીપળીયા ઢુંઢીયા",
+      "key": "amreli-kunkavav-vadiya-038"
+    },
+    {
+      "sr": "003",
+      "code": "003",
+      "en": "Barwala Baval",
+      "gu": "બરવાળા બાવળ",
+      "key": "amreli-kunkavav-vadiya-003"
+    },
+    {
+      "sr": "043",
+      "code": "043",
+      "en": "Barwala Bavishi",
+      "gu": "બરવાળા બાવીશી",
+      "key": "amreli-kunkavav-vadiya-043"
+    },
+    {
+      "sr": "002",
+      "code": "002",
+      "en": "Batva Devali",
+      "gu": "બાટ્વા દેવળી",
+      "key": "amreli-kunkavav-vadiya-002"
+    },
+    {
+      "sr": "013",
+      "code": "013",
+      "en": "Badanpur Juna",
+      "gu": "બાદનપુર જુના",
+      "key": "amreli-kunkavav-vadiya-013"
+    },
+    {
+      "sr": "011",
+      "code": "011",
+      "en": "Badanpur Nava",
+      "gu": "બાદનપુર નવા",
+      "key": "amreli-kunkavav-vadiya-011"
+    },
+    {
+      "sr": "016",
+      "code": "016",
+      "en": "Babhaniya",
+      "gu": "બાભણીયા",
+      "key": "amreli-kunkavav-vadiya-016"
+    },
+    {
+      "sr": "004",
+      "code": "004",
+      "en": "Bhukhali Sathali",
+      "gu": "ભુખલી સાથળી",
+      "key": "amreli-kunkavav-vadiya-004"
+    },
+    {
+      "sr": "023",
+      "code": "023",
+      "en": "Bhatavadar",
+      "gu": "ભાથાવદર",
+      "key": "amreli-kunkavav-vadiya-023"
+    },
+    {
+      "sr": "005",
+      "code": "005",
+      "en": "Medha Pipliya",
+      "gu": "મેઘા પીપલીયા",
+      "key": "amreli-kunkavav-vadiya-005"
+    },
+    {
+      "sr": "018",
+      "code": "018",
+      "en": "Mathapadar",
+      "gu": "માથાપાદર",
+      "key": "amreli-kunkavav-vadiya-018"
+    },
+    {
+      "sr": "028",
+      "code": "028",
+      "en": "Morwada",
+      "gu": "મોરવાડા",
+      "key": "amreli-kunkavav-vadiya-028"
+    },
+    {
+      "sr": "046",
+      "code": "046",
+      "en": "Rampur",
+      "gu": "રામપુર",
+      "key": "amreli-kunkavav-vadiya-046"
+    },
+    {
+      "sr": "031",
+      "code": "031",
+      "en": "Lunidhar",
+      "gu": "લુણીધાર",
+      "key": "amreli-kunkavav-vadiya-031"
+    },
+    {
+      "sr": "021",
+      "code": "021",
+      "en": "Lakhapadar",
+      "gu": "લાખાપાદર",
+      "key": "amreli-kunkavav-vadiya-021"
+    },
+    {
+      "sr": "047",
+      "code": "047",
+      "en": "Vadiya",
+      "gu": "વડીયા",
+      "key": "amreli-kunkavav-vadiya-047"
+    },
+    {
+      "sr": "012",
+      "code": "012",
+      "en": "Vavdi (Road)",
+      "gu": "વાવડી (રોડ)",
+      "key": "amreli-kunkavav-vadiya-012"
+    },
+    {
+      "sr": "022",
+      "code": "022",
+      "en": "Sanala",
+      "gu": "સનાળા",
+      "key": "amreli-kunkavav-vadiya-022"
+    },
+    {
+      "sr": "009",
+      "code": "009",
+      "en": "Sanali",
+      "gu": "સનાળી",
+      "key": "amreli-kunkavav-vadiya-009"
+    },
+    {
+      "sr": "029",
+      "code": "029",
+      "en": "Surya Pratapgadh",
+      "gu": "સુર્ય પ્રતાપગઢ",
+      "key": "amreli-kunkavav-vadiya-029"
+    },
+    {
+      "sr": "017",
+      "code": "017",
+      "en": "Sarangpur",
+      "gu": "સારંગપુર",
+      "key": "amreli-kunkavav-vadiya-017"
+    }
+  ]
+}
